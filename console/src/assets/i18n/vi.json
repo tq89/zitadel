@@ -885,30 +885,134 @@
     "CLEAR": "Xóa",
     "DELETE": "Xóa",
     "LOGIN": "Đăng nhập",
-    "SETUP": "Thiết lập"
+    "SETUP": "Thiết lập",
+    "SET": "Đặt",
+    "COPY": "Sao chép vào bộ nhớ tạm",
+    "COPIED": "Đã sao chép vào bộ nhớ tạm.",
+    "RESET": "Đặt lại",
+    "RESETDEFAULT": "Đặt lại về mặc định",
+    "RESETTO": "Đặt lại thành: ",
+    "RESETCURRENT": "Đặt lại về giá trị hiện tại",
+    "SHOW": "Hiển thị",
+    "HIDE": "Ẩn",
+    "SAVENOW": "Lưu ngay",
+    "ADD": "Thêm",
+    "CONTINUE": "Tiếp tục",
+    "CONTINUEWITH": "Tiếp tục với {{value}}",
+    "BACK": "Quay lại",
+    "CLOSE": "Đóng",
+    "CANCEL": "Hủy",
+    "INFO": "Thông tin",
+    "OK": "OK",
+    "SELECT": "Chọn",
+    "VIEW": "Hiển thị",
+    "SELECTIONDELETE": "Xóa các mục đã chọn",
+    "FINISH": "Hoàn tất",
+    "FINISHED": "Đóng",
+    "CHANGE": "Thay đổi",
+    "REFRESH": "Làm mới",
+    "EDIT": "Chỉnh sửa",
+    "PIN": "Ghim / Bỏ ghim",
+    "CONFIGURE": "Cấu hình",
+    "SEND": "Gửi",
+    "NEWVALUE": "Giá trị mới",
+    "RESTORE": "Khôi phục",
+    "CONTINUEWITHOUTSAVE": "Tiếp tục mà không lưu",
+    "OF": "trên",
+    "MORE": "thêm",
+    "STEP": "Bước",
+    "TEST": "Kiểm tra",
+    "UNSAVEDCHANGES": "Thay đổi chưa lưu",
+    "UNSAVED": {
+      "DIALOG": {
+        "DESCRIPTION": "Bạn có chắc chắn muốn hủy hành động mới này không? Hành động sẽ bị mất.",
+        "CANCEL": "Hủy",
+        "DISCARD": "Hủy bỏ"
+      }
+    },
+    "TABLE": {
+      "SHOWUSER": "Hiển thị người dùng {{value}}"
+    },
+    "DOWNLOAD": "Tải xuống",
+    "APPLY": "Áp dụng"
   },
   "ACTIONSTWO": {
     "EXECUTION": {
       "TITLE": "Hành động",
       "TYPES": {
-        "event": "Sự kiện"
+        "event": "Sự kiện",
+        "request": "Yêu cầu",
+        "response": "Phản hồi",
+        "function": "Hàm"
       },
       "DIALOG": {
         "TYPE": {
           "EVENTS": {
-            "TITLE": "Sự kiện"
+            "TITLE": "Sự kiện",
+            "DESCRIPTION": "Các sự kiện xảy ra trong Zitadel, ví dụ tạo tài khoản hoặc đăng nhập thành công."
+          },
+          "DESCRIPTION": "Chọn thời điểm bạn muốn hành động này chạy",
+          "REQUEST": {
+            "TITLE": "Yêu cầu",
+            "DESCRIPTION": "Các yêu cầu phát sinh trong Zitadel, ví dụ lời gọi yêu cầu đăng nhập."
+          },
+          "RESPONSE": {
+            "TITLE": "Phản hồi",
+            "DESCRIPTION": "Phản hồi từ yêu cầu trong Zitadel, ví dụ phản hồi khi truy xuất người dùng."
+          },
+          "FUNCTIONS": {
+            "TITLE": "Hàm",
+            "DESCRIPTION": "Các hàm có thể gọi trong Zitadel, từ gửi email đến tạo người dùng."
           }
         },
         "CONDITION": {
           "ALL": {
-            "TITLE": "Tất cả"
+            "TITLE": "Tất cả",
+            "DESCRIPTION": "Chọn nếu muốn chạy hành động cho mọi yêu cầu"
+          },
+          "REQ_RESP_DESCRIPTION": "Chọn áp dụng hành động cho mọi yêu cầu, một dịch vụ cụ thể (ví dụ quản lý người dùng) hoặc một yêu cầu riêng lẻ (ví dụ tạo người dùng).",
+          "ALL_EVENTS": "Chọn nếu muốn chạy hành động cho mọi sự kiện",
+          "SELECT_SERVICE": {
+            "TITLE": "Chọn dịch vụ",
+            "DESCRIPTION": "Chọn dịch vụ Zitadel cho hành động của bạn."
+          },
+          "SELECT_METHOD": {
+            "TITLE": "Chọn phương thức",
+            "DESCRIPTION": "Nếu chỉ muốn thực thi đối với yêu cầu cụ thể, hãy chọn tại đây",
+            "NOTE": "Nếu không chọn phương thức, hành động sẽ chạy trên mọi yêu cầu trong dịch vụ đã chọn."
+          },
+          "FUNCTIONNAME": {
+            "TITLE": "Tên hàm",
+            "DESCRIPTION": "Chọn hàm bạn muốn thực thi"
+          },
+          "SELECT_GROUP": {
+            "TITLE": "Đặt nhóm",
+            "DESCRIPTION": "Nếu chỉ muốn thực thi trên một nhóm sự kiện, hãy đặt nhóm tại đây"
+          },
+          "SELECT_EVENT": {
+            "TITLE": "Chọn sự kiện",
+            "DESCRIPTION": "Nếu chỉ muốn thực thi trên một sự kiện cụ thể, hãy chỉ định tại đây"
+          }
+        },
+        "CREATE_TITLE": "Tạo hành động",
+        "UPDATE_TITLE": "Cập nhật hành động",
+        "TARGET": {
+          "DESCRIPTION": "Bạn có thể chọn thực thi một đích hoặc chạy với cùng điều kiện như các đích khác.",
+          "TARGET": {
+            "DESCRIPTION": "Đích bạn muốn thực thi cho hành động này"
+          },
+          "CONDITIONS": {
+            "DESCRIPTION": "Điều kiện thực thi"
           }
         }
       },
       "TABLE": {
         "TYPE": "Loại",
-        "CREATIONDATE": "Ngày tạo"
-      }
+        "CREATIONDATE": "Ngày tạo",
+        "CONDITION": "Điều kiện",
+        "TARGET": "Đích"
+      },
+      "DESCRIPTION": "Actions cho phép chạy mã tùy chỉnh để phản hồi yêu cầu API, sự kiện hoặc hàm cụ thể. Sử dụng để mở rộng Zitadel, tự động hóa quy trình và tích hợp với hệ thống khác."
     },
     "TARGET": {
       "TITLE": "Đích",
@@ -917,14 +1021,40 @@
         "TYPE": "Loại",
         "PAYLOAD_TYPES": {
           "UNSPECIFIED": "Chưa xác định",
-          "JSON": "JSON"
-        }
+          "JSON": "JSON",
+          "JWT": "JSON Web Token (JWT)",
+          "JWE": "JSON Web Token mã hóa (JWE)"
+        },
+        "TITLE": "Tạo đích của bạn",
+        "DESCRIPTION": "Tạo đích riêng bên ngoài Zitadel",
+        "NAME_DESCRIPTION": "Đặt tên rõ ràng, dễ hiểu cho đích để dễ nhận biết sau này",
+        "TYPES": {
+          "restWebhook": "REST Webhook",
+          "restCall": "REST Call",
+          "restAsync": "REST Async"
+        },
+        "TYPES_DESCRIPTION": "Webhook: lời gọi xử lý mã trạng thái nhưng không sử dụng phản hồi.\nCall: lời gọi xử lý cả mã trạng thái và phản hồi.\nAsync: lời gọi không xử lý mã trạng thái hay phản hồi, nhưng có thể chạy song song với các đích khác.",
+        "PAYLOAD_TYPE": "Loại payload",
+        "PAYLOAD_TYPE_DESCRIPTION": "JSON: payload JSON tiêu chuẩn có header chữ ký để xác minh.\nJWT: payload được gửi dưới dạng JWT có chữ ký. Việc xác minh sử dụng chữ ký JWT.\nJWE: JWT được mã hóa bổ sung để ngăn truy cập trái phép vào thông tin payload.",
+        "ENDPOINT": "Endpoint",
+        "ENDPOINT_DESCRIPTION": "Nhập endpoint lưu trữ mã của bạn. Hãy đảm bảo hệ thống có thể truy cập được!",
+        "TIMEOUT": "Thời gian chờ",
+        "TIMEOUT_DESCRIPTION": "Đặt thời gian tối đa để đích phản hồi. Nếu lâu hơn, hệ thống sẽ dừng yêu cầu.",
+        "INTERRUPT_ON_ERROR": "Dừng khi có lỗi",
+        "INTERRUPT_ON_ERROR_DESCRIPTION": "Dừng mọi lần thực thi khi đích trả về lỗi",
+        "INTERRUPT_ON_ERROR_WARNING": "Cảnh báo: “Dừng khi có lỗi” sẽ dừng thao tác khi có lỗi và có nguy cơ khóa quyền truy cập. Hãy kiểm tra khi tắt tùy chọn này để tránh chặn đăng nhập hoặc tạo tài khoản.",
+        "AWAIT_RESPONSE": "Chờ phản hồi",
+        "AWAIT_RESPONSE_DESCRIPTION": "Hệ thống sẽ chờ phản hồi trước khi thực hiện thao tác khác. Hữu ích nếu bạn dùng nhiều đích cho một hành động."
       },
       "TABLE": {
         "NAME": "Tên",
-        "CREATIONDATE": "Ngày tạo"
-      }
-    }
+        "CREATIONDATE": "Ngày tạo",
+        "ENDPOINT": "Endpoint",
+        "REORDER": "Sắp xếp lại"
+      },
+      "DESCRIPTION": "Đích là nơi chứa mã bạn muốn thực thi từ một hành động. Tạo đích tại đây và thêm vào các hành động."
+    },
+    "BETA_NOTE": "Bạn đang sử dụng Actions V2 mới, hiện ở giai đoạn beta. Phiên bản 1 vẫn khả dụng nhưng sẽ ngừng hỗ trợ trong tương lai. Vui lòng báo cáo sự cố hoặc phản hồi."
   },
   "FILTER": {
     "TITLE": "Lọc",
@@ -950,10 +1080,51 @@
     "ACTIONS": "Hành động",
     "STATE": "Trạng thái",
     "STATES": {
+      "0": "không có trạng thái",
       "1": "không hoạt động",
       "2": "đang hoạt động"
     },
-    "TIMEOUTINSEC": "Thời gian chờ (giây)"
+    "TIMEOUTINSEC": "Thời gian chờ (giây)",
+    "ADDTRIGGER": "Thêm trình kích hoạt",
+    "FLOWCHANGED": "Đã thay đổi luồng thành công",
+    "FLOWCLEARED": "Đã đặt lại luồng thành công",
+    "TIMEOUT": "Thời gian chờ",
+    "ALLOWEDTOFAIL": "Cho phép thất bại",
+    "ALLOWEDTOFAILWARN": {
+      "TITLE": "Cảnh báo",
+      "DESCRIPTION": "Nếu tắt cài đặt này, người dùng trong tổ chức có thể không đăng nhập được. Ngoài ra, bạn có thể không còn truy cập được Console để vô hiệu hóa hành động. Nên tạo tài khoản quản trị viên trong một tổ chức riêng hoặc thử nghiệm script trước trong môi trường phát triển hay tổ chức phát triển."
+    },
+    "SCRIPT": "Script",
+    "FLOWTYPE": "Loại luồng",
+    "TRIGGERTYPE": "Loại trình kích hoạt",
+    "ACTIONSMAX": "Tùy gói dịch vụ, số lượng hành động khả dụng bị giới hạn ({{value}}). Hãy vô hiệu hóa các hành động không cần thiết hoặc cân nhắc nâng cấp gói.",
+    "DIALOG": {
+      "ADD": {
+        "TITLE": "Tạo hành động"
+      },
+      "UPDATE": {
+        "TITLE": "Cập nhật hành động"
+      },
+      "DELETEACTION": {
+        "TITLE": "Xóa hành động?",
+        "DESCRIPTION": "Bạn sắp xóa một hành động. Không thể hoàn tác. Bạn có chắc chắn không?",
+        "DELETE_SUCCESS": "Đã xóa hành động thành công."
+      },
+      "CLEAR": {
+        "TITLE": "Xóa luồng?",
+        "DESCRIPTION": "Bạn sắp đặt lại luồng cùng các trình kích hoạt và hành động của nó. Không thể khôi phục thay đổi này. Bạn có chắc chắn không?"
+      },
+      "REMOVEACTIONSLIST": {
+        "TITLE": "Xóa các hành động đã chọn?",
+        "DESCRIPTION": "Bạn có chắc chắn muốn xóa các hành động đã chọn khỏi luồng không?"
+      },
+      "ABOUTNAME": "Tên hành động và tên hàm trong JavaScript phải giống nhau"
+    },
+    "TOAST": {
+      "ACTIONSSET": "Đã thiết lập hành động",
+      "ACTIONREACTIVATED": "Đã kích hoạt lại các hành động thành công",
+      "ACTIONDEACTIVATED": "Đã vô hiệu hóa các hành động thành công"
+    }
   },
   "IAM": {
     "PAGES": {
@@ -1962,14 +2133,70 @@
   "SMTP": {
     "LIST": {
       "TITLE": "Nhà cung cấp SMTP",
-      "TYPE": "Loại"
+      "TYPE": "Loại",
+      "DESCRIPTION": "Đây là các nhà cung cấp SMTP của phiên bản Zitadel. Kích hoạt nhà cung cấp muốn sử dụng để gửi thông báo cho người dùng.",
+      "EMPTY": "Không có nhà cung cấp SMTP khả dụng",
+      "ACTIVATED": "Đã kích hoạt",
+      "ACTIVATE": "Kích hoạt nhà cung cấp",
+      "DEACTIVATE": "Vô hiệu hóa nhà cung cấp",
+      "TEST": "Kiểm tra nhà cung cấp",
+      "DIALOG": {
+        "ACTIVATED": "Nhà cung cấp SMTP đã được kích hoạt",
+        "ACTIVATE_WARN_TITLE": "Kích hoạt cài đặt SMTP",
+        "ACTIVATE_WARN_DESCRIPTION": "Bạn sắp kích hoạt nhà cung cấp SMTP. Hệ thống sẽ vô hiệu hóa nhà cung cấp đang hoạt động rồi kích hoạt nhà cung cấp này. Bạn có chắc chắn không?",
+        "DEACTIVATE_WARN_TITLE": "Vô hiệu hóa cài đặt SMTP",
+        "DEACTIVATE_WARN_DESCRIPTION": "Bạn sắp vô hiệu hóa nhà cung cấp SMTP. Bạn có chắc chắn không?",
+        "DEACTIVATED": "Nhà cung cấp SMTP đã bị vô hiệu hóa",
+        "DELETE_TITLE": "Xóa nhà cung cấp SMTP",
+        "DELETE_DESCRIPTION": "Bạn sắp xóa nhà cung cấp. Hãy nhập tên người gửi để xác nhận thao tác",
+        "DELETED": "Nhà cung cấp SMTP đã bị xóa",
+        "SENDER": "Nhập {{value}} để xóa nhà cung cấp SMTP này.",
+        "TEST_TITLE": "Kiểm tra cài đặt SMTP",
+        "TEST_DESCRIPTION": "Chỉ định địa chỉ email để kiểm tra cài đặt SMTP",
+        "TEST_EMAIL": "Địa chỉ email",
+        "TEST_RESULT": "Kết quả kiểm tra"
+      }
     },
     "CREATE": {
       "STEPS": {
-        "NEXT_STEPS": "Các bước tiếp theo"
+        "NEXT_STEPS": "Các bước tiếp theo",
+        "TITLE": "Thêm nhà cung cấp SMTP {{ value }}",
+        "CREATE_DESC_TITLE": "Nhập cài đặt SMTP {{ value }} theo từng bước",
+        "CURRENT_DESC_TITLE": "Đây là cài đặt SMTP của bạn",
+        "PROVIDER_SETTINGS": "Cài đặt nhà cung cấp SMTP",
+        "SENDER_SETTINGS": "Cài đặt người gửi",
+        "ACTIVATE": {
+          "TITLE": "Kích hoạt nhà cung cấp SMTP",
+          "DESCRIPTION": "Zitadel không thể sử dụng nhà cung cấp SMTP này để gửi thông báo cho đến khi bạn kích hoạt. Nếu kích hoạt, mọi nhà cung cấp khác đang hoạt động sẽ bị vô hiệu hóa."
+        },
+        "DEACTIVATE": {
+          "TITLE": "Vô hiệu hóa nhà cung cấp SMTP",
+          "DESCRIPTION": "Nếu vô hiệu hóa nhà cung cấp SMTP này, Zitadel sẽ không thể dùng để gửi thông báo cho đến khi bạn kích hoạt lại."
+        },
+        "SAVE_SETTINGS": "Lưu cài đặt",
+        "TEST": {
+          "TITLE": "Kiểm tra cài đặt",
+          "DESCRIPTION": "Bạn có thể kiểm tra cài đặt nhà cung cấp SMTP và xem kết quả trước khi lưu",
+          "RESULT": "Email của bạn đã được gửi thành công"
+        }
       },
-      "DESCRIPTION": "Chọn một hoặc nhiều nhà cung cấp sau."
-    }
+      "DESCRIPTION": "Chọn một hoặc nhiều nhà cung cấp sau.",
+      "TITLE": "Thêm nhà cung cấp SMTP"
+    },
+    "RESTRICTIONS": {
+      "MANAGED": "Nhà cung cấp email đang hoạt động do đơn vị vận hành ZITADEL quản lý và chỉ dành cho giai đoạn bắt đầu.",
+      "LIMIT": "Giới hạn email: {{count}} trong {{duration}}. Email vượt quá giới hạn sẽ không được gửi.",
+      "RESERVED_DOMAINS": "Email gửi tới các tên miền thử nghiệm như example.com hoặc .test sẽ không được chuyển phát.",
+      "HTML": "HTML trong nội dung thông báo tùy chỉnh bị giới hạn ở định dạng đơn giản. Liên kết, hình ảnh và kiểu hiển thị sẽ bị loại bỏ.",
+      "OWN_PROVIDER": "Cấu hình nhà cung cấp riêng để sử dụng chính thức.",
+      "HTML_HINT": "Nhà cung cấp email đang hoạt động chỉ cho phép định dạng đơn giản trong nội dung thông báo. Liên kết, hình ảnh và kiểu hiển thị sẽ bị loại bỏ.",
+      "HTML_HINT_LINK": "Cấu hình nhà cung cấp riêng",
+      "ROW_TOOLTIP": "Do đơn vị vận hành ZITADEL quản lý. Các giới hạn được áp dụng khi nhà cung cấp này hoạt động."
+    },
+    "DETAIL": {
+      "TITLE": "Cài đặt nhà cung cấp SMTP"
+    },
+    "EMPTY": "Không có nhà cung cấp SMTP khả dụng"
   },
   "APP": {
     "CONFIGURATION": "Cài đặt",
@@ -2422,5 +2649,31 @@
   },
   "NEXTSTEPS": {
     "TITLE": "Các bước tiếp theo"
+  },
+  "MEMBERROLES": {
+    "IAM_OWNER": "Có quyền kiểm soát toàn bộ phiên bản hệ thống, bao gồm mọi tổ chức",
+    "IAM_OWNER_VIEWER": "Có quyền xem xét toàn bộ phiên bản hệ thống, bao gồm mọi tổ chức",
+    "IAM_ORG_MANAGER": "Có quyền tạo và quản lý tổ chức",
+    "IAM_USER_MANAGER": "Có quyền tạo và quản lý người dùng",
+    "IAM_ADMIN_IMPERSONATOR": "Có quyền mạo danh quản trị viên và người dùng cuối của mọi tổ chức",
+    "IAM_END_USER_IMPERSONATOR": "Có quyền mạo danh người dùng cuối của mọi tổ chức",
+    "IAM_LOGIN_CLIENT": "Có quyền quản lý ứng dụng đăng nhập",
+    "ORG_OWNER": "Có quyền trên toàn bộ tổ chức",
+    "ORG_USER_MANAGER": "Có quyền tạo và quản lý người dùng của tổ chức",
+    "ORG_OWNER_VIEWER": "Có quyền xem xét toàn bộ tổ chức",
+    "ORG_SETTINGS_MANAGER": "Có quyền quản lý cài đặt tổ chức",
+    "ORG_USER_PERMISSION_EDITOR": "Có quyền quản lý phân công vai trò",
+    "ORG_PROJECT_PERMISSION_EDITOR": "Có quyền quản lý cấp quyền dự án",
+    "ORG_PROJECT_CREATOR": "Có quyền tạo dự án riêng và các cài đặt liên quan",
+    "ORG_DYNAMIC_CLIENT_REGISTRAR": "Có quyền đăng ký động OAuth 2.0 client",
+    "ORG_ADMIN_IMPERSONATOR": "Có quyền mạo danh quản trị viên và người dùng cuối của tổ chức",
+    "ORG_END_USER_IMPERSONATOR": "Có quyền mạo danh người dùng cuối của tổ chức",
+    "ORG_USER_SELF_MANAGER": "Có quyền quản lý tài khoản người dùng của chính mình",
+    "PROJECT_OWNER": "Có quyền trên toàn bộ dự án",
+    "PROJECT_OWNER_VIEWER": "Có quyền xem xét toàn bộ dự án",
+    "PROJECT_OWNER_GLOBAL": "Có quyền trên toàn bộ dự án",
+    "PROJECT_OWNER_VIEWER_GLOBAL": "Có quyền xem xét toàn bộ dự án",
+    "PROJECT_GRANT_OWNER": "Có quyền quản lý cấp quyền dự án",
+    "PROJECT_GRANT_OWNER_VIEWER": "Có quyền xem xét cấp quyền dự án"
   }
 }
