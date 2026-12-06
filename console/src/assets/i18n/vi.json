@@ -375,6 +375,124 @@
       "RESENDCODE": "Gửi lại mã",
       "ENTERCODE": "Xác minh",
       "ENTERCODE_DESC": "Mã xác minh"
+    },
+    "GRANTS": {
+      "TITLE": "Phân công vai trò",
+      "DESCRIPTION": "Cấp cho người dùng này quyền truy cập các dự án nhất định",
+      "CREATE": {
+        "TITLE": "Tạo phân công vai trò",
+        "DESCRIPTION": "Tìm kiếm tổ chức, dự án và các vai trò tương ứng của dự án."
+      },
+      "PROJECTNAME": "Tên dự án",
+      "PROJECT-OWNED": "Dự án",
+      "PROJECT-GRANTED": "Dự án được cấp quyền",
+      "FILTER": {
+        "0": "Lọc theo người dùng",
+        "1": "Lọc theo tên miền",
+        "2": "Lọc theo tên dự án",
+        "3": "Lọc theo tên vai trò"
+      }
+    },
+    "STATE": {
+      "0": "Không xác định",
+      "1": "Đang hoạt động",
+      "2": "Không hoạt động",
+      "3": "Đã xóa",
+      "4": "Đã khóa",
+      "5": "Tạm đình chỉ",
+      "6": "Khởi tạo"
+    },
+    "STATEV2": {
+      "0": "Không xác định",
+      "1": "Đang hoạt động",
+      "2": "Không hoạt động",
+      "3": "Đã xóa",
+      "4": "Đã khóa",
+      "5": "Khởi tạo"
+    },
+    "SEARCH": {
+      "ADDITIONAL": "Tên đăng nhập (tổ chức hiện tại)",
+      "ADDITIONAL-EXTERNAL": "Tên đăng nhập (tổ chức bên ngoài)"
+    },
+    "TARGET": {
+      "SELF": "Nếu bạn muốn phân công vai trò cho người dùng thuộc tổ chức khác",
+      "EXTERNAL": "Để phân công vai trò cho người dùng thuộc tổ chức của bạn",
+      "CLICKHERE": "nhấn vào đây"
+    },
+    "SIGNEDOUT": "Bạn đã đăng xuất. Nhấn nút \"Đăng nhập\" để đăng nhập lại.",
+    "SIGNEDOUT_BTN": "Đăng nhập",
+    "EDITACCOUNT": "Chỉnh sửa tài khoản",
+    "ADDACCOUNT": "Đăng nhập bằng tài khoản khác",
+    "RESENDINITIALEMAIL": "Gửi lại email kích hoạt",
+    "RESENDEMAILNOTIFICATION": "Gửi lại thông báo email",
+    "TOAST": {
+      "CREATED": "Đã tạo người dùng thành công.",
+      "SAVED": "Đã lưu hồ sơ thành công.",
+      "USERNAMECHANGED": "Đã đổi tên người dùng.",
+      "EMAILSAVED": "Đã lưu email thành công.",
+      "INITEMAILSENT": "Đã gửi email khởi tạo.",
+      "PHONESAVED": "Đã lưu số điện thoại thành công.",
+      "PHONEREMOVED": "Đã xóa số điện thoại.",
+      "PHONEVERIFIED": "Đã xác minh số điện thoại thành công.",
+      "PHONEVERIFICATIONSENT": "Đã gửi mã xác minh số điện thoại.",
+      "EMAILVERIFICATIONSENT": "Đã gửi mã xác minh email.",
+      "OTPREMOVED": "Đã xóa OTP.",
+      "U2FREMOVED": "Đã xóa yếu tố xác thực.",
+      "PASSWORDLESSREMOVED": "Đã xóa Passkey.",
+      "INITIALPASSWORDSET": "Đã đặt mật khẩu ban đầu.",
+      "PASSWORDNOTIFICATIONSENT": "Đã gửi thông báo đổi mật khẩu.",
+      "PASSWORDCHANGED": "Đã đổi mật khẩu thành công.",
+      "REACTIVATED": "Đã kích hoạt lại người dùng.",
+      "DEACTIVATED": "Đã vô hiệu hóa người dùng.",
+      "SELECTEDREACTIVATED": "Đã kích hoạt lại các người dùng đã chọn.",
+      "SELECTEDDEACTIVATED": "Đã vô hiệu hóa các người dùng đã chọn.",
+      "SELECTEDKEYSDELETED": "Đã xóa các khóa đã chọn.",
+      "KEYADDED": "Đã thêm khóa!",
+      "MACHINEADDED": "Đã tạo tài khoản dịch vụ!",
+      "DELETED": "Đã xóa người dùng thành công!",
+      "UNLOCKED": "Đã mở khóa người dùng thành công!",
+      "PASSWORDLESSREGISTRATIONSENT": "Đã gửi liên kết đăng ký thành công.",
+      "SECRETGENERATED": "Đã tạo khóa bí mật thành công!",
+      "SECRETREMOVED": "Đã xóa khóa bí mật thành công!"
+    },
+    "MEMBERSHIPS": {
+      "TITLE": "Vai trò quản trị viên Zitadel",
+      "DESCRIPTION": "Đây là tất cả vai trò quản trị viên của người dùng. Bạn cũng có thể chỉnh sửa chúng trên trang chi tiết tổ chức, dự án hoặc IAM.",
+      "ORGCONTEXT": "Bạn đang xem tất cả tổ chức và dự án liên quan đến tổ chức đang chọn.",
+      "USERCONTEXT": "Bạn đang xem tất cả tổ chức và dự án mà bạn được cấp quyền, kể cả các tổ chức khác.",
+      "CREATIONDATE": "Ngày tạo",
+      "CHANGEDATE": "Sửa đổi lần cuối",
+      "DISPLAYNAME": "Tên hiển thị",
+      "REMOVE": "Xóa",
+      "TYPE": "Loại",
+      "ORGID": "ID tổ chức",
+      "UPDATED": "Đã cập nhật vai trò quản trị viên.",
+      "NOPERMISSIONTOEDIT": "Bạn không có quyền cần thiết để chỉnh sửa vai trò!",
+      "TYPES": {
+        "UNKNOWN": "Không xác định",
+        "ORG": "Tổ chức",
+        "PROJECT": "Dự án",
+        "GRANTEDPROJECT": "Dự án được cấp quyền"
+      }
+    },
+    "PERSONALACCESSTOKEN": {
+      "ID": "ID",
+      "TOKEN": "Token",
+      "ADD": {
+        "TITLE": "Tạo token truy cập cá nhân mới",
+        "DESCRIPTION": "Xác định thời hạn tùy chỉnh cho token.",
+        "CHOOSEEXPIRY": "Chọn ngày hết hạn",
+        "CHOOSEDATEAFTER": "Nhập ngày hết hạn hợp lệ sau"
+      },
+      "ADDED": {
+        "TITLE": "Token truy cập cá nhân",
+        "DESCRIPTION": "Hãy sao chép token truy cập cá nhân. Bạn sẽ không thể xem lại token này!"
+      },
+      "DELETE": {
+        "TITLE": "Xóa token",
+        "DESCRIPTION": "Bạn sắp xóa token truy cập cá nhân. Bạn có chắc chắn không?"
+      },
+      "DELETED": "Đã xóa token thành công."
     }
   },
   "LANGUAGES": {
