@@ -375,6 +375,124 @@
       "RESENDCODE": "重新傳送驗證碼",
       "ENTERCODE": "驗證",
       "ENTERCODE_DESC": "驗證碼"
+    },
+    "GRANTS": {
+      "TITLE": "角色指派",
+      "DESCRIPTION": "授予此使用者存取特定專案的權限",
+      "CREATE": {
+        "TITLE": "建立角色指派",
+        "DESCRIPTION": "搜尋組織、專案及對應的專案角色。"
+      },
+      "PROJECTNAME": "專案名稱",
+      "PROJECT-OWNED": "專案",
+      "PROJECT-GRANTED": "已授權專案",
+      "FILTER": {
+        "0": "依使用者篩選",
+        "1": "依網域篩選",
+        "2": "依專案名稱篩選",
+        "3": "依角色名稱篩選"
+      }
+    },
+    "STATE": {
+      "0": "未知",
+      "1": "使用中",
+      "2": "未啟用",
+      "3": "已刪除",
+      "4": "已鎖定",
+      "5": "已暫停",
+      "6": "初始化"
+    },
+    "STATEV2": {
+      "0": "未知",
+      "1": "使用中",
+      "2": "未啟用",
+      "3": "已刪除",
+      "4": "已鎖定",
+      "5": "初始化"
+    },
+    "SEARCH": {
+      "ADDITIONAL": "登入名稱（目前組織）",
+      "ADDITIONAL-EXTERNAL": "登入名稱（外部組織）"
+    },
+    "TARGET": {
+      "SELF": "若您要將角色指派給其他組織的使用者",
+      "EXTERNAL": "若要將角色指派給您組織的使用者",
+      "CLICKHERE": "請點選此處"
+    },
+    "SIGNEDOUT": "您已登出。請點選「登入」按鈕重新登入。",
+    "SIGNEDOUT_BTN": "登入",
+    "EDITACCOUNT": "編輯帳號",
+    "ADDACCOUNT": "使用其他帳號登入",
+    "RESENDINITIALEMAIL": "重新傳送啟用郵件",
+    "RESENDEMAILNOTIFICATION": "重新傳送電子郵件通知",
+    "TOAST": {
+      "CREATED": "已成功建立使用者。",
+      "SAVED": "已成功儲存個人資料。",
+      "USERNAMECHANGED": "已變更使用者名稱。",
+      "EMAILSAVED": "已成功儲存電子郵件地址。",
+      "INITEMAILSENT": "已傳送初始化郵件。",
+      "PHONESAVED": "已成功儲存電話號碼。",
+      "PHONEREMOVED": "已移除電話號碼。",
+      "PHONEVERIFIED": "電話號碼已成功驗證。",
+      "PHONEVERIFICATIONSENT": "已傳送電話號碼驗證碼。",
+      "EMAILVERIFICATIONSENT": "已傳送電子郵件驗證碼。",
+      "OTPREMOVED": "已移除 OTP。",
+      "U2FREMOVED": "已移除驗證因素。",
+      "PASSWORDLESSREMOVED": "已移除通行金鑰。",
+      "INITIALPASSWORDSET": "已設定初始密碼。",
+      "PASSWORDNOTIFICATIONSENT": "已傳送密碼變更通知。",
+      "PASSWORDCHANGED": "已成功變更密碼。",
+      "REACTIVATED": "已重新啟用使用者。",
+      "DEACTIVATED": "已停用使用者。",
+      "SELECTEDREACTIVATED": "已重新啟用所選使用者。",
+      "SELECTEDDEACTIVATED": "已停用所選使用者。",
+      "SELECTEDKEYSDELETED": "已刪除所選金鑰。",
+      "KEYADDED": "已新增金鑰！",
+      "MACHINEADDED": "已建立服務帳號！",
+      "DELETED": "已成功刪除使用者！",
+      "UNLOCKED": "已成功解除使用者鎖定！",
+      "PASSWORDLESSREGISTRATIONSENT": "已成功傳送註冊連結。",
+      "SECRETGENERATED": "已成功產生密鑰！",
+      "SECRETREMOVED": "已成功移除密鑰！"
+    },
+    "MEMBERSHIPS": {
+      "TITLE": "Zitadel 管理員角色",
+      "DESCRIPTION": "這些是使用者的所有管理員角色。您也可以在組織、專案或 IAM 詳細資訊頁面修改這些角色。",
+      "ORGCONTEXT": "您目前看到與所選組織相關的所有組織與專案。",
+      "USERCONTEXT": "您目前看到所有獲授權的組織與專案，包括其他組織。",
+      "CREATIONDATE": "建立日期",
+      "CHANGEDATE": "最後修改時間",
+      "DISPLAYNAME": "顯示名稱",
+      "REMOVE": "移除",
+      "TYPE": "類型",
+      "ORGID": "組織 ID",
+      "UPDATED": "已更新管理員角色。",
+      "NOPERMISSIONTOEDIT": "您缺少編輯角色所需的權限！",
+      "TYPES": {
+        "UNKNOWN": "未知",
+        "ORG": "組織",
+        "PROJECT": "專案",
+        "GRANTEDPROJECT": "已授權專案"
+      }
+    },
+    "PERSONALACCESSTOKEN": {
+      "ID": "ID",
+      "TOKEN": "權杖",
+      "ADD": {
+        "TITLE": "產生新的個人存取權杖",
+        "DESCRIPTION": "設定權杖的自訂到期時間。",
+        "CHOOSEEXPIRY": "選擇到期日",
+        "CHOOSEDATEAFTER": "輸入晚於此日期的有效到期日"
+      },
+      "ADDED": {
+        "TITLE": "個人存取權杖",
+        "DESCRIPTION": "請務必複製個人存取權杖，之後將無法再次查看！"
+      },
+      "DELETE": {
+        "TITLE": "刪除權杖",
+        "DESCRIPTION": "您即將刪除個人存取權杖。確定要繼續嗎？"
+      },
+      "DELETED": "已成功刪除權杖。"
     }
   },
   "LANGUAGES": {
