@@ -771,6 +771,14 @@
         "DOCS": {
           "TITLE": "Tài liệu"
         }
+      },
+      "TITLE": "Bắt đầu với Zitadel",
+      "NEXT": {
+        "TITLE": "Các bước tiếp theo của bạn",
+        "CREATE_PROJECT": {
+          "TITLE": "Tạo dự án",
+          "DESCRIPTION": "Thêm dự án và xác định các vai trò cũng như phân công vai trò."
+        }
       }
     },
     "ORG": {
@@ -826,7 +834,24 @@
   },
   "HOME": {
     "SHORTCUTS": {
-      "PROJECTS": "Dự án"
+      "PROJECTS": "Dự án",
+      "SHORTCUTS": "Lối tắt",
+      "SETTINGS": "Lối tắt khả dụng",
+      "REORDER": "Nhấn giữ và kéo ô để di chuyển",
+      "ADD": "Nhấn giữ và kéo một ô để thêm"
+    },
+    "WELCOME": "Bắt đầu với Zitadel",
+    "DISCLAIMER": "Zitadel bảo mật và giữ bí mật dữ liệu của bạn.",
+    "DISCLAIMERLINK": "Thông tin thêm",
+    "DOCUMENTATION": {
+      "DESCRIPTION": "Nhanh chóng bắt đầu với Zitadel."
+    },
+    "GETSTARTED": {
+      "DESCRIPTION": "Nhanh chóng bắt đầu với Zitadel."
+    },
+    "QUICKSTARTS": {
+      "LABEL": "Các bước đầu tiên",
+      "DESCRIPTION": "Nhanh chóng bắt đầu với Zitadel."
     }
   },
   "ACTIONS": {
@@ -880,13 +905,25 @@
     "TITLE": "Lọc",
     "ORGID": "ID tổ chức",
     "USERNAME": "Tên người dùng",
-    "PROJECTNAME": "Tên dự án"
+    "PROJECTNAME": "Tên dự án",
+    "ORGNAME": "Tên tổ chức",
+    "STATE": "Trạng thái",
+    "PRIMARYDOMAIN": "Tên miền tổ chức",
+    "DISPLAYNAME": "Tên hiển thị người dùng",
+    "EMAIL": "Email",
+    "RESOURCEOWNER": "Chủ sở hữu tài nguyên",
+    "METHODS": {
+      "1": "bằng",
+      "5": "chứa",
+      "7": "kết thúc bằng"
+    }
   },
   "NAME": "Tên",
   "FLOWS": {
     "ID": "ID",
     "NAME": "Tên",
-    "ACTIONS": "Hành động"
+    "ACTIONS": "Hành động",
+    "STATE": "Trạng thái"
   },
   "IAM": {
     "PAGES": {
@@ -921,7 +958,8 @@
         "RESOURCEOWNER": {
           "LABEL": "ID"
         }
-      }
+      },
+      "RESOURCEOWNER": "Chủ sở hữu tài nguyên"
     }
   },
   "ORG": {
@@ -931,7 +969,9 @@
       "CREATIONDATE": "Ngày tạo",
       "DATECHANGED": "Ngày thay đổi",
       "FILTER": "Lọc",
-      "ACTIVE": "Đang hoạt động"
+      "ACTIVE": "Đang hoạt động",
+      "PRIMARYDOMAIN": "Tên miền tổ chức",
+      "STATE": "Trạng thái"
     },
     "DOMAINS": {
       "TITLE": "Tên miền tổ chức"
@@ -958,7 +998,8 @@
       "TITLE": "Thương hiệu"
     },
     "LOGIN_POLICY": {
-      "SAVED": "Đã lưu thành công!"
+      "SAVED": "Đã lưu thành công!",
+      "TITLE": "Cài đặt đăng nhập"
     },
     "PRIVACY_POLICY": {
       "SAVED": "Đã lưu thành công!"
@@ -1031,7 +1072,8 @@
       "USERNAME": "Tên người dùng",
       "DISPLAYNAME": "Tên hiển thị",
       "EMAIL": "Email",
-      "ROLES": "Vai trò"
+      "ROLES": "Vai trò",
+      "ADD": "Thêm quản trị viên"
     },
     "TABLE": {
       "DELETE": "Xóa người dùng"
@@ -1045,6 +1087,9 @@
         "0": {
           "TITLE": "Chưa xác định"
         }
+      },
+      "TYPE": {
+        "OWNED_SINGULAR": "Dự án sở hữu"
       }
     },
     "SETTINGS": {
@@ -1074,7 +1119,8 @@
         "SEL_ORG_FORMFIELD": "Tổ chức"
       },
       "DETAIL": {
-        "PROJECTNAME": "Tên dự án"
+        "PROJECTNAME": "Tên dự án",
+        "RESOURCEOWNER": "Chủ sở hữu tài nguyên"
       },
       "STATE": "Trạng thái",
       "STATES": {
@@ -1087,7 +1133,10 @@
       "GRANTEDORGDOMAIN": "Tên miền",
       "CREATIONDATE": "Ngày tạo",
       "ROLENAMESLIST": "Vai trò",
-      "TYPE": "Loại"
+      "TYPE": "Loại",
+      "EDITTITLE": "Chỉnh sửa vai trò",
+      "RESOURCEOWNER": "Chủ sở hữu tài nguyên",
+      "GRANTEDORGNAME": "Tên tổ chức"
     },
     "APP": {
       "NAME": "Tên"
@@ -1099,12 +1148,17 @@
       "DISPLAY_NAME": "Tên hiển thị",
       "ACTIONS": "Hành động",
       "CREATIONDATE": "Ngày tạo",
-      "CHANGEDATE": "Sửa đổi lần cuối"
+      "CHANGEDATE": "Sửa đổi lần cuối",
+      "DIALOG": {
+        "DELETE_TITLE": "Xóa vai trò"
+      }
     },
     "TABLE": {
       "ORGID": "ID tổ chức",
       "STATE": "Trạng thái",
-      "TYPE": "Loại"
+      "TYPE": "Loại",
+      "ORGNAME": "Tên tổ chức",
+      "ORGDOMAIN": "Tên miền tổ chức"
     }
   },
   "IDP": {
@@ -1138,12 +1192,19 @@
     },
     "APPLE": {
       "KEYID": "ID khóa"
+    },
+    "ADD": "Thêm nhà cung cấp danh tính",
+    "ORGANIZATIONDOMAIN": "Tên miền tổ chức",
+    "TOAST": {
+      "ADDED": "Đã thêm thành công."
     }
   },
   "MFA": {
     "LIST": {
       "MULTIFACTORTITLE": "Passkey",
-      "SECONDFACTORTITLE": "Xác thực đa yếu tố"
+      "SECONDFACTORTITLE": "Xác thực đa yếu tố",
+      "MULTIFACTORDESCRIPTION": "Thiết lập các yếu tố xác thực bổ sung cho Passkey tại đây.",
+      "SECONDFACTORDESCRIPTION": "Xác định các yếu tố bổ sung có thể dùng để bảo vệ xác thực bằng mật khẩu."
     },
     "TYPE": "Loại",
     "MULTIFACTORTYPES": {
@@ -1152,16 +1213,52 @@
     },
     "SECONDFACTORTYPES": {
       "0": "Không xác định",
-      "2": "Passkey"
+      "1": "TOTP (Ứng dụng xác thực)",
+      "2": "Passkey",
+      "3": "OTP qua email (OTP Email)",
+      "4": "OTP qua SMS (OTP SMS)",
+      "5": "Mã khôi phục"
+    },
+    "CREATE": {
+      "TITLE": "Yếu tố mới",
+      "DESCRIPTION": "Chọn loại yếu tố xác thực mới."
+    },
+    "DELETE": {
+      "TITLE": "Xóa yếu tố xác thực",
+      "DESCRIPTION": "Bạn sắp xóa một yếu tố khỏi cài đặt đăng nhập. Bạn có chắc chắn không?"
+    },
+    "TOAST": {
+      "ADDED": "Đã thêm thành công.",
+      "SAVED": "Đã lưu thành công.",
+      "DELETED": "Đã xóa thành công"
     }
   },
   "LOGINPOLICY": {
-    "IDPS": "Nhà cung cấp danh tính"
+    "IDPS": "Nhà cung cấp danh tính",
+    "CREATE": {
+      "TITLE": "Cài đặt đăng nhập",
+      "DESCRIPTION": "Xác định cách người dùng được xác thực trong tổ chức."
+    },
+    "ADDIDP": {
+      "TITLE": "Thêm nhà cung cấp danh tính",
+      "DESCRIPTION": "Bạn có thể chọn nhà cung cấp xác thực có sẵn hoặc tự tạo.",
+      "SELECTIDPS": "Nhà cung cấp danh tính"
+    },
+    "PASSWORDLESS": "Đăng nhập bằng Passkey",
+    "PASSWORDLESSTYPE": {
+      "0": "Không được phép",
+      "1": "Được phép"
+    }
   },
   "SMTP": {
     "LIST": {
       "TITLE": "Nhà cung cấp SMTP",
       "TYPE": "Loại"
+    },
+    "CREATE": {
+      "STEPS": {
+        "NEXT_STEPS": "Các bước tiếp theo"
+      }
     }
   },
   "APP": {
@@ -1176,6 +1273,12 @@
           "1": "Đang hoạt động",
           "2": "Không hoạt động"
         }
+      },
+      "NEXTSTEPS": {
+        "1": {
+          "TITLE": "Thêm người dùng"
+        },
+        "TITLE": "Các bước tiếp theo"
       }
     },
     "NAME": "Tên",
@@ -1200,14 +1303,150 @@
   },
   "MEMBER": {
     "CREATIONTYPES": {
+      "0": "Dự án sở hữu",
       "1": "Dự án được cấp quyền",
       "2": "Tổ chức",
+      "3": "IAM",
       "4": "Dự án"
-    }
+    },
+    "ADD": "Thêm quản trị viên",
+    "CREATIONTYPE": "Loại tạo",
+    "EDITROLE": "Chỉnh sửa vai trò",
+    "EDITFOR": "Chỉnh sửa vai trò của người dùng: {{value}}",
+    "DIALOG": {
+      "DELETE_TITLE": "Xóa quản trị viên",
+      "DELETE_DESCRIPTION": "Bạn sắp xóa một quản trị viên. Bạn có chắc chắn không?"
+    },
+    "SHOWDETAILS": "Nhấn để xem chi tiết."
   },
   "ROLESLABEL": "Vai trò",
   "GRANTS": {
     "TITLE": "Phân công vai trò",
     "ADD": "Tạo phân công vai trò"
+  },
+  "APP_NAME": "Zitadel",
+  "ONBOARDING": {
+    "DESCRIPTION": "Các bước tiếp theo của bạn",
+    "MOREDESCRIPTION": "thêm lối tắt",
+    "COMPLETED": "đã hoàn thành",
+    "DISMISS": "Không, cảm ơn. Tôi đã thành thạo.",
+    "CARD": {
+      "TITLE": "Thiết lập Zitadel của bạn",
+      "DESCRIPTION": "Danh sách này giúp thiết lập phiên bản hệ thống và hướng dẫn bạn thực hiện các bước thiết yếu."
+    },
+    "MILESTONES": {
+      "instance.policy.label.added": {
+        "title": "Thiết lập thương hiệu",
+        "description": "Xác định màu sắc và hình dạng giao diện đăng nhập, đồng thời tải lên logo và biểu tượng.",
+        "action": "Thiết lập thương hiệu"
+      },
+      "instance.smtp.config.added": {
+        "title": "Thiết lập SMTP",
+        "description": "Thiết lập máy chủ email riêng.",
+        "action": "Thiết lập SMTP"
+      },
+      "PROJECT_CREATED": {
+        "title": "Tạo dự án",
+        "description": "Thêm dự án và xác định các vai trò cũng như phân công vai trò.",
+        "action": "Tạo dự án"
+      },
+      "APPLICATION_CREATED": {
+        "title": "Đăng ký ứng dụng",
+        "description": "Đăng ký ứng dụng web, native, API hoặc SAML và thiết lập luồng xác thực.",
+        "action": "Đăng ký ứng dụng"
+      },
+      "AUTHENTICATION_SUCCEEDED_ON_APPLICATION": {
+        "title": "Đăng nhập vào ứng dụng",
+        "description": "Tích hợp Zitadel vào ứng dụng để xác thực và kiểm tra bằng tài khoản quản trị.",
+        "action": "Đăng nhập"
+      },
+      "user.human.added": {
+        "title": "Thêm người dùng",
+        "description": "Thêm người dùng ứng dụng",
+        "action": "Thêm người dùng"
+      },
+      "user.grant.added": {
+        "title": "Phân công vai trò cho người dùng",
+        "description": "Cho phép người dùng truy cập ứng dụng và thiết lập vai trò của họ.",
+        "action": "Phân công vai trò cho người dùng"
+      }
+    }
+  },
+  "QUICKSTART": {
+    "TITLE": "Tích hợp Zitadel vào ứng dụng của bạn",
+    "DESCRIPTION": "Tích hợp Zitadel vào ứng dụng hoặc sử dụng một ví dụ mẫu để bắt đầu trong vài phút.",
+    "BTN_START": "Tạo ứng dụng",
+    "BTN_LEARNMORE": "Tìm hiểu thêm",
+    "CREATEPROJECTFORAPP": "Tạo dự án {{value}}",
+    "SELECT_FRAMEWORK": "Chọn framework",
+    "FRAMEWORK": "Framework",
+    "FRAMEWORK_OTHER": "Khác (OIDC, SAML, API)",
+    "ALMOSTDONE": "Bạn sắp hoàn thành.",
+    "REVIEWCONFIGURATION": "Xem lại cài đặt",
+    "REVIEWCONFIGURATION_DESCRIPTION": "Chúng tôi đã tạo cấu hình cơ bản cho ứng dụng {{value}}. Bạn có thể điều chỉnh các cài đặt theo nhu cầu sau khi tạo.",
+    "REDIRECTS": "Cấu hình chuyển hướng",
+    "DEVMODEWARN": "Chế độ phát triển được bật mặc định. Bạn có thể cập nhật các giá trị cho môi trường production sau.",
+    "GUIDE": "Hướng dẫn",
+    "BROWSEEXAMPLES": "Xem ví dụ và SDK",
+    "DUPLICATEAPPRENAME": "Ứng dụng có cùng tên đã tồn tại. Vui lòng chọn tên khác.",
+    "DIALOG": {
+      "CHANGE": {
+        "TITLE": "Đổi framework",
+        "DESCRIPTION": "Chọn một framework khả dụng để thiết lập nhanh ứng dụng."
+      }
+    }
+  },
+  "OVERLAYS": {
+    "ORGSWITCHER": {
+      "TEXT": "Mọi cài đặt và bảng dữ liệu tổ chức trong Management Console dựa trên tổ chức đã chọn. Nhấn nút này để chuyển hoặc tạo tổ chức mới."
+    },
+    "INSTANCE": {
+      "TEXT": "Nhấn vào đây để mở cài đặt mặc định. Bạn chỉ có thể truy cập nút này nếu có quyền nâng cao."
+    },
+    "PROFILE": {
+      "TEXT": "Tại đây bạn có thể chuyển đổi tài khoản và quản lý phiên đăng nhập, hồ sơ."
+    },
+    "NAV": {
+      "TEXT": "Điều hướng này thay đổi theo tổ chức đã chọn phía trên hoặc phiên bản hệ thống."
+    },
+    "CONTEXTCHANGED": {
+      "TEXT": "Ngữ cảnh tổ chức đã thay đổi."
+    },
+    "SWITCHEDTOINSTANCE": {
+      "TEXT": "Đã chuyển sang chế độ xem phiên bản hệ thống!"
+    }
+  },
+  "KEYBOARDSHORTCUTS": {
+    "TITLE": "Phím tắt",
+    "UNDERORGCONTEXT": "Trong các trang tổ chức",
+    "SIDEWIDE": "Phím tắt toàn trang",
+    "SHORTCUTS": {
+      "HOME": "Về trang chủ (<strong>G</strong> + <strong>H</strong>)",
+      "INSTANCE": "Đến phiên bản hệ thống (<strong>G</strong> + <strong>I</strong>)",
+      "ORG": "Đến tổ chức (<strong>G</strong> + <strong>O</strong>)",
+      "ORGSETTINGS": "Đến cài đặt tổ chức (<strong>G</strong> + <strong>S</strong>)",
+      "ORGSWITCHER": "Đổi tổ chức",
+      "ME": "Đến hồ sơ cá nhân",
+      "PROJECTS": "Đến dự án (<strong>G</strong> + <strong>P</strong>)",
+      "USERS": "Đến người dùng (<strong>G</strong> + <strong>U</strong>)",
+      "ROLEASSIGNMENTS": "Đến phân công vai trò (<strong>G</strong> + <strong>R</strong>)",
+      "ACTIONS": "Đến hành động và luồng (<strong>G</strong> + <strong>F</strong>)",
+      "DOMAINS": "Đến tên miền (<strong>G</strong> + <strong>D</strong>)"
+    }
+  },
+  "INSTANCEID": "ID phiên bản hệ thống",
+  "RESOURCEID": "ID tài nguyên",
+  "VERSION": "Phiên bản",
+  "TABLE": {
+    "NOROWS": "Không có dữ liệu"
+  },
+  "ROLES": {
+    "DIALOG": {
+      "DELETE_TITLE": "Xóa vai trò",
+      "DELETE_DESCRIPTION": "Bạn sắp xóa một vai trò. Bạn có chắc chắn không?"
+    }
+  },
+  "NEXTSTEPS": {
+    "TITLE": "Các bước tiếp theo"
   }
 }

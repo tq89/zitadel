@@ -771,6 +771,14 @@
         "DOCS": {
           "TITLE": "文件"
         }
+      },
+      "TITLE": "開始使用 Zitadel",
+      "NEXT": {
+        "TITLE": "您的後續步驟",
+        "CREATE_PROJECT": {
+          "TITLE": "建立專案",
+          "DESCRIPTION": "新增專案並定義其角色及角色指派。"
+        }
       }
     },
     "ORG": {
@@ -826,7 +834,24 @@
   },
   "HOME": {
     "SHORTCUTS": {
-      "PROJECTS": "專案"
+      "PROJECTS": "專案",
+      "SHORTCUTS": "捷徑",
+      "SETTINGS": "可用捷徑",
+      "REORDER": "按住並拖曳方塊以移動",
+      "ADD": "按住並拖曳方塊以新增"
+    },
+    "WELCOME": "開始使用 Zitadel",
+    "DISCLAIMER": "Zitadel 以保密且安全的方式處理您的資料。",
+    "DISCLAIMERLINK": "更多資訊",
+    "DOCUMENTATION": {
+      "DESCRIPTION": "快速開始使用 Zitadel。"
+    },
+    "GETSTARTED": {
+      "DESCRIPTION": "快速開始使用 Zitadel。"
+    },
+    "QUICKSTARTS": {
+      "LABEL": "初始步驟",
+      "DESCRIPTION": "快速開始使用 Zitadel。"
     }
   },
   "ACTIONS": {
@@ -880,13 +905,25 @@
     "TITLE": "篩選",
     "ORGID": "組織 ID",
     "USERNAME": "使用者名稱",
-    "PROJECTNAME": "專案名稱"
+    "PROJECTNAME": "專案名稱",
+    "ORGNAME": "組織名稱",
+    "STATE": "狀態",
+    "PRIMARYDOMAIN": "組織網域",
+    "DISPLAYNAME": "使用者顯示名稱",
+    "EMAIL": "電子郵件",
+    "RESOURCEOWNER": "資源擁有者",
+    "METHODS": {
+      "1": "等於",
+      "5": "包含",
+      "7": "結尾為"
+    }
   },
   "NAME": "名稱",
   "FLOWS": {
     "ID": "ID",
     "NAME": "名稱",
-    "ACTIONS": "動作"
+    "ACTIONS": "動作",
+    "STATE": "狀態"
   },
   "IAM": {
     "PAGES": {
@@ -921,7 +958,8 @@
         "RESOURCEOWNER": {
           "LABEL": "ID"
         }
-      }
+      },
+      "RESOURCEOWNER": "資源擁有者"
     }
   },
   "ORG": {
@@ -931,7 +969,9 @@
       "CREATIONDATE": "建立日期",
       "DATECHANGED": "變更時間",
       "FILTER": "篩選",
-      "ACTIVE": "使用中"
+      "ACTIVE": "使用中",
+      "PRIMARYDOMAIN": "組織網域",
+      "STATE": "狀態"
     },
     "DOMAINS": {
       "TITLE": "組織網域"
@@ -958,7 +998,8 @@
       "TITLE": "品牌識別"
     },
     "LOGIN_POLICY": {
-      "SAVED": "已成功儲存！"
+      "SAVED": "已成功儲存！",
+      "TITLE": "登入設定"
     },
     "PRIVACY_POLICY": {
       "SAVED": "已成功儲存！"
@@ -1031,7 +1072,8 @@
       "USERNAME": "使用者名稱",
       "DISPLAYNAME": "顯示名稱",
       "EMAIL": "電子郵件",
-      "ROLES": "角色"
+      "ROLES": "角色",
+      "ADD": "新增管理員"
     },
     "TABLE": {
       "DELETE": "刪除使用者"
@@ -1045,6 +1087,9 @@
         "0": {
           "TITLE": "未指定"
         }
+      },
+      "TYPE": {
+        "OWNED_SINGULAR": "自有專案"
       }
     },
     "SETTINGS": {
@@ -1074,7 +1119,8 @@
         "SEL_ORG_FORMFIELD": "組織"
       },
       "DETAIL": {
-        "PROJECTNAME": "專案名稱"
+        "PROJECTNAME": "專案名稱",
+        "RESOURCEOWNER": "資源擁有者"
       },
       "STATE": "狀態",
       "STATES": {
@@ -1087,7 +1133,10 @@
       "GRANTEDORGDOMAIN": "網域",
       "CREATIONDATE": "建立日期",
       "ROLENAMESLIST": "角色",
-      "TYPE": "類型"
+      "TYPE": "類型",
+      "EDITTITLE": "編輯角色",
+      "RESOURCEOWNER": "資源擁有者",
+      "GRANTEDORGNAME": "組織名稱"
     },
     "APP": {
       "NAME": "名稱"
@@ -1099,12 +1148,17 @@
       "DISPLAY_NAME": "顯示名稱",
       "ACTIONS": "動作",
       "CREATIONDATE": "建立時間",
-      "CHANGEDATE": "最後修改時間"
+      "CHANGEDATE": "最後修改時間",
+      "DIALOG": {
+        "DELETE_TITLE": "刪除角色"
+      }
     },
     "TABLE": {
       "ORGID": "組織 ID",
       "STATE": "狀態",
-      "TYPE": "類型"
+      "TYPE": "類型",
+      "ORGNAME": "組織名稱",
+      "ORGDOMAIN": "組織網域"
     }
   },
   "IDP": {
@@ -1138,12 +1192,19 @@
     },
     "APPLE": {
       "KEYID": "金鑰 ID"
+    },
+    "ADD": "新增身分識別提供者",
+    "ORGANIZATIONDOMAIN": "組織網域",
+    "TOAST": {
+      "ADDED": "已成功新增。"
     }
   },
   "MFA": {
     "LIST": {
       "MULTIFACTORTITLE": "通行金鑰",
-      "SECONDFACTORTITLE": "多因素驗證"
+      "SECONDFACTORTITLE": "多因素驗證",
+      "MULTIFACTORDESCRIPTION": "在此設定通行金鑰的多因素驗證。",
+      "SECONDFACTORDESCRIPTION": "設定可用於保護密碼驗證的其他因素。"
     },
     "TYPE": "類型",
     "MULTIFACTORTYPES": {
@@ -1152,16 +1213,52 @@
     },
     "SECONDFACTORTYPES": {
       "0": "未知",
-      "2": "通行金鑰"
+      "1": "TOTP（驗證器應用程式）",
+      "2": "通行金鑰",
+      "3": "電子郵件 OTP",
+      "4": "簡訊 OTP",
+      "5": "復原碼"
+    },
+    "CREATE": {
+      "TITLE": "新增驗證因素",
+      "DESCRIPTION": "選擇新驗證因素的類型。"
+    },
+    "DELETE": {
+      "TITLE": "刪除驗證因素",
+      "DESCRIPTION": "您即將從登入設定中刪除驗證因素。確定要繼續嗎？"
+    },
+    "TOAST": {
+      "ADDED": "已成功新增。",
+      "SAVED": "已成功儲存。",
+      "DELETED": "已成功移除"
     }
   },
   "LOGINPOLICY": {
-    "IDPS": "身分識別提供者"
+    "IDPS": "身分識別提供者",
+    "CREATE": {
+      "TITLE": "登入設定",
+      "DESCRIPTION": "設定組織內使用者的驗證方式。"
+    },
+    "ADDIDP": {
+      "TITLE": "新增身分識別提供者",
+      "DESCRIPTION": "您可選擇預先定義或自行建立的驗證提供者。",
+      "SELECTIDPS": "身分識別提供者"
+    },
+    "PASSWORDLESS": "通行金鑰登入",
+    "PASSWORDLESSTYPE": {
+      "0": "不允許",
+      "1": "允許"
+    }
   },
   "SMTP": {
     "LIST": {
       "TITLE": "SMTP 提供者",
       "TYPE": "類型"
+    },
+    "CREATE": {
+      "STEPS": {
+        "NEXT_STEPS": "後續步驟"
+      }
     }
   },
   "APP": {
@@ -1176,6 +1273,12 @@
           "1": "使用中",
           "2": "未啟用"
         }
+      },
+      "NEXTSTEPS": {
+        "1": {
+          "TITLE": "新增使用者"
+        },
+        "TITLE": "後續步驟"
       }
     },
     "NAME": "名稱",
@@ -1200,14 +1303,150 @@
   },
   "MEMBER": {
     "CREATIONTYPES": {
+      "0": "自有專案",
       "1": "已授權專案",
       "2": "組織",
+      "3": "IAM",
       "4": "專案"
-    }
+    },
+    "ADD": "新增管理員",
+    "CREATIONTYPE": "建立類型",
+    "EDITROLE": "編輯角色",
+    "EDITFOR": "編輯使用者的角色：{{value}}",
+    "DIALOG": {
+      "DELETE_TITLE": "移除管理員",
+      "DELETE_DESCRIPTION": "您即將移除管理員。確定要繼續嗎？"
+    },
+    "SHOWDETAILS": "點選以查看詳細資訊。"
   },
   "ROLESLABEL": "角色",
   "GRANTS": {
     "TITLE": "角色指派",
     "ADD": "建立角色指派"
+  },
+  "APP_NAME": "Zitadel",
+  "ONBOARDING": {
+    "DESCRIPTION": "您的後續步驟",
+    "MOREDESCRIPTION": "更多捷徑",
+    "COMPLETED": "已完成",
+    "DISMISS": "不用了，謝謝，我已熟悉操作。",
+    "CARD": {
+      "TITLE": "讓您的 Zitadel 開始運作",
+      "DESCRIPTION": "此檢查清單可協助您設定執行個體，並引導您完成必要步驟。"
+    },
+    "MILESTONES": {
+      "instance.policy.label.added": {
+        "title": "設定品牌",
+        "description": "設定登入介面的色彩與形狀，並上傳標誌及圖示。",
+        "action": "設定品牌識別"
+      },
+      "instance.smtp.config.added": {
+        "title": "設定 SMTP",
+        "description": "設定您自己的郵件伺服器。",
+        "action": "設定 SMTP"
+      },
+      "PROJECT_CREATED": {
+        "title": "建立專案",
+        "description": "新增專案並定義其角色及角色指派。",
+        "action": "建立專案"
+      },
+      "APPLICATION_CREATED": {
+        "title": "註冊應用程式",
+        "description": "註冊網頁、原生、API 或 SAML 應用程式，並設定驗證流程。",
+        "action": "註冊應用程式"
+      },
+      "AUTHENTICATION_SUCCEEDED_ON_APPLICATION": {
+        "title": "登入您的應用程式",
+        "description": "將 Zitadel 整合至應用程式以進行驗證，並使用管理員帳號登入測試。",
+        "action": "登入"
+      },
+      "user.human.added": {
+        "title": "新增使用者",
+        "description": "新增應用程式的使用者",
+        "action": "新增使用者"
+      },
+      "user.grant.added": {
+        "title": "為使用者指派角色",
+        "description": "允許使用者存取應用程式並設定其角色。",
+        "action": "為使用者指派角色"
+      }
+    }
+  },
+  "QUICKSTART": {
+    "TITLE": "將 Zitadel 整合至您的應用程式",
+    "DESCRIPTION": "將 Zitadel 整合至應用程式，或使用範例在數分鐘內開始使用。",
+    "BTN_START": "建立應用程式",
+    "BTN_LEARNMORE": "瞭解更多",
+    "CREATEPROJECTFORAPP": "建立專案 {{value}}",
+    "SELECT_FRAMEWORK": "選擇框架",
+    "FRAMEWORK": "框架",
+    "FRAMEWORK_OTHER": "其他（OIDC、SAML、API）",
+    "ALMOSTDONE": "您即將完成。",
+    "REVIEWCONFIGURATION": "檢視設定",
+    "REVIEWCONFIGURATION_DESCRIPTION": "我們已為 {{value}} 應用程式建立基本設定。建立後可依需求調整。",
+    "REDIRECTS": "設定重新導向",
+    "DEVMODEWARN": "預設啟用開發模式。稍後可更新正式環境所需的設定值。",
+    "GUIDE": "指南",
+    "BROWSEEXAMPLES": "瀏覽範例與 SDK",
+    "DUPLICATEAPPRENAME": "已有相同名稱的應用程式。請選擇其他名稱。",
+    "DIALOG": {
+      "CHANGE": {
+        "TITLE": "變更框架",
+        "DESCRIPTION": "選擇可用的框架之一，以快速設定應用程式。"
+      }
+    }
+  },
+  "OVERLAYS": {
+    "ORGSWITCHER": {
+      "TEXT": "管理主控台中的所有組織設定與表格皆以所選組織為基礎。點選此按鈕可切換或建立新組織。"
+    },
+    "INSTANCE": {
+      "TEXT": "點選此處進入預設設定。僅具備額外權限者可使用此按鈕。"
+    },
+    "PROFILE": {
+      "TEXT": "您可在此切換使用者帳號，並管理工作階段與個人資料。"
+    },
+    "NAV": {
+      "TEXT": "此導覽會依上方選取的組織或執行個體而變更。"
+    },
+    "CONTEXTCHANGED": {
+      "TEXT": "組織內容已變更。"
+    },
+    "SWITCHEDTOINSTANCE": {
+      "TEXT": "已切換至執行個體檢視！"
+    }
+  },
+  "KEYBOARDSHORTCUTS": {
+    "TITLE": "鍵盤快速鍵",
+    "UNDERORGCONTEXT": "組織頁面內",
+    "SIDEWIDE": "全站快速鍵",
+    "SHORTCUTS": {
+      "HOME": "前往首頁（<strong>G</strong> + <strong>H</strong>）",
+      "INSTANCE": "前往執行個體（<strong>G</strong> + <strong>I</strong>）",
+      "ORG": "前往組織（<strong>G</strong> + <strong>O</strong>）",
+      "ORGSETTINGS": "前往組織設定（<strong>G</strong> + <strong>S</strong>）",
+      "ORGSWITCHER": "切換組織",
+      "ME": "前往個人資料",
+      "PROJECTS": "前往專案（<strong>G</strong> + <strong>P</strong>）",
+      "USERS": "前往使用者（<strong>G</strong> + <strong>U</strong>）",
+      "ROLEASSIGNMENTS": "前往角色指派（<strong>G</strong> + <strong>R</strong>）",
+      "ACTIONS": "前往動作與流程（<strong>G</strong> + <strong>F</strong>）",
+      "DOMAINS": "前往網域（<strong>G</strong> + <strong>D</strong>）"
+    }
+  },
+  "INSTANCEID": "執行個體 ID",
+  "RESOURCEID": "資源 ID",
+  "VERSION": "版本",
+  "TABLE": {
+    "NOROWS": "沒有資料"
+  },
+  "ROLES": {
+    "DIALOG": {
+      "DELETE_TITLE": "刪除角色",
+      "DELETE_DESCRIPTION": "您即將刪除角色。確定要繼續嗎？"
+    }
+  },
+  "NEXTSTEPS": {
+    "TITLE": "後續步驟"
   }
 }
