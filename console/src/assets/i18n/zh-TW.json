@@ -520,5 +520,248 @@
     "ar": "العربية",
     "vi": "Tiếng Việt",
     "zh-TW": "繁體中文"
+  },
+  "SETTINGS": {
+    "LIST": {
+      "ORGS": "組織",
+      "FEATURESETTINGS": "功能",
+      "LANGUAGES": "語言",
+      "LOGIN": "登入行為與安全性",
+      "LOCKOUT": "帳號鎖定",
+      "AGE": "密碼有效期限",
+      "COMPLEXITY": "密碼複雜度",
+      "NOTIFICATIONS": "通知",
+      "SMTP_PROVIDER": "SMTP 提供者",
+      "SMS_PROVIDER": "簡訊／電話提供者",
+      "NOTIFICATIONS_DESC": "SMTP 與簡訊設定",
+      "MESSAGETEXTS": "訊息文字",
+      "IDP": "身分識別提供者",
+      "VERIFIED_DOMAINS": "組織網域",
+      "DOMAIN": "網域設定",
+      "LOGINTEXTS": "登入介面文字",
+      "BRANDING": "品牌識別",
+      "PRIVACYPOLICY": "外部連結",
+      "OIDC": "OIDC 權杖有效期限與到期",
+      "WEB_KEYS": "OIDC 網頁金鑰",
+      "SECRETS": "密鑰產生器",
+      "SECURITY": "安全性設定",
+      "EVENTS": "事件",
+      "FAILEDEVENTS": "失敗事件",
+      "VIEWS": "檢視",
+      "ACTIONS": "動作",
+      "TARGETS": "目標"
+    },
+    "GROUPS": {
+      "GENERAL": "一般資訊",
+      "NOTIFICATIONS": "通知",
+      "LOGIN": "登入與存取",
+      "DOMAIN": "網域",
+      "TEXTS": "文字與語言",
+      "APPEARANCE": "外觀",
+      "OTHER": "其他",
+      "STORAGE": "儲存",
+      "ACTIONS": "動作"
+    },
+    "BETA": "BETA"
+  },
+  "SETTING": {
+    "LANGUAGES": {
+      "DEFAULT": "預設語言",
+      "ALLOWED": "允許的語言",
+      "NOT_ALLOWED": "不允許的語言",
+      "ALLOW_ALL": "全部允許",
+      "DISALLOW_ALL": "全部不允許",
+      "SETASDEFAULT": "設為預設語言",
+      "DEFAULT_SAVED": "已儲存預設語言",
+      "ALLOWED_SAVED": "已儲存允許的語言",
+      "OPTIONS": {
+        "de": "Deutsch",
+        "en": "English",
+        "es": "Español",
+        "fr": "Français",
+        "it": "Italiano",
+        "ja": "日本語",
+        "pl": "Polski",
+        "zh": "简体中文",
+        "bg": "Български",
+        "pt": "Portuguese",
+        "mk": "Македонски",
+        "cs": "Čeština",
+        "ru": "Русский",
+        "nl": "Nederlands",
+        "sv": "Svenska",
+        "id": "Bahasa Indonesia",
+        "hu": "Magyar",
+        "ko": "한국어",
+        "ro": "Română",
+        "tr": "Türkçe",
+        "uk": "Українська",
+        "ar": "العربية",
+        "vi": "Tiếng Việt",
+        "zh-TW": "繁體中文"
+      }
+    },
+    "SMTP": {
+      "TITLE": "SMTP 提供者",
+      "DESCRIPTION": "說明",
+      "SENDERADDRESS": "寄件者電子郵件地址",
+      "SENDERNAME": "寄件者名稱",
+      "REPLYTOADDRESS": "回覆地址",
+      "HOSTANDPORT": "主機與連接埠",
+      "USER": "使用者",
+      "PASSWORD": "密碼",
+      "SETPASSWORD": "設定 SMTP 密碼",
+      "PASSWORDSET": "已成功設定 SMTP 密碼。",
+      "TLS": "傳輸層安全性（TLS）",
+      "SAVED": "已成功儲存！",
+      "NOCHANGES": "沒有變更！",
+      "REQUIREDWARN": "若要從您的網域傳送通知，必須輸入 SMTP 資訊。"
+    },
+    "SMS": {
+      "PROVIDERS": "提供者",
+      "PROVIDER": "簡訊提供者",
+      "ADDPROVIDER": "新增簡訊提供者",
+      "ADDPROVIDERDESCRIPTION": "選擇可用的提供者並輸入必要資料。",
+      "REMOVEPROVIDER": "移除提供者",
+      "REMOVEPROVIDER_DESC": "您即將刪除提供者。要繼續嗎？",
+      "SMSPROVIDERSTATE": {
+        "0": "未指定",
+        "1": "使用中",
+        "2": "未啟用"
+      },
+      "ACTIVATED": "已啟用提供者。",
+      "DEACTIVATED": "已停用提供者。",
+      "TWILIO": {
+        "SID": "SID",
+        "TOKEN": "權杖",
+        "SENDERNUMBER": "發送者號碼",
+        "VERIFYSERVICESID": "驗證服務 SID",
+        "VERIFYSERVICESID_DESCRIPTION": "設定驗證服務 SID 後，可使用 Twilio Verify 服務取代訊息服務，以驗證電話號碼及簡訊 OTP。",
+        "ADDED": "已成功新增 Twilio。",
+        "UPDATED": "已成功更新 Twilio。",
+        "REMOVED": "已移除 Twilio",
+        "CHANGETOKEN": "變更權杖",
+        "SETTOKEN": "設定權杖",
+        "TOKENSET": "已成功設定權杖。"
+      }
+    },
+    "SECRETS": {
+      "TYPES": "密鑰類型",
+      "TYPE": {
+        "1": "初始化郵件",
+        "2": "驗證電子郵件",
+        "3": "驗證電話號碼",
+        "4": "重設密碼",
+        "5": "初始化通行金鑰",
+        "6": "應用程式密鑰",
+        "7": "簡訊 OTP",
+        "8": "電子郵件 OTP",
+        "9": "邀請碼"
+      },
+      "EXPIRY": "有效期限（分鐘）",
+      "INCLUDEDIGITS": "包含數字",
+      "INCLUDESYMBOLS": "包含符號",
+      "INCLUDELOWERLETTERS": "包含小寫字母",
+      "INCLUDEUPPERLETTERS": "包含大寫字母",
+      "LENGTH": "長度",
+      "UPDATED": "已更新設定。"
+    },
+    "SECURITY": {
+      "IFRAMETITLE": "iFrame",
+      "IFRAMEDESCRIPTION": "此設定會設定 CSP，允許指定網域嵌入框架。請注意，啟用 iFrame 可能會增加點擊劫持攻擊的風險。",
+      "IFRAMEENABLED": "允許 iFrame",
+      "ALLOWEDORIGINS": "允許的 URL",
+      "IMPERSONATIONTITLE": "身分模擬",
+      "IMPERSONATIONENABLED": "允許身分模擬",
+      "IMPERSONATIONDESCRIPTION": "此設定允許使用身分模擬功能。請注意，執行身分模擬的人員也必須獲指派適當的 `*_IMPERSONATOR` 角色。"
+    },
+    "FEATURES": {
+      "LOGINDEFAULTORG": "預設登入組織",
+      "LOGINDEFAULTORG_DESCRIPTION": "若未設定組織內容，登入介面將使用預設組織的設定，而非執行個體設定。",
+      "USERSCHEMA": "使用者結構描述",
+      "USERSCHEMA_DESCRIPTION": "使用者結構描述可管理使用者資料結構。啟用此選項後，即可使用新的 API 及其功能。",
+      "ACTIONS": "動作",
+      "ACTIONS_DESCRIPTION": "Actions v2 可管理資料執行與目標。啟用此選項後，即可使用新的 API 及其功能。",
+      "OIDCSINGLEV1SESSIONTERMINATION": "終止單一 OIDC V1 工作階段",
+      "OIDCSINGLEV1SESSIONTERMINATION_DESCRIPTION": "啟用此選項後，可在 end_session 端點提供含有 `sid` 宣告的 id_token 作為 id_token_hint，從登入介面終止單一工作階段。請注意，目前登入介面會終止相同使用者代理程式（瀏覽器）的所有工作階段。透過 Session API 管理的工作階段已支援個別終止。",
+      "DEBUGOIDCPARENTERROR": "偵錯 OIDC 上層錯誤",
+      "DEBUGOIDCPARENTERROR_DESCRIPTION": "啟用此選項後，OIDC 上層錯誤將記錄於主控台。",
+      "PERMISSIONCHECKV2": "權限檢查 V2",
+      "PERMISSIONCHECKV2_DESCRIPTION": "啟用此選項後，即可使用新的 API 及其功能。",
+      "STATES": {
+        "INHERITED": "繼承",
+        "ENABLED": "已啟用",
+        "DISABLED": "已停用"
+      },
+      "INHERITED_DESCRIPTION": "此操作會將值設為系統預設值。",
+      "INHERITEDINDICATOR_DESCRIPTION": {
+        "ENABLED": "繼承「已啟用」",
+        "DISABLED": "繼承「已停用」"
+      },
+      "RESET": "全部設為繼承",
+      "CONSOLEUSEV2USERAPI": "在管理主控台使用 V2 API 建立使用者",
+      "CONSOLEUSEV2USERAPI_DESCRIPTION": "啟用此選項後，管理主控台將使用 User API V2 建立新使用者。使用 V2 API 時，新使用者不會從初始化狀態開始。",
+      "LOGINV2": "Login V2",
+      "LOGINV2_DESCRIPTION": "啟用此選項將啟動以 TypeScript 為基礎的新登入介面，提供更佳的安全性、效能及自訂能力。",
+      "LOGINV2_BASEURI": "基礎 URI",
+      "ENABLERELATIONALTABLES": "關聯式資料表",
+      "ENABLERELATIONALTABLES_DESCRIPTION": "啟用後將使用關聯式資料表取代 projection 儲存資料。目前此開關尚無作用。"
+    },
+    "DIALOG": {
+      "RESET": {
+        "DEFAULTTITLE": "重設設定",
+        "DEFAULTDESCRIPTION": "您即將將設定重設為執行個體的預設值。確定要繼續嗎？",
+        "LOGINPOLICY_DESCRIPTION": "警告：若繼續，身分識別提供者設定也會重設為執行個體的設定。"
+      }
+    }
+  },
+  "ERRORS": {
+    "REQUIRED": "請填寫此欄位。",
+    "ATLEASTONE": "請至少提供一個值。",
+    "TOKENINVALID": {
+      "TITLE": "您的授權權杖已過期。",
+      "DESCRIPTION": "點選下方按鈕重新登入。"
+    },
+    "EXHAUSTED": {
+      "TITLE": "您的執行個體已被封鎖。",
+      "DESCRIPTION": "請聯絡您的 Zitadel 執行個體管理員更新訂閱。"
+    },
+    "INVALID_FORMAT": "格式無效。",
+    "NOTANEMAIL": "輸入的值不是電子郵件地址。",
+    "MINLENGTH": "至少須有 {{requiredLength}} 個字元。",
+    "MAXLENGTH": "長度必須少於 {{requiredLength}} 個字元。",
+    "UPPERCASEMISSING": "必須包含大寫字母。",
+    "LOWERCASEMISSING": "必須包含小寫字母。",
+    "SYMBOLERROR": "必須包含符號或標點符號。",
+    "NUMBERERROR": "必須包含數字。",
+    "PWNOTEQUAL": "輸入的密碼不相符。",
+    "PHONE": "電話號碼必須以 + 開頭。"
+  },
+  "METADATA": {
+    "TITLE": "中繼資料",
+    "KEY": "鍵",
+    "VALUE": "值",
+    "ADD": "新增項目",
+    "SAVE": "儲存",
+    "EMPTY": "沒有中繼資料",
+    "SETSUCCESS": "已成功儲存項目",
+    "REMOVESUCCESS": "已成功刪除項目"
+  },
+  "CHANGES": {
+    "LISTTITLE": "最近變更",
+    "BOTTOM": "您已到達清單底部。",
+    "LOADMORE": "載入更多",
+    "ORG": {
+      "TITLE": "活動",
+      "DESCRIPTION": "您可在此查看造成組織變更的最新事件。"
+    },
+    "PROJECT": {
+      "TITLE": "活動",
+      "DESCRIPTION": "您可在此查看造成專案變更的最新事件。"
+    },
+    "USER": {
+      "TITLE": "活動",
+      "DESCRIPTION": "您可在此查看造成使用者變更的最新事件。"
+    }
   }
 }
