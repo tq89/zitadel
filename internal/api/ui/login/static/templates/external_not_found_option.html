@@ -64,6 +64,8 @@
                 <label class="lgn-label" for="languages">{{t "ExternalRegistrationUserOverview.LanguageLabel"}}</label>
                 <select id="languages" name="language">
                     <option value=""></option>
+                    <option value="vi" id="vi" {{if (selectedLanguage "vi")}} selected {{end}}>Tiếng Việt</option>
+                    <option value="zh-TW" id="zh-TW" {{if (selectedLanguage "zh-TW")}} selected {{end}}>繁體中文</option>
                     <option value="de" id="de" {{if (selectedLanguage "de")}} selected {{end}}>{{t "ExternalNotFound.German"}}
                     </option>
                     <option value="en" id="en" {{if (selectedLanguage "en")}} selected {{end}}>{{t "ExternalNotFound.English"}}

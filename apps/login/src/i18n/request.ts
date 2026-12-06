@@ -1,4 +1,4 @@
-import { LANGS, LANGUAGE_COOKIE_NAME, LANGUAGE_HEADER_NAME, matchLanguage, resolveLocaleFromHeader } from "@/lib/i18n";
+import { LANGS, LANGUAGE_COOKIE_NAME, LANGUAGE_HEADER_NAME, getAllowedLoginLanguages, matchLanguage, resolveLocaleFromHeader } from "@/lib/i18n";
 import { mergeMessages } from "@/lib/server/merge-messages";
 import { getServiceConfig } from "@/lib/server/service-url";
 import { getAllowedLanguages, getHostedLoginTranslation } from "@/lib/server/zitadel";
@@ -18,13 +18,11 @@ export default getRequestConfig(async () => {
 
   try {
     const settings = await getAllowedLanguages({ serviceConfig });
-    if (settings.allowedLanguages?.length) {
-      const localLanguageCodes = LANGS.map((l) => l.code);
-      allowedLanguages = settings.allowedLanguages.filter((l) => localLanguageCodes.includes(l));
-    }
-    if (settings.defaultLanguage) {
-      defaultLanguage = settings.defaultLanguage;
-    }
+    allowedLanguages = getAllowedLoginLanguages(settings.allowedLanguages).map((l) => l.code);
+    defaultLanguage =
+      (settings.defaultLanguage && matchLanguage(settings.defaultLanguage, allowedLanguages)) ||
+      (allowedLanguages.includes(fallback) ? fallback : allowedLanguages[0]) ||
+      fallback;
   } catch (e) {
     console.warn("Failed to load global settings", e);
   }

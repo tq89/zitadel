@@ -89,11 +89,8 @@ const VNPCCC_LANGS: Lang[] = [
 // gốc của Zitadel và chặn luôn `ui_locales=de` mà chẳng được gì — thừa vài
 // mục trong ô chọn không hại ai.
 //
-// ⚠️ KHÔNG lọc bằng tính năng "allowed languages" của Zitadel được: lõi so
-// khớp CHÍNH XÁC từng mã với danh sách sinh từ tên file
-// `internal/api/ui/login/static/i18n/*.yaml` (đọc source v4.16.1) — ở đó
-// không có `vi`, cũng không có `zh-TW` (chỉ có `zh`) → truyền 2 mã này vào
-// restrictions sẽ lỗi "Errors.Languages.NotSupported".
+// The localized Core embeds vi and zh-TW. Keep instance language restrictions
+// authoritative; do not bypass them for fork-specific languages.
 export const LANGS: Lang[] = [...VNPCCC_LANGS, ...UPSTREAM_LANGS];
 
 export const LANGUAGE_COOKIE_NAME = "NEXT_LOCALE";
@@ -167,4 +164,11 @@ export function getLanguage(code: string): Lang {
     code,
     name: new Intl.DisplayNames([code], { type: "language" }).of(code) || code,
   };
+}
+
+/** Normalize Core locale codes, intersect with shipped catalogs, and keep the UI's order. */
+export function getAllowedLoginLanguages(allowed?: string[]): Lang[] {
+  if (!allowed?.length) return LANGS;
+  const codes = new Set(allowed.map((code) => matchLanguage(code)).filter((code) => code !== null));
+  return LANGS.filter((lang) => codes.has(lang.code));
 }

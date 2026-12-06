@@ -1,31 +1,31 @@
-# VNPCCC — Core/Console localization (draft)
+# VNPCCC — Core and Console localization
 
-Target: Vietnamese (vi) and Taiwan Traditional Chinese (zh-TW), while preserving upstream languages and Login V2.
-Base: the working v4.21.0 Login V2 fork. Do not merge or deploy until the checklist passes.
+Target: Vietnamese (vi) and Taiwan Traditional Chinese (zh-TW), preserving upstream languages. Base: v4.21.0.
 
-## Status
-- [x] Login V2: existing 329-key catalogs.
-- [x] Notification email/SMS: 10 templates, 55 fields per new locale; template variable parity checked.
-- [x] Legacy Login V1: 429 fields per locale translated, template placeholders checked; embedding/runtime tests pending.
-- [ ] Core messages: complete vi.yaml and zh-TW.yaml against English.
-- [ ] Angular Console (including self-service): complete vi.json and zh-TW.json against English (2076 keys at baseline). Draft catalogs now cover 106 keys per locale including navigation, common labels, first 40 user keys and native language names; intentionally incomplete.
-- [ ] Console locale selection: inspect all uses of supportedLanguagesRegexp; use exact canonical matches and preserve regional Chinese tags, including browser fallback and user profile preferences. Initial resolver implemented, other consumers and tests pending.
-- [ ] Country-name display: verify viable localized country data or deliberate fallback.
-- [ ] Core supported/allowed languages: verify both locale files are embedded, and set/update restrictions and default language via supported APIs.
-- [ ] Login V2: verify Core restrictions, dropdown and request locale agree; preserve deliberate restrictions rather than bypassing them.
-- [ ] Test notification rendering, Core errors, V1 login, Console/self-service and V2 with Google sign-in.
-- [ ] CI: run strict catalog checker, build both platform images, verify matching tags, smoke test before publishing and deploying.
-- [ ] Scheduled sync: integrate Core build dispatch with existing release-rebase workflow after tests; ensure gate runs before advancing/publishing both images.
+## Catalog status
+| Namespace | Keys per locale | Status |
+|---|---:|---|
+| Login V2 | 329 | Complete |
+| Login V1 | 429 | Complete |
+| Notifications | 55 | Complete |
+| Console and self-service | 2080 | Complete |
+| Core errors and audit events | 1018 | Complete |
+| Total | 3911 | Complete |
 
-## Source namespaces
-- internal/api/ui/login/static/i18n: file names determine Core supported locales via internal/i18n/languages.go.
-- internal/static/i18n: API/backend errors.
-- internal/notification/static/i18n: notification templates.
-- console/src/assets/i18n: Angular Console catalogs.
-- apps/login/locales: Login V2 catalogs.
+Static parity verified for all five namespaces (no missing/extra keys, empty values relative to reference, or mismatched placeholders/HTML tags). English Core has a duplicate Errors.Instance.NotFound key; the translated catalogs follow the effective last value. Technical acronyms, product names and language self-names may remain unchanged.
 
-Run the draft checker with Python 3 and PyYAML: `python .github/scripts/vnpccc-check-core-locales.py`.
-It checks file/key/placeholder parity; it is not a linguistic review or a functional test.
-The draft Core workflow is intentionally gated and runs only on the release-pinned vnpccc-i18n branch.
-No Core image has been built or published. Do not add empty English copies as Vietnamese or Traditional Chinese.
-Do not deploy this draft.
+## Integration
+- Core reads supported languages from embedded legacy Login V1 locale file names; both locale files now exist.
+- Console language labels and canonical browser/profile locale resolution are implemented.
+- Login V2 uses a shared allowed-language intersection that preserves Core restrictions and normalizes locale codes.
+- Legacy external registration offers native Vietnamese and Traditional Chinese labels.
+- Angular locale data registered; Vietnamese country data registered. Traditional Chinese country-list display remains to verify.
+- Tests added for Core embedded catalogs and Login V2 restriction handling.
+
+## Release gate
+Run `python .github/scripts/vnpccc-check-core-locales.py` with Python 3 and PyYAML.
+The workflow runs validation/compilation on the feature branch but does not push Core images from it. Publishing is restricted to vnpccc-i18n. Before merging or deploying, verify CI, validate the actual Console/self-service and login flows (including Google), check country labels, review translations linguistically, and integrate the Core build dispatch with scheduled upstream sync. Do not deploy until both matching Core/Login images are validated.
+
+Target images (not published by the feature branch):
+- ghcr.io/tq89/zitadel:v4.21.0
+- ghcr.io/tq89/zitadel-login:v4.21.0
