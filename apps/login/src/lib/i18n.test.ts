@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { LANGS, matchLanguage, resolveLocaleFromHeader } from "./i18n";
+import { LANGS, getAllowedLoginLanguages, matchLanguage, resolveLocaleFromHeader } from "./i18n";
 
 // vnpccc fork: Vietnamese + Traditional Chinese locales and regional matching.
 describe("vnpccc locales", () => {
@@ -103,5 +103,19 @@ describe("locale message files", () => {
     // "Continue" là chuỗi lặp nhiều nhất — sót là thấy ngay
     expect(Object.values(messages)).not.toContain("Continue");
     expect(messages["loginname.submit"]).not.toBe("Continue");
+  });
+});
+
+
+describe("Core locale restrictions", () => {
+  it("includes both localized languages in canonical casing and UI order", () => {
+    expect(getAllowedLoginLanguages(["en", "ZH-tw", "vi", "zh-TW", "bg"]).map((l) => l.code)).toEqual(["vi", "zh-TW", "en"]);
+  });
+  it("never adds Vietnamese or Traditional Chinese if restricted by Core", () => {
+    expect(getAllowedLoginLanguages(["en", "zh"]).map((l) => l.code)).toEqual(["en", "zh"]);
+  });
+  it("keeps the full UI list for unrestricted Core and handles no matching catalogs", () => {
+    expect(getAllowedLoginLanguages([])).toEqual(LANGS);
+    expect(getAllowedLoginLanguages(["bg"])).toEqual([]);
   });
 });

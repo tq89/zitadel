@@ -1,0 +1,2918 @@
+{
+  "MENU": {
+    "INSTANCE": "Cài đặt mặc định",
+    "DASHBOARD": "Trang chủ",
+    "PERSONAL_INFO": "Thông tin cá nhân",
+    "DOCUMENTATION": "Tài liệu",
+    "INSTANCEOVERVIEW": "Phiên bản hệ thống",
+    "ORGS": "Các tổ chức",
+    "VIEWS": "Lượt xem",
+    "EVENTS": "Sự kiện",
+    "FAILEDEVENTS": "Sự kiện thất bại",
+    "ORGANIZATION": "Tổ chức",
+    "PROJECT": "Dự án",
+    "PROJECTOVERVIEW": "Tổng quan",
+    "PROJECTGRANTS": "Cấp quyền dự án",
+    "ROLES": "Vai trò",
+    "GRANTEDPROJECT": "Dự án được cấp quyền",
+    "HUMANUSERS": "Người dùng",
+    "MACHINEUSERS": "Tài khoản dịch vụ",
+    "LOGOUT": "Đăng xuất tất cả người dùng",
+    "NEWORG": "Tổ chức mới",
+    "IAMADMIN": "Bạn là quản trị viên IAM và có quyền mở rộng.",
+    "SHOWORGS": "Hiển thị tất cả tổ chức",
+    "GRANTS": "Phân công vai trò",
+    "ACTIONS": "Hành động",
+    "TARGETS": "Đích",
+    "PRIVACY": "Quyền riêng tư",
+    "TOS": "Điều khoản dịch vụ",
+    "OPENSHORTCUTSTOOLTIP": "Nhập ? để hiển thị phím tắt",
+    "SETTINGS": "Cài đặt",
+    "CUSTOMERPORTAL": "Cổng thông tin khách hàng"
+  },
+  "FOOTER": {
+    "LINKS": {
+      "CONTACT": "Liên hệ",
+      "TOS": "Điều khoản dịch vụ",
+      "PP": "Chính sách bảo mật"
+    },
+    "THEME": {
+      "DARK": "Tối",
+      "LIGHT": "Sáng"
+    }
+  },
+  "PAGINATOR": {
+    "PREVIOUS": "Trước",
+    "NEXT": "Tiếp",
+    "COUNT": "Tổng số kết quả",
+    "MORE": "Thêm"
+  },
+  "GENDERS": {
+    "0": "Không xác định",
+    "1": "Nữ",
+    "2": "Nam",
+    "3": "Khác"
+  },
+  "USER": {
+    "SETTINGS": {
+      "TITLE": "Cài đặt",
+      "GENERAL": "Chung",
+      "IDP": "Nhà cung cấp danh tính",
+      "SECURITY": "Mật khẩu và bảo mật",
+      "KEYS": "Khóa",
+      "PAT": "Token truy cập cá nhân",
+      "ROLEASSIGNMENTS": "Phân công vai trò",
+      "MEMBERSHIPS": "Vai trò quản trị viên",
+      "METADATA": "Siêu dữ liệu"
+    },
+    "TITLE": "Thông tin cá nhân",
+    "DESCRIPTION": "Quản lý thông tin và cài đặt bảo mật của bạn.",
+    "PAGES": {
+      "TITLE": "Người dùng",
+      "DETAIL": "Chi tiết",
+      "CREATE": "Tạo",
+      "MY": "Thông tin của tôi",
+      "LOGINNAMES": "Tên đăng nhập",
+      "LOGINMETHODS": "Phương thức đăng nhập",
+      "LOGINNAMESDESC": "Đây là các tên đăng nhập của bạn:",
+      "NOUSER": "Không có người dùng liên kết.",
+      "REACTIVATE": "Kích hoạt lại",
+      "DEACTIVATE": "Vô hiệu hóa",
+      "FILTER": "Lọc",
+      "STATE": "Trạng thái",
+      "DELETE": "Xóa người dùng",
+      "UNLOCK": "Mở khóa người dùng",
+      "GENERATESECRET": "Tạo Client Secret",
+      "REMOVESECRET": "Xóa Client Secret",
+      "LOCKEDDESCRIPTION": "Người dùng này đã bị khóa do vượt quá số lần đăng nhập tối đa và phải được mở khóa trước khi sử dụng lại.",
+      "DELETEACCOUNT": "Xóa tài khoản",
+      "DELETEACCOUNT_DESC": "Nếu thực hiện thao tác này, bạn sẽ bị đăng xuất và không thể truy cập tài khoản nữa. Không thể hoàn tác thao tác này, vui lòng cân nhắc kỹ.",
+      "DELETEACCOUNT_BTN": "Xóa tài khoản",
+      "DELETEACCOUNT_SUCCESS": "Đã xóa tài khoản thành công!"
+    },
+    "DETAILS": {
+      "DATECREATED": "Ngày tạo",
+      "DATECHANGED": "Ngày thay đổi"
+    },
+    "DIALOG": {
+      "DELETE_TITLE": "Xóa người dùng",
+      "DELETE_SELF_TITLE": "Xóa tài khoản",
+      "DELETE_DESCRIPTION": "Bạn sắp xóa vĩnh viễn một người dùng. Bạn có chắc chắn không?",
+      "DELETE_SELF_DESCRIPTION": "Bạn sắp xóa vĩnh viễn tài khoản cá nhân. Bạn sẽ bị đăng xuất và tài khoản sẽ bị xóa. Không thể hoàn tác thao tác này!",
+      "DELETE_AUTH_DESCRIPTION": "Bạn sắp xóa vĩnh viễn tài khoản cá nhân. Bạn có chắc chắn không?",
+      "TYPEUSERNAME": "Nhập '{{value}}' để xác nhận và xóa người dùng.",
+      "USERNAME": "Tên đăng nhập",
+      "DELETE_BTN": "Xóa vĩnh viễn"
+    },
+    "SENDEMAILDIALOG": {
+      "TITLE": "Gửi thông báo email",
+      "DESCRIPTION": "Nhấn nút bên dưới để gửi thông báo đến địa chỉ email hiện tại hoặc thay đổi địa chỉ email trong ô nhập.",
+      "NEWEMAIL": "Địa chỉ email mới"
+    },
+    "SECRETDIALOG": {
+      "CLIENTSECRET": "Client Secret",
+      "CLIENTSECRET_DESCRIPTION": "Lưu Client Secret ở nơi an toàn vì nó sẽ không còn hiển thị sau khi đóng hộp thoại."
+    },
+    "TABLE": {
+      "DEACTIVATE": "Vô hiệu hóa",
+      "ACTIVATE": "Kích hoạt",
+      "CHANGEDATE": "Sửa đổi lần cuối",
+      "CREATIONDATE": "Ngày tạo",
+      "FILTER": {
+        "0": "Lọc theo tên hiển thị",
+        "1": "Lọc theo tên người dùng",
+        "2": "Lọc theo tên hiển thị",
+        "3": "Lọc theo tên người dùng",
+        "4": "Lọc theo email",
+        "5": "Lọc theo tên hiển thị",
+        "10": "Lọc theo tên tổ chức",
+        "12": "Lọc theo tên dự án"
+      },
+      "EMPTY": "Không có mục nào"
+    },
+    "PASSWORDLESS": {
+      "SEND": "Gửi liên kết đăng ký",
+      "TABLETYPE": "Loại",
+      "TABLESTATE": "Trạng thái",
+      "NAME": "Tên",
+      "EMPTY": "Chưa thiết lập thiết bị",
+      "TITLE": "Xác thực bằng Passkey",
+      "DESCRIPTION": "Thêm phương thức xác thực dựa trên WebAuthn để đăng nhập Zitadel bằng Passkey.",
+      "MANAGE_DESCRIPTION": "Quản lý các phương thức xác thực thứ hai của người dùng.",
+      "U2F": "Thêm phương thức",
+      "U2F_DIALOG_TITLE": "Xác minh trình xác thực",
+      "U2F_DIALOG_DESCRIPTION": "Nhập tên cho phương thức đăng nhập Passkey đang sử dụng.",
+      "U2F_SUCCESS": "Đã tạo phương thức xác thực Passkey thành công!",
+      "U2F_ERROR": "Đã xảy ra lỗi trong quá trình thiết lập!",
+      "U2F_NAME": "Tên trình xác thực",
+      "TYPE": {
+        "0": "Chưa thiết lập MFA",
+        "1": "OTP",
+        "2": "Passkey"
+      },
+      "STATE": {
+        "0": "Không có trạng thái",
+        "1": "Chưa sẵn sàng",
+        "2": "Sẵn sàng",
+        "3": "Đã xóa"
+      },
+      "DIALOG": {
+        "DELETE_TITLE": "Xóa Passkey",
+        "DELETE_DESCRIPTION": "Bạn sắp xóa một Passkey. Bạn có chắc chắn không?",
+        "ADD_TITLE": "Xác thực bằng Passkey",
+        "ADD_DESCRIPTION": "Chọn một trong các tùy chọn khả dụng để tạo Passkey.",
+        "SEND_DESCRIPTION": "Gửi liên kết đăng ký đến địa chỉ email của bạn.",
+        "SEND": "Gửi liên kết đăng ký",
+        "SENT": "Email đã được gửi thành công. Kiểm tra hộp thư để tiếp tục thiết lập.",
+        "QRCODE_DESCRIPTION": "Tạo mã QR để quét bằng thiết bị khác.",
+        "QRCODE": "Tạo mã QR",
+        "QRCODE_SCAN": "Quét mã QR này để tiếp tục thiết lập trên thiết bị của bạn.",
+        "NEW_DESCRIPTION": "Sử dụng thiết bị này để thiết lập Passkey.",
+        "NEW": "Thêm mới"
+      }
+    },
+    "MFA": {
+      "TABLETYPE": "Loại",
+      "TABLESTATE": "Trạng thái",
+      "NAME": "Tên",
+      "EMPTY": "Không có yếu tố xác thực bổ sung",
+      "TITLE": "Xác thực đa yếu tố",
+      "DESCRIPTION": "Thêm yếu tố xác thực thứ hai để tăng cường bảo mật cho tài khoản.",
+      "MANAGE_DESCRIPTION": "Quản lý các phương thức xác thực thứ hai của người dùng.",
+      "ADD": "Thêm yếu tố xác thực",
+      "OTP": "Ứng dụng xác thực TOTP",
+      "OTP_DIALOG_TITLE": "Thêm OTP",
+      "OTP_DIALOG_DESCRIPTION": "Quét mã QR bằng ứng dụng xác thực và nhập mã bên dưới để xác minh và kích hoạt phương thức TOTP.",
+      "U2F": "Passkey",
+      "U2F_DIALOG_TITLE": "Xác minh yếu tố xác thực",
+      "U2F_DIALOG_DESCRIPTION": "Nhập tên cho phương thức xác thực đa yếu tố phổ quát đang sử dụng.",
+      "U2F_SUCCESS": "Đã thêm yếu tố xác thực thành công!",
+      "U2F_ERROR": "Đã xảy ra lỗi trong quá trình thiết lập!",
+      "U2F_NAME": "Tên trình xác thực",
+      "OTPSMS": "OTP qua SMS",
+      "OTPEMAIL": "OTP qua email",
+      "SETUPOTPSMSDESCRIPTION": "Bạn có muốn thiết lập số điện thoại này làm yếu tố xác thực OTP thứ hai không?",
+      "OTPSMSSUCCESS": "Đã thiết lập yếu tố xác thực OTP thành công.",
+      "OTPSMSPHONEMUSTBEVERIFIED": "Số điện thoại phải được xác minh để sử dụng phương thức này.",
+      "OTPEMAILSUCCESS": "Đã thiết lập yếu tố xác thực OTP thành công.",
+      "TYPE": {
+        "0": "Chưa thiết lập MFA",
+        "1": "OTP",
+        "2": "Passkey"
+      },
+      "STATE": {
+        "0": "Không có trạng thái",
+        "1": "Chưa sẵn sàng",
+        "2": "Sẵn sàng",
+        "3": "Đã xóa"
+      },
+      "DIALOG": {
+        "MFA_DELETE_TITLE": "Xóa yếu tố xác thực thứ hai",
+        "MFA_DELETE_DESCRIPTION": "Bạn sắp xóa một yếu tố xác thực thứ hai. Bạn có chắc chắn không?",
+        "ADD_MFA_TITLE": "Thêm yếu tố xác thực thứ hai",
+        "ADD_MFA_DESCRIPTION": "Chọn một trong các tùy chọn sau."
+      }
+    },
+    "EXTERNALIDP": {
+      "TITLE": "Nhà cung cấp danh tính bên ngoài",
+      "DESC": "",
+      "IDPCONFIGID": "ID cấu hình IdP",
+      "IDPNAME": "Tên IdP",
+      "USERDISPLAYNAME": "Tên bên ngoài",
+      "EXTERNALUSERID": "ID người dùng bên ngoài",
+      "EMPTY": "Không tìm thấy IdP bên ngoài",
+      "DIALOG": {
+        "DELETE_TITLE": "Xóa IdP",
+        "DELETE_DESCRIPTION": "Bạn sắp xóa một nhà cung cấp danh tính khỏi người dùng. Bạn có thực sự muốn tiếp tục không?"
+      }
+    },
+    "CREATE": {
+      "TITLE": "Tạo người dùng mới",
+      "DESCRIPTION": "Vui lòng cung cấp thông tin cần thiết.",
+      "NAMEANDEMAILSECTION": "Tên và email",
+      "GENDERLANGSECTION": "Giới tính và ngôn ngữ",
+      "PHONESECTION": "Số điện thoại",
+      "PASSWORDSECTION": "Mật khẩu ban đầu",
+      "ADDRESSANDPHONESECTION": "Số điện thoại",
+      "INITMAILDESCRIPTION": "Nếu chọn cả hai tùy chọn, hệ thống sẽ không gửi email khởi tạo. Nếu chỉ chọn một tùy chọn, hệ thống sẽ gửi email để cung cấp hoặc xác minh dữ liệu.",
+      "SETUPAUTHENTICATIONLATER": "Thiết lập xác thực cho người dùng này sau.",
+      "INVITATION": "Gửi email mời thiết lập xác thực và xác minh email.",
+      "INITIALPASSWORD": "Đặt mật khẩu ban đầu cho người dùng."
+    },
+    "CODEDIALOG": {
+      "TITLE": "Xác minh số điện thoại",
+      "DESCRIPTION": "Nhập mã nhận được qua tin nhắn để xác minh số điện thoại.",
+      "CODE": "Mã"
+    },
+    "DATA": {
+      "STATE": "Trạng thái",
+      "STATE0": "Không xác định",
+      "STATE1": "Đang hoạt động",
+      "STATE2": "Không hoạt động",
+      "STATE3": "Đã xóa",
+      "STATE4": "Đã khóa",
+      "STATE5": "Tạm đình chỉ",
+      "STATE6": "Khởi tạo"
+    },
+    "PROFILE": {
+      "TITLE": "Hồ sơ",
+      "EMAIL": "Email",
+      "PHONE": "Số điện thoại",
+      "PHONE_HINT": "Sử dụng dấu + theo sau là mã quốc gia hoặc chọn quốc gia trong danh sách, sau đó nhập số điện thoại.",
+      "PHONE_VERIFIED": "Số điện thoại đã xác minh",
+      "SEND_SMS": "Gửi SMS xác minh",
+      "SEND_EMAIL": "Gửi email",
+      "USERNAME": "Tên người dùng",
+      "CHANGEUSERNAME": "chỉnh sửa",
+      "CHANGEUSERNAME_TITLE": "Đổi tên người dùng",
+      "CHANGEUSERNAME_DESC": "Nhập tên mới vào ô bên dưới.",
+      "FIRSTNAME": "Tên",
+      "LASTNAME": "Họ",
+      "NICKNAME": "Biệt danh",
+      "DISPLAYNAME": "Tên hiển thị",
+      "PREFERREDLOGINNAME": "Tên đăng nhập ưu tiên",
+      "PREFERRED_LANGUAGE": "Ngôn ngữ",
+      "GENDER": "Giới tính",
+      "PASSWORD": "Mật khẩu",
+      "AVATAR": {
+        "UPLOADTITLE": "Tải ảnh hồ sơ của bạn lên",
+        "UPLOADBTN": "Chọn tệp",
+        "UPLOAD": "Tải lên",
+        "CURRENT": "Ảnh hiện tại",
+        "PREVIEW": "Xem trước",
+        "DELETESUCCESS": "Đã xóa thành công!",
+        "CROPPERERROR": "Đã xảy ra lỗi khi tải tệp lên. Thử định dạng và kích thước khác nếu cần."
+      },
+      "COUNTRY": "Quốc gia"
+    },
+    "MACHINE": {
+      "TITLE": "Chi tiết tài khoản dịch vụ",
+      "USERNAME": "Tên người dùng",
+      "NAME": "Tên",
+      "DESCRIPTION": "Mô tả",
+      "KEYSTITLE": "Khóa",
+      "KEYSDESC": "Xác định các khóa và thêm ngày hết hạn tùy chọn.",
+      "TOKENSTITLE": "Token truy cập cá nhân",
+      "TOKENSDESC": "Token truy cập cá nhân hoạt động như token truy cập OAuth thông thường.",
+      "ID": "ID khóa",
+      "TYPE": "Loại",
+      "EXPIRATIONDATE": "Ngày hết hạn",
+      "CHOOSEDATEAFTER": "Nhập ngày hết hạn hợp lệ sau",
+      "CHOOSEEXPIRY": "Chọn ngày hết hạn",
+      "CREATIONDATE": "Ngày tạo",
+      "KEYDETAILS": "Chi tiết khóa",
+      "ACCESSTOKENTYPE": "Loại token truy cập",
+      "ACCESSTOKENTYPES": {
+        "0": "Bearer",
+        "1": "JWT"
+      },
+      "ADD": {
+        "TITLE": "Thêm khóa",
+        "DESCRIPTION": "Chọn loại khóa và ngày hết hạn tùy chọn."
+      },
+      "ADDED": {
+        "TITLE": "Khóa đã được tạo",
+        "DESCRIPTION": "Tải khóa xuống vì khóa sẽ không còn hiển thị sau khi đóng hộp thoại này!"
+      },
+      "KEYTYPES": {
+        "1": "JSON"
+      },
+      "DIALOG": {
+        "DELETE_KEY": {
+          "TITLE": "Xóa khóa",
+          "DESCRIPTION": "Bạn có muốn xóa khóa đã chọn không? Không thể hoàn tác thao tác này."
+        }
+      }
+    },
+    "PASSWORD": {
+      "TITLE": "Mật khẩu",
+      "LABEL": "Mật khẩu an toàn giúp bảo vệ tài khoản",
+      "DESCRIPTION": "Nhập mật khẩu mới theo chính sách bên dưới.",
+      "OLD": "Mật khẩu hiện tại",
+      "NEW": "Mật khẩu mới",
+      "CONFIRM": "Xác nhận mật khẩu mới",
+      "NEWINITIAL": "Mật khẩu",
+      "CONFIRMINITIAL": "Xác nhận mật khẩu",
+      "RESET": "Đặt lại mật khẩu hiện tại",
+      "SET": "Đặt mật khẩu mới",
+      "RESENDNOTIFICATION": "Gửi liên kết đặt lại mật khẩu",
+      "REQUIRED": "Thiếu một số trường bắt buộc.",
+      "MINLENGTHERROR": "Phải có ít nhất {{value}} ký tự.",
+      "MAXLENGTHERROR": "Phải có ít hơn {{value}} ký tự."
+    },
+    "ID": "ID người dùng",
+    "EMAIL": "Email",
+    "PHONE": "Số điện thoại",
+    "PHONEEMPTY": "Chưa thiết lập số điện thoại",
+    "PHONEVERIFIED": "Số điện thoại đã được xác minh.",
+    "EMAILVERIFIED": "Email đã xác minh",
+    "NOTVERIFIED": "chưa xác minh",
+    "PREFERRED_LOGINNAME": "Tên đăng nhập ưu tiên",
+    "ISINITIAL": "Người dùng chưa được kích hoạt.",
+    "LOGINMETHODS": {
+      "TITLE": "Thông tin liên hệ",
+      "DESCRIPTION": "Thông tin đã cung cấp được sử dụng để gửi thông tin quan trọng cho bạn, chẳng hạn như email đặt lại mật khẩu.",
+      "EMAIL": {
+        "TITLE": "Email",
+        "VALID": "đã xác thực",
+        "ISVERIFIED": "Email đã xác minh",
+        "ISVERIFIEDDESC": "Nếu đánh dấu email đã xác minh, hệ thống sẽ không gửi yêu cầu xác minh email.",
+        "RESEND": "Gửi lại email xác minh",
+        "EDITTITLE": "Đổi email",
+        "EDITDESC": "Nhập email mới vào ô bên dưới."
+      },
+      "PHONE": {
+        "TITLE": "Điện thoại",
+        "VALID": "đã xác thực",
+        "RESEND": "Gửi lại tin nhắn xác minh",
+        "EDITTITLE": "Đổi số điện thoại",
+        "EDITVALUE": "Số điện thoại",
+        "EDITDESC": "Nhập số điện thoại mới vào ô bên dưới.",
+        "DELETETITLE": "Xóa số điện thoại",
+        "DELETEDESC": "Bạn có thực sự muốn xóa số điện thoại không",
+        "OTPSMSREMOVALWARNING": "Tài khoản này đang sử dụng số điện thoại làm yếu tố xác thực thứ hai. Sau khi tiếp tục, bạn sẽ không thể sử dụng phương thức này nữa."
+      },
+      "RESENDCODE": "Gửi lại mã",
+      "ENTERCODE": "Xác minh",
+      "ENTERCODE_DESC": "Mã xác minh"
+    },
+    "GRANTS": {
+      "TITLE": "Phân công vai trò",
+      "DESCRIPTION": "Cấp cho người dùng này quyền truy cập các dự án nhất định",
+      "CREATE": {
+        "TITLE": "Tạo phân công vai trò",
+        "DESCRIPTION": "Tìm kiếm tổ chức, dự án và các vai trò tương ứng của dự án."
+      },
+      "PROJECTNAME": "Tên dự án",
+      "PROJECT-OWNED": "Dự án",
+      "PROJECT-GRANTED": "Dự án được cấp quyền",
+      "FILTER": {
+        "0": "Lọc theo người dùng",
+        "1": "Lọc theo tên miền",
+        "2": "Lọc theo tên dự án",
+        "3": "Lọc theo tên vai trò"
+      }
+    },
+    "STATE": {
+      "0": "Không xác định",
+      "1": "Đang hoạt động",
+      "2": "Không hoạt động",
+      "3": "Đã xóa",
+      "4": "Đã khóa",
+      "5": "Tạm đình chỉ",
+      "6": "Khởi tạo"
+    },
+    "STATEV2": {
+      "0": "Không xác định",
+      "1": "Đang hoạt động",
+      "2": "Không hoạt động",
+      "3": "Đã xóa",
+      "4": "Đã khóa",
+      "5": "Khởi tạo"
+    },
+    "SEARCH": {
+      "ADDITIONAL": "Tên đăng nhập (tổ chức hiện tại)",
+      "ADDITIONAL-EXTERNAL": "Tên đăng nhập (tổ chức bên ngoài)"
+    },
+    "TARGET": {
+      "SELF": "Nếu bạn muốn phân công vai trò cho người dùng thuộc tổ chức khác",
+      "EXTERNAL": "Để phân công vai trò cho người dùng thuộc tổ chức của bạn",
+      "CLICKHERE": "nhấn vào đây"
+    },
+    "SIGNEDOUT": "Bạn đã đăng xuất. Nhấn nút \"Đăng nhập\" để đăng nhập lại.",
+    "SIGNEDOUT_BTN": "Đăng nhập",
+    "EDITACCOUNT": "Chỉnh sửa tài khoản",
+    "ADDACCOUNT": "Đăng nhập bằng tài khoản khác",
+    "RESENDINITIALEMAIL": "Gửi lại email kích hoạt",
+    "RESENDEMAILNOTIFICATION": "Gửi lại thông báo email",
+    "TOAST": {
+      "CREATED": "Đã tạo người dùng thành công.",
+      "SAVED": "Đã lưu hồ sơ thành công.",
+      "USERNAMECHANGED": "Đã đổi tên người dùng.",
+      "EMAILSAVED": "Đã lưu email thành công.",
+      "INITEMAILSENT": "Đã gửi email khởi tạo.",
+      "PHONESAVED": "Đã lưu số điện thoại thành công.",
+      "PHONEREMOVED": "Đã xóa số điện thoại.",
+      "PHONEVERIFIED": "Đã xác minh số điện thoại thành công.",
+      "PHONEVERIFICATIONSENT": "Đã gửi mã xác minh số điện thoại.",
+      "EMAILVERIFICATIONSENT": "Đã gửi mã xác minh email.",
+      "OTPREMOVED": "Đã xóa OTP.",
+      "U2FREMOVED": "Đã xóa yếu tố xác thực.",
+      "PASSWORDLESSREMOVED": "Đã xóa Passkey.",
+      "INITIALPASSWORDSET": "Đã đặt mật khẩu ban đầu.",
+      "PASSWORDNOTIFICATIONSENT": "Đã gửi thông báo đổi mật khẩu.",
+      "PASSWORDCHANGED": "Đã đổi mật khẩu thành công.",
+      "REACTIVATED": "Đã kích hoạt lại người dùng.",
+      "DEACTIVATED": "Đã vô hiệu hóa người dùng.",
+      "SELECTEDREACTIVATED": "Đã kích hoạt lại các người dùng đã chọn.",
+      "SELECTEDDEACTIVATED": "Đã vô hiệu hóa các người dùng đã chọn.",
+      "SELECTEDKEYSDELETED": "Đã xóa các khóa đã chọn.",
+      "KEYADDED": "Đã thêm khóa!",
+      "MACHINEADDED": "Đã tạo tài khoản dịch vụ!",
+      "DELETED": "Đã xóa người dùng thành công!",
+      "UNLOCKED": "Đã mở khóa người dùng thành công!",
+      "PASSWORDLESSREGISTRATIONSENT": "Đã gửi liên kết đăng ký thành công.",
+      "SECRETGENERATED": "Đã tạo khóa bí mật thành công!",
+      "SECRETREMOVED": "Đã xóa khóa bí mật thành công!"
+    },
+    "MEMBERSHIPS": {
+      "TITLE": "Vai trò quản trị viên Zitadel",
+      "DESCRIPTION": "Đây là tất cả vai trò quản trị viên của người dùng. Bạn cũng có thể chỉnh sửa chúng trên trang chi tiết tổ chức, dự án hoặc IAM.",
+      "ORGCONTEXT": "Bạn đang xem tất cả tổ chức và dự án liên quan đến tổ chức đang chọn.",
+      "USERCONTEXT": "Bạn đang xem tất cả tổ chức và dự án mà bạn được cấp quyền, kể cả các tổ chức khác.",
+      "CREATIONDATE": "Ngày tạo",
+      "CHANGEDATE": "Sửa đổi lần cuối",
+      "DISPLAYNAME": "Tên hiển thị",
+      "REMOVE": "Xóa",
+      "TYPE": "Loại",
+      "ORGID": "ID tổ chức",
+      "UPDATED": "Đã cập nhật vai trò quản trị viên.",
+      "NOPERMISSIONTOEDIT": "Bạn không có quyền cần thiết để chỉnh sửa vai trò!",
+      "TYPES": {
+        "UNKNOWN": "Không xác định",
+        "ORG": "Tổ chức",
+        "PROJECT": "Dự án",
+        "GRANTEDPROJECT": "Dự án được cấp quyền"
+      }
+    },
+    "PERSONALACCESSTOKEN": {
+      "ID": "ID",
+      "TOKEN": "Token",
+      "ADD": {
+        "TITLE": "Tạo token truy cập cá nhân mới",
+        "DESCRIPTION": "Xác định thời hạn tùy chỉnh cho token.",
+        "CHOOSEEXPIRY": "Chọn ngày hết hạn",
+        "CHOOSEDATEAFTER": "Nhập ngày hết hạn hợp lệ sau"
+      },
+      "ADDED": {
+        "TITLE": "Token truy cập cá nhân",
+        "DESCRIPTION": "Hãy sao chép token truy cập cá nhân. Bạn sẽ không thể xem lại token này!"
+      },
+      "DELETE": {
+        "TITLE": "Xóa token",
+        "DESCRIPTION": "Bạn sắp xóa token truy cập cá nhân. Bạn có chắc chắn không?"
+      },
+      "DELETED": "Đã xóa token thành công."
+    }
+  },
+  "LANGUAGES": {
+    "de": "Deutsch",
+    "en": "English",
+    "es": "Español",
+    "fr": "Français",
+    "it": "Italiano",
+    "ja": "日本語",
+    "pl": "Polski",
+    "zh": "简体中文",
+    "bg": "Български",
+    "pt": "Portuguese",
+    "mk": "Македонски",
+    "cs": "Čeština",
+    "ru": "Русский",
+    "nl": "Nederlands",
+    "sv": "Svenska",
+    "id": "Bahasa Indonesia",
+    "hu": "Magyar",
+    "ko": "한국어",
+    "ro": "Română",
+    "tr": "Türkçe",
+    "uk": "Українська",
+    "ar": "العربية",
+    "vi": "Tiếng Việt",
+    "zh-TW": "繁體中文"
+  },
+  "SETTINGS": {
+    "LIST": {
+      "ORGS": "Tổ chức",
+      "FEATURESETTINGS": "Tính năng",
+      "LANGUAGES": "Ngôn ngữ",
+      "LOGIN": "Hành vi đăng nhập và bảo mật",
+      "LOCKOUT": "Khóa tài khoản",
+      "AGE": "Thời hạn mật khẩu",
+      "COMPLEXITY": "Độ phức tạp mật khẩu",
+      "NOTIFICATIONS": "Thông báo",
+      "SMTP_PROVIDER": "Nhà cung cấp SMTP",
+      "SMS_PROVIDER": "Nhà cung cấp SMS/điện thoại",
+      "NOTIFICATIONS_DESC": "Cài đặt SMTP và SMS",
+      "MESSAGETEXTS": "Nội dung thông báo",
+      "IDP": "Nhà cung cấp danh tính",
+      "VERIFIED_DOMAINS": "Tên miền tổ chức",
+      "DOMAIN": "Cài đặt tên miền",
+      "LOGINTEXTS": "Nội dung giao diện đăng nhập",
+      "BRANDING": "Thương hiệu",
+      "PRIVACYPOLICY": "Liên kết bên ngoài",
+      "OIDC": "Thời hạn và hết hạn token OIDC",
+      "WEB_KEYS": "Khóa web OIDC",
+      "SECRETS": "Trình tạo khóa bí mật",
+      "SECURITY": "Cài đặt bảo mật",
+      "EVENTS": "Sự kiện",
+      "FAILEDEVENTS": "Sự kiện thất bại",
+      "VIEWS": "Lượt xem",
+      "ACTIONS": "Hành động",
+      "TARGETS": "Đích"
+    },
+    "GROUPS": {
+      "GENERAL": "Thông tin chung",
+      "NOTIFICATIONS": "Thông báo",
+      "LOGIN": "Đăng nhập và truy cập",
+      "DOMAIN": "Tên miền",
+      "TEXTS": "Nội dung và ngôn ngữ",
+      "APPEARANCE": "Giao diện",
+      "OTHER": "Khác",
+      "STORAGE": "Lưu trữ",
+      "ACTIONS": "Hành động"
+    },
+    "BETA": "BETA"
+  },
+  "SETTING": {
+    "LANGUAGES": {
+      "DEFAULT": "Ngôn ngữ mặc định",
+      "ALLOWED": "Ngôn ngữ được phép",
+      "NOT_ALLOWED": "Ngôn ngữ không được phép",
+      "ALLOW_ALL": "Cho phép tất cả",
+      "DISALLOW_ALL": "Không cho phép tất cả",
+      "SETASDEFAULT": "Đặt làm ngôn ngữ mặc định",
+      "DEFAULT_SAVED": "Đã lưu ngôn ngữ mặc định",
+      "ALLOWED_SAVED": "Đã lưu ngôn ngữ được phép",
+      "OPTIONS": {
+        "de": "Deutsch",
+        "en": "English",
+        "es": "Español",
+        "fr": "Français",
+        "it": "Italiano",
+        "ja": "日本語",
+        "pl": "Polski",
+        "zh": "简体中文",
+        "bg": "Български",
+        "pt": "Portuguese",
+        "mk": "Македонски",
+        "cs": "Čeština",
+        "ru": "Русский",
+        "nl": "Nederlands",
+        "sv": "Svenska",
+        "id": "Bahasa Indonesia",
+        "hu": "Magyar",
+        "ko": "한국어",
+        "ro": "Română",
+        "tr": "Türkçe",
+        "uk": "Українська",
+        "ar": "العربية",
+        "vi": "Tiếng Việt",
+        "zh-TW": "繁體中文"
+      }
+    },
+    "SMTP": {
+      "TITLE": "Nhà cung cấp SMTP",
+      "DESCRIPTION": "Mô tả",
+      "SENDERADDRESS": "Địa chỉ email người gửi",
+      "SENDERNAME": "Tên người gửi",
+      "REPLYTOADDRESS": "Địa chỉ trả lời",
+      "HOSTANDPORT": "Máy chủ và cổng",
+      "USER": "Người dùng",
+      "PASSWORD": "Mật khẩu",
+      "SETPASSWORD": "Đặt mật khẩu SMTP",
+      "PASSWORDSET": "Đã đặt mật khẩu SMTP thành công.",
+      "TLS": "Bảo mật tầng truyền tải (TLS)",
+      "SAVED": "Đã lưu thành công!",
+      "NOCHANGES": "Không có thay đổi!",
+      "REQUIREDWARN": "Để gửi thông báo từ tên miền của bạn, bạn phải nhập thông tin SMTP."
+    },
+    "SMS": {
+      "PROVIDERS": "Nhà cung cấp",
+      "PROVIDER": "Nhà cung cấp SMS",
+      "ADDPROVIDER": "Thêm nhà cung cấp SMS",
+      "ADDPROVIDERDESCRIPTION": "Chọn một nhà cung cấp khả dụng và nhập dữ liệu bắt buộc.",
+      "REMOVEPROVIDER": "Xóa nhà cung cấp",
+      "REMOVEPROVIDER_DESC": "Bạn sắp xóa một nhà cung cấp. Bạn muốn tiếp tục không?",
+      "SMSPROVIDERSTATE": {
+        "0": "Chưa xác định",
+        "1": "Đang hoạt động",
+        "2": "Không hoạt động"
+      },
+      "ACTIVATED": "Đã kích hoạt nhà cung cấp.",
+      "DEACTIVATED": "Đã vô hiệu hóa nhà cung cấp.",
+      "TWILIO": {
+        "SID": "SID",
+        "TOKEN": "Token",
+        "SENDERNUMBER": "Số điện thoại người gửi",
+        "VERIFYSERVICESID": "SID dịch vụ xác minh",
+        "VERIFYSERVICESID_DESCRIPTION": "Thiết lập SID dịch vụ xác minh cho phép sử dụng Twilio Verify thay cho dịch vụ tin nhắn để xác minh số điện thoại và OTP qua SMS.",
+        "ADDED": "Đã thêm Twilio thành công.",
+        "UPDATED": "Đã cập nhật Twilio thành công.",
+        "REMOVED": "Đã xóa Twilio",
+        "CHANGETOKEN": "Đổi token",
+        "SETTOKEN": "Đặt token",
+        "TOKENSET": "Đã đặt token thành công."
+      }
+    },
+    "SECRETS": {
+      "TYPES": "Loại khóa bí mật",
+      "TYPE": {
+        "1": "Email khởi tạo",
+        "2": "Xác minh email",
+        "3": "Xác minh điện thoại",
+        "4": "Đặt lại mật khẩu",
+        "5": "Khởi tạo Passkey",
+        "6": "Khóa bí mật ứng dụng",
+        "7": "OTP qua SMS",
+        "8": "OTP qua email",
+        "9": "Mã mời"
+      },
+      "EXPIRY": "Thời hạn (phút)",
+      "INCLUDEDIGITS": "Bao gồm chữ số",
+      "INCLUDESYMBOLS": "Bao gồm ký hiệu",
+      "INCLUDELOWERLETTERS": "Bao gồm chữ thường",
+      "INCLUDEUPPERLETTERS": "Bao gồm chữ hoa",
+      "LENGTH": "Độ dài",
+      "UPDATED": "Đã cập nhật cài đặt."
+    },
+    "SECURITY": {
+      "IFRAMETITLE": "iFrame",
+      "IFRAMEDESCRIPTION": "Cài đặt này thiết lập CSP để cho phép nhúng khung từ các tên miền được phép. Lưu ý rằng việc bật iFrame có thể làm tăng nguy cơ tấn công clickjacking.",
+      "IFRAMEENABLED": "Cho phép iFrame",
+      "ALLOWEDORIGINS": "URL được phép",
+      "IMPERSONATIONTITLE": "Mạo danh",
+      "IMPERSONATIONENABLED": "Cho phép mạo danh",
+      "IMPERSONATIONDESCRIPTION": "Cài đặt này cho phép sử dụng tính năng mạo danh. Lưu ý rằng người thực hiện mạo danh cũng phải được phân công vai trò `*_IMPERSONATOR` phù hợp."
+    },
+    "FEATURES": {
+      "LOGINDEFAULTORG": "Tổ chức đăng nhập mặc định",
+      "LOGINDEFAULTORG_DESCRIPTION": "Giao diện đăng nhập sẽ sử dụng cài đặt của tổ chức mặc định thay vì phiên bản hệ thống nếu chưa thiết lập ngữ cảnh tổ chức.",
+      "USERSCHEMA": "Lược đồ người dùng",
+      "USERSCHEMA_DESCRIPTION": "Lược đồ người dùng cho phép quản lý cấu trúc dữ liệu người dùng. Nếu bật tùy chọn, bạn có thể sử dụng API mới và các tính năng của API đó.",
+      "ACTIONS": "Hành động",
+      "ACTIONS_DESCRIPTION": "Actions v2 cho phép quản lý thực thi dữ liệu và đích. Nếu bật tùy chọn, bạn có thể sử dụng API mới và các tính năng của API đó.",
+      "OIDCSINGLEV1SESSIONTERMINATION": "Kết thúc một phiên OIDC V1",
+      "OIDCSINGLEV1SESSIONTERMINATION_DESCRIPTION": "Nếu bật tùy chọn, bạn có thể kết thúc một phiên từ giao diện đăng nhập bằng cách cung cấp id_token chứa claim `sid` làm id_token_hint tại endpoint end_session. Lưu ý hiện tại giao diện đăng nhập kết thúc tất cả phiên từ cùng tác nhân người dùng (trình duyệt). Các phiên được quản lý qua Session API đã hỗ trợ kết thúc từng phiên riêng lẻ.",
+      "DEBUGOIDCPARENTERROR": "Gỡ lỗi lỗi cấp trên OIDC",
+      "DEBUGOIDCPARENTERROR_DESCRIPTION": "Nếu bật tùy chọn, lỗi cấp trên OIDC sẽ được ghi vào console.",
+      "PERMISSIONCHECKV2": "Kiểm tra quyền V2",
+      "PERMISSIONCHECKV2_DESCRIPTION": "Nếu bật tùy chọn, bạn có thể sử dụng API mới và các tính năng của API đó.",
+      "STATES": {
+        "INHERITED": "Kế thừa",
+        "ENABLED": "Đã bật",
+        "DISABLED": "Đã tắt"
+      },
+      "INHERITED_DESCRIPTION": "Thao tác này đặt giá trị về giá trị mặc định của hệ thống.",
+      "INHERITEDINDICATOR_DESCRIPTION": {
+        "ENABLED": "Kế thừa trạng thái \"Đã bật\"",
+        "DISABLED": "Kế thừa trạng thái \"Đã tắt\""
+      },
+      "RESET": "Đặt tất cả thành kế thừa",
+      "CONSOLEUSEV2USERAPI": "Sử dụng API V2 trong Management Console để tạo người dùng",
+      "CONSOLEUSEV2USERAPI_DESCRIPTION": "Khi bật tùy chọn, Management Console sử dụng User API V2 để tạo người dùng mới. Với API V2, người dùng mới không bắt đầu ở trạng thái khởi tạo.",
+      "LOGINV2": "Login V2",
+      "LOGINV2_DESCRIPTION": "Bật tùy chọn này để kích hoạt giao diện đăng nhập mới dựa trên TypeScript với bảo mật, hiệu năng và khả năng tùy chỉnh được cải thiện.",
+      "LOGINV2_BASEURI": "URI cơ sở",
+      "ENABLERELATIONALTABLES": "Bảng quan hệ",
+      "ENABLERELATIONALTABLES_DESCRIPTION": "Bật để sử dụng bảng quan hệ thay cho projection khi lưu trữ dữ liệu. Hiện tại tùy chọn này chưa có tác dụng."
+    },
+    "DIALOG": {
+      "RESET": {
+        "DEFAULTTITLE": "Đặt lại cài đặt",
+        "DEFAULTDESCRIPTION": "Bạn sắp đặt lại cài đặt về mặc định của phiên bản hệ thống. Bạn có chắc chắn muốn tiếp tục không?",
+        "LOGINPOLICY_DESCRIPTION": "Cảnh báo: Nếu tiếp tục, cài đặt nhà cung cấp danh tính cũng sẽ được đặt lại theo cài đặt của phiên bản hệ thống."
+      }
+    }
+  },
+  "ERRORS": {
+    "REQUIRED": "Vui lòng điền trường này.",
+    "ATLEASTONE": "Cung cấp ít nhất một giá trị.",
+    "TOKENINVALID": {
+      "TITLE": "Token ủy quyền của bạn đã hết hạn.",
+      "DESCRIPTION": "Nhấn nút bên dưới để đăng nhập lại."
+    },
+    "EXHAUSTED": {
+      "TITLE": "Phiên bản hệ thống của bạn đã bị chặn.",
+      "DESCRIPTION": "Yêu cầu quản trị viên Zitadel cập nhật gói đăng ký."
+    },
+    "INVALID_FORMAT": "Định dạng không hợp lệ.",
+    "NOTANEMAIL": "Giá trị đã nhập không phải địa chỉ email.",
+    "MINLENGTH": "Phải có ít nhất {{requiredLength}} ký tự.",
+    "MAXLENGTH": "Phải có ít hơn {{requiredLength}} ký tự.",
+    "UPPERCASEMISSING": "Phải có chữ hoa.",
+    "LOWERCASEMISSING": "Phải có chữ thường.",
+    "SYMBOLERROR": "Phải có ký hiệu hoặc dấu câu.",
+    "NUMBERERROR": "Phải có chữ số.",
+    "PWNOTEQUAL": "Hai mật khẩu đã nhập không khớp.",
+    "PHONE": "Số điện thoại phải bắt đầu bằng dấu +."
+  },
+  "METADATA": {
+    "TITLE": "Siêu dữ liệu",
+    "KEY": "Khóa",
+    "VALUE": "Giá trị",
+    "ADD": "Mục mới",
+    "SAVE": "Lưu",
+    "EMPTY": "Không có siêu dữ liệu",
+    "SETSUCCESS": "Đã lưu mục thành công",
+    "REMOVESUCCESS": "Đã xóa mục thành công"
+  },
+  "CHANGES": {
+    "LISTTITLE": "Thay đổi gần đây",
+    "BOTTOM": "Bạn đã đến cuối danh sách.",
+    "LOADMORE": "Tải thêm",
+    "ORG": {
+      "TITLE": "Hoạt động",
+      "DESCRIPTION": "Tại đây bạn có thể xem các sự kiện gần nhất đã tạo ra thay đổi của tổ chức."
+    },
+    "PROJECT": {
+      "TITLE": "Hoạt động",
+      "DESCRIPTION": "Tại đây bạn có thể xem các sự kiện gần nhất đã tạo ra thay đổi của dự án."
+    },
+    "USER": {
+      "TITLE": "Hoạt động",
+      "DESCRIPTION": "Tại đây bạn có thể xem các sự kiện gần nhất đã tạo ra thay đổi của người dùng."
+    }
+  },
+  "DESCRIPTIONS": {
+    "METADATA_TITLE": "Siêu dữ liệu",
+    "HOME": {
+      "MORE_SHORTCUTS": {
+        "DOCS": {
+          "TITLE": "Tài liệu",
+          "DESCRIPTION": "Khám phá cơ sở kiến thức Zitadel để làm quen với các khái niệm và ý tưởng cốt lõi. Tìm hiểu cách Zitadel hoạt động và cách sử dụng."
+        },
+        "GET_STARTED": {
+          "TITLE": "Bắt đầu",
+          "DESCRIPTION": "Làm theo hướng dẫn từng bước để bắt đầu xây dựng ngay."
+        },
+        "EXAMPLES": {
+          "TITLE": "Ví dụ và bộ công cụ phát triển phần mềm",
+          "DESCRIPTION": "Xem các ví dụ và SDK để sử dụng Zitadel với ngôn ngữ lập trình và công cụ yêu thích của bạn."
+        }
+      },
+      "TITLE": "Bắt đầu với Zitadel",
+      "NEXT": {
+        "TITLE": "Các bước tiếp theo của bạn",
+        "CREATE_PROJECT": {
+          "TITLE": "Tạo dự án",
+          "DESCRIPTION": "Thêm dự án và xác định các vai trò cũng như phân công vai trò."
+        },
+        "DESCRIPTION": "Hoàn thành các bước sau để bảo mật ứng dụng."
+      }
+    },
+    "ORG": {
+      "TITLE": "Tổ chức",
+      "DESCRIPTION": "Một tổ chức chứa người dùng, dự án với các ứng dụng, nhà cung cấp danh tính và cài đặt như thương hiệu công ty. Muốn chia sẻ cài đặt giữa nhiều tổ chức? Hãy cấu hình cài đặt mặc định.",
+      "METADATA": "Thêm thuộc tính tùy chỉnh cho tổ chức như vị trí hoặc mã định danh trong hệ thống khác. Bạn có thể sử dụng thông tin này trong các hành động."
+    },
+    "PROJECTS": {
+      "TITLE": "Dự án",
+      "GRANTED": {
+        "TITLE": "Dự án được cấp quyền",
+        "DESCRIPTION": "Đây là các dự án do tổ chức khác cấp quyền cho bạn. Với các dự án được cấp quyền, bạn có thể cho người dùng của mình truy cập ứng dụng của các tổ chức khác."
+      },
+      "OWNED": {
+        "TITLE": "Dự án sở hữu",
+        "DESCRIPTION": "Đây là các dự án bạn sở hữu. Bạn có thể quản lý cài đặt, phân công vai trò và ứng dụng của các dự án này."
+      },
+      "DESCRIPTION": "Một dự án chứa một hoặc nhiều ứng dụng dùng để xác thực người dùng. Ví dụ, một dự án có thể chứa 3 ứng dụng: giao diện web, ứng dụng di động và dịch vụ backend. Bạn cũng có thể cấp quyền cho người dùng thông qua dự án. Để cho phép người dùng từ tổ chức khác đăng nhập vào ứng dụng, hãy cấp cho họ quyền truy cập dự án.<br/><br/>Nếu không tìm thấy dự án, hãy liên hệ chủ sở hữu dự án hoặc người có quyền tương ứng để được cấp quyền."
+    },
+    "USERS": {
+      "TITLE": "Người dùng",
+      "HUMANS": {
+        "TITLE": "Người dùng",
+        "DESCRIPTION": "Người dùng xác thực tương tác trong phiên trình duyệt thông qua giao diện yêu cầu đăng nhập.",
+        "METADATA": "Thêm thuộc tính tùy chỉnh cho người dùng như phòng ban. Bạn có thể sử dụng thông tin này trong các hành động."
+      },
+      "MACHINES": {
+        "TITLE": "Tài khoản dịch vụ",
+        "DESCRIPTION": "Tài khoản dịch vụ xác thực không tương tác bằng JWT bearer token được ký bằng khóa riêng tư. Chúng cũng có thể dùng token truy cập cá nhân.",
+        "METADATA": "Thêm thuộc tính tùy chỉnh cho tài khoản như hệ thống xác thực. Bạn có thể sử dụng thông tin này trong các hành động."
+      },
+      "DESCRIPTION": "Người dùng là một cá nhân hoặc tài khoản dịch vụ có thể truy cập ứng dụng.",
+      "SELF": {
+        "METADATA": "Thêm thuộc tính tùy chỉnh cho người dùng của bạn như phòng ban. Bạn có thể sử dụng thông tin này trong các hành động của tổ chức."
+      }
+    },
+    "ROLE_ASSIGNMENTS": {
+      "TITLE": "Phân công vai trò",
+      "DESCRIPTION": "Phân công vai trò xác định quyền truy cập của người dùng đối với dự án. Bạn có thể cấp quyền truy cập dự án và xác định vai trò của người dùng trong dự án đó."
+    },
+    "ACTIONS": {
+      "TITLE": "Hành động",
+      "DESCRIPTION": "Chạy mã tùy chỉnh trên các sự kiện xảy ra khi người dùng xác thực tại Zitadel. Tự động hóa quy trình, bổ sung metadata và token của người dùng hoặc thông báo cho hệ thống bên ngoài.",
+      "SCRIPTS": {
+        "TITLE": "Script",
+        "DESCRIPTION": "Viết mã JavaScript một lần và kích hoạt trong nhiều luồng."
+      },
+      "FLOWS": {
+        "TITLE": "Luồng",
+        "DESCRIPTION": "Chọn luồng xác thực và kích hoạt hành động tại một sự kiện cụ thể trong luồng này."
+      },
+      "ACTIONSTWO_NOTE": "Actions V2, phiên bản mới được cải tiến của Actions, hiện đã khả dụng. Phiên bản hiện tại vẫn truy cập được, nhưng việc phát triển trong tương lai sẽ tập trung vào phiên bản mới, phiên bản này cuối cùng sẽ thay thế phiên bản hiện tại."
+    },
+    "SETTINGS": {
+      "IDPS": {
+        "TITLE": "Nhà cung cấp danh tính",
+        "DESCRIPTION": "Tạo và kích hoạt nhà cung cấp danh tính bên ngoài. Chọn một nhà cung cấp phổ biến hoặc cấu hình nhà cung cấp tương thích OIDC, OAuth hoặc SAML theo lựa chọn. Bạn còn có thể sử dụng JWT token hiện có làm danh tính liên kết bằng cách cấu hình nhà cung cấp JWT.",
+        "NEXT": "Tiếp theo làm gì?",
+        "SAML": {
+          "TITLE": "Cấu hình nhà cung cấp danh tính SAML",
+          "DESCRIPTION": "Zitadel đã được cấu hình. Bây giờ cần thiết lập nhà cung cấp danh tính SAML. Hầu hết nhà cung cấp cho phép tải lên toàn bộ metadata XML của Zitadel. Một số nhà cung cấp yêu cầu các URL riêng, ví dụ Entity ID (URL metadata), URL Assertion Consumer Service (ACS) hoặc URL Single Logout."
+        },
+        "CALLBACK": {
+          "TITLE": "Cấu hình nhà cung cấp danh tính {{ provider }}",
+          "DESCRIPTION": "Trước khi cấu hình Zitadel, hãy cung cấp URL này cho nhà cung cấp danh tính để cho phép trình duyệt chuyển hướng trở lại Zitadel sau khi xác thực."
+        },
+        "JWT": {
+          "TITLE": "Sử dụng JWT làm danh tính liên kết",
+          "DESCRIPTION": "Nhà cung cấp danh tính JWT cho phép sử dụng JWT token hiện có làm danh tính liên kết. Tính năng này hữu ích nếu bạn đã có nhà phát hành JWT. Với JWT IdP, bạn có thể dùng các JWT này để tạo và cập nhật người dùng trong Zitadel ngay khi cần."
+        },
+        "LDAP": {
+          "TITLE": "Cấu hình Zitadel kết nối nhà cung cấp danh tính LDAP",
+          "DESCRIPTION": "Cung cấp thông tin kết nối máy chủ LDAP và cấu hình ánh xạ thuộc tính LDAP sang thuộc tính Zitadel."
+        },
+        "AUTOFILL": {
+          "TITLE": "Tự động điền dữ liệu người dùng",
+          "DESCRIPTION": "Sử dụng một hành động để cải thiện trải nghiệm người dùng. Bạn có thể điền sẵn biểu mẫu đăng ký Zitadel bằng giá trị từ nhà cung cấp danh tính."
+        },
+        "ACTIVATE": {
+          "TITLE": "Kích hoạt IdP",
+          "DESCRIPTION": "IdP chưa được kích hoạt. Hãy kích hoạt để cho phép người dùng đăng nhập."
+        }
+      },
+      "BRANDING": {
+        "TITLE": "Thương hiệu",
+        "DESCRIPTION": "Tùy chỉnh giao diện biểu mẫu đăng nhập. Nhớ áp dụng cài đặt sau khi hoàn thành."
+      },
+      "IAM_EVENTS": {
+        "TITLE": "Sự kiện",
+        "DESCRIPTION": "Trang này hiển thị mọi thay đổi trạng thái trong phiên bản hệ thống, trong phạm vi giới hạn nhật ký kiểm toán. Lọc danh sách theo khoảng thời gian để gỡ lỗi hoặc theo Aggregate để kiểm toán."
+      },
+      "IAM_FAILED_EVENTS": {
+        "TITLE": "Sự kiện thất bại",
+        "DESCRIPTION": "Trang này hiển thị mọi sự kiện thất bại trong phiên bản hệ thống. Nếu Zitadel hoạt động không như dự kiến, hãy kiểm tra danh sách này trước."
+      },
+      "IAM_VIEWS": {
+        "TITLE": "Lượt xem",
+        "DESCRIPTION": "Trang này hiển thị mọi view cơ sở dữ liệu và thời điểm xử lý sự kiện gần nhất. Nếu thiếu dữ liệu, hãy kiểm tra xem view đã cập nhật chưa."
+      },
+      "LANGUAGES": {
+        "TITLE": "Ngôn ngữ",
+        "DESCRIPTION": "Giới hạn các ngôn ngữ dùng để dịch biểu mẫu đăng nhập và thông báo. Nếu muốn tắt một số ngôn ngữ, hãy kéo chúng vào mục ngôn ngữ không được phép. Bạn có thể chọn một ngôn ngữ được phép làm mặc định. Nếu ngôn ngữ ưu tiên của người dùng không được phép, ngôn ngữ mặc định sẽ được sử dụng."
+      },
+      "MESSAGE_TEXTS": {
+        "TITLE": "Nội dung thông báo",
+        "DESCRIPTION": "Tùy chỉnh nội dung email hoặc SMS thông báo. Nếu muốn tắt một số ngôn ngữ, hãy giới hạn chúng trong cài đặt ngôn ngữ của phiên bản hệ thống.",
+        "TYPE_DESCRIPTIONS": {
+          "DC": "Khi xác nhận quyền sở hữu tên miền cho tổ chức, người dùng không dùng tên miền đó trong tên đăng nhập sẽ được nhắc đổi tên đăng nhập để khớp với tên miền đã xác nhận.",
+          "INIT": "Khi tạo người dùng, họ sẽ nhận được email chứa liên kết đặt mật khẩu.",
+          "PC": "Khi người dùng đổi mật khẩu, họ sẽ nhận thông báo về thay đổi nếu tính năng này được bật trong cài đặt thông báo.",
+          "PL": "Khi thêm phương thức xác thực Passkey, người dùng cần kích hoạt bằng cách nhấn liên kết trong email.",
+          "PR": "Khi đặt lại mật khẩu, người dùng sẽ nhận email chứa liên kết đặt mật khẩu mới.",
+          "VE": "Khi thay đổi địa chỉ email, người dùng sẽ nhận email chứa liên kết xác minh địa chỉ mới.",
+          "VP": "Khi đổi số điện thoại, người dùng sẽ nhận SMS chứa mã xác minh số mới.",
+          "VEO": "Khi thêm phương thức OTP qua email, người dùng cần kích hoạt bằng cách nhập mã gửi đến địa chỉ email.",
+          "VSO": "Khi thêm phương thức OTP qua SMS, người dùng cần kích hoạt bằng cách nhập mã gửi đến số điện thoại.",
+          "IU": "Khi tạo mã mời người dùng, họ sẽ nhận email chứa liên kết thiết lập phương thức xác thực."
+        }
+      },
+      "LOGIN_TEXTS": {
+        "TITLE": "Nội dung giao diện đăng nhập",
+        "DESCRIPTION": "Tùy chỉnh nội dung biểu mẫu đăng nhập. Nếu nội dung trống, gợi ý sẽ hiển thị giá trị mặc định. Nếu muốn tắt một số ngôn ngữ, hãy giới hạn chúng trong cài đặt ngôn ngữ của phiên bản hệ thống."
+      },
+      "OIDC": {
+        "ID_TOKEN": {
+          "TITLE": "ID Token",
+          "DESCRIPTION": "ID token là JSON Web Token (JWT) chứa các claim về người dùng. Thời hạn ID token không nên vượt quá thời hạn access token."
+        },
+        "REFRESH_TOKEN": {
+          "TITLE": "Refresh Token",
+          "DESCRIPTION": "Refresh token được dùng để nhận access token mới. Đây là token có thời hạn dài dùng để làm mới access token. Người dùng phải xác thực lại thủ công khi refresh token hết hạn."
+        },
+        "TITLE": "Cài đặt OpenID Connect",
+        "DESCRIPTION": "Cấu hình thời hạn token OIDC. Sử dụng thời hạn ngắn hơn để tăng bảo mật hoặc thời hạn dài hơn để tăng sự thuận tiện cho người dùng.",
+        "LABEL_HOURS": "Thời hạn tối đa (giờ)",
+        "LABEL_DAYS": "Thời hạn tối đa (ngày)",
+        "ACCESS_TOKEN": {
+          "TITLE": "Access Token",
+          "DESCRIPTION": "Access token được sử dụng để xác thực người dùng. Đây là token có thời hạn ngắn dùng để truy cập dữ liệu người dùng. Dùng thời hạn ngắn để giảm thiểu rủi ro truy cập trái phép. Access token có thể tự động được làm mới bằng refresh token."
+        },
+        "REFRESH_TOKEN_IDLE": {
+          "TITLE": "Thời hạn không hoạt động của Refresh Token",
+          "DESCRIPTION": "Thời hạn không hoạt động của refresh token là thời gian tối đa token có thể không được sử dụng."
+        }
+      },
+      "PW_COMPLEXITY": {
+        "TITLE": "Độ phức tạp mật khẩu",
+        "DESCRIPTION": "Đảm bảo người dùng sử dụng mật khẩu mạnh bằng cách xác định quy tắc độ phức tạp."
+      },
+      "INSTANCE": {
+        "TITLE": "Cài đặt phiên bản hệ thống",
+        "DESCRIPTION": "Cài đặt mặc định cho mọi tổ chức. Với quyền phù hợp, một số cài đặt có thể được ghi đè trong cài đặt tổ chức."
+      },
+      "ORG": {
+        "TITLE": "Cài đặt tổ chức",
+        "DESCRIPTION": "Tùy chỉnh cài đặt của tổ chức."
+      },
+      "FEATURES": {
+        "TITLE": "Cài đặt tính năng",
+        "DESCRIPTION": "Mở khóa các tính năng cho phiên bản hệ thống."
+      },
+      "PRIVACY_POLICY": {
+        "TITLE": "Liên kết bên ngoài",
+        "DESCRIPTION": "Hướng người dùng đến các tài nguyên bên ngoài tùy chỉnh hiển thị trên trang đăng nhập. Người dùng cần chấp nhận điều khoản dịch vụ và chính sách bảo mật trước khi đăng ký. Thay đổi liên kết tài liệu hoặc đặt chuỗi trống để ẩn nút tài liệu khỏi Management Console. Thêm liên kết bên ngoài tùy chỉnh cùng văn bản liên kết trong Console hoặc để trống cả hai để ẩn nút đó."
+      },
+      "SMTP_PROVIDER": {
+        "TITLE": "Cài đặt SMTP",
+        "DESCRIPTION": "Cấu hình máy chủ SMTP để sử dụng tên miền cho địa chỉ người gửi mà người dùng biết và tin cậy."
+      },
+      "SMS_PROVIDER": {
+        "TITLE": "Cài đặt SMS",
+        "DESCRIPTION": "Để mở khóa mọi tính năng Zitadel, hãy cấu hình Twilio gửi tin nhắn SMS cho người dùng."
+      },
+      "SECRET_GENERATORS": {
+        "TITLE": "Trình tạo khóa bí mật",
+        "DESCRIPTION": "Xác định độ phức tạp và thời hạn của khóa bí mật. Độ phức tạp và thời hạn cao hơn giúp tăng bảo mật, thấp hơn giúp cải thiện hiệu năng giải mã."
+      },
+      "SECURITY": {
+        "TITLE": "Cài đặt bảo mật",
+        "DESCRIPTION": "Bật các tính năng Zitadel có thể ảnh hưởng đến bảo mật. Hãy đảm bảo bạn hiểu rõ trước khi thay đổi các cài đặt này."
+      },
+      "WEB_KEYS": {
+        "DESCRIPTION": "Quản lý khóa web OIDC để ký và xác minh token an toàn cho phiên bản Zitadel.",
+        "TABLE": {
+          "TITLE": "Khóa web đang hoạt động và sắp tới",
+          "DESCRIPTION": "Khóa web hiện tại và sắp tới. Kích hoạt khóa mới sẽ vô hiệu hóa khóa đang hoạt động.",
+          "NOTE": "Lưu ý: Endpoint JWKs OIDC trả về phản hồi có thể lưu bộ nhớ đệm (mặc định 5 phút). Tránh kích hoạt khóa quá sớm vì bộ nhớ đệm và ứng dụng có thể chưa nhận được khóa.",
+          "ACTIVATE": "Kích hoạt khóa web tiếp theo",
+          "ACTIVE": "Đang hoạt động",
+          "NEXT": "Tiếp theo trong hàng đợi",
+          "FUTURE": "Trong tương lai",
+          "WARNING": "Khóa web được tạo chưa đến 5 phút"
+        },
+        "CREATE": {
+          "TITLE": "Tạo khóa web mới",
+          "DESCRIPTION": "Tạo khóa web mới sẽ thêm khóa vào danh sách. Zitadel mặc định sử dụng khóa RSA2048 với hàm băm SHA256.",
+          "KEY_TYPE": "Loại khóa",
+          "BITS": "Số bit",
+          "HASHER": "Hàm băm",
+          "CURVE": "Đường cong"
+        },
+        "PREVIOUS_TABLE": {
+          "TITLE": "Các khóa web trước đây",
+          "DESCRIPTION": "Đây là các khóa web trước đây không còn hoạt động.",
+          "DEACTIVATED_ON": "Vô hiệu hóa vào"
+        }
+      },
+      "DOMAINS": {
+        "TITLE": "Cài đặt tên miền",
+        "DESCRIPTION": "Xác định giới hạn tên miền và cấu hình mẫu tên đăng nhập.",
+        "REQUIRE_VERIFICATION": {
+          "TITLE": "Yêu cầu xác minh tên miền tùy chỉnh",
+          "DESCRIPTION": "Nếu bật, tên miền tổ chức phải được xác minh trước khi sử dụng để nhận diện tổ chức hoặc làm hậu tố tên người dùng."
+        },
+        "LOGIN_NAME_PATTERN": {
+          "TITLE": "Mẫu tên đăng nhập",
+          "DESCRIPTION": "Kiểm soát mẫu tên đăng nhập của người dùng. Zitadel chọn tổ chức của người dùng ngay khi họ nhập tên đăng nhập. Vì vậy, tên đăng nhập phải duy nhất trên tất cả tổ chức. Nếu có người dùng sở hữu tài khoản ở nhiều tên miền, bạn có thể đảm bảo tính duy nhất bằng cách thêm tên miền tổ chức làm hậu tố tên đăng nhập."
+        },
+        "DOMAIN_VERIFICATION": {
+          "TITLE": "Xác minh tên miền",
+          "DESCRIPTION": "Chỉ cho phép tổ chức sử dụng tên miền mà họ thực sự kiểm soát. Nếu bật, tên miền tổ chức được xác minh định kỳ qua DNS hoặc HTTP challenge trước khi có thể sử dụng. Đây là tính năng bảo mật nhằm ngăn chiếm đoạt tên miền."
+        },
+        "SMTP_SENDER_ADDRESS": {
+          "TITLE": "Địa chỉ người gửi SMTP",
+          "DESCRIPTION": "Chỉ cho phép địa chỉ người gửi SMTP nếu khớp với một trong các tên miền của phiên bản hệ thống."
+        }
+      },
+      "LOGIN": {
+        "LIFETIMES": {
+          "TITLE": "Thời hạn đăng nhập",
+          "DESCRIPTION": "Tăng cường bảo mật bằng cách giảm một số thời hạn tối đa liên quan đến đăng nhập.",
+          "LABEL": "Thời hạn tối đa (giờ)",
+          "PW_CHECK": {
+            "TITLE": "Kiểm tra mật khẩu",
+            "DESCRIPTION": "Người dùng sẽ phải xác thực lại bằng mật khẩu sau khoảng thời gian này."
+          },
+          "EXT_LOGIN_CHECK": {
+            "TITLE": "Kiểm tra đăng nhập bên ngoài",
+            "DESCRIPTION": "Người dùng sẽ được chuyển hướng tới nhà cung cấp danh tính bên ngoài sau những khoảng thời gian này."
+          },
+          "MULTI_FACTOR_INIT": {
+            "TITLE": "Kiểm tra khởi tạo MFA",
+            "DESCRIPTION": "Người dùng sẽ được nhắc thiết lập yếu tố thứ hai hoặc MFA sau những khoảng thời gian này nếu chưa thiết lập. Thời hạn 0 sẽ tắt lời nhắc."
+          },
+          "SECOND_FACTOR_CHECK": {
+            "TITLE": "Kiểm tra yếu tố thứ hai",
+            "DESCRIPTION": "Người dùng phải xác minh lại yếu tố thứ hai theo các khoảng thời gian này."
+          },
+          "MULTI_FACTOR_CHECK": {
+            "TITLE": "Kiểm tra MFA",
+            "DESCRIPTION": "Người dùng phải xác minh lại MFA theo các khoảng thời gian này."
+          }
+        },
+        "FORM": {
+          "TITLE": "Biểu mẫu đăng nhập",
+          "DESCRIPTION": "Tùy chỉnh biểu mẫu đăng nhập.",
+          "LOCAL_AUTHENTICATION_ALLOWED": {
+            "TITLE": "Cho phép xác thực cục bộ",
+            "DESCRIPTION": "Cho phép người dùng đăng nhập bằng tên người dùng và mật khẩu hoặc xác thực Passkey. Nếu tắt, người dùng chỉ có thể đăng nhập qua nhà cung cấp danh tính bên ngoài."
+          },
+          "USER_REGISTRATION_ALLOWED": {
+            "TITLE": "Cho phép đăng ký người dùng",
+            "DESCRIPTION": "Cho phép người dùng chưa đăng nhập tạo tài khoản."
+          },
+          "ORG_REGISTRATION_ALLOWED": {
+            "TITLE": "Cho phép đăng ký tổ chức",
+            "DESCRIPTION": "Cho phép người dùng chưa đăng nhập tạo tổ chức."
+          },
+          "EXTERNAL_LOGIN_ALLOWED": {
+            "TITLE": "Cho phép đăng nhập bên ngoài",
+            "DESCRIPTION": "Cho phép người dùng đăng nhập bằng nhà cung cấp danh tính bên ngoài thay vì tài khoản người dùng Zitadel."
+          },
+          "HIDE_PASSWORD_RESET": {
+            "TITLE": "Ẩn chức năng đặt lại mật khẩu",
+            "DESCRIPTION": "Không cho phép người dùng đặt lại mật khẩu."
+          },
+          "DOMAIN_DISCOVERY_ALLOWED": {
+            "TITLE": "Cho phép nhận diện tổ chức theo tên miền",
+            "DESCRIPTION": "Tìm tổ chức của người dùng dựa trên tên miền của tên đăng nhập, ví dụ địa chỉ email."
+          },
+          "IGNORE_UNKNOWN_USERNAMES": {
+            "TITLE": "Bỏ qua tên người dùng không xác định",
+            "DESCRIPTION": "Nếu bật, biểu mẫu đăng nhập sẽ không hiển thị lỗi khi tên người dùng không xác định. Điều này giúp ngăn dò đoán tên người dùng."
+          },
+          "DISABLE_EMAIL_LOGIN": {
+            "TITLE": "Tắt đăng nhập bằng email",
+            "DESCRIPTION": "Nếu bật, người dùng không thể dùng địa chỉ email để đăng nhập. Lưu ý rằng nếu tắt tùy chọn này, địa chỉ email của người dùng phải duy nhất trên tất cả tổ chức để đăng nhập."
+          },
+          "DISABLE_PHONE_LOGIN": {
+            "TITLE": "Tắt đăng nhập bằng điện thoại",
+            "DESCRIPTION": "Nếu bật, người dùng không thể dùng số điện thoại để đăng nhập. Lưu ý rằng nếu tắt tùy chọn này, số điện thoại người dùng phải duy nhất trên tất cả tổ chức để đăng nhập."
+          }
+        }
+      }
+    }
+  },
+  "HOME": {
+    "SHORTCUTS": {
+      "PROJECTS": "Dự án",
+      "SHORTCUTS": "Lối tắt",
+      "SETTINGS": "Lối tắt khả dụng",
+      "REORDER": "Nhấn giữ và kéo ô để di chuyển",
+      "ADD": "Nhấn giữ và kéo một ô để thêm"
+    },
+    "WELCOME": "Bắt đầu với Zitadel",
+    "DISCLAIMER": "Zitadel bảo mật và giữ bí mật dữ liệu của bạn.",
+    "DISCLAIMERLINK": "Thông tin thêm",
+    "DOCUMENTATION": {
+      "DESCRIPTION": "Nhanh chóng bắt đầu với Zitadel."
+    },
+    "GETSTARTED": {
+      "DESCRIPTION": "Nhanh chóng bắt đầu với Zitadel."
+    },
+    "QUICKSTARTS": {
+      "LABEL": "Các bước đầu tiên",
+      "DESCRIPTION": "Nhanh chóng bắt đầu với Zitadel."
+    }
+  },
+  "ACTIONS": {
+    "ACTIONS": "Hành động",
+    "FILTER": "Lọc",
+    "SAVE": "Lưu",
+    "CREATE": "Tạo",
+    "REMOVE": "Xóa",
+    "VERIFY": "Xác minh",
+    "REACTIVATE": "Kích hoạt lại",
+    "ACTIVATE": "Kích hoạt",
+    "DEACTIVATE": "Vô hiệu hóa",
+    "PREVIOUS": "Trước",
+    "NEXT": "Tiếp",
+    "RENAME": "Đổi tên",
+    "NEW": "Mới",
+    "CLEAR": "Xóa",
+    "DELETE": "Xóa",
+    "LOGIN": "Đăng nhập",
+    "SETUP": "Thiết lập",
+    "SET": "Đặt",
+    "COPY": "Sao chép vào bộ nhớ tạm",
+    "COPIED": "Đã sao chép vào bộ nhớ tạm.",
+    "RESET": "Đặt lại",
+    "RESETDEFAULT": "Đặt lại về mặc định",
+    "RESETTO": "Đặt lại thành: ",
+    "RESETCURRENT": "Đặt lại về giá trị hiện tại",
+    "SHOW": "Hiển thị",
+    "HIDE": "Ẩn",
+    "SAVENOW": "Lưu ngay",
+    "ADD": "Thêm",
+    "CONTINUE": "Tiếp tục",
+    "CONTINUEWITH": "Tiếp tục với {{value}}",
+    "BACK": "Quay lại",
+    "CLOSE": "Đóng",
+    "CANCEL": "Hủy",
+    "INFO": "Thông tin",
+    "OK": "OK",
+    "SELECT": "Chọn",
+    "VIEW": "Hiển thị",
+    "SELECTIONDELETE": "Xóa các mục đã chọn",
+    "FINISH": "Hoàn tất",
+    "FINISHED": "Đóng",
+    "CHANGE": "Thay đổi",
+    "REFRESH": "Làm mới",
+    "EDIT": "Chỉnh sửa",
+    "PIN": "Ghim / Bỏ ghim",
+    "CONFIGURE": "Cấu hình",
+    "SEND": "Gửi",
+    "NEWVALUE": "Giá trị mới",
+    "RESTORE": "Khôi phục",
+    "CONTINUEWITHOUTSAVE": "Tiếp tục mà không lưu",
+    "OF": "trên",
+    "MORE": "thêm",
+    "STEP": "Bước",
+    "TEST": "Kiểm tra",
+    "UNSAVEDCHANGES": "Thay đổi chưa lưu",
+    "UNSAVED": {
+      "DIALOG": {
+        "DESCRIPTION": "Bạn có chắc chắn muốn hủy hành động mới này không? Hành động sẽ bị mất.",
+        "CANCEL": "Hủy",
+        "DISCARD": "Hủy bỏ"
+      }
+    },
+    "TABLE": {
+      "SHOWUSER": "Hiển thị người dùng {{value}}"
+    },
+    "DOWNLOAD": "Tải xuống",
+    "APPLY": "Áp dụng"
+  },
+  "ACTIONSTWO": {
+    "EXECUTION": {
+      "TITLE": "Hành động",
+      "TYPES": {
+        "event": "Sự kiện",
+        "request": "Yêu cầu",
+        "response": "Phản hồi",
+        "function": "Hàm"
+      },
+      "DIALOG": {
+        "TYPE": {
+          "EVENTS": {
+            "TITLE": "Sự kiện",
+            "DESCRIPTION": "Các sự kiện xảy ra trong Zitadel, ví dụ tạo tài khoản hoặc đăng nhập thành công."
+          },
+          "DESCRIPTION": "Chọn thời điểm bạn muốn hành động này chạy",
+          "REQUEST": {
+            "TITLE": "Yêu cầu",
+            "DESCRIPTION": "Các yêu cầu phát sinh trong Zitadel, ví dụ lời gọi yêu cầu đăng nhập."
+          },
+          "RESPONSE": {
+            "TITLE": "Phản hồi",
+            "DESCRIPTION": "Phản hồi từ yêu cầu trong Zitadel, ví dụ phản hồi khi truy xuất người dùng."
+          },
+          "FUNCTIONS": {
+            "TITLE": "Hàm",
+            "DESCRIPTION": "Các hàm có thể gọi trong Zitadel, từ gửi email đến tạo người dùng."
+          }
+        },
+        "CONDITION": {
+          "ALL": {
+            "TITLE": "Tất cả",
+            "DESCRIPTION": "Chọn nếu muốn chạy hành động cho mọi yêu cầu"
+          },
+          "REQ_RESP_DESCRIPTION": "Chọn áp dụng hành động cho mọi yêu cầu, một dịch vụ cụ thể (ví dụ quản lý người dùng) hoặc một yêu cầu riêng lẻ (ví dụ tạo người dùng).",
+          "ALL_EVENTS": "Chọn nếu muốn chạy hành động cho mọi sự kiện",
+          "SELECT_SERVICE": {
+            "TITLE": "Chọn dịch vụ",
+            "DESCRIPTION": "Chọn dịch vụ Zitadel cho hành động của bạn."
+          },
+          "SELECT_METHOD": {
+            "TITLE": "Chọn phương thức",
+            "DESCRIPTION": "Nếu chỉ muốn thực thi đối với yêu cầu cụ thể, hãy chọn tại đây",
+            "NOTE": "Nếu không chọn phương thức, hành động sẽ chạy trên mọi yêu cầu trong dịch vụ đã chọn."
+          },
+          "FUNCTIONNAME": {
+            "TITLE": "Tên hàm",
+            "DESCRIPTION": "Chọn hàm bạn muốn thực thi"
+          },
+          "SELECT_GROUP": {
+            "TITLE": "Đặt nhóm",
+            "DESCRIPTION": "Nếu chỉ muốn thực thi trên một nhóm sự kiện, hãy đặt nhóm tại đây"
+          },
+          "SELECT_EVENT": {
+            "TITLE": "Chọn sự kiện",
+            "DESCRIPTION": "Nếu chỉ muốn thực thi trên một sự kiện cụ thể, hãy chỉ định tại đây"
+          }
+        },
+        "CREATE_TITLE": "Tạo hành động",
+        "UPDATE_TITLE": "Cập nhật hành động",
+        "TARGET": {
+          "DESCRIPTION": "Bạn có thể chọn thực thi một đích hoặc chạy với cùng điều kiện như các đích khác.",
+          "TARGET": {
+            "DESCRIPTION": "Đích bạn muốn thực thi cho hành động này"
+          },
+          "CONDITIONS": {
+            "DESCRIPTION": "Điều kiện thực thi"
+          }
+        }
+      },
+      "TABLE": {
+        "TYPE": "Loại",
+        "CREATIONDATE": "Ngày tạo",
+        "CONDITION": "Điều kiện",
+        "TARGET": "Đích"
+      },
+      "DESCRIPTION": "Actions cho phép chạy mã tùy chỉnh để phản hồi yêu cầu API, sự kiện hoặc hàm cụ thể. Sử dụng để mở rộng Zitadel, tự động hóa quy trình và tích hợp với hệ thống khác."
+    },
+    "TARGET": {
+      "TITLE": "Đích",
+      "CREATE": {
+        "NAME": "Tên",
+        "TYPE": "Loại",
+        "PAYLOAD_TYPES": {
+          "UNSPECIFIED": "Chưa xác định",
+          "JSON": "JSON",
+          "JWT": "JSON Web Token (JWT)",
+          "JWE": "JSON Web Token mã hóa (JWE)"
+        },
+        "TITLE": "Tạo đích của bạn",
+        "DESCRIPTION": "Tạo đích riêng bên ngoài Zitadel",
+        "NAME_DESCRIPTION": "Đặt tên rõ ràng, dễ hiểu cho đích để dễ nhận biết sau này",
+        "TYPES": {
+          "restWebhook": "REST Webhook",
+          "restCall": "REST Call",
+          "restAsync": "REST Async"
+        },
+        "TYPES_DESCRIPTION": "Webhook: lời gọi xử lý mã trạng thái nhưng không sử dụng phản hồi.\nCall: lời gọi xử lý cả mã trạng thái và phản hồi.\nAsync: lời gọi không xử lý mã trạng thái hay phản hồi, nhưng có thể chạy song song với các đích khác.",
+        "PAYLOAD_TYPE": "Loại payload",
+        "PAYLOAD_TYPE_DESCRIPTION": "JSON: payload JSON tiêu chuẩn có header chữ ký để xác minh.\nJWT: payload được gửi dưới dạng JWT có chữ ký. Việc xác minh sử dụng chữ ký JWT.\nJWE: JWT được mã hóa bổ sung để ngăn truy cập trái phép vào thông tin payload.",
+        "ENDPOINT": "Endpoint",
+        "ENDPOINT_DESCRIPTION": "Nhập endpoint lưu trữ mã của bạn. Hãy đảm bảo hệ thống có thể truy cập được!",
+        "TIMEOUT": "Thời gian chờ",
+        "TIMEOUT_DESCRIPTION": "Đặt thời gian tối đa để đích phản hồi. Nếu lâu hơn, hệ thống sẽ dừng yêu cầu.",
+        "INTERRUPT_ON_ERROR": "Dừng khi có lỗi",
+        "INTERRUPT_ON_ERROR_DESCRIPTION": "Dừng mọi lần thực thi khi đích trả về lỗi",
+        "INTERRUPT_ON_ERROR_WARNING": "Cảnh báo: “Dừng khi có lỗi” sẽ dừng thao tác khi có lỗi và có nguy cơ khóa quyền truy cập. Hãy kiểm tra khi tắt tùy chọn này để tránh chặn đăng nhập hoặc tạo tài khoản.",
+        "AWAIT_RESPONSE": "Chờ phản hồi",
+        "AWAIT_RESPONSE_DESCRIPTION": "Hệ thống sẽ chờ phản hồi trước khi thực hiện thao tác khác. Hữu ích nếu bạn dùng nhiều đích cho một hành động."
+      },
+      "TABLE": {
+        "NAME": "Tên",
+        "CREATIONDATE": "Ngày tạo",
+        "ENDPOINT": "Endpoint",
+        "REORDER": "Sắp xếp lại"
+      },
+      "DESCRIPTION": "Đích là nơi chứa mã bạn muốn thực thi từ một hành động. Tạo đích tại đây và thêm vào các hành động."
+    },
+    "BETA_NOTE": "Bạn đang sử dụng Actions V2 mới, hiện ở giai đoạn beta. Phiên bản 1 vẫn khả dụng nhưng sẽ ngừng hỗ trợ trong tương lai. Vui lòng báo cáo sự cố hoặc phản hồi."
+  },
+  "FILTER": {
+    "TITLE": "Lọc",
+    "ORGID": "ID tổ chức",
+    "USERNAME": "Tên người dùng",
+    "PROJECTNAME": "Tên dự án",
+    "ORGNAME": "Tên tổ chức",
+    "STATE": "Trạng thái",
+    "PRIMARYDOMAIN": "Tên miền tổ chức",
+    "DISPLAYNAME": "Tên hiển thị người dùng",
+    "EMAIL": "Email",
+    "RESOURCEOWNER": "Chủ sở hữu tài nguyên",
+    "METHODS": {
+      "1": "bằng",
+      "5": "chứa",
+      "7": "kết thúc bằng"
+    }
+  },
+  "NAME": "Tên",
+  "FLOWS": {
+    "ID": "ID",
+    "NAME": "Tên",
+    "ACTIONS": "Hành động",
+    "STATE": "Trạng thái",
+    "STATES": {
+      "0": "không có trạng thái",
+      "1": "không hoạt động",
+      "2": "đang hoạt động"
+    },
+    "TIMEOUTINSEC": "Thời gian chờ (giây)",
+    "ADDTRIGGER": "Thêm trình kích hoạt",
+    "FLOWCHANGED": "Đã thay đổi luồng thành công",
+    "FLOWCLEARED": "Đã đặt lại luồng thành công",
+    "TIMEOUT": "Thời gian chờ",
+    "ALLOWEDTOFAIL": "Cho phép thất bại",
+    "ALLOWEDTOFAILWARN": {
+      "TITLE": "Cảnh báo",
+      "DESCRIPTION": "Nếu tắt cài đặt này, người dùng trong tổ chức có thể không đăng nhập được. Ngoài ra, bạn có thể không còn truy cập được Console để vô hiệu hóa hành động. Nên tạo tài khoản quản trị viên trong một tổ chức riêng hoặc thử nghiệm script trước trong môi trường phát triển hay tổ chức phát triển."
+    },
+    "SCRIPT": "Script",
+    "FLOWTYPE": "Loại luồng",
+    "TRIGGERTYPE": "Loại trình kích hoạt",
+    "ACTIONSMAX": "Tùy gói dịch vụ, số lượng hành động khả dụng bị giới hạn ({{value}}). Hãy vô hiệu hóa các hành động không cần thiết hoặc cân nhắc nâng cấp gói.",
+    "DIALOG": {
+      "ADD": {
+        "TITLE": "Tạo hành động"
+      },
+      "UPDATE": {
+        "TITLE": "Cập nhật hành động"
+      },
+      "DELETEACTION": {
+        "TITLE": "Xóa hành động?",
+        "DESCRIPTION": "Bạn sắp xóa một hành động. Không thể hoàn tác. Bạn có chắc chắn không?",
+        "DELETE_SUCCESS": "Đã xóa hành động thành công."
+      },
+      "CLEAR": {
+        "TITLE": "Xóa luồng?",
+        "DESCRIPTION": "Bạn sắp đặt lại luồng cùng các trình kích hoạt và hành động của nó. Không thể khôi phục thay đổi này. Bạn có chắc chắn không?"
+      },
+      "REMOVEACTIONSLIST": {
+        "TITLE": "Xóa các hành động đã chọn?",
+        "DESCRIPTION": "Bạn có chắc chắn muốn xóa các hành động đã chọn khỏi luồng không?"
+      },
+      "ABOUTNAME": "Tên hành động và tên hàm trong JavaScript phải giống nhau"
+    },
+    "TOAST": {
+      "ACTIONSSET": "Đã thiết lập hành động",
+      "ACTIONREACTIVATED": "Đã kích hoạt lại các hành động thành công",
+      "ACTIONDEACTIVATED": "Đã vô hiệu hóa các hành động thành công"
+    }
+  },
+  "IAM": {
+    "PAGES": {
+      "STATE": "Trạng thái",
+      "DOMAINLIST": "Tên miền tùy chỉnh"
+    },
+    "STATE": {
+      "0": "Chưa xác định",
+      "1": "Đang tạo",
+      "2": "Đang chạy",
+      "3": "Đang dừng",
+      "4": "Đã dừng"
+    },
+    "VIEWS": {
+      "VIEWNAME": "Tên",
+      "ACTIONS": "Hành động",
+      "DATABASE": "Cơ sở dữ liệu",
+      "SEQUENCE": "Số thứ tự",
+      "EVENTTIMESTAMP": "Dấu thời gian",
+      "LASTSPOOL": "Xử lý hàng đợi thành công",
+      "CLEAR": "Xóa",
+      "CLEARED": "Đã xóa dữ liệu view thành công!",
+      "DIALOG": {
+        "VIEW_CLEAR_TITLE": "Xóa dữ liệu view",
+        "VIEW_CLEAR_DESCRIPTION": "Bạn sắp xóa dữ liệu của một view. Thao tác này khởi động quá trình mà trong đó dữ liệu có thể không khả dụng đối với người dùng cuối. Bạn có thực sự chắc chắn không?"
+      }
+    },
+    "FAILEDEVENTS": {
+      "VIEWNAME": "Tên",
+      "ACTIONS": "Hành động",
+      "DELETE": "Xóa",
+      "DATABASE": "Cơ sở dữ liệu",
+      "FAILEDSEQUENCE": "Số thứ tự thất bại",
+      "FAILURECOUNT": "Số lần thất bại",
+      "LASTFAILED": "Lần thất bại gần nhất",
+      "ERRORMESSAGE": "Thông báo lỗi",
+      "DELETESUCCESS": "Đã xóa các sự kiện thất bại."
+    },
+    "EVENTS": {
+      "CREATIONDATE": "Ngày tạo",
+      "TYPE": "Loại",
+      "FILTERS": {
+        "BTN": "Lọc",
+        "USER": {
+          "IDLABEL": "ID",
+          "CHECKBOX": "Lọc theo người chỉnh sửa"
+        },
+        "AGGREGATE": {
+          "IDLABEL": "ID",
+          "TYPELABEL": "Loại Aggregate",
+          "CHECKBOX": "Lọc theo Aggregate"
+        },
+        "TYPE": {
+          "TYPELABEL": "Loại",
+          "CHECKBOX": "Lọc theo loại"
+        },
+        "RESOURCEOWNER": {
+          "LABEL": "ID",
+          "CHECKBOX": "Lọc theo chủ sở hữu tài nguyên"
+        },
+        "SEQUENCE": {
+          "LABEL": "Số thứ tự",
+          "CHECKBOX": "Lọc theo số thứ tự"
+        },
+        "SORT": "Sắp xếp",
+        "ASC": "Tăng dần",
+        "DESC": "Giảm dần",
+        "CREATIONDATE": {
+          "RADIO_FROM": "Từ",
+          "RADIO_RANGE": "Khoảng",
+          "LABEL_SINCE": "Kể từ",
+          "LABEL_UNTIL": "Đến"
+        },
+        "OTHER": "khác",
+        "OTHERS": "khác"
+      },
+      "RESOURCEOWNER": "Chủ sở hữu tài nguyên",
+      "EDITOR": "Người chỉnh sửa",
+      "EDITORID": "ID người chỉnh sửa",
+      "AGGREGATE": "Aggregate",
+      "AGGREGATEID": "ID Aggregate",
+      "AGGREGATETYPE": "Loại Aggregate",
+      "SEQUENCE": "Số thứ tự",
+      "PAYLOAD": "Dữ liệu sự kiện",
+      "DIALOG": {
+        "TITLE": "Chi tiết sự kiện"
+      }
+    },
+    "POLICIES": {
+      "TITLE": "Chính sách hệ thống và cài đặt truy cập",
+      "DESCRIPTION": "Quản lý chính sách toàn cục và cài đặt quyền truy cập quản trị."
+    },
+    "EVENTSTORE": {
+      "TITLE": "Quản trị lưu trữ IAM",
+      "DESCRIPTION": "Quản lý các view dữ liệu và sự kiện thất bại của Zitadel."
+    },
+    "MEMBER": {
+      "TITLE": "Quản trị viên",
+      "DESCRIPTION": "Các quản trị viên này được phép thực hiện thay đổi trong phiên bản hệ thống."
+    },
+    "TOAST": {
+      "MEMBERREMOVED": "Đã xóa quản trị viên.",
+      "MEMBERSADDED": "Đã thêm các quản trị viên.",
+      "MEMBERADDED": "Đã thêm quản trị viên.",
+      "MEMBERCHANGED": "Đã thay đổi quản trị viên.",
+      "ROLEREMOVED": "Đã xóa vai trò.",
+      "ROLECHANGED": "Đã thay đổi vai trò.",
+      "REACTIVATED": "Đã kích hoạt lại",
+      "DEACTIVATED": "Đã vô hiệu hóa"
+    }
+  },
+  "ORG": {
+    "PAGES": {
+      "NAME": "Tên",
+      "ID": "ID tổ chức",
+      "CREATIONDATE": "Ngày tạo",
+      "DATECHANGED": "Ngày thay đổi",
+      "FILTER": "Lọc",
+      "ACTIVE": "Đang hoạt động",
+      "PRIMARYDOMAIN": "Tên miền tổ chức",
+      "STATE": "Trạng thái",
+      "FILTERPLACEHOLDER": "Lọc theo tên",
+      "LIST": "Tổ chức",
+      "LISTDESCRIPTION": "Chọn một tổ chức.",
+      "CREATE": "Tạo tổ chức",
+      "DEACTIVATE": "Vô hiệu hóa tổ chức",
+      "REACTIVATE": "Kích hoạt lại tổ chức",
+      "NOPERMISSION": "Bạn không có quyền truy cập cài đặt tổ chức.",
+      "USERSELFACCOUNT": "Sử dụng tài khoản cá nhân của bạn làm chủ sở hữu tổ chức",
+      "ORGDETAIL_TITLE": "Nhập tên và tên miền của tổ chức mới.",
+      "ORGDETAIL_TITLE_WITHOUT_DOMAIN": "Nhập tên của tổ chức mới.",
+      "ORGDETAILUSER_TITLE": "Cấu hình chủ sở hữu tổ chức",
+      "DELETE": "Xóa tổ chức",
+      "DEFAULTLABEL": "Mặc định",
+      "SETASDEFAULT": "Đặt làm tổ chức mặc định",
+      "DEFAULTORGSET": "Đã thay đổi tổ chức mặc định thành công",
+      "RENAME": {
+        "ACTION": "Đổi tên",
+        "TITLE": "Đổi tên tổ chức",
+        "DESCRIPTION": "Nhập tên mới cho tổ chức",
+        "BTN": "Đổi tên"
+      },
+      "ORGDOMAIN": {
+        "TITLE": "Xác minh quyền sở hữu {{value}}",
+        "VERIFICATION": "Chúng tôi cung cấp hai phương thức xác minh tên miền thủ công:",
+        "VERIFICATION_HTML": "- HTTP. Lưu trữ tệp xác minh tạm thời trên trang web của bạn",
+        "VERIFICATION_DNS": "- DNS. Tạo bản ghi TXT trong DNS",
+        "VERIFICATION_DNS_DESC": "Nếu quản lý {{ value }} và có quyền truy cập bản ghi DNS, bạn có thể tạo bản ghi TXT mới với các giá trị sau:",
+        "VERIFICATION_DNS_HOST_LABEL": "Máy chủ:",
+        "VERIFICATION_DNS_CHALLENGE_LABEL": "Sử dụng mã này làm giá trị của bản ghi TXT:",
+        "VERIFICATION_HTTP_DESC": "Nếu có quyền truy cập dịch vụ lưu trữ trang web, chỉ cần tải tệp xác minh xuống và tải lên tại URL được cung cấp",
+        "VERIFICATION_HTTP_URL_LABEL": "URL dự kiến:",
+        "VERIFICATION_HTTP_FILE_LABEL": "Tệp xác minh:",
+        "VERIFICATION_SKIP": "Bạn có thể bỏ qua xác minh và tiếp tục tạo tổ chức, nhưng cần hoàn thành bước này để sử dụng tên miền!",
+        "VERIFICATION_VALIDATION_DESC": "Không xóa mã xác minh vì Zitadel sẽ định kỳ kiểm tra lại quyền sở hữu tên miền của bạn.",
+        "VERIFICATION_NEWTOKEN_TITLE": "Yêu cầu token mới",
+        "VERIFICATION_VALIDATION_ONGOING": "Phương thức {{ value }} đã được chọn để xác minh tên miền tổ chức. Nhấn nút để kích hoạt kiểm tra xác minh hoặc đặt lại quá trình xác minh.",
+        "VERIFICATION_SUCCESSFUL": "Đã xác minh tên miền thành công!",
+        "RESETMETHOD": "Đặt lại phương thức xác minh"
+      },
+      "DOWNLOAD_FILE": "Tải tệp xuống",
+      "SELECTORGTOOLTIP": "Chọn tổ chức này.",
+      "USEPASSWORD": "Đặt mật khẩu ban đầu",
+      "USEPASSWORDDESC": "Người dùng không cần đặt mật khẩu trong quá trình khởi tạo."
+    },
+    "DOMAINS": {
+      "TITLE": "Tên miền tổ chức",
+      "NEW": "Thêm tên miền",
+      "DESCRIPTION": "Cấu hình tên miền tổ chức. Tên miền này có thể dùng để nhận diện tổ chức và làm hậu tố tên người dùng.",
+      "SETPRIMARY": "Đặt làm tên miền tổ chức",
+      "DELETE": {
+        "TITLE": "Xóa tên miền",
+        "DESCRIPTION": "Bạn sắp xóa một trong các tên miền của mình."
+      },
+      "ADD": {
+        "TITLE": "Thêm tên miền",
+        "DESCRIPTION": "Bạn sắp thêm tên miền cho tổ chức. Sau khi hoàn tất, tên miền có thể dùng để nhận diện tổ chức và làm hậu tố tên người dùng."
+      }
+    },
+    "STATE": {
+      "0": "Chưa xác định",
+      "1": "Đang hoạt động",
+      "2": "Đã vô hiệu hóa"
+    },
+    "DIALOG": {
+      "DELETE": {
+        "ORGNAME": "Tên",
+        "TITLE": "Xóa tổ chức",
+        "DESCRIPTION": "Bạn sắp xóa tổ chức. Thao tác này khởi động quá trình xóa toàn bộ dữ liệu liên quan đến tổ chức. Hiện không thể hoàn tác thao tác này.",
+        "TYPENAME": "Nhập '{{value}}' để xóa tổ chức của bạn.",
+        "BTN": "Xóa"
+      },
+      "DEACTIVATE": {
+        "TITLE": "Vô hiệu hóa tổ chức",
+        "DESCRIPTION": "Bạn sắp vô hiệu hóa tổ chức. Sau đó người dùng sẽ không thể đăng nhập. Bạn có chắc chắn muốn tiếp tục không?"
+      },
+      "REACTIVATE": {
+        "TITLE": "Kích hoạt lại tổ chức",
+        "DESCRIPTION": "Bạn sắp kích hoạt lại tổ chức. Người dùng sẽ có thể đăng nhập trở lại. Bạn có chắc chắn muốn tiếp tục không?"
+      }
+    },
+    "LIST": {
+      "TITLE": "Tổ chức",
+      "DESCRIPTION": "Đây là các tổ chức trong phiên bản hệ thống của bạn"
+    },
+    "MEMBER": {
+      "TITLE": "Quản trị viên tổ chức",
+      "DESCRIPTION": "Xác định những người dùng có thể thay đổi tùy chọn của tổ chức."
+    },
+    "TOAST": {
+      "UPDATED": "Đã cập nhật tổ chức thành công.",
+      "DEACTIVATED": "Đã vô hiệu hóa tổ chức.",
+      "REACTIVATED": "Đã kích hoạt lại tổ chức.",
+      "DOMAINADDED": "Đã thêm tên miền.",
+      "DOMAINREMOVED": "Đã xóa tên miền.",
+      "MEMBERADDED": "Đã thêm quản trị viên.",
+      "MEMBERREMOVED": "Đã xóa quản trị viên.",
+      "MEMBERCHANGED": "Đã thay đổi quản trị viên.",
+      "SETPRIMARY": "Đã thiết lập tên miền tổ chức thành công.",
+      "DELETED": "Đã xóa tổ chức thành công",
+      "DEFAULTORGNOTFOUND": "Không tìm thấy tổ chức mặc định",
+      "ORG_WAS_DELETED": "Tổ chức đã bị xóa."
+    }
+  },
+  "POLICY": {
+    "PWD_COMPLEXITY": {
+      "NUMBERERROR": "Phải có chữ số.",
+      "TITLE": "Độ phức tạp mật khẩu",
+      "DESCRIPTION": "Đảm bảo mọi mật khẩu được đặt đều đáp ứng mẫu quy định",
+      "SYMBOLANDNUMBERERROR": "Phải chứa chữ số và ký hiệu hoặc dấu câu.",
+      "SYMBOLERROR": "Phải chứa ký hiệu hoặc dấu câu.",
+      "PATTERNERROR": "Mật khẩu không đáp ứng mẫu yêu cầu."
+    },
+    "PRIVATELABELING": {
+      "VIEWS": {
+        "PREVIEW": "Xem trước",
+        "CURRENT": "Cài đặt hiện tại"
+      },
+      "DESCRIPTION": "Cá nhân hóa giao diện đăng nhập và điều chỉnh hành vi của giao diện.",
+      "PREVIEW_DESCRIPTION": "Các thay đổi chính sách sẽ tự động được triển khai lên môi trường xem trước.",
+      "BTN": "Chọn tệp",
+      "ACTIVATEPREVIEW": "Áp dụng cài đặt",
+      "DARK": "Chế độ tối",
+      "LIGHT": "Chế độ sáng",
+      "CHANGEVIEW": "Đổi chế độ xem",
+      "ACTIVATED": "Các thay đổi chính sách đã được áp dụng chính thức",
+      "THEME": "Chủ đề",
+      "COLORS": "Màu sắc",
+      "FONT": "Phông chữ",
+      "ADVANCEDBEHAVIOR": "Hành vi nâng cao",
+      "DROP": "Thả ảnh vào đây hoặc",
+      "RELEASE": "Thả ra",
+      "DROPFONT": "Thả tệp phông chữ vào đây",
+      "RELEASEFONT": "Thả ra",
+      "USEOFLOGO": "Logo được sử dụng trong giao diện đăng nhập và email, còn biểu tượng được sử dụng cho các thành phần nhỏ hơn như bộ chuyển đổi tổ chức trong Console.",
+      "MAXSIZE": "Kích thước tối đa là 524 kB",
+      "EMAILNOSVG": "Email không hỗ trợ định dạng SVG. Vì vậy, hãy tải lên logo dạng PNG hoặc định dạng được hỗ trợ khác.",
+      "MAXSIZEEXCEEDED": "Vượt quá kích thước tối đa 524 kB.",
+      "NOSVGSUPPORTED": "Không hỗ trợ SVG!",
+      "FONTINLOGINONLY": "Phông chữ hiện chỉ hiển thị trong giao diện đăng nhập.",
+      "BACKGROUNDCOLOR": "Màu nền",
+      "PRIMARYCOLOR": "Màu chủ đạo",
+      "WARNCOLOR": "Màu cảnh báo",
+      "FONTCOLOR": "Màu chữ",
+      "PREVIEW": {
+        "TITLE": "Đăng nhập",
+        "SECOND": "đăng nhập bằng tài khoản Zitadel.",
+        "ERROR": "Không tìm thấy người dùng!",
+        "PRIMARYBUTTON": "tiếp theo",
+        "SECONDARYBUTTON": "đăng ký"
+      },
+      "THEMEMODE": {
+        "THEME_MODE_AUTO": "Chế độ tự động",
+        "THEME_MODE_LIGHT": "Chỉ chế độ sáng",
+        "THEME_MODE_DARK": "Chỉ chế độ tối"
+      }
+    },
+    "PRIVATELABELING_POLICY": {
+      "TITLE": "Thương hiệu",
+      "BTN": "Chọn tệp",
+      "DESCRIPTION": "Tùy chỉnh giao diện đăng nhập",
+      "ACTIVATEPREVIEW": "Kích hoạt cài đặt"
+    },
+    "LOGIN_POLICY": {
+      "SAVED": "Đã lưu thành công!",
+      "TITLE": "Cài đặt đăng nhập",
+      "DESCRIPTION": "Xác định cách người dùng được xác thực và cấu hình nhà cung cấp danh tính",
+      "DESCRIPTIONCREATEADMIN": "Người dùng có thể chọn từ các nhà cung cấp danh tính khả dụng bên dưới.",
+      "DESCRIPTIONCREATEMGMT": "Người dùng có thể chọn từ các nhà cung cấp danh tính khả dụng bên dưới. Lưu ý: Bạn có thể sử dụng nhà cung cấp được thiết lập ở cấp hệ thống hoặc riêng cho tổ chức.",
+      "LIFETIME_INVALID": "Biểu mẫu chứa giá trị không hợp lệ.",
+      "PROVIDER_ADDED": "Đã kích hoạt nhà cung cấp danh tính."
+    },
+    "PRIVACY_POLICY": {
+      "SAVED": "Đã lưu thành công!",
+      "DESCRIPTION": "Thiết lập liên kết chính sách bảo mật và điều khoản dịch vụ",
+      "TOSLINK": "Liên kết điều khoản dịch vụ",
+      "POLICYLINK": "Liên kết chính sách bảo mật",
+      "HELPLINK": "Liên kết trợ giúp",
+      "SUPPORTEMAIL": "Email hỗ trợ",
+      "DOCSLINK": "Liên kết tài liệu (Management Console)",
+      "CUSTOMLINK": "Liên kết tùy chỉnh (Management Console)",
+      "CUSTOMLINKTEXT": "Văn bản liên kết tùy chỉnh (Management Console)",
+      "RESET_TITLE": "Khôi phục giá trị mặc định",
+      "RESET_DESCRIPTION": "Bạn sắp khôi phục các liên kết mặc định cho điều khoản dịch vụ và chính sách bảo mật. Bạn có thực sự muốn tiếp tục không?"
+    },
+    "LOGIN_TEXTS": {
+      "TITLE": "Nội dung giao diện đăng nhập",
+      "LANGUAGE": "Ngôn ngữ",
+      "LANGUAGES": {
+        "de": "Deutsch",
+        "en": "English",
+        "es": "Español",
+        "fr": "Français",
+        "it": "Italiano",
+        "ja": "日本語",
+        "pl": "Polski",
+        "zh": "简体中文",
+        "bg": "Български",
+        "pt": "Portuguese",
+        "mk": "Македонски",
+        "cs": "Čeština",
+        "ru": "Русский",
+        "nl": "Nederlands",
+        "sv": "Svenska",
+        "id": "Bahasa Indonesia",
+        "hu": "Magyar",
+        "ko": "한국어",
+        "ro": "Română",
+        "tr": "Türkçe",
+        "uk": "Українська",
+        "ar": "العربية"
+      },
+      "KEYS": {
+        "emailVerificationText": "Xác minh email",
+        "passwordText": "Mật khẩu",
+        "passwordlessText": "Passkey",
+        "emailVerificationDoneText": "Hoàn tất xác minh email",
+        "externalUserNotFoundText": "Không tìm thấy người dùng bên ngoài",
+        "footerText": "Chân trang",
+        "initMfaDoneText": "Hoàn tất khởi tạo MFA",
+        "initMfaOtpText": "Khởi tạo MFA",
+        "initMfaPromptText": "Nhắc khởi tạo MFA",
+        "initMfaU2fText": "Khởi tạo yếu tố xác thực thứ hai phổ quát",
+        "initPasswordDoneText": "Hoàn tất khởi tạo mật khẩu",
+        "initPasswordText": "Khởi tạo mật khẩu",
+        "initializeDoneText": "Hoàn tất khởi tạo người dùng",
+        "initializeUserText": "Khởi tạo người dùng",
+        "linkingUserDoneText": "Hoàn tất liên kết người dùng",
+        "loginText": "Đăng nhập",
+        "logoutText": "Đăng xuất",
+        "mfaProvidersText": "Nhà cung cấp MFA",
+        "passwordChangeDoneText": "Hoàn tất đổi mật khẩu",
+        "passwordChangeText": "Đổi mật khẩu",
+        "passwordResetDoneText": "Hoàn tất đặt lại mật khẩu",
+        "registrationOptionText": "Tùy chọn đăng ký",
+        "registrationOrgText": "Đăng ký tổ chức",
+        "registrationUserText": "Đăng ký người dùng",
+        "selectAccountText": "Chọn tài khoản",
+        "successLoginText": "Đăng nhập thành công",
+        "usernameChangeDoneText": "Hoàn tất đổi tên người dùng",
+        "usernameChangeText": "Đổi tên người dùng",
+        "verifyMfaOtpText": "Xác minh OTP",
+        "verifyMfaU2fText": "Xác minh yếu tố xác thực thứ hai phổ quát",
+        "passwordlessPromptText": "Nhắc thiết lập Passkey",
+        "passwordlessRegistrationDoneText": "Hoàn tất đăng ký Passkey",
+        "passwordlessRegistrationText": "Đăng ký Passkey",
+        "externalRegistrationUserOverviewText": "Tổng quan đăng ký người dùng bên ngoài"
+      },
+      "DESCRIPTION": "Xác định nội dung cho các giao diện đăng nhập. Nếu để trống, giá trị mặc định hiển thị dưới dạng gợi ý sẽ được sử dụng.",
+      "DESCRIPTION_SHORT": "Xác định nội dung cho các giao diện đăng nhập.",
+      "NEWERVERSIONEXISTS": "Có phiên bản mới hơn",
+      "CURRENTDATE": "Cài đặt hiện tại",
+      "CHANGEDATE": "Phiên bản mới hơn từ",
+      "KEYNAME": "Màn hình / giao diện đăng nhập",
+      "RESET_TITLE": "Khôi phục giá trị mặc định",
+      "RESET_DESCRIPTION": "Bạn sắp khôi phục tất cả giá trị mặc định. Mọi thay đổi của bạn sẽ bị xóa vĩnh viễn. Bạn có thực sự muốn tiếp tục không?",
+      "UNSAVED_TITLE": "Tiếp tục mà không lưu?",
+      "UNSAVED_DESCRIPTION": "Bạn đã thực hiện thay đổi chưa được lưu. Bạn có muốn lưu ngay không?",
+      "ACTIVE_LANGUAGE_NOT_ALLOWED": "Bạn đã chọn ngôn ngữ không được phép. Bạn vẫn có thể chỉnh sửa nội dung. Tuy nhiên, để người dùng thực sự sử dụng ngôn ngữ này, hãy thay đổi giới hạn ngôn ngữ của phiên bản hệ thống.",
+      "LANGUAGES_NOT_ALLOWED": "Không được phép:"
+    },
+    "MESSAGE_TEXTS": {
+      "TYPES": {
+        "PR": "Đặt lại mật khẩu",
+        "PL": "Passkey",
+        "INIT": "Khởi tạo",
+        "VE": "Xác minh email",
+        "VP": "Xác minh điện thoại",
+        "VSO": "Xác minh OTP qua SMS",
+        "VEO": "Xác minh OTP qua email",
+        "DC": "Xác nhận quyền sở hữu tên miền",
+        "PC": "Đổi mật khẩu",
+        "IU": "Mời người dùng"
+      },
+      "CHIPS": {
+        "code": "Mã",
+        "nickName": "Biệt danh",
+        "loginnames": "Tên đăng nhập",
+        "domain": "Tên miền",
+        "otp": "OTP",
+        "firstname": "Tên",
+        "lastname": "Họ",
+        "preferredLoginName": "Tên đăng nhập ưu tiên",
+        "displayName": "Tên hiển thị",
+        "lastEmail": "Email trước đó",
+        "lastPhone": "Số điện thoại trước đó",
+        "verifiedEmail": "Email đã xác minh",
+        "verifiedPhone": "Điện thoại đã xác minh",
+        "changedate": "Ngày thay đổi",
+        "username": "Tên người dùng",
+        "tempUsername": "Tên người dùng tạm thời",
+        "verifyUrl": "URL xác minh OTP",
+        "expiry": "Thời hạn",
+        "applicationName": "Tên ứng dụng"
+      },
+      "TYPE": "Thông báo",
+      "TOAST": {
+        "UPDATED": "Đã lưu nội dung tùy chỉnh."
+      }
+    },
+    "DATA": {
+      "DESCRIPTION": "Mô tả",
+      "MINLENGTH": "phải đạt độ dài tối thiểu",
+      "HASNUMBER": "phải có chữ số",
+      "HASSYMBOL": "phải có ký hiệu",
+      "HASLOWERCASE": "phải có chữ thường",
+      "HASUPPERCASE": "phải có chữ hoa",
+      "SHOWLOCKOUTFAILURES": "hiển thị lỗi khóa tài khoản",
+      "MAXPASSWORDATTEMPTS": "Số lần thử mật khẩu tối đa",
+      "MAXOTPATTEMPTS": "Số lần thử OTP tối đa",
+      "EXPIREWARNDAYS": "Cảnh báo hết hạn sau số ngày",
+      "MAXAGEDAYS": "Thời hạn hiệu lực tối đa (ngày)",
+      "USERLOGINMUSTBEDOMAIN": "Thêm tên miền tổ chức làm hậu tố cho tên đăng nhập",
+      "USERLOGINMUSTBEDOMAIN_DESCRIPTION": "Nếu bật cài đặt này, mọi tên đăng nhập sẽ có hậu tố tên miền tổ chức. Nếu tắt, bạn phải đảm bảo tên người dùng là duy nhất trên tất cả tổ chức.",
+      "VALIDATEORGDOMAINS": "Yêu cầu xác minh tên miền tổ chức (DNS hoặc HTTP challenge)",
+      "SMTPSENDERADDRESSMATCHESINSTANCEDOMAIN": "Địa chỉ người gửi SMTP khớp tên miền phiên bản hệ thống",
+      "ALLOWUSERNAMEPASSWORD_DESC": "Cho phép đăng nhập truyền thống bằng tên người dùng và mật khẩu.",
+      "ALLOWEXTERNALIDP_DESC": "Cho phép đăng nhập qua các nhà cung cấp danh tính tương ứng",
+      "ALLOWREGISTER_DESC": "Nếu chọn tùy chọn này, quy trình đăng nhập sẽ hiển thị thêm bước đăng ký người dùng.",
+      "FORCEMFA": "Bắt buộc MFA cho tất cả người dùng",
+      "FORCEMFALOCALONLY": "Chỉ bắt buộc MFA cho người dùng xác thực cục bộ",
+      "FORCEMFALOCALONLY_DESC": "Nếu chọn tùy chọn này, người dùng xác thực cục bộ phải cấu hình yếu tố thứ hai để đăng nhập.",
+      "HIDEPASSWORDRESET_DESC": "Nếu chọn tùy chọn này, người dùng không thể đặt lại mật khẩu trong quy trình đăng nhập.",
+      "HIDELOGINNAMESUFFIX": "Ẩn hậu tố tên đăng nhập",
+      "HIDELOGINNAMESUFFIX_DESC": "Ẩn hậu tố tên đăng nhập trong giao diện đăng nhập",
+      "IGNOREUNKNOWNUSERNAMES_DESC": "Nếu chọn tùy chọn này, màn hình nhập mật khẩu vẫn hiển thị dù không tìm thấy người dùng. Lỗi khi kiểm tra mật khẩu sẽ không tiết lộ tên người dùng hay mật khẩu bị sai.",
+      "ALLOWDOMAINDISCOVERY_DESC": "Nếu chọn tùy chọn này, hậu tố (@domain.com) của tên người dùng không xác định được nhập trên màn hình đăng nhập sẽ được đối chiếu với tên miền tổ chức và chuyển hướng đến trang đăng ký của tổ chức đó nếu khớp.",
+      "DEFAULTREDIRECTURI": "URI chuyển hướng mặc định",
+      "DEFAULTREDIRECTURI_DESC": "Xác định nơi chuyển hướng người dùng nếu đăng nhập bắt đầu mà không có ngữ cảnh ứng dụng (ví dụ từ email)",
+      "ERRORMSGPOPUP": "Hiển thị lỗi trong hộp thoại",
+      "DISABLEWATERMARK": "Ẩn watermark",
+      "DISABLEWATERMARK_DESC": "Ẩn watermark Powered by Zitadel trong giao diện đăng nhập"
+    },
+    "TOAST": {
+      "DELETESUCCESS": "Đã xóa thành công!",
+      "SET": "Đã thiết lập chính sách thành công!",
+      "RESETSUCCESS": "Đã đặt lại chính sách thành công!",
+      "UPLOADSUCCESS": "Đã tải lên thành công!",
+      "UPLOADFAILED": "Tải lên thất bại!"
+    },
+    "APPLIEDTO": "Áp dụng cho",
+    "NOTIFICATION": {
+      "TITLE": "Thông báo",
+      "DESCRIPTION": "Xác định các thay đổi sẽ kích hoạt gửi thông báo.",
+      "PASSWORDCHANGE": "Đã thay đổi mật khẩu"
+    },
+    "PWD_AGE": {
+      "TITLE": "Thời hạn mật khẩu",
+      "DESCRIPTION": "Bạn có thể đặt chính sách hết hạn mật khẩu. Chính sách này buộc người dùng đổi mật khẩu ở lần đăng nhập tiếp theo sau khi hết hạn. Không có cảnh báo hoặc thông báo tự động."
+    },
+    "PWD_LOCKOUT": {
+      "TITLE": "Chính sách khóa tài khoản",
+      "DESCRIPTION": "Đặt số lần thử lại mật khẩu tối đa, sau đó tài khoản sẽ bị khóa."
+    },
+    "DEFAULTLABEL": "Cài đặt hiện tại tương ứng với cấu hình tiêu chuẩn của phiên bản hệ thống.",
+    "BTN_INSTALL": "Thiết lập",
+    "BTN_EDIT": "Chỉnh sửa",
+    "RESET": "Đặt lại về mặc định của phiên bản hệ thống",
+    "CREATECUSTOM": "Tạo chính sách tùy chỉnh"
+  },
+  "ORG_DETAIL": {
+    "TITLE": "Tổ chức",
+    "DETAIL": {
+      "TITLE": "Chi tiết",
+      "NAME": "Tên",
+      "DOMAIN": "Tên miền",
+      "STATE": {
+        "0": "Chưa xác định",
+        "1": "Đang hoạt động",
+        "2": "Không hoạt động"
+      }
+    },
+    "MEMBER": {
+      "USERNAME": "Tên người dùng",
+      "DISPLAYNAME": "Tên hiển thị",
+      "EMAIL": "Email",
+      "ROLES": "Vai trò",
+      "ADD": "Thêm quản trị viên",
+      "TITLE": "Quản trị viên",
+      "LOGINNAME": "Tên đăng nhập",
+      "ADDDESCRIPTION": "Nhập tên những người dùng cần thêm."
+    },
+    "TABLE": {
+      "DELETE": "Xóa người dùng",
+      "TOTAL": "Tổng số mục",
+      "SELECTION": "Các mục đã chọn",
+      "DEACTIVATE": "Vô hiệu hóa người dùng",
+      "ACTIVATE": "Kích hoạt người dùng",
+      "CLEAR": "Bỏ chọn"
+    },
+    "DESCRIPTION": "Tại đây bạn có thể chỉnh sửa cài đặt tổ chức và quản lý thành viên."
+  },
+  "PROJECT": {
+    "PAGES": {
+      "TITLE": "Dự án",
+      "DETAIL": "Chi tiết",
+      "PRIVATELABEL": {
+        "0": {
+          "TITLE": "Chưa xác định",
+          "DESC": "Ngay khi xác định được người dùng, thương hiệu của tổ chức mà người dùng đó thuộc về sẽ được hiển thị, ưu tiên hơn thương hiệu mặc định của hệ thống."
+        },
+        "1": {
+          "TITLE": "Sử dụng cài đặt dự án",
+          "DESC": "Hiển thị thương hiệu của tổ chức sở hữu dự án"
+        },
+        "2": {
+          "TITLE": "Sử dụng cài đặt tổ chức của người dùng",
+          "DESC": "Thương hiệu của tổ chức sở hữu dự án sẽ được hiển thị, nhưng ngay khi xác định được người dùng, cài đặt của tổ chức mà người dùng thuộc về sẽ được áp dụng."
+        },
+        "TITLE": "Cài đặt thương hiệu",
+        "DIALOG": {
+          "TITLE": "Cài đặt thương hiệu",
+          "DESCRIPTION": "Chọn hành vi đăng nhập khi sử dụng dự án."
+        }
+      },
+      "TYPE": {
+        "OWNED_SINGULAR": "Dự án sở hữu",
+        "OWNED": "Dự án sở hữu",
+        "GRANTED_SINGULAR": "Dự án được cấp quyền của {{name}}"
+      },
+      "ID": "ID dự án",
+      "DESCRIPTION": "Tại đây bạn có thể xác định các ứng dụng, quản lý vai trò và cấp quyền sử dụng dự án cho các tổ chức khác.",
+      "DELETE": "Xóa dự án",
+      "CREATE": "Tạo dự án",
+      "CREATE_DESC": "Nhập tên dự án của bạn.",
+      "ROLE": "Vai trò",
+      "NOITEMS": "Không có dự án",
+      "ZITADELPROJECT": "Mục này thuộc dự án Zitadel. Lưu ý: nếu thay đổi, Zitadel có thể không hoạt động như dự kiến.",
+      "PINNED": "Đã ghim",
+      "ALL": "Tất cả",
+      "CREATEDON": "Ngày tạo",
+      "LASTMODIFIED": "Sửa đổi lần cuối",
+      "ADDNEW": "Tạo dự án mới",
+      "DIALOG": {
+        "REACTIVATE": {
+          "TITLE": "Kích hoạt lại dự án",
+          "DESCRIPTION": "Bạn có thực sự muốn kích hoạt lại dự án không?"
+        },
+        "DEACTIVATE": {
+          "TITLE": "Vô hiệu hóa dự án",
+          "DESCRIPTION": "Bạn có thực sự muốn vô hiệu hóa dự án không?"
+        },
+        "DELETE": {
+          "TITLE": "Xóa dự án",
+          "DESCRIPTION": "Bạn có thực sự muốn xóa dự án không?",
+          "TYPENAME": "Nhập tên dự án để xóa vĩnh viễn."
+        }
+      }
+    },
+    "SETTINGS": {
+      "TITLE": "Cài đặt",
+      "DESCRIPTION": ""
+    },
+    "STATE": {
+      "0": "Chưa xác định",
+      "1": "Đang hoạt động",
+      "2": "Không hoạt động",
+      "TITLE": "Trạng thái"
+    },
+    "TYPE": {
+      "0": "Loại không xác định",
+      "1": "Sở hữu",
+      "2": "Được cấp quyền",
+      "TITLE": "Loại"
+    },
+    "NAME": "Tên",
+    "MEMBER": {
+      "USERNAME": "Tên người dùng",
+      "DISPLAYNAME": "Tên hiển thị",
+      "LOGINNAME": "Tên đăng nhập",
+      "EMAIL": "Email",
+      "ROLES": "Vai trò",
+      "USERID": "ID người dùng",
+      "TITLE": "Quản trị viên",
+      "TITLEDESC": "Quản trị viên có thể thay đổi dự án này dựa trên vai trò của họ.",
+      "DESCRIPTION": "Các quản trị viên này có thể có quyền chỉnh sửa dự án."
+    },
+    "GRANT": {
+      "TITLE": "Cấp quyền dự án",
+      "CREATE": {
+        "SEL_ORG_FORMFIELD": "Tổ chức",
+        "TITLE": "Tạo cấp quyền dự án",
+        "SEL_USERS": "Chọn những người dùng bạn muốn cấp quyền truy cập",
+        "SEL_PROJECT": "Tìm kiếm dự án",
+        "SEL_ROLES": "Chọn các vai trò muốn thêm vào cấp quyền dự án",
+        "SEL_USER": "Chọn người dùng",
+        "SEL_ORG": "Tìm kiếm tổ chức",
+        "SEL_ORG_DESC": "Tìm kiếm tổ chức cần cấp quyền.",
+        "ORG_DESCRIPTION": "Bạn sắp cấp quyền cho một người dùng thuộc tổ chức {{name}}.",
+        "ORG_DESCRIPTION_DESC": "Chuyển ngữ cảnh ở phần đầu trang để cấp quyền cho người dùng thuộc tổ chức khác.",
+        "FOR_ORG": "Cấp quyền dự án được tạo cho:"
+      },
+      "DETAIL": {
+        "PROJECTNAME": "Tên dự án",
+        "RESOURCEOWNER": "Chủ sở hữu tài nguyên",
+        "MEMBERTITLE": "Quản trị viên",
+        "TITLE": "Cấp quyền dự án",
+        "DESC": "Bạn có thể chọn các vai trò mà tổ chức được chỉ định có thể sử dụng và chỉ định quản trị viên",
+        "MEMBERDESC": "Đây là các quản trị viên của tổ chức được cấp quyền. Thêm những người dùng cần quyền chỉnh sửa dữ liệu dự án tại đây.",
+        "GRANTEDORG": "Tổ chức được cấp quyền"
+      },
+      "STATE": "Trạng thái",
+      "STATES": {
+        "1": "Đang hoạt động",
+        "2": "Không hoạt động"
+      },
+      "USER": "Người dùng",
+      "ORG": "Tổ chức",
+      "PROJECTNAME": "Tên dự án",
+      "GRANTEDORGDOMAIN": "Tên miền",
+      "CREATIONDATE": "Ngày tạo",
+      "ROLENAMESLIST": "Vai trò",
+      "TYPE": "Loại",
+      "EDITTITLE": "Chỉnh sửa vai trò",
+      "RESOURCEOWNER": "Chủ sở hữu tài nguyên",
+      "GRANTEDORGNAME": "Tên tổ chức",
+      "MEMBERS": "Quản trị viên",
+      "EMPTY": "Không có tổ chức được cấp quyền.",
+      "DESCRIPTION": "Cho phép tổ chức khác sử dụng dự án của bạn.",
+      "ALL": "Tất cả",
+      "SHOWDETAIL": "Hiển thị chi tiết",
+      "GRANTEDORG": "Tổ chức được cấp quyền",
+      "GRANTID": "ID cấp quyền",
+      "CHANGEDATE": "Sửa đổi lần cuối",
+      "DATES": "Ngày tháng",
+      "NOROLES": "Không có vai trò",
+      "TOAST": {
+        "PROJECTGRANTUSERGRANTADDED": "Đã tạo cấp quyền dự án.",
+        "PROJECTGRANTADDED": "Đã tạo cấp quyền dự án.",
+        "PROJECTGRANTCHANGED": "Đã thay đổi cấp quyền dự án.",
+        "PROJECTGRANTMEMBERADDED": "Đã thêm quản trị viên cấp quyền.",
+        "PROJECTGRANTMEMBERCHANGED": "Đã thay đổi quản trị viên cấp quyền.",
+        "PROJECTGRANTMEMBERREMOVED": "Đã xóa quản trị viên cấp quyền.",
+        "PROJECTGRANTUPDATED": "Đã cập nhật cấp quyền dự án"
+      },
+      "DIALOG": {
+        "DELETE_TITLE": "Xóa cấp quyền dự án",
+        "DELETE_DESCRIPTION": "Bạn sắp xóa một cấp quyền dự án. Bạn có chắc chắn không?"
+      },
+      "ROLES": "Vai trò dự án"
+    },
+    "APP": {
+      "NAME": "Tên",
+      "TITLE": "Ứng dụng",
+      "NAMEREQUIRED": "Bắt buộc nhập tên."
+    },
+    "ROLE": {
+      "KEY": "Khóa",
+      "TITLE": "Vai trò",
+      "NAME": "Tên",
+      "DISPLAY_NAME": "Tên hiển thị",
+      "ACTIONS": "Hành động",
+      "CREATIONDATE": "Ngày tạo",
+      "CHANGEDATE": "Sửa đổi lần cuối",
+      "DIALOG": {
+        "DELETE_TITLE": "Xóa vai trò",
+        "DELETE_DESCRIPTION": "Bạn sắp xóa một vai trò dự án. Bạn có chắc chắn không?"
+      },
+      "EMPTY": "Chưa tạo vai trò nào.",
+      "ADDNEWLINE": "Thêm vai trò",
+      "DESCRIPTION": "Xác định các vai trò có thể dùng để tạo cấp quyền dự án.",
+      "GROUP": "Nhóm",
+      "ADDTITLE": "Tạo vai trò",
+      "ADDDESCRIPTION": "Nhập dữ liệu cho vai trò mới.",
+      "EDITTITLE": "Chỉnh sửa vai trò",
+      "EDITDESCRIPTION": "Nhập dữ liệu mới cho vai trò.",
+      "DELETE": "Xóa vai trò",
+      "SELECTGROUPTOOLTIP": "Chọn tất cả vai trò của nhóm {{group}}.",
+      "OPTIONS": "Tùy chọn",
+      "ASSERTION": "Trả về vai trò người dùng trong quá trình xác thực",
+      "ASSERTION_DESCRIPTION": "Khi người dùng xác thực, thông tin vai trò của họ được cung cấp cho ứng dụng. Với OpenID Connect, vai trò có thể được yêu cầu từ endpoint UserInfo hoặc gửi trong ID token hay access token, tùy cài đặt ứng dụng.",
+      "CHECK": "Chỉ người dùng được cấp quyền mới có thể xác thực",
+      "CHECK_DESCRIPTION": "Từ chối xác thực nếu người dùng không được phân công vai trò nào cho dự án này. Vẫn cho phép truy cập dự án khi người dùng không được phân công một vai trò cụ thể."
+    },
+    "TABLE": {
+      "ORGID": "ID tổ chức",
+      "STATE": "Trạng thái",
+      "TYPE": "Loại",
+      "ORGNAME": "Tên tổ chức",
+      "ORGDOMAIN": "Tên miền tổ chức",
+      "SELECTION": "Các mục đã chọn",
+      "TOTAL": "Tổng số mục:",
+      "DEACTIVATE": "Vô hiệu hóa dự án",
+      "ACTIVATE": "Kích hoạt dự án",
+      "DELETE": "Xóa dự án",
+      "CREATIONDATE": "Ngày tạo",
+      "CHANGEDATE": "Sửa đổi lần cuối",
+      "RESOURCEOWNER": "Chủ sở hữu",
+      "SHOWTABLE": "Hiển thị bảng",
+      "SHOWGRID": "Hiển thị lưới",
+      "EMPTY": "Không tìm thấy dự án"
+    },
+    "TOAST": {
+      "MEMBERREMOVED": "Đã xóa quản trị viên.",
+      "MEMBERSADDED": "Đã thêm các quản trị viên.",
+      "MEMBERADDED": "Đã thêm quản trị viên.",
+      "MEMBERCHANGED": "Đã thay đổi quản trị viên.",
+      "ROLEREMOVED": "Đã xóa vai trò.",
+      "ROLECHANGED": "Đã thay đổi vai trò.",
+      "ROLESCREATED": "Đã tạo vai trò.",
+      "REACTIVATED": "Đã kích hoạt lại.",
+      "DEACTIVATED": "Đã vô hiệu hóa.",
+      "CREATED": "Đã tạo dự án.",
+      "UPDATED": "Đã thay đổi dự án.",
+      "GRANTUPDATED": "Đã thay đổi cấp quyền dự án.",
+      "DELETED": "Đã xóa dự án."
+    },
+    "NAMEDIALOG": {
+      "TITLE": "Đổi tên dự án",
+      "DESCRIPTION": "Nhập tên mới cho dự án",
+      "NAME": "Tên mới"
+    },
+    "HAS_PROJECT": "Chỉ người dùng thuộc các tổ chức được cấp quyền truy cập dự án này mới có thể xác thực",
+    "HAS_PROJECT_DESCRIPTION": "Trước khi xác thực người dùng, hệ thống kiểm tra xem tổ chức của họ đã được cấp quyền truy cập dự án này hay chưa. Người dùng thuộc tổ chức không được cấp quyền không được phép xác thực."
+  },
+  "IDP": {
+    "DETAIL": {
+      "DATECREATED": "Ngày tạo",
+      "DATECHANGED": "Ngày thay đổi",
+      "TITLE": "Nhà cung cấp danh tính",
+      "DESCRIPTION": "Cập nhật cài đặt nhà cung cấp"
+    },
+    "OPTIONS": {
+      "AUTOLINKINGTYPE": {
+        "0": "Đã tắt",
+        "1": "Kiểm tra tên người dùng hiện có",
+        "2": "Kiểm tra email hiện có"
+      },
+      "ISAUTOCREATION": "Tự động tạo tài khoản",
+      "ISAUTOCREATION_DESC": "Nếu chọn, hệ thống sẽ tạo tài khoản nếu chưa tồn tại.",
+      "ISAUTOUPDATE": "Tự động cập nhật",
+      "ISAUTOUPDATE_DESC": "Nếu chọn, tài khoản được cập nhật khi xác thực lại.",
+      "ISCREATIONALLOWED": "Cho phép tạo tài khoản (thủ công)",
+      "ISCREATIONALLOWED_DESC": "Xác định có thể tạo tài khoản bằng tài khoản bên ngoài hay không. Tắt nếu không muốn người dùng chỉnh sửa thông tin tài khoản khi auto_creation được bật.",
+      "ISLINKINGALLOWED": "Cho phép liên kết tài khoản (thủ công)",
+      "ISLINKINGALLOWED_DESC": "Xác định có thể liên kết thủ công danh tính với tài khoản hiện có hay không. Tắt nếu khi auto_linking được bật, người dùng chỉ được phép liên kết tài khoản được đề xuất.",
+      "AUTOLINKING_DESC": "Xác định có nhắc liên kết danh tính với tài khoản hiện có hay không."
+    },
+    "OWNERTYPES": {
+      "0": "không xác định",
+      "1": "Phiên bản hệ thống",
+      "2": "Tổ chức"
+    },
+    "EMAILVERIFIED": "Email đã xác minh",
+    "TYPE": "Loại",
+    "NAME": "Tên",
+    "CONFIG": "Cài đặt",
+    "STATE": "Trạng thái",
+    "ORGANIZATIONID": "ID tổ chức",
+    "CLIENTSECRET": "Client Secret",
+    "CREATIONDATE": "Ngày tạo",
+    "CHANGEDATE": "Sửa đổi lần cuối",
+    "DEACTIVATE": "Vô hiệu hóa",
+    "ACTIVATE": "Kích hoạt",
+    "REMOVE_WARN_TITLE": "Xóa IdP",
+    "OIDC": {
+      "GENERAL": "Thông tin chung",
+      "TITLE": "Cài đặt OIDC",
+      "DESCRIPTION": "Nhập dữ liệu cho nhà cung cấp danh tính OIDC."
+    },
+    "APPLE": {
+      "KEYID": "ID khóa",
+      "TEAMID": "ID nhóm",
+      "PRIVATEKEY": "Khóa riêng tư",
+      "UPDATEPRIVATEKEY": "Cập nhật khóa riêng tư",
+      "UPLOADPRIVATEKEY": "Tải lên khóa riêng tư",
+      "KEYMAXSIZEEXCEEDED": "Vượt quá kích thước tối đa 5 kB."
+    },
+    "ADD": "Thêm nhà cung cấp danh tính",
+    "ORGANIZATIONDOMAIN": "Tên miền tổ chức",
+    "TOAST": {
+      "ADDED": "Đã thêm thành công.",
+      "SAVED": "Đã lưu thành công.",
+      "REACTIVATED": "Đã kích hoạt lại IdP.",
+      "DEACTIVATED": "Đã vô hiệu hóa IdP.",
+      "SELECTEDREACTIVATED": "Đã kích hoạt lại các IdP đã chọn.",
+      "SELECTEDDEACTIVATED": "Đã vô hiệu hóa các IdP đã chọn.",
+      "SELECTEDKEYSDELETED": "Đã xóa các IdP đã chọn.",
+      "DELETED": "Đã xóa IdP thành công!",
+      "REMOVED": "Đã xóa thành công."
+    },
+    "AZUREADTENANTTYPES": {
+      "0": "Chung",
+      "1": "Tổ chức",
+      "2": "Người dùng cá nhân",
+      "3": "ID tenant"
+    },
+    "DELETE": "Xóa",
+    "OWNER": "Chủ sở hữu",
+    "DATES": "Ngày tháng",
+    "LIST": {
+      "ACTIVETITLE": "Nhà cung cấp danh tính đang hoạt động"
+    },
+    "CREATE": {
+      "TITLE": "Thêm nhà cung cấp",
+      "DESCRIPTION": "Chọn một hoặc nhiều nhà cung cấp sau.",
+      "STEPPERTITLE": "Tạo nhà cung cấp",
+      "OIDC": {
+        "TITLE": "Nhà cung cấp OIDC",
+        "DESCRIPTION": "Nhập dữ liệu bắt buộc cho nhà cung cấp OIDC."
+      },
+      "OAUTH": {
+        "TITLE": "Nhà cung cấp OAuth",
+        "DESCRIPTION": "Nhập dữ liệu bắt buộc cho nhà cung cấp OAuth."
+      },
+      "JWT": {
+        "TITLE": "Nhà cung cấp JWT",
+        "DESCRIPTION": "Nhập dữ liệu bắt buộc cho nhà cung cấp JWT."
+      },
+      "GOOGLE": {
+        "TITLE": "Nhà cung cấp Google",
+        "DESCRIPTION": "Nhập thông tin xác thực của nhà cung cấp danh tính Google"
+      },
+      "GITLAB": {
+        "TITLE": "Nhà cung cấp GitLab",
+        "DESCRIPTION": "Nhập thông tin xác thực của nhà cung cấp danh tính GitLab"
+      },
+      "GITLABSELFHOSTED": {
+        "TITLE": "Nhà cung cấp GitLab tự lưu trữ",
+        "DESCRIPTION": "Nhập thông tin xác thực của nhà cung cấp danh tính GitLab tự lưu trữ"
+      },
+      "GITHUBES": {
+        "TITLE": "Nhà cung cấp GitHub Enterprise Server",
+        "DESCRIPTION": "Nhập thông tin xác thực của nhà cung cấp danh tính GitHub Enterprise Server"
+      },
+      "GITHUB": {
+        "TITLE": "Nhà cung cấp GitHub",
+        "DESCRIPTION": "Nhập thông tin xác thực của nhà cung cấp danh tính GitHub"
+      },
+      "AZUREAD": {
+        "TITLE": "Nhà cung cấp Microsoft",
+        "DESCRIPTION": "Nhập thông tin xác thực của nhà cung cấp danh tính Microsoft"
+      },
+      "LDAP": {
+        "TITLE": "Active Directory / LDAP",
+        "DESCRIPTION": "Nhập thông tin xác thực của nhà cung cấp LDAP"
+      },
+      "APPLE": {
+        "TITLE": "Đăng nhập bằng Apple",
+        "DESCRIPTION": "Nhập thông tin xác thực của nhà cung cấp Apple"
+      },
+      "SAML": {
+        "TITLE": "Đăng nhập bằng SAML",
+        "DESCRIPTION": "Nhập thông tin xác thực của nhà cung cấp SAML"
+      },
+      "ZITADEL": {
+        "TITLE": "ZITADEL",
+        "DESCRIPTION": "Nhập dữ liệu cần thiết để cho phép người dùng từ một phiên bản ZITADEL khác xác thực."
+      }
+    },
+    "STATES": {
+      "1": "đang hoạt động",
+      "2": "không hoạt động"
+    },
+    "AZUREADTENANTTYPE": "Loại tenant",
+    "AZUREADTENANTID": "ID tenant",
+    "NAMEHINT": "Nếu được chỉ định, giá trị này sẽ hiển thị trong giao diện đăng nhập.",
+    "OPTIONAL": "tùy chọn",
+    "LDAPATTRIBUTES": "Thuộc tính LDAP",
+    "UPDATEBINDPASSWORD": "Cập nhật mật khẩu bind",
+    "UPDATECLIENTSECRET": "Cập nhật Client Secret",
+    "ID": "ID nhà cung cấp danh tính",
+    "AUTHORIZATIONENDPOINT": "Endpoint ủy quyền",
+    "TOKENENDPOINT": "Endpoint token",
+    "USERENDPOINT": "Endpoint người dùng",
+    "IDATTRIBUTE": "Thuộc tính ID",
+    "AVAILABILITY": "Tính khả dụng",
+    "AVAILABLE": "khả dụng",
+    "AVAILABLEBUTINACTIVE": "khả dụng nhưng chưa kích hoạt",
+    "SETAVAILABLE": "đặt thành khả dụng",
+    "SETUNAVAILABLE": "đặt thành không khả dụng",
+    "ISSUER": "Nhà phát hành (Issuer)",
+    "SCOPESLIST": "Danh sách phạm vi (scope)",
+    "INSTANCEROLESINFO": "Ánh xạ vai trò phiên bản hệ thống",
+    "INSTANCEROLESINFO_DESC": "Người dùng xác thực bằng nhà cung cấp này được cấp các vai trò thành viên phiên bản hệ thống (tiền tố IAM_) mà họ có trong các tổ chức được liệt kê của phiên bản ZITADEL từ xa. ID tổ chức và tên miền chính đều phải khớp.",
+    "CLIENTID": "Client ID",
+    "LDAPCONNECTION": "Kết nối",
+    "LDAPUSERBINDING": "Bind người dùng",
+    "BASEDN": "Base DN",
+    "BINDDN": "Bind DN",
+    "BINDPASSWORD": "Mật khẩu bind",
+    "SERVERS": "Máy chủ",
+    "STARTTLS": "Start TLS",
+    "TIMEOUT": "Thời gian chờ (giây)",
+    "USERBASE": "Cơ sở tìm kiếm người dùng",
+    "USERFILTERS": "Bộ lọc người dùng",
+    "USEROBJECTCLASSES": "Lớp đối tượng người dùng",
+    "REQUIRED": "bắt buộc",
+    "LDAPIDATTRIBUTE": "Thuộc tính ID",
+    "AVATARURLATTRIBUTE": "Thuộc tính URL ảnh đại diện",
+    "DISPLAYNAMEATTRIBUTE": "Thuộc tính tên hiển thị",
+    "EMAILATTRIBUTEATTRIBUTE": "Thuộc tính email",
+    "EMAILVERIFIEDATTRIBUTE": "Thuộc tính email đã xác minh",
+    "FIRSTNAMEATTRIBUTE": "Thuộc tính tên",
+    "LASTNAMEATTRIBUTE": "Thuộc tính họ",
+    "NICKNAMEATTRIBUTE": "Thuộc tính biệt danh",
+    "PHONEATTRIBUTE": "Thuộc tính điện thoại",
+    "PHONEVERIFIEDATTRIBUTE": "Thuộc tính điện thoại đã xác minh",
+    "PREFERREDLANGUAGEATTRIBUTE": "Thuộc tính ngôn ngữ ưu tiên",
+    "PREFERREDUSERNAMEATTRIBUTE": "Thuộc tính tên người dùng ưu tiên",
+    "PROFILEATTRIBUTE": "Thuộc tính hồ sơ",
+    "IDPDISPLAYNAMMAPPING": "Ánh xạ tên hiển thị IdP",
+    "USERNAMEMAPPING": "Ánh xạ tên người dùng",
+    "DELETE_TITLE": "Xóa IdP",
+    "DELETE_DESCRIPTION": "Bạn sắp xóa một nhà cung cấp danh tính. Không thể hoàn tác các thay đổi phát sinh. Bạn có thực sự muốn thực hiện không?",
+    "REMOVE_WARN_DESCRIPTION": "Bạn sắp xóa một nhà cung cấp danh tính khỏi danh sách sử dụng. Người dùng sẽ không còn chọn được IdP này và những người dùng đã đăng ký sẽ không thể đăng nhập lại bằng phương thức đó. Bạn có chắc chắn muốn tiếp tục không?",
+    "DELETE_SELECTION_TITLE": "Xóa IdP",
+    "DELETE_SELECTION_DESCRIPTION": "Bạn sắp xóa một nhà cung cấp danh tính. Không thể hoàn tác các thay đổi phát sinh. Bạn có thực sự muốn thực hiện không?",
+    "FEDERATEDLOGOUTENABLED": "Bật đăng xuất liên kết",
+    "FEDERATEDLOGOUTENABLED_DESC": "Nếu bật, người dùng cũng sẽ được đăng xuất khỏi IdP khi kết thúc phiên trong Zitadel.",
+    "EMPTY": "Không có IdP khả dụng",
+    "JWT": {
+      "TITLE": "Cài đặt JWT",
+      "DESCRIPTION": "Nhập dữ liệu cho nhà cung cấp danh tính JWT.",
+      "HEADERNAME": "Tên header",
+      "JWTENDPOINT": "Endpoint JWT",
+      "JWTKEYSENDPOINT": "Endpoint khóa JWT",
+      "AUDIENCE": "Đối tượng nhận (Audience)"
+    },
+    "SAML": {
+      "METADATAXML": "Metadata XML",
+      "METADATAURL": "URL Metadata",
+      "BINDING": "Binding",
+      "SIGNEDREQUEST": "Yêu cầu được ký",
+      "SIGNATUREALGORITHM": "Thuật toán chữ ký",
+      "NAMEIDFORMAT": "Định dạng NameID",
+      "TRANSIENTMAPPINGATTRIBUTENAME": "Tên thuộc tính ánh xạ tùy chỉnh",
+      "TRANSIENTMAPPINGATTRIBUTENAME_DESC": "Tên thuộc tính thay thế để ánh xạ người dùng khi `nameid-format` trả về là `transient`, ví dụ `http://schemas.xmlsoap.org/ws/2005/05/identity/claims/emailaddress`"
+    },
+    "ISIDTOKENMAPPING": "Ánh xạ từ ID token",
+    "ISIDTOKENMAPPING_DESC": "Nếu chọn, thông tin nhà cung cấp được ánh xạ từ ID token thay vì endpoint UserInfo.",
+    "USEPKCE": "Sử dụng PKCE",
+    "USEPKCE_DESC": "Xác định có đưa các tham số code_challenge và code_challenge_method vào yêu cầu xác thực hay không"
+  },
+  "MFA": {
+    "LIST": {
+      "MULTIFACTORTITLE": "Passkey",
+      "SECONDFACTORTITLE": "Xác thực đa yếu tố",
+      "MULTIFACTORDESCRIPTION": "Thiết lập các yếu tố xác thực bổ sung cho Passkey tại đây.",
+      "SECONDFACTORDESCRIPTION": "Xác định các yếu tố bổ sung có thể dùng để bảo vệ xác thực bằng mật khẩu."
+    },
+    "TYPE": "Loại",
+    "MULTIFACTORTYPES": {
+      "0": "Không xác định",
+      "1": "Passkey"
+    },
+    "SECONDFACTORTYPES": {
+      "0": "Không xác định",
+      "1": "TOTP (Ứng dụng xác thực)",
+      "2": "Passkey",
+      "3": "OTP qua email (OTP Email)",
+      "4": "OTP qua SMS (OTP SMS)",
+      "5": "Mã khôi phục"
+    },
+    "CREATE": {
+      "TITLE": "Yếu tố mới",
+      "DESCRIPTION": "Chọn loại yếu tố xác thực mới."
+    },
+    "DELETE": {
+      "TITLE": "Xóa yếu tố xác thực",
+      "DESCRIPTION": "Bạn sắp xóa một yếu tố khỏi cài đặt đăng nhập. Bạn có chắc chắn không?"
+    },
+    "TOAST": {
+      "ADDED": "Đã thêm thành công.",
+      "SAVED": "Đã lưu thành công.",
+      "DELETED": "Đã xóa thành công"
+    }
+  },
+  "LOGINPOLICY": {
+    "IDPS": "Nhà cung cấp danh tính",
+    "CREATE": {
+      "TITLE": "Cài đặt đăng nhập",
+      "DESCRIPTION": "Xác định cách người dùng được xác thực trong tổ chức."
+    },
+    "ADDIDP": {
+      "TITLE": "Thêm nhà cung cấp danh tính",
+      "DESCRIPTION": "Bạn có thể chọn nhà cung cấp xác thực có sẵn hoặc tự tạo.",
+      "SELECTIDPS": "Nhà cung cấp danh tính"
+    },
+    "PASSWORDLESS": "Đăng nhập bằng Passkey",
+    "PASSWORDLESSTYPE": {
+      "0": "Không được phép",
+      "1": "Được phép"
+    }
+  },
+  "SMTP": {
+    "LIST": {
+      "TITLE": "Nhà cung cấp SMTP",
+      "TYPE": "Loại",
+      "DESCRIPTION": "Đây là các nhà cung cấp SMTP của phiên bản Zitadel. Kích hoạt nhà cung cấp muốn sử dụng để gửi thông báo cho người dùng.",
+      "EMPTY": "Không có nhà cung cấp SMTP khả dụng",
+      "ACTIVATED": "Đã kích hoạt",
+      "ACTIVATE": "Kích hoạt nhà cung cấp",
+      "DEACTIVATE": "Vô hiệu hóa nhà cung cấp",
+      "TEST": "Kiểm tra nhà cung cấp",
+      "DIALOG": {
+        "ACTIVATED": "Nhà cung cấp SMTP đã được kích hoạt",
+        "ACTIVATE_WARN_TITLE": "Kích hoạt cài đặt SMTP",
+        "ACTIVATE_WARN_DESCRIPTION": "Bạn sắp kích hoạt nhà cung cấp SMTP. Hệ thống sẽ vô hiệu hóa nhà cung cấp đang hoạt động rồi kích hoạt nhà cung cấp này. Bạn có chắc chắn không?",
+        "DEACTIVATE_WARN_TITLE": "Vô hiệu hóa cài đặt SMTP",
+        "DEACTIVATE_WARN_DESCRIPTION": "Bạn sắp vô hiệu hóa nhà cung cấp SMTP. Bạn có chắc chắn không?",
+        "DEACTIVATED": "Nhà cung cấp SMTP đã bị vô hiệu hóa",
+        "DELETE_TITLE": "Xóa nhà cung cấp SMTP",
+        "DELETE_DESCRIPTION": "Bạn sắp xóa nhà cung cấp. Hãy nhập tên người gửi để xác nhận thao tác",
+        "DELETED": "Nhà cung cấp SMTP đã bị xóa",
+        "SENDER": "Nhập {{value}} để xóa nhà cung cấp SMTP này.",
+        "TEST_TITLE": "Kiểm tra cài đặt SMTP",
+        "TEST_DESCRIPTION": "Chỉ định địa chỉ email để kiểm tra cài đặt SMTP",
+        "TEST_EMAIL": "Địa chỉ email",
+        "TEST_RESULT": "Kết quả kiểm tra"
+      }
+    },
+    "CREATE": {
+      "STEPS": {
+        "NEXT_STEPS": "Các bước tiếp theo",
+        "TITLE": "Thêm nhà cung cấp SMTP {{ value }}",
+        "CREATE_DESC_TITLE": "Nhập cài đặt SMTP {{ value }} theo từng bước",
+        "CURRENT_DESC_TITLE": "Đây là cài đặt SMTP của bạn",
+        "PROVIDER_SETTINGS": "Cài đặt nhà cung cấp SMTP",
+        "SENDER_SETTINGS": "Cài đặt người gửi",
+        "ACTIVATE": {
+          "TITLE": "Kích hoạt nhà cung cấp SMTP",
+          "DESCRIPTION": "Zitadel không thể sử dụng nhà cung cấp SMTP này để gửi thông báo cho đến khi bạn kích hoạt. Nếu kích hoạt, mọi nhà cung cấp khác đang hoạt động sẽ bị vô hiệu hóa."
+        },
+        "DEACTIVATE": {
+          "TITLE": "Vô hiệu hóa nhà cung cấp SMTP",
+          "DESCRIPTION": "Nếu vô hiệu hóa nhà cung cấp SMTP này, Zitadel sẽ không thể dùng để gửi thông báo cho đến khi bạn kích hoạt lại."
+        },
+        "SAVE_SETTINGS": "Lưu cài đặt",
+        "TEST": {
+          "TITLE": "Kiểm tra cài đặt",
+          "DESCRIPTION": "Bạn có thể kiểm tra cài đặt nhà cung cấp SMTP và xem kết quả trước khi lưu",
+          "RESULT": "Email của bạn đã được gửi thành công"
+        }
+      },
+      "DESCRIPTION": "Chọn một hoặc nhiều nhà cung cấp sau.",
+      "TITLE": "Thêm nhà cung cấp SMTP"
+    },
+    "RESTRICTIONS": {
+      "MANAGED": "Nhà cung cấp email đang hoạt động do đơn vị vận hành ZITADEL quản lý và chỉ dành cho giai đoạn bắt đầu.",
+      "LIMIT": "Giới hạn email: {{count}} trong {{duration}}. Email vượt quá giới hạn sẽ không được gửi.",
+      "RESERVED_DOMAINS": "Email gửi tới các tên miền thử nghiệm như example.com hoặc .test sẽ không được chuyển phát.",
+      "HTML": "HTML trong nội dung thông báo tùy chỉnh bị giới hạn ở định dạng đơn giản. Liên kết, hình ảnh và kiểu hiển thị sẽ bị loại bỏ.",
+      "OWN_PROVIDER": "Cấu hình nhà cung cấp riêng để sử dụng chính thức.",
+      "HTML_HINT": "Nhà cung cấp email đang hoạt động chỉ cho phép định dạng đơn giản trong nội dung thông báo. Liên kết, hình ảnh và kiểu hiển thị sẽ bị loại bỏ.",
+      "HTML_HINT_LINK": "Cấu hình nhà cung cấp riêng",
+      "ROW_TOOLTIP": "Do đơn vị vận hành ZITADEL quản lý. Các giới hạn được áp dụng khi nhà cung cấp này hoạt động."
+    },
+    "DETAIL": {
+      "TITLE": "Cài đặt nhà cung cấp SMTP"
+    },
+    "EMPTY": "Không có nhà cung cấp SMTP khả dụng"
+  },
+  "APP": {
+    "CONFIGURATION": "Cài đặt",
+    "PAGES": {
+      "STATE": "Trạng thái",
+      "DATECREATED": "Ngày tạo",
+      "DATECHANGED": "Ngày thay đổi",
+      "DETAIL": {
+        "TITLE": "Chi tiết",
+        "STATE": {
+          "0": "Chưa xác định",
+          "1": "Đang hoạt động",
+          "2": "Không hoạt động"
+        }
+      },
+      "NEXTSTEPS": {
+        "0": {
+          "TITLE": "Thêm vai trò",
+          "DESC": "Nhập vai trò dự án"
+        },
+        "1": {
+          "TITLE": "Thêm người dùng",
+          "DESC": "Thêm người dùng mới thuộc tổ chức của bạn"
+        },
+        "2": {
+          "TITLE": "Trợ giúp và hỗ trợ",
+          "DESC": "Đọc tài liệu tạo ứng dụng hoặc liên hệ bộ phận hỗ trợ"
+        },
+        "TITLE": "Các bước tiếp theo"
+      },
+      "TITLE": "Ứng dụng",
+      "ID": "ID ứng dụng",
+      "DESCRIPTION": "Tại đây bạn có thể chỉnh sửa dữ liệu và cài đặt ứng dụng.",
+      "CREATE": "Tạo ứng dụng",
+      "CREATE_SELECT_PROJECT": "Trước tiên hãy chọn dự án",
+      "CREATE_NEW_PROJECT": "hoặc nhập tên dự án mới",
+      "CREATE_DESC_TITLE": "Nhập thông tin ứng dụng theo từng bước",
+      "CREATE_DESC_SUB": "Hệ thống sẽ tự động tạo cấu hình khuyến nghị.",
+      "URLS": "URL",
+      "DELETE": "Xóa ứng dụng",
+      "JUMPTOPROJECT": "Để cấu hình vai trò, phân công vai trò và các mục khác, hãy chuyển đến dự án.",
+      "DIALOG": {
+        "CONFIG": {
+          "TITLE": "Thay đổi cài đặt OIDC"
+        },
+        "DELETE": {
+          "TITLE": "Xóa ứng dụng",
+          "DESCRIPTION": "Bạn có thực sự muốn xóa ứng dụng này không?"
+        }
+      }
+    },
+    "NAME": "Tên",
+    "OIDC": {
+      "CLIENTSECRET_DESCRIPTION": "Lưu Client Secret ở nơi an toàn vì nó sẽ không còn hiển thị sau khi đóng hộp thoại.",
+      "DEVMODE_ENABLED": "Đã bật",
+      "DEVMODE_DISABLED": "Đã tắt",
+      "RESPONSE": {
+        "0": "Mã",
+        "1": "ID Token",
+        "2": "Token-ID Token"
+      },
+      "TOKENTYPE1": "JWT",
+      "OVERVIEWSECTION": "Tổng quan",
+      "INFO": {
+        "ISSUER": "Nhà phát hành (Issuer)",
+        "CLIENTID": "Client ID"
+      },
+      "TITLE": "Cài đặt OIDC",
+      "CLIENTID": "Client ID",
+      "TEAMID": "ID nhóm",
+      "WELLKNOWN": "Có thể lấy các liên kết khác từ <a href='{{url}}' title='Discovery endpoint' target='_blank'>endpoint khám phá</a>.",
+      "CURRENT": "Cấu hình hiện tại",
+      "TOKENSECTIONTITLE": "Tùy chọn token xác thực",
+      "REDIRECTSECTIONTITLE": "Cài đặt chuyển hướng",
+      "REDIRECTTITLE": "Chỉ định URI chuyển hướng sau khi đăng nhập.",
+      "POSTREDIRECTTITLE": "Đây là URI chuyển hướng sau khi đăng xuất.",
+      "REDIRECTDESCRIPTIONWEB": "URI chuyển hướng phải bắt đầu bằng https://. http:// chỉ hợp lệ khi bật chế độ phát triển.",
+      "REDIRECTDESCRIPTIONNATIVE": "URI chuyển hướng phải bắt đầu bằng giao thức riêng của bạn, http://127.0.0.1, http://[::1] hoặc http://localhost.",
+      "REDIRECTNOTVALID": "URI chuyển hướng này không hợp lệ.",
+      "COMMAORENTERSEPERATION": "phân cách bằng ↵",
+      "TYPEREQUIRED": "Bắt buộc chọn loại.",
+      "CLIENTDETAILS": "Thông tin client",
+      "CLIENTSECRET_NOSECRET": "Luồng xác thực đã chọn không yêu cầu khóa bí mật nên không có khóa bí mật khả dụng.",
+      "REGENERATESECRET": "Tạo lại Client Secret",
+      "DEVMODE": "Chế độ phát triển",
+      "DEVMODEDESC": "Cảnh báo: Khi bật chế độ phát triển, URI chuyển hướng sẽ không được kiểm tra tính hợp lệ.",
+      "SKIPNATIVEAPPSUCCESSPAGE": "Bỏ qua trang đăng nhập thành công",
+      "SKIPNATIVEAPPSUCCESSPAGE_DESCRIPTION": "Bỏ qua trang thông báo thành công sau khi đăng nhập ứng dụng native này.",
+      "APPLINKSSECTION": "Liên kết ứng dụng native",
+      "APPLINKSDESC": "Cấu hình liên kết iOS và Android để phiên bản hệ thống cung cấp tệp tin cậy Passkey cho ứng dụng native.",
+      "IOSTITLE": "iOS",
+      "IOSDESC": "Được cung cấp trong apple-app-site-association dưới dạng mục webcredentials TEAMID.BUNDLEID.",
+      "TEAMIDPLACEHOLDER": "ABCDE12345",
+      "TEAMIDDESC": "Apple Team ID phải có đúng 10 ký tự chữ và số, ví dụ ABCDE12345.",
+      "TEAMIDLENGTH": "Team ID phải có đúng 10 ký tự chữ và số.",
+      "BUNDLEID": "Bundle ID",
+      "BUNDLEIDPLACEHOLDER": "com.example.app",
+      "BUNDLEIDDESC": "Mã định danh gói iOS (CFBundleIdentifier), ví dụ com.example.app. Không bao gồm tiền tố Team ID.",
+      "ANDROIDTITLE": "Android",
+      "ANDROIDDESC": "Được cung cấp trong assetlinks.json cho Digital Asset Links / thông tin xác thực Passkey.",
+      "PACKAGENAME": "Tên gói",
+      "PACKAGENAMEPLACEHOLDER": "com.example.app",
+      "PACKAGENAMEDESC": "Android applicationId / tên gói, ví dụ com.example.app.",
+      "FINGERPRINTS": "Dấu vân tay chứng chỉ SHA-256",
+      "FINGERPRINTSPLACEHOLDER": "AA:BB:CC:DD:EE:FF:00:11:22:33:44:55:66:77:88:99:AA:BB:CC:DD:EE:FF:00:11:22:33:44:55:66:77:88:99",
+      "FINGERPRINTSDESC": "Mỗi dòng một dấu vân tay (64 ký tự hex, dấu hai chấm tùy chọn). Bao gồm bản debug và release nếu cần.",
+      "IOSAPPLINKINCOMPLETE": "iOS Team ID và Bundle ID phải được đặt cả hai hoặc để trống cả hai.",
+      "ANDROIDPACKAGEREQUIRED": "Bắt buộc nhập tên gói Android khi đặt dấu vân tay chứng chỉ.",
+      "REDIRECT": "URI chuyển hướng",
+      "REDIRECTSECTION": "URI chuyển hướng",
+      "POSTLOGOUTREDIRECT": "URI sau đăng xuất",
+      "RESPONSESECTION": "Loại phản hồi",
+      "GRANTSECTION": "Loại cấp quyền",
+      "GRANTTITLE": "Chọn loại cấp quyền. Lưu ý: Implicit chỉ khả dụng đối với ứng dụng chạy trên trình duyệt.",
+      "APPTYPE": {
+        "0": "Web",
+        "1": "User Agent",
+        "2": "Native"
+      },
+      "RESPONSETYPE": "Loại phản hồi",
+      "REFRESHTOKEN": "Refresh Token",
+      "GRANTTYPE": "Loại cấp quyền",
+      "GRANT": {
+        "0": "Authorization Code",
+        "1": "Implicit",
+        "2": "Refresh Token",
+        "3": "Device Code",
+        "4": "Token Exchange"
+      },
+      "AUTHMETHOD": {
+        "0": "Basic",
+        "1": "Post",
+        "2": "Không có",
+        "3": "Private Key JWT"
+      },
+      "TOKENTYPE": "Loại token xác thực",
+      "TOKENTYPE0": "Bearer Token",
+      "UNSECUREREDIRECT": "Hãy chắc chắn bạn hiểu rõ thao tác đang thực hiện.",
+      "OVERVIEWTITLE": "Bạn đã hoàn thành. Hãy xem lại cài đặt.",
+      "ACCESSTOKENROLEASSERTION": "Thêm vai trò người dùng vào access token",
+      "ACCESSTOKENROLEASSERTION_DESCRIPTION": "Nếu chọn, các vai trò được yêu cầu của người dùng đã xác thực sẽ được thêm vào access token.",
+      "IDTOKENROLEASSERTION": "Vai trò người dùng trong ID Token",
+      "IDTOKENROLEASSERTION_DESCRIPTION": "Khi bật tùy chọn này, các vai trò được phân công cho người dùng đã xác thực sẽ được thêm trực tiếp vào ID token. Hãy đảm bảo bật cài đặt dự án 'Phân công vai trò người dùng trong quá trình xác thực' hoặc yêu cầu qua scope tùy chỉnh.",
+      "IDTOKENUSERINFOASSERTION": "Bao gồm thông tin hồ sơ người dùng trong ID Token",
+      "IDTOKENUSERINFOASSERTION_DESCRIPTION": "Cho phép ứng dụng lấy các claim hồ sơ, email, điện thoại và địa chỉ từ ID token.",
+      "CLOCKSKEW": "Cho phép ứng dụng xử lý sai lệch đồng hồ giữa OP và ứng dụng. Khoảng thời gian (0-5 giây) sẽ được cộng vào claim exp và trừ khỏi iats, auth_time và nbf.",
+      "RECOMMENDED": "khuyến nghị",
+      "NOTRECOMMENDED": "không khuyến nghị",
+      "SELECTION": {
+        "APPTYPE": {
+          "WEB": {
+            "TITLE": "Web",
+            "DESCRIPTION": "Ứng dụng web thông thường như .NET, PHP, Node.js, Java, v.v."
+          },
+          "NATIVE": {
+            "TITLE": "Native",
+            "DESCRIPTION": "Ứng dụng di động, máy tính để bàn, thiết bị thông minh, v.v."
+          },
+          "USERAGENT": {
+            "TITLE": "User Agent",
+            "DESCRIPTION": "Ứng dụng một trang (SPA) và các framework JavaScript chạy trong trình duyệt"
+          }
+        }
+      },
+      "BACKCHANNELLOOGOUTURI": "URI đăng xuất Back-Channel"
+    },
+    "SAML": {
+      "METADATA": "Siêu dữ liệu",
+      "SELECTION": {
+        "TITLE": "SAML",
+        "DESCRIPTION": "Ứng dụng SAML"
+      },
+      "CONFIGSECTION": "Cài đặt SAML",
+      "CHOOSEMETADATASOURCE": "Cung cấp cài đặt SAML bằng một trong các tùy chọn sau:",
+      "METADATAOPT1": "Tùy chọn 1. Chỉ định URL chứa tệp metadata",
+      "METADATAOPT2": "Tùy chọn 2. Tải lên tệp chứa metadata XML",
+      "METADATAOPT3": "Tùy chọn 3. Tạo tệp metadata tối thiểu bằng cách cung cấp ENTITYID và ACS URL",
+      "UPLOAD": "Tải lên tệp XML",
+      "METADATAFROMFILE": "Metadata từ tệp",
+      "CERTIFICATE": "Chứng chỉ SAML",
+      "DOWNLOADCERT": "Tải chứng chỉ SAML xuống",
+      "CREATEMETADATA": "Tạo metadata",
+      "ENTITYID": "Entity ID",
+      "ACSURL": "URL endpoint ACS"
+    },
+    "AUTHMETHODS": {
+      "CODE": {
+        "TITLE": "Mã",
+        "DESCRIPTION": "Đổi mã ủy quyền lấy token"
+      },
+      "PKCE": {
+        "TITLE": "PKCE",
+        "DESCRIPTION": "Sử dụng giá trị băm ngẫu nhiên thay cho Client Secret tĩnh để tăng bảo mật"
+      },
+      "POST": {
+        "TITLE": "POST",
+        "DESCRIPTION": "Gửi client_id và client_secret trong biểu mẫu"
+      },
+      "PK_JWT": {
+        "TITLE": "Private Key JWT",
+        "DESCRIPTION": "Sử dụng khóa riêng tư để ủy quyền ứng dụng"
+      },
+      "BASIC": {
+        "TITLE": "Basic",
+        "DESCRIPTION": "Xác thực bằng tên người dùng và mật khẩu"
+      },
+      "IMPLICIT": {
+        "TITLE": "Implicit",
+        "DESCRIPTION": "Nhận token trực tiếp từ endpoint ủy quyền"
+      },
+      "DEVICECODE": {
+        "TITLE": "Device Code",
+        "DESCRIPTION": "Ủy quyền thiết bị trên máy tính hoặc điện thoại thông minh."
+      },
+      "CUSTOM": {
+        "TITLE": "Tùy chỉnh",
+        "DESCRIPTION": "Cài đặt của bạn không tương ứng với bất kỳ tùy chọn nào khác."
+      }
+    },
+    "LIST": "Ứng dụng",
+    "NAMEDIALOG": {
+      "NAME": "Tên mới",
+      "TITLE": "Đổi tên ứng dụng",
+      "DESCRIPTION": "Nhập tên mới cho ứng dụng"
+    },
+    "COMPLIANCE": "Tuân thủ OIDC",
+    "URLS": "URL",
+    "TOKEN": "Cài đặt token",
+    "TYPE": "Loại ứng dụng",
+    "AUTHMETHOD": "Phương thức xác thực",
+    "AUTHMETHODSECTION": "Phương thức xác thực",
+    "GRANT": "Loại cấp quyền",
+    "ADDITIONALORIGINS": "Origin bổ sung",
+    "ADDITIONALORIGINSDESC": "Nếu muốn thêm Origin không được dùng làm địa chỉ chuyển hướng cho ứng dụng, bạn có thể thêm tại đây.",
+    "ORIGINS": "Origin",
+    "NOTANORIGIN": "Giá trị đã nhập không phải Origin",
+    "PROSWITCH": "Tôi đã thành thạo. Bỏ qua trình hướng dẫn này.",
+    "NAMEANDTYPESECTION": "Tên và loại",
+    "TITLEFIRST": "Tên ứng dụng",
+    "TYPETITLE": "Loại ứng dụng",
+    "API": {
+      "INFO": {
+        "CLIENTID": "Client ID"
+      },
+      "REGENERATESECRET": "Tạo lại Client Secret",
+      "SELECTION": {
+        "TITLE": "API",
+        "DESCRIPTION": "API nói chung"
+      },
+      "AUTHMETHOD": {
+        "0": "Basic",
+        "1": "Private Key JWT"
+      }
+    },
+    "TOAST": {
+      "REACTIVATED": "Đã kích hoạt lại ứng dụng.",
+      "DEACTIVATED": "Đã vô hiệu hóa ứng dụng.",
+      "OIDCUPDATED": "Đã cập nhật ứng dụng.",
+      "APIUPDATED": "Đã cập nhật ứng dụng",
+      "UPDATED": "Đã cập nhật ứng dụng.",
+      "CREATED": "Đã tạo ứng dụng.",
+      "CLIENTSECRETREGENERATED": "Đã tạo Client Secret.",
+      "DELETED": "Đã xóa ứng dụng.",
+      "CONFIGCHANGED": "Đã phát hiện thay đổi!"
+    },
+    "LOGINV2": {
+      "USEV2": "Sử dụng giao diện đăng nhập mới",
+      "BASEURL": "URL cơ sở tùy chỉnh cho giao diện đăng nhập mới"
+    }
+  },
+  "MEMBER": {
+    "CREATIONTYPES": {
+      "0": "Dự án sở hữu",
+      "1": "Dự án được cấp quyền",
+      "2": "Tổ chức",
+      "3": "IAM",
+      "4": "Dự án"
+    },
+    "ADD": "Thêm quản trị viên",
+    "CREATIONTYPE": "Loại tạo",
+    "EDITROLE": "Chỉnh sửa vai trò",
+    "EDITFOR": "Chỉnh sửa vai trò của người dùng: {{value}}",
+    "DIALOG": {
+      "DELETE_TITLE": "Xóa quản trị viên",
+      "DELETE_DESCRIPTION": "Bạn sắp xóa một quản trị viên. Bạn có chắc chắn không?"
+    },
+    "SHOWDETAILS": "Nhấn để xem chi tiết."
+  },
+  "ROLESLABEL": "Vai trò",
+  "GRANTS": {
+    "TITLE": "Phân công vai trò",
+    "ADD": "Tạo phân công vai trò",
+    "DESC": "Đây là tất cả phân công vai trò trong tổ chức.",
+    "DELETE": "Xóa phân công vai trò",
+    "EMPTY": "Không tìm thấy phân công vai trò",
+    "ADD_BTN": "Mới",
+    "PROJECT": {
+      "TITLE": "Phân công vai trò",
+      "DESCRIPTION": "Xác định phân công vai trò cho dự án đã chỉ định. Lưu ý rằng bạn chỉ có thể xem các mục của dự án và người dùng mà bạn có quyền truy cập."
+    },
+    "USER": {
+      "TITLE": "Phân công vai trò",
+      "DESCRIPTION": "Xác định phân công vai trò cho người dùng đã chỉ định. Lưu ý rằng bạn chỉ có thể xem các mục của dự án và người dùng mà bạn có quyền truy cập."
+    },
+    "CREATE": {
+      "TITLE": "Tạo phân công vai trò",
+      "DESCRIPTION": "Tìm kiếm tổ chức, dự án và các vai trò tương ứng."
+    },
+    "EDIT": {
+      "TITLE": "Thay đổi phân công vai trò"
+    },
+    "DETAIL": {
+      "TITLE": "Chi tiết phân công vai trò",
+      "DESCRIPTION": "Tại đây bạn có thể xem mọi chi tiết của phân công vai trò."
+    },
+    "TOAST": {
+      "UPDATED": "Đã cập nhật phân công vai trò.",
+      "REMOVED": "Đã xóa phân công vai trò",
+      "BULKREMOVED": "Đã xóa các phân công vai trò.",
+      "CANTSHOWINFO": "Bạn không thể truy cập hồ sơ người dùng này vì bạn không phải quản trị viên của tổ chức mà người dùng thuộc về"
+    },
+    "DIALOG": {
+      "DELETE_TITLE": "Xóa phân công vai trò",
+      "DELETE_DESCRIPTION": "Bạn sắp xóa một phân công vai trò. Bạn muốn tiếp tục không?",
+      "BULK_DELETE_TITLE": "Xóa các phân công vai trò",
+      "BULK_DELETE_DESCRIPTION": "Bạn sắp xóa nhiều phân công vai trò. Bạn muốn tiếp tục không?"
+    }
+  },
+  "APP_NAME": "Zitadel",
+  "ONBOARDING": {
+    "DESCRIPTION": "Các bước tiếp theo của bạn",
+    "MOREDESCRIPTION": "thêm lối tắt",
+    "COMPLETED": "đã hoàn thành",
+    "DISMISS": "Không, cảm ơn. Tôi đã thành thạo.",
+    "CARD": {
+      "TITLE": "Thiết lập Zitadel của bạn",
+      "DESCRIPTION": "Danh sách này giúp thiết lập phiên bản hệ thống và hướng dẫn bạn thực hiện các bước thiết yếu."
+    },
+    "MILESTONES": {
+      "instance.policy.label.added": {
+        "title": "Thiết lập thương hiệu",
+        "description": "Xác định màu sắc và hình dạng giao diện đăng nhập, đồng thời tải lên logo và biểu tượng.",
+        "action": "Thiết lập thương hiệu"
+      },
+      "instance.smtp.config.added": {
+        "title": "Thiết lập SMTP",
+        "description": "Thiết lập máy chủ email riêng.",
+        "action": "Thiết lập SMTP"
+      },
+      "PROJECT_CREATED": {
+        "title": "Tạo dự án",
+        "description": "Thêm dự án và xác định các vai trò cũng như phân công vai trò.",
+        "action": "Tạo dự án"
+      },
+      "APPLICATION_CREATED": {
+        "title": "Đăng ký ứng dụng",
+        "description": "Đăng ký ứng dụng web, native, API hoặc SAML và thiết lập luồng xác thực.",
+        "action": "Đăng ký ứng dụng"
+      },
+      "AUTHENTICATION_SUCCEEDED_ON_APPLICATION": {
+        "title": "Đăng nhập vào ứng dụng",
+        "description": "Tích hợp Zitadel vào ứng dụng để xác thực và kiểm tra bằng tài khoản quản trị.",
+        "action": "Đăng nhập"
+      },
+      "user.human.added": {
+        "title": "Thêm người dùng",
+        "description": "Thêm người dùng ứng dụng",
+        "action": "Thêm người dùng"
+      },
+      "user.grant.added": {
+        "title": "Phân công vai trò cho người dùng",
+        "description": "Cho phép người dùng truy cập ứng dụng và thiết lập vai trò của họ.",
+        "action": "Phân công vai trò cho người dùng"
+      }
+    }
+  },
+  "QUICKSTART": {
+    "TITLE": "Tích hợp Zitadel vào ứng dụng của bạn",
+    "DESCRIPTION": "Tích hợp Zitadel vào ứng dụng hoặc sử dụng một ví dụ mẫu để bắt đầu trong vài phút.",
+    "BTN_START": "Tạo ứng dụng",
+    "BTN_LEARNMORE": "Tìm hiểu thêm",
+    "CREATEPROJECTFORAPP": "Tạo dự án {{value}}",
+    "SELECT_FRAMEWORK": "Chọn framework",
+    "FRAMEWORK": "Framework",
+    "FRAMEWORK_OTHER": "Khác (OIDC, SAML, API)",
+    "ALMOSTDONE": "Bạn sắp hoàn thành.",
+    "REVIEWCONFIGURATION": "Xem lại cài đặt",
+    "REVIEWCONFIGURATION_DESCRIPTION": "Chúng tôi đã tạo cấu hình cơ bản cho ứng dụng {{value}}. Bạn có thể điều chỉnh các cài đặt theo nhu cầu sau khi tạo.",
+    "REDIRECTS": "Cấu hình chuyển hướng",
+    "DEVMODEWARN": "Chế độ phát triển được bật mặc định. Bạn có thể cập nhật các giá trị cho môi trường production sau.",
+    "GUIDE": "Hướng dẫn",
+    "BROWSEEXAMPLES": "Xem ví dụ và SDK",
+    "DUPLICATEAPPRENAME": "Ứng dụng có cùng tên đã tồn tại. Vui lòng chọn tên khác.",
+    "DIALOG": {
+      "CHANGE": {
+        "TITLE": "Đổi framework",
+        "DESCRIPTION": "Chọn một framework khả dụng để thiết lập nhanh ứng dụng."
+      }
+    }
+  },
+  "OVERLAYS": {
+    "ORGSWITCHER": {
+      "TEXT": "Mọi cài đặt và bảng dữ liệu tổ chức trong Management Console dựa trên tổ chức đã chọn. Nhấn nút này để chuyển hoặc tạo tổ chức mới."
+    },
+    "INSTANCE": {
+      "TEXT": "Nhấn vào đây để mở cài đặt mặc định. Bạn chỉ có thể truy cập nút này nếu có quyền nâng cao."
+    },
+    "PROFILE": {
+      "TEXT": "Tại đây bạn có thể chuyển đổi tài khoản và quản lý phiên đăng nhập, hồ sơ."
+    },
+    "NAV": {
+      "TEXT": "Điều hướng này thay đổi theo tổ chức đã chọn phía trên hoặc phiên bản hệ thống."
+    },
+    "CONTEXTCHANGED": {
+      "TEXT": "Ngữ cảnh tổ chức đã thay đổi."
+    },
+    "SWITCHEDTOINSTANCE": {
+      "TEXT": "Đã chuyển sang chế độ xem phiên bản hệ thống!"
+    }
+  },
+  "KEYBOARDSHORTCUTS": {
+    "TITLE": "Phím tắt",
+    "UNDERORGCONTEXT": "Trong các trang tổ chức",
+    "SIDEWIDE": "Phím tắt toàn trang",
+    "SHORTCUTS": {
+      "HOME": "Về trang chủ (<strong>G</strong> + <strong>H</strong>)",
+      "INSTANCE": "Đến phiên bản hệ thống (<strong>G</strong> + <strong>I</strong>)",
+      "ORG": "Đến tổ chức (<strong>G</strong> + <strong>O</strong>)",
+      "ORGSETTINGS": "Đến cài đặt tổ chức (<strong>G</strong> + <strong>S</strong>)",
+      "ORGSWITCHER": "Đổi tổ chức",
+      "ME": "Đến hồ sơ cá nhân",
+      "PROJECTS": "Đến dự án (<strong>G</strong> + <strong>P</strong>)",
+      "USERS": "Đến người dùng (<strong>G</strong> + <strong>U</strong>)",
+      "ROLEASSIGNMENTS": "Đến phân công vai trò (<strong>G</strong> + <strong>R</strong>)",
+      "ACTIONS": "Đến hành động và luồng (<strong>G</strong> + <strong>F</strong>)",
+      "DOMAINS": "Đến tên miền (<strong>G</strong> + <strong>D</strong>)"
+    }
+  },
+  "INSTANCEID": "ID phiên bản hệ thống",
+  "RESOURCEID": "ID tài nguyên",
+  "VERSION": "Phiên bản",
+  "TABLE": {
+    "NOROWS": "Không có dữ liệu"
+  },
+  "ROLES": {
+    "DIALOG": {
+      "DELETE_TITLE": "Xóa vai trò",
+      "DELETE_DESCRIPTION": "Bạn sắp xóa một vai trò. Bạn có chắc chắn không?"
+    }
+  },
+  "NEXTSTEPS": {
+    "TITLE": "Các bước tiếp theo"
+  },
+  "MEMBERROLES": {
+    "IAM_OWNER": "Có quyền kiểm soát toàn bộ phiên bản hệ thống, bao gồm mọi tổ chức",
+    "IAM_OWNER_VIEWER": "Có quyền xem xét toàn bộ phiên bản hệ thống, bao gồm mọi tổ chức",
+    "IAM_ORG_MANAGER": "Có quyền tạo và quản lý tổ chức",
+    "IAM_USER_MANAGER": "Có quyền tạo và quản lý người dùng",
+    "IAM_ADMIN_IMPERSONATOR": "Có quyền mạo danh quản trị viên và người dùng cuối của mọi tổ chức",
+    "IAM_END_USER_IMPERSONATOR": "Có quyền mạo danh người dùng cuối của mọi tổ chức",
+    "IAM_LOGIN_CLIENT": "Có quyền quản lý ứng dụng đăng nhập",
+    "ORG_OWNER": "Có quyền trên toàn bộ tổ chức",
+    "ORG_USER_MANAGER": "Có quyền tạo và quản lý người dùng của tổ chức",
+    "ORG_OWNER_VIEWER": "Có quyền xem xét toàn bộ tổ chức",
+    "ORG_SETTINGS_MANAGER": "Có quyền quản lý cài đặt tổ chức",
+    "ORG_USER_PERMISSION_EDITOR": "Có quyền quản lý phân công vai trò",
+    "ORG_PROJECT_PERMISSION_EDITOR": "Có quyền quản lý cấp quyền dự án",
+    "ORG_PROJECT_CREATOR": "Có quyền tạo dự án riêng và các cài đặt liên quan",
+    "ORG_DYNAMIC_CLIENT_REGISTRAR": "Có quyền đăng ký động OAuth 2.0 client",
+    "ORG_ADMIN_IMPERSONATOR": "Có quyền mạo danh quản trị viên và người dùng cuối của tổ chức",
+    "ORG_END_USER_IMPERSONATOR": "Có quyền mạo danh người dùng cuối của tổ chức",
+    "ORG_USER_SELF_MANAGER": "Có quyền quản lý tài khoản người dùng của chính mình",
+    "PROJECT_OWNER": "Có quyền trên toàn bộ dự án",
+    "PROJECT_OWNER_VIEWER": "Có quyền xem xét toàn bộ dự án",
+    "PROJECT_OWNER_GLOBAL": "Có quyền trên toàn bộ dự án",
+    "PROJECT_OWNER_VIEWER_GLOBAL": "Có quyền xem xét toàn bộ dự án",
+    "PROJECT_GRANT_OWNER": "Có quyền quản lý cấp quyền dự án",
+    "PROJECT_GRANT_OWNER_VIEWER": "Có quyền xem xét cấp quyền dự án"
+  }
+}

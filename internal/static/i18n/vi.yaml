@@ -1,0 +1,1428 @@
+Errors:
+  Internal: "Đã xảy ra lỗi nội bộ"
+  NoChangesFound: "Không có thay đổi"
+  OriginNotAllowed: "Origin này không được phép"
+  IDMissing: "Thiếu ID"
+  ResourceOwnerMissing: "Thiếu tổ chức sở hữu tài nguyên"
+  RemoveFailed: "Không thể xóa"
+  PermissionDenied: "Quyền truy cập bị từ chối"
+  ProjectionName:
+    Invalid: "Tên projection không hợp lệ"
+  Assets:
+    EmptyKey: "Khóa tài nguyên trống"
+    Store:
+      NotInitialized: "Bộ lưu trữ tài nguyên chưa được khởi tạo"
+      NotConfigured: "Bộ lưu trữ tài nguyên chưa được cấu hình"
+    Bucket:
+      Internal: "Lỗi nội bộ khi tạo bucket"
+      AlreadyExists: "Bucket đã tồn tại"
+      CreateFailed: "Không tạo được bucket"
+      ListFailed: "Không thể đọc các bucket"
+      RemoveFailed: "Không xóa được bucket"
+      SetPublicFailed: "Không thể đặt bucket ở chế độ công khai"
+    Object:
+      PutFailed: "Không tạo được đối tượng"
+      GetFailed: "Không thể đọc đối tượng"
+      NotFound: "Không tìm thấy đối tượng"
+      PresignedTokenFailed: "Không thể tạo token đã ký"
+      ListFailed: "Không thể đọc danh sách đối tượng"
+      RemoveFailed: "Không thể xóa đối tượng"
+  Limit:
+    ExceedsDefault: "Giới hạn vượt quá giới hạn mặc định"
+  Limits:
+    NotFound: "Không tìm thấy giới hạn"
+    NoneSpecified: "Chưa chỉ định giới hạn"
+    Instance:
+      Blocked: "Phiên bản hệ thống bị chặn"
+  Restrictions:
+    NoneSpecified: "Chưa chỉ định hạn chế"
+    DefaultLanguageMustBeAllowed: "Ngôn ngữ mặc định phải được phép"
+  Language:
+    NotParsed: "Không thể phân tích mã ngôn ngữ"
+    NotSupported: "Ngôn ngữ không được hỗ trợ"
+    NotAllowed: "Ngôn ngữ không được phép"
+    Undefined: "Ngôn ngữ chưa được xác định"
+    Duplicate: "Danh sách ngôn ngữ có mục trùng lặp"
+  OIDCSettings:
+    NotFound: "Không tìm thấy cấu hình OIDC"
+    AlreadyExists: "Cấu hình OIDC đã tồn tại"
+  SecretGenerator:
+    AlreadyExists: "Trình tạo khóa bí mật đã tồn tại"
+    TypeMissing: "Thiếu loại trình tạo khóa bí mật"
+    NotFound: "Không tìm thấy trình tạo khóa bí mật"
+  SMSConfig:
+    NotFound: "Không tìm thấy cấu hình SMS"
+    AlreadyActive: "Cấu hình SMS đã được kích hoạt"
+    AlreadyDeactivated: "Cấu hình SMS đã bị vô hiệu hóa"
+    NotExternalVerification: "Cấu hình SMS không hỗ trợ xác minh mã"
+  SMTP:
+    NotEmailMessage: "Thông báo không thuộc loại EmailMessage"
+    RequiredAttributes: "Phải thiết lập chủ đề, người nhận và nội dung, nhưng một phần hoặc tất cả các trường đang trống"
+    CouldNotSplit: "Không thể tách máy chủ và cổng để kết nối SMTP"
+    CouldNotDial: "Không thể kết nối máy chủ SMTP; hãy kiểm tra cổng, tường lửa và các vấn đề liên quan"
+    CouldNotDialTLS: "Không thể kết nối máy chủ SMTP bằng TLS; hãy kiểm tra cổng, tường lửa và các vấn đề liên quan"
+    CouldNotCreateClient: "Không thể tạo SMTP client"
+    CouldNotStartTLS: "Không thể khởi động TLS"
+    CouldNotAuth: "Không thể thiết lập xác thực SMTP. Hãy kiểm tra tên người dùng và mật khẩu; nếu đúng, nhà cung cấp có thể yêu cầu phương thức xác thực mà Zitadel không hỗ trợ"
+    CouldNotSetSender: "Không thể đặt người gửi"
+    CouldNotSetRecipient: "Không thể đặt người nhận"
+  SMTPConfig:
+    TestPassword: "Không tìm thấy mật khẩu dùng để kiểm tra"
+    NotFound: "Không tìm thấy cấu hình SMTP"
+    AlreadyExists: "Cấu hình SMTP đã tồn tại"
+    AlreadyDeactivated: "Cấu hình SMTP đã bị vô hiệu hóa"
+    SenderAdressNotCustomDomain: "Địa chỉ người gửi phải được cấu hình làm tên miền tùy chỉnh trong phiên bản hệ thống."
+    TestEmailNotFound: "Không tìm thấy địa chỉ email dùng để kiểm tra"
+  Notification:
+    NoDomain: "Không tìm thấy tên miền cho thông báo"
+  User:
+    NotFound: "Không tìm thấy người dùng"
+    AlreadyExists: "Người dùng đã tồn tại"
+    NotFoundOnOrg: "Không tìm thấy người dùng trong tổ chức đã chọn"
+    IDAmbiguous: "ID người dùng đã được tạo nhiều lần. Không thể cấp thông tin xác thực mới cho đến khi xử lý trùng lặp"
+    NotAllowedOrg: "Người dùng không phải thành viên của tổ chức được yêu cầu"
+    UserIDMissing: "Thiếu ID người dùng"
+    UserIDWrong: "Người dùng trong yêu cầu không khớp với người dùng đã xác thực"
+    DomainPolicyNil: "Chính sách tổ chức trống"
+    EmailAsUsernameNotAllowed: "Không được phép sử dụng email làm tên người dùng"
+    Invalid: "Dữ liệu người dùng không hợp lệ"
+    DomainNotAllowedAsUsername: "Tên miền đã được dành riêng và không thể sử dụng"
+    AlreadyInactive: "Người dùng đã bị vô hiệu hóa"
+    NotInactive: "Người dùng không ở trạng thái vô hiệu hóa"
+    CantDeactivateInitial: "Chỉ có thể xóa người dùng ở trạng thái khởi tạo, không thể vô hiệu hóa"
+    ShouldBeActiveOrInitial: "Người dùng không ở trạng thái hoạt động hoặc khởi tạo"
+    AlreadyInitialised: "Người dùng đã được khởi tạo"
+    NotInitialised: "Người dùng chưa được khởi tạo"
+    NotLocked: "Người dùng không bị khóa"
+    NoChanges: "Không tìm thấy thay đổi"
+    InitCodeNotFound: "Không tìm thấy mã khởi tạo"
+    UsernameNotChanged: "Tên người dùng chưa thay đổi"
+    InvalidURLTemplate: "Mẫu URL không hợp lệ"
+    Locked: "Người dùng đã bị khóa"
+    Profile:
+      NotFound: "Không tìm thấy hồ sơ"
+      NotChanged: "Hồ sơ chưa được thay đổi"
+      Empty: "Hồ sơ trống"
+      FirstNameEmpty: "Tên trong hồ sơ trống"
+      LastNameEmpty: "Họ trong hồ sơ trống"
+      IDMissing: "Thiếu ID hồ sơ"
+    Email:
+      NotFound: "Không tìm thấy email"
+      Invalid: "Email không hợp lệ"
+      AlreadyVerified: "Email đã được xác minh"
+      NotChanged: "Email chưa được thay đổi"
+      Empty: "Email trống"
+      IDMissing: "Thiếu ID email"
+    Phone:
+      NotFound: "Không tìm thấy số điện thoại"
+      Invalid: "Số điện thoại không hợp lệ"
+      AlreadyVerified: "Số điện thoại đã được xác minh"
+      Empty: "Số điện thoại trống"
+      NotChanged: "Số điện thoại chưa được thay đổi"
+      VerifyingRemovalIsNotSupported: "Không hỗ trợ xác minh việc xóa số điện thoại"
+    Address:
+      NotFound: "Không tìm thấy địa chỉ"
+      NotChanged: "Địa chỉ chưa được thay đổi"
+    Machine:
+      Key:
+        NotFound: "Không tìm thấy khóa tài khoản dịch vụ"
+        AlreadyExisting: "Khóa tài khoản dịch vụ đã tồn tại"
+        Invalid: "Khóa công khai không phải khóa RSA hợp lệ ở định dạng PKIX với mã hóa PEM"
+      Secret:
+        NotExisting: "Khóa bí mật không tồn tại"
+        Invalid: "Khóa bí mật không hợp lệ"
+        CouldNotGenerate: "Không thể tạo khóa bí mật"
+    PAT:
+      NotFound: "Không tìm thấy token truy cập cá nhân"
+    Metadata:
+      Conflicting: "Không được thiết lập siêu dữ liệu đồng thời trên cả trường user và human"
+    NotHuman: "Người dùng phải là tài khoản cá nhân"
+    NotMachine: "Người dùng phải là tài khoản kỹ thuật"
+    WrongType: "Không được phép đối với loại người dùng này"
+    NotAllowedToLink: "Người dùng không được phép liên kết với nhà cung cấp đăng nhập bên ngoài"
+    Username:
+      AlreadyExists: "Tên người dùng đã được sử dụng"
+      Reserved: "Tên người dùng đã được sử dụng"
+      Empty: "Tên người dùng trống"
+    Code:
+      Empty: "Mã trống"
+      NotFound: "Không tìm thấy mã"
+      Expired: "Mã đã hết hạn"
+      GeneratorAlgNotSupported: "Thuật toán tạo mã không được hỗ trợ"
+      Invalid: "Mã không hợp lệ"
+    Password:
+      NotFound: "Không tìm thấy mật khẩu"
+      Empty: "Mật khẩu trống"
+      Invalid: "Mật khẩu không hợp lệ"
+      NotSet: "Người dùng chưa đặt mật khẩu"
+      NotChanged: "Mật khẩu mới không được trùng mật khẩu hiện tại"
+      NotSupported: "Không hỗ trợ mã hóa giá trị băm mật khẩu. Xem https://zitadel.com/docs/concepts/architecture/secrets#hashed-secrets"
+    PasswordComplexityPolicy:
+      NotFound: "Không tìm thấy chính sách mật khẩu"
+      MinLength: "Mật khẩu quá ngắn"
+      MinLengthNotAllowed: "Độ dài tối thiểu đã nhập không được phép"
+      HasLower: "Mật khẩu phải có chữ thường"
+      HasUpper: "Mật khẩu phải có chữ hoa"
+      HasNumber: "Mật khẩu phải có chữ số"
+      HasSymbol: "Mật khẩu phải có ký hiệu"
+    ExternalIDP:
+      Invalid: "IdP bên ngoài không hợp lệ"
+      IDPConfigNotExisting: "Nhà cung cấp IdP không hợp lệ đối với tổ chức này"
+      NotAllowed: "Không cho phép IdP bên ngoài"
+      MinimumExternalIDPNeeded: "Phải thêm ít nhất một IdP"
+      AlreadyExists: "IdP bên ngoài đã được sử dụng"
+      NotFound: "Không tìm thấy IdP bên ngoài"
+      LoginFailed: "Đăng nhập tại IdP bên ngoài thất bại"
+    MFA:
+      OTP:
+        AlreadyReady: "OTP đa yếu tố (mật khẩu dùng một lần) đã được thiết lập"
+        NotExisting: "OTP đa yếu tố (mật khẩu dùng một lần) không tồn tại"
+        NotReady: "OTP đa yếu tố (mật khẩu dùng một lần) chưa sẵn sàng"
+        InvalidCode: "Mã không hợp lệ"
+        Reused: "Mã này đã được sử dụng. Vui lòng chờ mã mới"
+      U2F:
+        NotExisting: "U2F không tồn tại"
+      Passwordless:
+        NotExisting: "Passkey không tồn tại"
+      RecoveryCodes:
+        Empty: "Mã khôi phục trống"
+        InvalidCode: "Mã khôi phục đã cung cấp không hợp lệ"
+        MaxCountExceeded: "Vượt quá số lượng mã khôi phục tối đa"
+        NotReady: "Mã khôi phục chưa sẵn sàng để sử dụng"
+        ConfigInvalid: "Cấu hình mã khôi phục không hợp lệ"
+    WebAuthN:
+      NotFound: "Không tìm thấy token WebAuthN"
+      BeginRegisterFailed: "Không thể bắt đầu đăng ký WebAuthN"
+      MarshalError: "Lỗi khi tuần tự hóa dữ liệu"
+      ErrorOnParseCredential: "Lỗi khi phân tích dữ liệu thông tin xác thực"
+      CreateCredentialFailed: "Lỗi khi tạo thông tin xác thực"
+      BeginLoginFailed: "Không thể bắt đầu đăng nhập WebAuthN"
+      ValidateLoginFailed: "Lỗi khi xác minh thông tin đăng nhập"
+      CloneWarning: "Thông tin xác thực có thể đã bị sao chép"
+    RefreshToken:
+      Invalid: "Refresh Token không hợp lệ"
+      NotFound: "Không tìm thấy Refresh Token"
+  Instance:
+    NotFound: "Không tìm thấy phiên bản hệ thống. Hãy đảm bảo bạn nhập đúng tên miền. Xem https://zitadel.com/docs/apis/introduction#domains"
+    AlreadyExists: "Phiên bản hệ thống đã tồn tại"
+    NotChanged: "Phiên bản hệ thống chưa thay đổi"
+    Member:
+      RolesNotChanged: "Các vai trò chưa thay đổi"
+    MemberInvalid: "Thành viên không hợp lệ"
+    MemberAlreadyExisting: "Thành viên đã tồn tại"
+    MemberNotExisting: "Thành viên không tồn tại"
+    IDMissing: "Thiếu ID"
+    IdpInvalid: "Cấu hình IdP không hợp lệ"
+    IdpNotExisting: "Cấu hình IdP không tồn tại"
+    OIDCConfigInvalid: "Cấu hình IdP OIDC không hợp lệ"
+    IdpIsNotOIDC: "Cấu hình IdP không thuộc loại OIDC"
+    LoginPolicyInvalid: "Chính sách đăng nhập không hợp lệ"
+    LoginPolicyNotExisting: "Chính sách đăng nhập không tồn tại"
+    IdpProviderInvalid: "Nhà cung cấp danh tính không hợp lệ"
+    LoginPolicy:
+      NotFound: "Không tìm thấy chính sách đăng nhập mặc định"
+      NotChanged: "Chính sách đăng nhập mặc định chưa thay đổi"
+      NotExisting: "Chính sách đăng nhập mặc định không tồn tại"
+      AlreadyExists: "Chính sách đăng nhập mặc định đã tồn tại"
+      RedirectURIInvalid: "URI chuyển hướng mặc định không hợp lệ"
+      MFA:
+        AlreadyExists: "Xác thực đa yếu tố đã tồn tại"
+        NotExisting: "Xác thực đa yếu tố không tồn tại"
+        Unspecified: "Xác thực đa yếu tố không hợp lệ"
+      IDP:
+        AlreadyExists: "Nhà cung cấp danh tính đã tồn tại"
+        NotExisting: "Nhà cung cấp danh tính không tồn tại"
+        Invalid: "Nhà cung cấp danh tính không hợp lệ"
+      IDPConfig:
+        AlreadyExists: "Cấu hình nhà cung cấp danh tính đã tồn tại"
+        NotInactive: "Cấu hình nhà cung cấp danh tính không ở trạng thái không hoạt động"
+        NotActive: "Cấu hình nhà cung cấp danh tính không hoạt động"
+    LabelPolicy:
+      NotFound: "Không tìm thấy chính sách thương hiệu riêng mặc định"
+      NotChanged: "Chính sách thương hiệu riêng mặc định chưa thay đổi"
+    MailTemplate:
+      NotFound: "Không tìm thấy mẫu email mặc định"
+      NotChanged: "Mẫu email mặc định chưa thay đổi"
+      AlreadyExists: "Mẫu email mặc định đã tồn tại"
+      Invalid: "Mẫu email mặc định không hợp lệ"
+    CustomMessageText:
+      NotFound: "Không tìm thấy nội dung thông báo mặc định"
+      NotChanged: "Nội dung thông báo mặc định chưa thay đổi"
+      AlreadyExists: "Nội dung thông báo mặc định đã tồn tại"
+      Invalid: "Nội dung thông báo mặc định không hợp lệ"
+    PasswordComplexityPolicy:
+      NotFound: "Không tìm thấy chính sách độ phức tạp mật khẩu mặc định"
+      NotExisting: "Chính sách độ phức tạp mật khẩu mặc định không tồn tại"
+      AlreadyExists: "Chính sách độ phức tạp mật khẩu mặc định đã tồn tại"
+      Empty: "Chính sách độ phức tạp mật khẩu mặc định trống"
+      NotChanged: "Chính sách độ phức tạp mật khẩu mặc định chưa thay đổi"
+    PasswordAgePolicy:
+      NotFound: "Không tìm thấy chính sách thời hạn mật khẩu mặc định"
+      NotExisting: "Chính sách thời hạn mật khẩu mặc định không tồn tại"
+      AlreadyExists: "Chính sách thời hạn mật khẩu mặc định đã tồn tại"
+      Empty: "Chính sách thời hạn mật khẩu mặc định trống"
+      NotChanged: "Chính sách thời hạn mật khẩu mặc định chưa thay đổi"
+    PasswordLockoutPolicy:
+      NotFound: "Không tìm thấy chính sách khóa do mật khẩu mặc định"
+      NotExisting: "Chính sách khóa do mật khẩu mặc định không tồn tại"
+      AlreadyExists: "Chính sách khóa do mật khẩu mặc định đã tồn tại"
+      Empty: "Chính sách khóa do mật khẩu mặc định trống"
+      NotChanged: "Chính sách khóa do mật khẩu mặc định chưa thay đổi"
+    DomainPolicy:
+      NotFound: "Không tìm thấy chính sách tên miền tổ chức"
+      Empty: "Chính sách tên miền tổ chức trống"
+      NotExisting: "Chính sách tên miền tổ chức không tồn tại"
+      AlreadyExists: "Chính sách tên miền tổ chức đã tồn tại"
+      NotChanged: "Chính sách tên miền tổ chức chưa thay đổi"
+    NotificationPolicy:
+      NotFound: "Không tìm thấy chính sách thông báo mặc định"
+      NotChanged: "Chính sách thông báo mặc định chưa thay đổi"
+      AlreadyExists: "Chính sách thông báo mặc định đã tồn tại"
+  Org:
+    AlreadyExists: "Tên hoặc ID tổ chức đã được sử dụng"
+    Invalid: "Tổ chức không hợp lệ"
+    AlreadyDeactivated: "Tổ chức đã bị vô hiệu hóa"
+    AlreadyActive: "Tổ chức đã được kích hoạt"
+    Empty: "Tổ chức trống"
+    NotFound: "Không tìm thấy tổ chức"
+    NotActive: "Tổ chức không hoạt động"
+    NotChanged: "Tổ chức chưa thay đổi"
+    DefaultOrgNotDeletable: "Không được xóa tổ chức mặc định"
+    ZitadelOrgNotDeletable: "Không được xóa tổ chức chứa dự án Zitadel"
+    InvalidDomain: "Tên miền không hợp lệ"
+    DomainMissing: "Thiếu tên miền"
+    DomainNotOnOrg: "Tên miền không tồn tại trong tổ chức"
+    DomainNotVerified: "Tên miền chưa được xác minh"
+    DomainAlreadyVerified: "Tên miền đã được xác minh"
+    DomainVerificationTypeInvalid: "Loại xác minh tên miền không hợp lệ"
+    DomainVerificationMissing: "Chưa bắt đầu xác minh tên miền"
+    DomainVerificationFailed: "Xác minh tên miền thất bại"
+    DomainVerificationTXTNotFound: "Không tìm thấy bản ghi TXT _zitadel-challenge cho tên miền. Kiểm tra xem bạn đã thêm bản ghi vào máy chủ DNS hay chưa hoặc chờ bản ghi mới được cập nhật."
+    DomainVerificationTXTNoMatch: "Đã tìm thấy bản ghi TXT _zitadel-challenge cho tên miền nhưng nội dung token không chính xác. Kiểm tra xem bạn đã thêm đúng token vào máy chủ DNS hay chưa hoặc chờ bản ghi mới được cập nhật."
+    DomainVerificationHTTPNotFound: "Không tìm thấy tệp chứa challenge tại URL dự kiến. Kiểm tra xem tệp đã được tải lên đúng vị trí và có quyền đọc hay chưa."
+    DomainVerificationHTTPNoMatch: "Đã tìm thấy tệp chứa challenge tại URL dự kiến nhưng nội dung token không chính xác. Hãy kiểm tra nội dung tệp."
+    DomainVerificationTimeout: "Truy vấn máy chủ DNS đã hết thời gian chờ"
+    PrimaryDomainNotDeletable: "Không được xóa tên miền tổ chức"
+    DomainNotFound: "Không tìm thấy tên miền"
+    MemberIDMissing: "Thiếu ID thành viên"
+    MemberNotFound: "Không tìm thấy thành viên tổ chức"
+    InvalidMember: "Thành viên tổ chức không hợp lệ"
+    UserIDMissing: "Thiếu ID người dùng"
+    PolicyAlreadyExists: "Chính sách đã tồn tại"
+    PolicyNotExisting: "Chính sách không tồn tại"
+    IdpInvalid: "Cấu hình IdP không hợp lệ"
+    IdpNotExisting: "Cấu hình IdP không tồn tại"
+    OIDCConfigInvalid: "Cấu hình IdP OIDC không hợp lệ"
+    IdpIsNotOIDC: "Cấu hình IdP không thuộc loại OIDC"
+    Domain:
+      AlreadyExists: "Tên miền đã tồn tại"
+      InvalidCharacter: "Tên miền chỉ cho phép ký tự chữ và số, dấu chấm và dấu gạch nối"
+      EmptyString: "Các ký tự không phải chữ hoặc số không hợp lệ đã được thay bằng khoảng trống, khiến tên miền trở thành chuỗi rỗng"
+    LoginPolicy:
+      NotFound: "Không tìm thấy chính sách đăng nhập"
+      Invalid: "Chính sách đăng nhập không hợp lệ"
+      RedirectURIInvalid: "URI chuyển hướng mặc định không hợp lệ"
+      NotExisting: "Chính sách đăng nhập không tồn tại"
+      AlreadyExists: "Chính sách đăng nhập đã tồn tại"
+      IdpProviderAlreadyExisting: "Nhà cung cấp danh tính đã tồn tại"
+      IdpProviderNotExisting: "Nhà cung cấp danh tính không tồn tại"
+      RegistrationNotAllowed: "Không cho phép đăng ký"
+      UsernamePasswordNotAllowed: "Không cho phép đăng nhập bằng tên người dùng và mật khẩu"
+      MFA:
+        AlreadyExists: "Xác thực đa yếu tố đã tồn tại"
+        NotExisting: "Xác thực đa yếu tố không tồn tại"
+        Unspecified: "Xác thực đa yếu tố không hợp lệ"
+    MailTemplate:
+      NotFound: "Không tìm thấy mẫu email mặc định"
+      NotChanged: "Mẫu email mặc định chưa thay đổi"
+      AlreadyExists: "Mẫu email mặc định đã tồn tại"
+      Invalid: "Mẫu email mặc định không hợp lệ"
+    CustomMessageText:
+      NotFound: "Không tìm thấy nội dung thông báo mặc định"
+      NotChanged: "Nội dung thông báo mặc định chưa thay đổi"
+      AlreadyExists: "Nội dung thông báo mặc định đã tồn tại"
+      Invalid: "Nội dung thông báo mặc định không hợp lệ"
+    PasswordComplexityPolicy:
+      NotFound: "Không tìm thấy chính sách độ phức tạp mật khẩu"
+      Empty: "Chính sách độ phức tạp mật khẩu trống"
+      NotExisting: "Chính sách độ phức tạp mật khẩu không tồn tại"
+      AlreadyExists: "Chính sách độ phức tạp mật khẩu đã tồn tại"
+    PasswordLockoutPolicy:
+      NotFound: "Không tìm thấy chính sách khóa do mật khẩu"
+      Empty: "Chính sách khóa do mật khẩu trống"
+      NotExisting: "Chính sách khóa do mật khẩu không tồn tại"
+      AlreadyExists: "Chính sách khóa do mật khẩu đã tồn tại"
+    PasswordAgePolicy:
+      NotFound: "Không tìm thấy chính sách thời hạn mật khẩu"
+      Empty: "Chính sách thời hạn mật khẩu trống"
+      NotExisting: "Chính sách thời hạn mật khẩu không tồn tại"
+      AlreadyExists: "Chính sách thời hạn mật khẩu đã tồn tại"
+    NotificationPolicy:
+      NotFound: "Không tìm thấy chính sách thông báo"
+      NotChanged: "Chính sách thông báo chưa thay đổi"
+      AlreadyExists: "Chính sách thông báo đã tồn tại"
+    LabelPolicy:
+      NotFound: "Không tìm thấy chính sách thương hiệu riêng"
+      NotChanged: "Chính sách thương hiệu riêng chưa thay đổi"
+    IDPConfig:
+      NotExisting: "Cấu hình nhà cung cấp danh tính không tồn tại"
+  Project:
+    ProjectIDMissing: "Thiếu ID dự án"
+    AlreadyExists: "Dự án đã tồn tại trong tổ chức"
+    OrgNotExisting: "Tổ chức không tồn tại"
+    UserNotExisting: "Người dùng không tồn tại"
+    CouldNotGenerateClientSecret: "Không thể tạo Client Secret"
+    Invalid: "Dự án không hợp lệ"
+    NotActive: "Dự án không hoạt động"
+    NotInactive: "Dự án chưa bị vô hiệu hóa"
+    NotFound: "Không tìm thấy dự án"
+    UserIDMissing: "Thiếu ID người dùng"
+    Member:
+      NotFound: "Không tìm thấy thành viên dự án"
+      Invalid: "Thành viên dự án không hợp lệ"
+      AlreadyExists: "Thành viên dự án đã tồn tại"
+      NotExisting: "Thành viên dự án không tồn tại"
+    MinimumOneRoleNeeded: "Phải thêm ít nhất một vai trò"
+    Role:
+      AlreadyExists: "Vai trò đã tồn tại"
+      Invalid: "Vai trò không hợp lệ"
+      NotExisting: "Vai trò không tồn tại"
+    IDMissing: "Thiếu ID"
+    App:
+      AlreadyExists: "Ứng dụng đã tồn tại"
+      NotFound: "Không tìm thấy ứng dụng"
+      Invalid: "Ứng dụng không hợp lệ"
+      NotExisting: "Ứng dụng không tồn tại"
+      NotActive: "Ứng dụng không hoạt động"
+      NotInactive: "Ứng dụng không ở trạng thái không hoạt động"
+      OIDCConfigInvalid: "Cấu hình OIDC không hợp lệ"
+      APIConfigInvalid: "Cấu hình API không hợp lệ"
+      SAMLConfigInvalid: "Cấu hình SAML không hợp lệ"
+      IsNotOIDC: "Ứng dụng không thuộc loại OIDC"
+      IsNotAPI: "Ứng dụng không thuộc loại API"
+      IsNotSAML: "Ứng dụng không thuộc loại SAML"
+      SAMLMetadataMissing: "Thiếu metadata SAML"
+      SAMLMetadataFormat: "Lỗi định dạng metadata SAML"
+      SAMLEntityIDAlreadyExisting: "SAML EntityID đã tồn tại"
+      OIDCAuthMethodNoSecret: "Phương thức xác thực OIDC đã chọn không yêu cầu khóa bí mật"
+      APIAuthMethodNoSecret: "Phương thức xác thực API đã chọn không yêu cầu khóa bí mật"
+      AuthMethodNoPrivateKeyJWT: "Phương thức xác thực đã chọn không yêu cầu khóa"
+      ClientSecretInvalid: "Client Secret không hợp lệ"
+      Key:
+        AlreadyExisting: "Khóa ứng dụng đã tồn tại"
+        NotFound: "Không tìm thấy khóa ứng dụng"
+    RequiredFieldsMissing: "Thiếu một số trường bắt buộc"
+    Grant:
+      AlreadyExists: "Cấp quyền dự án đã tồn tại"
+      NotFound: "Không tìm thấy cấp quyền dự án"
+      Invalid: "Cấp quyền dự án không hợp lệ"
+      NotExisting: "Cấp quyền dự án không tồn tại"
+      HasNotExistingRole: "Một vai trò không tồn tại trong dự án"
+      NotActive: "Cấp quyền dự án không hoạt động"
+      NotInactive: "Cấp quyền dự án không ở trạng thái không hoạt động"
+  Policy:
+    AlreadyExists: "Chính sách đã tồn tại"
+    Label:
+      Invalid:
+        PrimaryColor: "Màu chủ đạo không phải giá trị màu Hex hợp lệ"
+        BackgroundColor: "Màu nền không phải giá trị màu Hex hợp lệ"
+        WarnColor: "Màu cảnh báo không phải giá trị màu Hex hợp lệ"
+        FontColor: "Màu chữ không phải giá trị màu Hex hợp lệ"
+        PrimaryColorDark: "Màu chủ đạo (chế độ tối) không phải giá trị màu Hex hợp lệ"
+        BackgroundColorDark: "Màu nền (chế độ tối) không phải giá trị màu Hex hợp lệ"
+        WarnColorDark: "Màu cảnh báo (chế độ tối) không phải giá trị màu Hex hợp lệ"
+        FontColorDark: "Màu chữ (chế độ tối) không phải giá trị màu Hex hợp lệ"
+  UserGrant:
+    AlreadyExists: "Cấp quyền người dùng đã tồn tại"
+    NotFound: "Không tìm thấy cấp quyền người dùng"
+    Invalid: "Cấp quyền người dùng không hợp lệ"
+    NotChanged: "Cấp quyền người dùng chưa thay đổi"
+    IDMissing: "Thiếu ID"
+    NoPermissionForProject: "Người dùng không có quyền trên dự án này"
+    RoleKeyNotFound: "Không tìm thấy vai trò"
+  Member:
+    AlreadyExists: "Thành viên đã tồn tại"
+  IDPConfig:
+    AlreadyExists: "Cấu hình IdP có tên này đã tồn tại"
+    NotExisting: "Cấu hình nhà cung cấp danh tính không tồn tại"
+  Changes:
+    NotFound: "Không tìm thấy lịch sử"
+    AuditRetention: "Lịch sử nằm ngoài thời hạn lưu giữ nhật ký kiểm toán"
+  Token:
+    NotFound: "Không tìm thấy token"
+    Invalid: "Token không hợp lệ"
+  UserSession:
+    NotFound: "Không tìm thấy phiên người dùng"
+  Key:
+    NotFound: "Không tìm thấy khóa"
+    ExpireBeforeNow: "Ngày hết hạn nằm trong quá khứ"
+  Login:
+    LoginPolicy:
+      MFA:
+        ForceAndNotConfigured: "Xác thực đa yếu tố được đặt là bắt buộc nhưng chưa cấu hình nhà cung cấp khả dụng. Vui lòng liên hệ quản trị viên hệ thống."
+  Step:
+    Started:
+      AlreadyExists: "Bước bắt đầu đã tồn tại"
+    Done:
+      AlreadyExists: "Bước hoàn tất đã tồn tại"
+  CustomText:
+    AlreadyExists: "Nội dung tùy chỉnh đã tồn tại"
+    Invalid: "Nội dung tùy chỉnh không hợp lệ"
+    NotFound: "Không tìm thấy nội dung tùy chỉnh"
+  TranslationFile:
+    ReadError: "Lỗi khi đọc tệp bản dịch"
+    MergeError: "Không thể hợp nhất tệp bản dịch với các bản dịch tùy chỉnh"
+    NotFound: "Tệp bản dịch không tồn tại"
+  Metadata:
+    NotFound: "Không tìm thấy siêu dữ liệu"
+    NoData: "Danh sách siêu dữ liệu trống"
+    Invalid: "Siêu dữ liệu không hợp lệ"
+    KeyNotExisting: "Một hoặc nhiều khóa không tồn tại"
+  Action:
+    Invalid: "Hành động không hợp lệ"
+    NotFound: "Không tìm thấy hành động"
+    NotActive: "Hành động không hoạt động"
+    NotInactive: "Hành động không ở trạng thái không hoạt động"
+    MaxAllowed: "Không được phép thêm hành động đang hoạt động"
+    NotEnabled: "Tính năng \"Action\" chưa được bật"
+  Flow:
+    FlowTypeMissing: "Thiếu FlowType"
+    Empty: "Luồng đã trống"
+    WrongTriggerType: "TriggerType không hợp lệ"
+    NoChanges: "Không có thay đổi"
+    ActionIDsNotExist: "Các ActionID không tồn tại"
+  Query:
+    CloseRows: "Không thể hoàn tất câu lệnh SQL"
+    SQLStatement: "Không thể tạo câu lệnh SQL"
+    InvalidRequest: "Yêu cầu không hợp lệ"
+    TooManyNestingLevels: "Quá nhiều cấp truy vấn lồng nhau (tối đa 20)"
+    LimitExceeded: "Đã vượt quá giới hạn"
+  Quota:
+    AlreadyExists: "Hạn mức cho đơn vị này đã tồn tại"
+    NotFound: "Không tìm thấy hạn mức cho đơn vị này"
+    Invalid:
+      CallURL: "URL gọi hạn mức không hợp lệ"
+      Percent: "Tỷ lệ phần trăm hạn mức nhỏ hơn 1"
+      Unimplemented: "Hạn mức chưa được triển khai cho đơn vị này"
+      Amount: "Số lượng hạn mức nhỏ hơn 1"
+      ResetInterval: "Khoảng thời gian đặt lại hạn mức ngắn hơn một phút"
+      Noop: "Hạn mức không giới hạn mà không có thông báo sẽ không có tác dụng"
+    Access:
+      Exhausted: "Đã sử dụng hết hạn mức yêu cầu đã xác thực"
+    Execution:
+      Exhausted: "Đã sử dụng hết hạn mức số giây thực thi"
+  LogStore:
+    Access:
+      StorageFailed: "Không thể lưu nhật ký truy cập vào cơ sở dữ liệu"
+      ScanFailed: "Không thể truy vấn mức sử dụng yêu cầu đã xác thực"
+    Execution:
+      StorageFailed: "Không thể lưu nhật ký thực thi hành động vào cơ sở dữ liệu"
+      ScanFailed: "Không thể truy vấn mức sử dụng số giây thực thi hành động"
+  Session:
+    IDMissing: "Thiếu ID phiên đăng nhập"
+    NotFound: "Không tìm thấy phiên đăng nhập"
+    NotExisting: "Phiên không tồn tại"
+    Terminated: "Phiên đã kết thúc"
+    Expired: "Phiên đã hết hạn"
+    PositiveLifetime: "Thời hạn phiên không được nhỏ hơn 0"
+    Token:
+      Invalid: "Token phiên không hợp lệ"
+    WebAuthN:
+      NoChallenge: "Phiên không có WebAuthN challenge"
+  Intent:
+    IDPMissing: "Thiếu ID IdP trong yêu cầu"
+    IDPInvalid: "IdP không hợp lệ đối với yêu cầu"
+    ResponseInvalid: "Phản hồi IdP không hợp lệ"
+    MissingSingleMappingAttribute: "Phản hồi IdP không chứa thuộc tính ánh xạ hoặc chứa nhiều hơn một giá trị"
+    SuccessURLMissing: "Thiếu URL thành công trong yêu cầu"
+    FailureURLMissing: "Thiếu URL thất bại trong yêu cầu"
+    StateMissing: "Thiếu tham số state trong yêu cầu"
+    NotStarted: "Yêu cầu Intent chưa bắt đầu hoặc đã kết thúc"
+    NotSucceeded: "Yêu cầu Intent chưa thành công"
+    Expired: "Yêu cầu Intent đã hết hạn"
+    TokenCreationFailed: "Không thể tạo token"
+    InvalidToken: "Token Intent không hợp lệ"
+    OtherUser: "Intent dành cho người dùng khác"
+  AuthRequest:
+    AlreadyExists: "Yêu cầu xác thực đã tồn tại"
+    NotExisting: "Yêu cầu xác thực không tồn tại"
+    WrongLoginClient: "Yêu cầu xác thực do ứng dụng đăng nhập khác tạo"
+    AlreadyHandled: "Yêu cầu xác thực đã được xử lý"
+    NotAuthenticated: "Người dùng chưa được xác thực"
+  OIDCSession:
+    RefreshTokenInvalid: "Refresh Token không hợp lệ"
+    Token:
+      Invalid: "Token không hợp lệ"
+      Expired: "Token đã hết hạn"
+    InvalidClient: "Token không được cấp cho ứng dụng này"
+  SAMLRequest:
+    AlreadyExists: "SAMLRequest đã tồn tại"
+    NotExisting: "SAMLRequest không tồn tại"
+    WrongLoginClient: "SAMLRequest do ứng dụng đăng nhập khác tạo"
+    AlreadyHandled: "SAMLRequest đã được xử lý"
+  SAMLSession:
+    InvalidClient: "SAMLResponse không được cấp cho ứng dụng này"
+  DeviceAuth:
+    NotFound: "Yêu cầu ủy quyền thiết bị không tồn tại"
+    AlreadyHandled: "Yêu cầu ủy quyền thiết bị đã được xử lý"
+  Feature:
+    NotExisting: "Tính năng không tồn tại"
+    TypeNotSupported: "Loại tính năng không được hỗ trợ"
+    InvalidValue: "Giá trị không hợp lệ đối với tính năng này"
+  Target:
+    Invalid: "Đích không hợp lệ"
+    NoTimeout: "Đích chưa có thời gian chờ"
+    InvalidURL: "URL của đích không hợp lệ"
+    NotFound: "Không tìm thấy đích"
+    InvalidExpirationDate: "Ngày hết hạn khóa phải nằm trong tương lai"
+    PublicKeyExpired: "Khóa công khai của đích đã hết hạn"
+    PublicKeyActive: "Không thể xóa khóa công khai đang hoạt động của đích"
+    InvalidPublicKey: "Khóa công khai không hợp lệ. Phải là khóa công khai RSA hoặc ECDSA định dạng PKCS#8 được mã hóa PEM"
+  Execution:
+    ConditionInvalid: "Điều kiện thực thi không hợp lệ"
+    Invalid: "Thực thi không hợp lệ"
+    NotFound: "Không tìm thấy thực thi"
+    IncludeNotFound: "Không tìm thấy Include"
+    NoTargets: "Chưa xác định đích nào"
+    Failed: "Thực thi thất bại"
+    ResponseIsNotValidJSON: "Phản hồi không phải JSON hợp lệ"
+    MissingEncryptionKey: "Không tìm thấy khóa mã hóa cho đích"
+  UserSchema:
+    NotEnabled: "Tính năng \"User Schema\" chưa được bật"
+    Type:
+      Missing: "Thiếu loại lược đồ người dùng"
+      AlreadyExists: "Loại lược đồ người dùng đã tồn tại"
+    Authenticator:
+      Invalid: "Loại trình xác thực không hợp lệ"
+    NotActive: "Lược đồ người dùng không hoạt động"
+    NotInactive: "Lược đồ người dùng không ở trạng thái không hoạt động"
+    NotExists: "Lược đồ người dùng không tồn tại"
+    ID:
+      Missing: "Thiếu ID lược đồ người dùng"
+    Invalid: "Lược đồ người dùng không hợp lệ"
+    Data:
+      Invalid: "Dữ liệu không hợp lệ đối với lược đồ người dùng"
+  TokenExchange:
+    Token:
+      Missing: "Thiếu token"
+      Invalid: "Token không hợp lệ"
+      TypeMissing: "Thiếu loại token"
+      TypeNotAllowed: "Loại token không được phép"
+      TypeNotSupported: "Loại token không được hỗ trợ"
+      NotForAPI: "Không cho phép token mạo danh đối với API"
+    Impersonation:
+      PolicyDisabled: "Tính năng mạo danh bị tắt trong chính sách bảo mật của phiên bản hệ thống"
+  WebKey:
+    ActiveDelete: "Không thể xóa khóa web đang hoạt động"
+    Config: "Cấu hình khóa web không hợp lệ"
+    Duplicate: "ID khóa web không duy nhất"
+    NoActive: "Không tìm thấy khóa web đang hoạt động"
+    NotFound: "Không tìm thấy khóa web"
+  IDP:
+    InvalidSearchQuery: "Truy vấn tìm kiếm không hợp lệ"
+    ClientIDMissing: "Thiếu ClientID"
+    TeamIDMissing: "Thiếu TeamID"
+    KeyIDMissing: "Thiếu KeyID"
+    PrivateKeyMissing: "Thiếu khóa riêng tư"
+    InvalidPrivateKey: "Định dạng khóa riêng tư không hợp lệ"
+AggregateTypes:
+  action: "Hành động"
+  instance: "Phiên bản hệ thống"
+  key_pair: "Cặp khóa"
+  org: "Tổ chức"
+  project: "Dự án"
+  user: "Người dùng"
+  usergrant: "Cấp quyền người dùng"
+  quota: "Hạn mức"
+  feature: "Tính năng"
+  target: "Đích"
+  execution: "Thực thi"
+  user_schema: "Lược đồ người dùng"
+  auth_request: "Yêu cầu xác thực"
+  device_auth: "Xác thực thiết bị"
+  idpintent: "Yêu cầu IdP"
+  limits: "Giới hạn"
+  milestone: "Cột mốc"
+  oidc_session: "Phiên OIDC"
+  restrictions: "Hạn chế"
+  system: "Hệ thống"
+  session: "Phiên đăng nhập"
+  web_key: "Khóa web"
+  saml_request: "Yêu cầu SAML"
+  saml_session: "Phiên SAML"
+EventTypes:
+  execution:
+    set: "Đã thiết lập Thực thi"
+    removed: "Đã xóa Thực thi"
+  target:
+    added: "Đã tạo Đích"
+    changed: "Đã thay đổi Đích"
+    removed: "Đã xóa Đích"
+  user:
+    added: "Đã thêm Người dùng"
+    notification:
+      rejected: "Thông báo bị từ chối"
+    selfregistered: "Người dùng đã tự đăng ký"
+    initialization:
+      code:
+        added: "Đã tạo Mã khởi tạo"
+        sent: "Đã gửi Mã khởi tạo"
+      check:
+        succeeded: "Kiểm tra khởi tạo thành công"
+        failed: "Kiểm tra khởi tạo thất bại"
+    token:
+      added: "Đã tạo Access Token"
+      v2.added: "Đã tạo Access Token"
+      removed: "Đã xóa Access Token"
+    impersonated: "Người dùng đã bị mạo danh"
+    username:
+      reserved: "Tên người dùng đã được dành riêng"
+      released: "Tên người dùng đã được giải phóng"
+      changed: "Đã thay đổi Tên người dùng"
+    email:
+      reserved: "Địa chỉ email đã được dành riêng"
+      released: "Địa chỉ email đã được giải phóng"
+      changed: "Đã thay đổi Địa chỉ email"
+      verified: "Đã xác minh Địa chỉ email"
+      verification:
+        failed: "Xác minh địa chỉ email thất bại"
+      code:
+        added: "Đã tạo Mã xác minh địa chỉ email"
+        sent: "Đã gửi Mã xác minh địa chỉ email"
+    machine:
+      added: "Đã thêm Người dùng kỹ thuật"
+      changed: "Đã thay đổi Người dùng kỹ thuật"
+      key:
+        added: "Đã thêm Khóa"
+        removed: "Đã xóa Khóa"
+      secret:
+        set: "Đã thiết lập Khóa bí mật"
+        updated: "Đã cập nhật Giá trị băm khóa bí mật"
+        removed: "Đã xóa Khóa bí mật"
+        check:
+          succeeded: "Kiểm tra khóa bí mật thành công"
+          failed: "Kiểm tra khóa bí mật thất bại"
+    human:
+      added: "Đã thêm Cá nhân"
+      selfregistered: "Cá nhân đã tự đăng ký"
+      avatar:
+        added: "Đã thêm Ảnh đại diện"
+        removed: "Đã xóa Ảnh đại diện"
+      initialization:
+        code:
+          added: "Đã tạo Mã khởi tạo"
+          sent: "Đã gửi Mã khởi tạo"
+        check:
+          succeeded: "Kiểm tra khởi tạo thành công"
+          failed: "Kiểm tra khởi tạo thất bại"
+      invite:
+        code:
+          added: "Đã tạo Mã mời"
+          sent: "Đã gửi Mã mời"
+        check:
+          succeeded: "Kiểm tra lời mời thành công"
+          failed: "Kiểm tra lời mời thất bại"
+      username:
+        reserved: "Tên người dùng đã được dành riêng"
+        released: "Tên người dùng đã được giải phóng"
+      email:
+        changed: "Đã thay đổi Địa chỉ email"
+        verified: "Đã xác minh Địa chỉ email"
+        verification:
+          failed: "Xác minh địa chỉ email thất bại"
+        code:
+          added: "Đã tạo Mã xác minh địa chỉ email"
+          sent: "Đã gửi Mã xác minh địa chỉ email"
+      password:
+        changed: "Đã thay đổi Mật khẩu"
+        code:
+          added: "Đã tạo Mã mật khẩu"
+          sent: "Đã gửi Mã mật khẩu"
+        check:
+          succeeded: "Kiểm tra mật khẩu thành công"
+          failed: "Kiểm tra mật khẩu thất bại"
+        change:
+          sent: "Đã gửi Thay đổi mật khẩu"
+        hash:
+          updated: "Đã cập nhật Giá trị băm mật khẩu"
+      externallogin:
+        check:
+          succeeded: "Đăng nhập bên ngoài thành công"
+      externalidp:
+        added: "Đã thêm IdP bên ngoài"
+        removed: "Đã xóa IdP bên ngoài"
+        cascade:
+          removed: "Đã xóa dây chuyền IdP bên ngoài"
+        id:
+          migrated: "ID người dùng bên ngoài của IdP đã được di chuyển"
+      phone:
+        changed: "Đã thay đổi Số điện thoại"
+        verified: "Đã xác minh Số điện thoại"
+        verification:
+          failed: "Xác minh số điện thoại thất bại"
+        code:
+          added: "Đã tạo Mã xác minh số điện thoại"
+          sent: "Đã gửi Mã xác minh số điện thoại"
+        removed: "Đã xóa Số điện thoại"
+      profile:
+        changed: "Đã thay đổi Hồ sơ người dùng"
+      address:
+        changed: "Đã thay đổi Địa chỉ người dùng"
+      mfa:
+        otp:
+          added: "Đã thêm OTP đa yếu tố"
+          verified: "Đã xác minh OTP đa yếu tố"
+          removed: "Đã xóa OTP đa yếu tố"
+          check:
+            succeeded: "Kiểm tra OTP đa yếu tố thành công"
+            failed: "Kiểm tra OTP đa yếu tố thất bại"
+            reused: "Mã OTP đa yếu tố đã được sử dụng lại"
+          sms:
+            added: "Đã thêm OTP SMS đa yếu tố"
+            removed: "Đã xóa OTP SMS đa yếu tố"
+            code:
+              added: "Đã thêm Mã OTP SMS đa yếu tố"
+              sent: "Đã gửi Mã OTP SMS đa yếu tố"
+            check:
+              succeeded: "Kiểm tra OTP SMS đa yếu tố thành công"
+              failed: "Kiểm tra OTP SMS đa yếu tố thất bại"
+          email:
+            added: "Đã thêm OTP email đa yếu tố"
+            removed: "Đã xóa OTP email đa yếu tố"
+            code:
+              added: "Đã thêm Mã OTP email đa yếu tố"
+              sent: "Đã gửi Mã OTP email đa yếu tố"
+            check:
+              succeeded: "Kiểm tra OTP email đa yếu tố thành công"
+              failed: "Kiểm tra OTP email đa yếu tố thất bại"
+        u2f:
+          token:
+            added: "Đã thêm Token U2F đa yếu tố"
+            verified: "Đã xác minh Token U2F đa yếu tố"
+            removed: "Đã xóa Token U2F đa yếu tố"
+            begin:
+              login: "Đã bắt đầu kiểm tra U2F đa yếu tố"
+            check:
+              succeeded: "Kiểm tra U2F đa yếu tố thành công"
+              failed: "Kiểm tra U2F đa yếu tố thất bại"
+            signcount:
+              changed: "Đã thay đổi Giá trị kiểm tra của token U2F đa yếu tố"
+        init:
+          skipped: "Đã bỏ qua khởi tạo xác thực đa yếu tố"
+      passwordless:
+        token:
+          added: "Đã thêm Token đăng nhập Passkey"
+          verified: "Đã xác minh Token đăng nhập Passkey"
+          removed: "Đã xóa Token đăng nhập Passkey"
+          begin:
+            login: "Đã bắt đầu kiểm tra đăng nhập Passkey"
+          check:
+            succeeded: "Kiểm tra đăng nhập Passkey thành công"
+            failed: "Kiểm tra đăng nhập Passkey thất bại"
+          signcount:
+            changed: "Đã thay đổi Giá trị kiểm tra của token đăng nhập Passkey"
+        initialization:
+          code:
+            added: "Đã thêm Mã khởi tạo Passkey"
+            sent: "Đã gửi Mã khởi tạo Passkey"
+            requested: "Đã yêu cầu Mã khởi tạo Passkey"
+            check:
+              succeeded: "Đã kiểm tra thành công mã khởi tạo Passkey"
+              failed: "Kiểm tra mã khởi tạo Passkey thất bại"
+      signed:
+        out: "Người dùng đã đăng xuất"
+      refresh:
+        token:
+          added: "Đã tạo Refresh Token"
+          renewed: "Đã gia hạn Refresh Token"
+          removed: "Đã xóa Refresh Token"
+    locked: "Đã khóa Người dùng"
+    unlocked: "Đã mở khóa Người dùng"
+    deactivated: "Đã vô hiệu hóa Người dùng"
+    reactivated: "Đã kích hoạt lại Người dùng"
+    removed: "Đã xóa Người dùng"
+    password:
+      changed: "Đã thay đổi Mật khẩu"
+      code:
+        added: "Đã tạo Mã mật khẩu"
+        sent: "Đã gửi Mã mật khẩu"
+      check:
+        succeeded: "Kiểm tra mật khẩu thành công"
+        failed: "Kiểm tra mật khẩu thất bại"
+    phone:
+      changed: "Đã thay đổi Số điện thoại"
+      verified: "Đã xác minh Số điện thoại"
+      verification:
+        failed: "Xác minh số điện thoại thất bại"
+      code:
+        added: "Đã tạo Mã xác minh số điện thoại"
+        sent: "Đã gửi Mã xác minh số điện thoại"
+    profile:
+      changed: "Đã thay đổi Hồ sơ người dùng"
+    address:
+      changed: "Đã thay đổi Địa chỉ người dùng"
+    mfa:
+      otp:
+        added: "Đã thêm OTP đa yếu tố"
+        verified: "Đã xác minh OTP đa yếu tố"
+        removed: "Đã xóa OTP đa yếu tố"
+        check:
+          succeeded: "Kiểm tra OTP đa yếu tố thành công"
+          failed: "Kiểm tra OTP đa yếu tố thất bại"
+        init:
+          skipped: "Đã bỏ qua khởi tạo OTP đa yếu tố"
+      init:
+        skipped: "Đã bỏ qua khởi tạo xác thực đa yếu tố"
+    signed:
+      out: "Người dùng đã đăng xuất"
+    grant:
+      added: "Đã thêm Ủy quyền"
+      changed: "Đã thay đổi Ủy quyền"
+      removed: "Đã xóa Ủy quyền"
+      deactivated: "Đã vô hiệu hóa Ủy quyền"
+      reactivated: "Đã kích hoạt lại Ủy quyền"
+      reserved: "Đã dành riêng quyền ủy quyền"
+      released: "Đã giải phóng quyền ủy quyền"
+      cascade:
+        removed: "Đã xóa Ủy quyền"
+        changed: "Đã thay đổi Ủy quyền"
+    metadata:
+      set: "Đã thiết lập Siêu dữ liệu người dùng"
+      removed: "Đã xóa Siêu dữ liệu người dùng"
+      removed.all: "Đã xóa Toàn bộ siêu dữ liệu người dùng"
+    domain:
+      claimed: "Đã xác nhận quyền sở hữu tên miền"
+      claimed.sent: "Đã gửi Thông báo xác nhận quyền sở hữu tên miền"
+    pat:
+      added: "Đã thêm Token truy cập cá nhân"
+      removed: "Đã xóa Token truy cập cá nhân"
+  org:
+    added: "Đã thêm Tổ chức"
+    changed: "Đã thay đổi Tổ chức"
+    deactivated: "Đã vô hiệu hóa Tổ chức"
+    reactivated: "Đã kích hoạt lại Tổ chức"
+    removed: "Đã xóa Tổ chức"
+    domain:
+      added: "Đã thêm Tên miền"
+      verification:
+        added: "Đã thêm Xác minh tên miền"
+        failed: "Xác minh tên miền thất bại"
+      verified: "Đã xác minh Tên miền"
+      removed: "Đã xóa Tên miền"
+      primary:
+        set: "Đã thiết lập Tên miền tổ chức"
+      reserved: "Tên miền đã được dành riêng"
+      released: "Tên miền đã được giải phóng"
+    name:
+      reserved: "Tên tổ chức đã được dành riêng"
+      released: "Tên tổ chức đã được giải phóng"
+    member:
+      added: "Đã thêm Thành viên tổ chức"
+      changed: "Đã thay đổi Thành viên tổ chức"
+      removed: "Đã xóa Thành viên tổ chức"
+      cascade:
+        removed: "Đã xóa dây chuyền Thành viên tổ chức"
+    iam:
+      policy:
+        added: "Đã thêm Chính sách hệ thống"
+        changed: "Đã thay đổi Chính sách hệ thống"
+        removed: "Đã xóa Chính sách hệ thống"
+    idp:
+      config:
+        added: "Đã thêm Cấu hình IdP"
+        changed: "Đã thay đổi Cấu hình IdP"
+        removed: "Đã xóa Cấu hình IdP"
+        deactivated: "Đã vô hiệu hóa Cấu hình IdP"
+        reactivated: "Đã kích hoạt lại Cấu hình IdP"
+      oidc:
+        config:
+          added: "Đã thêm Cấu hình IdP OIDC"
+          changed: "Đã thay đổi Cấu hình IdP OIDC"
+      saml:
+        config:
+          added: "Đã thêm Cấu hình IdP SAML"
+          changed: "Đã thay đổi Cấu hình IdP SAML"
+      jwt:
+        config:
+          added: "Đã thêm Cấu hình IdP JWT"
+          changed: "Đã thay đổi Cấu hình IdP JWT"
+    customtext:
+      set: "Đã thiết lập Nội dung tùy chỉnh"
+      removed: "Đã xóa Nội dung tùy chỉnh"
+      template:
+        removed: "Đã xóa Mẫu nội dung tùy chỉnh"
+    policy:
+      login:
+        added: "Đã thêm Chính sách đăng nhập"
+        changed: "Đã thay đổi Chính sách đăng nhập"
+        removed: "Đã xóa Chính sách đăng nhập"
+        idpprovider:
+          added: "Đã thêm nhà cung cấp danh tính vào chính sách đăng nhập"
+          removed: "Đã xóa nhà cung cấp danh tính khỏi chính sách đăng nhập"
+          cascade:
+            removed: "Đã xóa dây chuyền nhà cung cấp danh tính khỏi chính sách đăng nhập"
+        secondfactor:
+          added: "Đã thêm yếu tố xác thực thứ hai vào chính sách đăng nhập"
+          removed: "Đã xóa yếu tố xác thực thứ hai khỏi chính sách đăng nhập"
+        multifactor:
+          added: "Đã thêm xác thực đa yếu tố vào chính sách đăng nhập"
+          removed: "Đã xóa xác thực đa yếu tố khỏi chính sách đăng nhập"
+      password:
+        complexity:
+          added: "Đã thêm Chính sách độ phức tạp mật khẩu"
+          changed: "Đã thay đổi Chính sách độ phức tạp mật khẩu"
+          removed: "Đã xóa Chính sách độ phức tạp mật khẩu"
+        age:
+          added: "Đã thêm Chính sách thời hạn mật khẩu"
+          changed: "Đã thay đổi Chính sách thời hạn mật khẩu"
+          removed: "Đã xóa Chính sách thời hạn mật khẩu"
+        lockout:
+          added: "Đã thêm Chính sách khóa do mật khẩu"
+          changed: "Đã thay đổi Chính sách khóa do mật khẩu"
+          removed: "Đã xóa Chính sách khóa do mật khẩu"
+      label:
+        added: "Đã thêm Chính sách thương hiệu"
+        changed: "Đã thay đổi Chính sách thương hiệu"
+        activated: "Đã kích hoạt Chính sách thương hiệu"
+        removed: "Đã xóa Chính sách thương hiệu"
+        logo:
+          added: "Đã thêm logo vào chính sách thương hiệu"
+          removed: "Đã xóa logo khỏi chính sách thương hiệu"
+          dark:
+            added: "Đã thêm logo chế độ tối vào chính sách thương hiệu"
+            removed: "Đã xóa logo chế độ tối khỏi chính sách thương hiệu"
+        icon:
+          added: "Đã thêm biểu tượng vào chính sách thương hiệu"
+          removed: "Đã xóa biểu tượng khỏi chính sách thương hiệu"
+          dark:
+            added: "Đã thêm biểu tượng chế độ tối vào chính sách thương hiệu"
+            removed: "Đã xóa biểu tượng chế độ tối khỏi chính sách thương hiệu"
+        font:
+          added: "Đã thêm phông chữ vào chính sách thương hiệu"
+          removed: "Đã xóa phông chữ khỏi chính sách thương hiệu"
+        assets:
+          removed: "Đã xóa tài nguyên khỏi chính sách thương hiệu"
+      privacy:
+        added: "Đã thêm Chính sách bảo mật và điều khoản dịch vụ"
+        changed: "Đã thay đổi Chính sách bảo mật và điều khoản dịch vụ"
+        removed: "Đã xóa Chính sách bảo mật và điều khoản dịch vụ"
+      domain:
+        added: "Đã thêm Chính sách tên miền"
+        changed: "Đã thay đổi Chính sách tên miền"
+        removed: "Đã xóa Chính sách tên miền"
+      lockout:
+        added: "Đã thêm Chính sách khóa tài khoản"
+        changed: "Đã thay đổi Chính sách khóa tài khoản"
+        removed: "Đã xóa Chính sách khóa tài khoản"
+      notification:
+        added: "Đã thêm Chính sách thông báo"
+        changed: "Đã thay đổi Chính sách thông báo"
+        removed: "Đã xóa Chính sách thông báo"
+    flow:
+      trigger_actions:
+        set: "Đã thiết lập Hành động"
+        cascade:
+          removed: "Đã xóa dây chuyền Các hành động"
+        removed: "Đã xóa Các hành động"
+      cleared: "Đã xóa nội dung luồng"
+    mail:
+      template:
+        added: "Đã thêm Mẫu email"
+        changed: "Đã thay đổi Mẫu email"
+        removed: "Đã xóa Mẫu email"
+      text:
+        added: "Đã thêm Nội dung email"
+        changed: "Đã thay đổi Nội dung email"
+        removed: "Đã xóa Nội dung email"
+    metadata:
+      removed: "Đã xóa Siêu dữ liệu"
+      removed.all: "Đã xóa Toàn bộ siêu dữ liệu"
+      set: "Đã thiết lập Siêu dữ liệu"
+  project:
+    added: "Đã thêm Dự án"
+    changed: "Đã thay đổi Dự án"
+    deactivated: "Đã vô hiệu hóa Dự án"
+    reactivated: "Đã kích hoạt lại Dự án"
+    removed: "Đã xóa Dự án"
+    member:
+      added: "Đã thêm Thành viên dự án"
+      changed: "Đã thay đổi Thành viên dự án"
+      removed: "Đã xóa Thành viên dự án"
+      cascade:
+        removed: "Đã xóa dây chuyền Thành viên dự án"
+    role:
+      added: "Đã thêm Vai trò dự án"
+      changed: "Đã thay đổi Vai trò dự án"
+      removed: "Đã xóa Vai trò dự án"
+    grant:
+      added: "Đã thêm Quyền truy cập quản trị"
+      changed: "Đã thay đổi Quyền truy cập quản trị"
+      removed: "Đã xóa Quyền truy cập quản trị"
+      deactivated: "Đã vô hiệu hóa Quyền truy cập quản trị"
+      reactivated: "Đã kích hoạt lại Quyền truy cập quản trị"
+      cascade:
+        changed: "Đã thay đổi Quyền truy cập quản trị"
+      member:
+        added: "Đã thêm Thành viên có quyền truy cập quản trị"
+        changed: "Đã thay đổi Thành viên có quyền truy cập quản trị"
+        removed: "Đã xóa Thành viên có quyền truy cập quản trị"
+        cascade:
+          removed: "Đã xóa dây chuyền Quyền truy cập quản trị"
+    application:
+      added: "Đã thêm Ứng dụng"
+      changed: "Đã thay đổi Ứng dụng"
+      removed: "Đã xóa Ứng dụng"
+      deactivated: "Đã vô hiệu hóa Ứng dụng"
+      reactivated: "Đã kích hoạt lại Ứng dụng"
+      oidc:
+        secret:
+          check:
+            succeeded: "Kiểm tra Client Secret OIDC thành công"
+            failed: "Kiểm tra Client Secret OIDC thất bại"
+        key:
+          added: "Đã thêm Khóa ứng dụng OIDC"
+          removed: "Đã xóa Khóa ứng dụng OIDC"
+      api:
+        secret:
+          check:
+            succeeded: "Kiểm tra khóa bí mật API thành công"
+            failed: "Kiểm tra khóa bí mật API thất bại"
+        key:
+          added: "Đã thêm Khóa ứng dụng"
+          removed: "Đã xóa Khóa ứng dụng"
+      config:
+        saml:
+          added: "Đã thêm Cấu hình SAML"
+          changed: "Đã thay đổi Cấu hình SAML"
+        oidc:
+          added: "Đã thêm Cấu hình OIDC"
+          changed: "Đã thay đổi Cấu hình OIDC"
+          secret:
+            changed: "Đã thay đổi Khóa bí mật OIDC"
+            updated: "Đã cập nhật Giá trị băm khóa bí mật OIDC"
+        api:
+          added: "Đã thêm Cấu hình API"
+          changed: "Đã thay đổi Cấu hình API"
+          secret:
+            changed: "Đã thay đổi Khóa bí mật API"
+            updated: "Đã cập nhật Giá trị băm khóa bí mật API"
+  policy:
+    password:
+      complexity:
+        added: "Đã thêm Chính sách độ phức tạp mật khẩu"
+        changed: "Đã thay đổi Chính sách độ phức tạp mật khẩu"
+      age:
+        added: "Đã thêm Chính sách thời hạn mật khẩu"
+        changed: "Đã thay đổi Chính sách thời hạn mật khẩu"
+      lockout:
+        added: "Đã thêm Chính sách khóa do mật khẩu"
+        changed: "Đã thay đổi Chính sách khóa do mật khẩu"
+  iam:
+    setup:
+      started: "Đã bắt đầu thiết lập Zitadel"
+      done: "Đã hoàn tất thiết lập Zitadel"
+    global:
+      org:
+        set: "Đã thiết lập Tổ chức toàn cục"
+    project:
+      iam:
+        set: "Đã thiết lập Dự án Zitadel"
+    member:
+      added: "Đã thêm Thành viên Zitadel"
+      changed: "Đã thay đổi Thành viên Zitadel"
+      removed: "Đã xóa Thành viên Zitadel"
+      cascade:
+        removed: "Đã xóa dây chuyền Thành viên Zitadel"
+    idp:
+      config:
+        added: "Đã thêm Cấu hình IdP"
+        changed: "Đã thay đổi Cấu hình IdP"
+        removed: "Đã xóa Cấu hình IdP"
+        deactivated: "Đã vô hiệu hóa Cấu hình IdP"
+        reactivated: "Đã kích hoạt lại Cấu hình IdP"
+      oidc:
+        config:
+          added: "Đã thêm Cấu hình IdP OIDC"
+          changed: "Đã thay đổi Cấu hình IdP OIDC"
+      saml:
+        config:
+          added: "Đã thêm Cấu hình IdP SAML"
+          changed: "Đã thay đổi Cấu hình IdP SAML"
+      jwt:
+        config:
+          added: "Đã thêm Cấu hình JWT tới nhà cung cấp danh tính"
+          changed: "Đã xóa Cấu hình JWT từ nhà cung cấp danh tính"
+    customtext:
+      set: "Đã thiết lập Nội dung"
+      removed: "Đã xóa Nội dung"
+    policy:
+      login:
+        added: "Đã thêm Chính sách đăng nhập mặc định"
+        changed: "Đã thay đổi Chính sách đăng nhập mặc định"
+        idpprovider:
+          added: "Đã thêm nhà cung cấp danh tính vào chính sách đăng nhập mặc định"
+          removed: "Đã xóa nhà cung cấp danh tính khỏi chính sách đăng nhập mặc định"
+      label:
+        added: "Đã thêm Chính sách thương hiệu"
+        changed: "Đã thay đổi Chính sách thương hiệu"
+        activated: "Đã kích hoạt Chính sách thương hiệu"
+        logo:
+          added: "Đã thêm logo vào chính sách thương hiệu"
+          removed: "Đã xóa logo khỏi chính sách thương hiệu"
+          dark:
+            added: "Đã thêm logo chế độ tối vào chính sách thương hiệu"
+            removed: "Đã xóa logo chế độ tối khỏi chính sách thương hiệu"
+        icon:
+          added: "Đã thêm biểu tượng vào chính sách thương hiệu"
+          removed: "Đã xóa biểu tượng khỏi chính sách thương hiệu"
+          dark:
+            added: "Đã thêm biểu tượng chế độ tối vào chính sách thương hiệu"
+            removed: "Đã xóa biểu tượng chế độ tối khỏi chính sách thương hiệu"
+        font:
+          added: "Đã thêm phông chữ vào chính sách thương hiệu"
+          removed: "Đã xóa phông chữ khỏi chính sách thương hiệu"
+        assets:
+          removed: "Đã xóa tài nguyên khỏi chính sách thương hiệu"
+    default:
+      language:
+        set: "Đã thiết lập Ngôn ngữ mặc định"
+    oidc:
+      settings:
+        added: "Đã thêm Cấu hình OIDC"
+        changed: "Đã thay đổi Cấu hình OIDC"
+        removed: "Đã xóa Cấu hình OIDC"
+    secret:
+      generator:
+        added: "Đã thêm Trình tạo khóa bí mật"
+        changed: "Đã thay đổi Trình tạo khóa bí mật"
+        removed: "Đã xóa Trình tạo khóa bí mật"
+    smtp:
+      config:
+        added: "Đã thêm Cấu hình SMTP"
+        changed: "Đã thay đổi Cấu hình SMTP"
+        activated: "Đã kích hoạt Cấu hình SMTP"
+        deactivated: "Đã vô hiệu hóa Cấu hình SMTP"
+        removed: "Đã xóa Cấu hình SMTP"
+        password:
+          changed: "Đã thay đổi Khóa bí mật cấu hình SMTP"
+    sms:
+      config:
+        twilio:
+          added: "Đã thêm Nhà cung cấp SMS Twilio"
+          changed: "Đã thay đổi Nhà cung cấp SMS Twilio"
+          token:
+            changed: "Đã thay đổi Token của nhà cung cấp SMS Twilio"
+          removed: "Đã xóa Nhà cung cấp SMS Twilio"
+          activated: "Đã kích hoạt Nhà cung cấp SMS Twilio"
+          deactivated: "Đã vô hiệu hóa Nhà cung cấp SMS Twilio"
+  key_pair:
+    added: "Đã thêm Cặp khóa"
+    certificate:
+      added: "Đã thêm Chứng chỉ"
+  action:
+    added: "Đã thêm Hành động"
+    changed: "Đã thay đổi Hành động"
+    deactivated: "Đã vô hiệu hóa Hành động"
+    reactivated: "Đã kích hoạt lại Hành động"
+    removed: "Đã xóa Hành động"
+  instance:
+    added: "Đã thêm Phiên bản hệ thống"
+    changed: "Đã thay đổi Phiên bản hệ thống"
+    customtext:
+      removed: "Đã xóa Nội dung tùy chỉnh"
+      set: "Đã thiết lập Nội dung tùy chỉnh"
+      template:
+        removed: "Đã xóa Mẫu nội dung tùy chỉnh"
+    default:
+      language:
+        set: "Đã thiết lập Ngôn ngữ mặc định"
+      org:
+        set: "Đã thiết lập Tổ chức mặc định"
+    domain:
+      added: "Đã thêm Tên miền"
+      primary:
+        set: "Đã thiết lập Tên miền chính"
+      removed: "Đã xóa Tên miền"
+    iam:
+      console:
+        set: "Đã thiết lập Ứng dụng Management Console Zitadel"
+      project:
+        set: "Đã thiết lập Dự án Zitadel"
+    mail:
+      template:
+        added: "Đã thêm Mẫu email"
+        changed: "Đã thay đổi Mẫu email"
+      text:
+        added: "Đã thêm Nội dung email"
+        changed: "Đã thay đổi Nội dung email"
+    member:
+      added: "Đã thêm Thành viên phiên bản hệ thống"
+      changed: "Đã thay đổi Thành viên phiên bản hệ thống"
+      removed: "Đã xóa Thành viên phiên bản hệ thống"
+      cascade:
+        removed: "Đã xóa dây chuyền Thành viên phiên bản hệ thống"
+    notification:
+      provider:
+        debug:
+          fileadded: "Đã thêm Nhà cung cấp thông báo gỡ lỗi dạng tệp"
+          filechanged: "Đã thay đổi Nhà cung cấp thông báo gỡ lỗi dạng tệp"
+          fileremoved: "Đã xóa Nhà cung cấp thông báo gỡ lỗi dạng tệp"
+          logadded: "Đã thêm Nhà cung cấp thông báo gỡ lỗi dạng nhật ký"
+          logchanged: "Đã thay đổi Nhà cung cấp thông báo gỡ lỗi dạng nhật ký"
+          logremoved: "Đã xóa Nhà cung cấp thông báo gỡ lỗi dạng nhật ký"
+    oidc:
+      settings:
+        added: "Đã thêm Cài đặt OIDC"
+        changed: "Đã thay đổi Cài đặt OIDC"
+    policy:
+      domain:
+        added: "Đã thêm Chính sách tên miền"
+        changed: "Đã thay đổi Chính sách tên miền"
+      label:
+        activated: "Đã kích hoạt Chính sách thương hiệu"
+        added: "Đã thêm Chính sách thương hiệu"
+        assets:
+          removed: "Đã xóa Tài nguyên từ chính sách thương hiệu"
+        changed: "Đã thay đổi Chính sách thương hiệu"
+        font:
+          added: "Đã thêm phông chữ vào chính sách thương hiệu"
+          removed: "Đã xóa phông chữ khỏi chính sách thương hiệu"
+        icon:
+          added: "Đã thêm biểu tượng vào chính sách thương hiệu"
+          removed: "Đã xóa biểu tượng khỏi chính sách thương hiệu"
+          dark:
+            added: "Đã thêm biểu tượng vào chính sách thương hiệu tối"
+            removed: "Đã xóa biểu tượng khỏi chính sách thương hiệu tối"
+        logo:
+          added: "Đã thêm logo vào chính sách thương hiệu"
+          removed: "Đã xóa logo khỏi chính sách thương hiệu"
+          dark:
+            added: "Đã thêm logo vào chính sách thương hiệu tối"
+            removed: "Đã xóa logo khỏi chính sách thương hiệu tối"
+      lockout:
+        added: "Đã thêm Chính sách khóa tài khoản"
+        changed: "Đã thay đổi Chính sách khóa tài khoản"
+      login:
+        added: "Đã thêm Chính sách đăng nhập"
+        changed: "Đã thay đổi Chính sách đăng nhập"
+        idpprovider:
+          added: "Đã thêm nhà cung cấp danh tính vào chính sách đăng nhập"
+          cascade:
+            removed: "Đã xóa dây chuyền nhà cung cấp danh tính khỏi chính sách đăng nhập"
+          removed: "Đã xóa nhà cung cấp danh tính khỏi chính sách đăng nhập"
+        multifactor:
+          added: "Đã thêm xác thực đa yếu tố vào chính sách đăng nhập"
+          removed: "Đã xóa xác thực đa yếu tố khỏi chính sách đăng nhập"
+        secondfactor:
+          added: "Đã thêm yếu tố xác thực thứ hai vào chính sách đăng nhập"
+          removed: "Đã xóa yếu tố xác thực thứ hai khỏi chính sách đăng nhập"
+      password:
+        age:
+          added: "Đã thêm Chính sách thời hạn mật khẩu"
+          changed: "Đã thay đổi Chính sách thời hạn mật khẩu"
+        complexity:
+          added: "Đã thêm Chính sách độ phức tạp mật khẩu"
+          changed: "Đã xóa Chính sách độ phức tạp mật khẩu"
+      privacy:
+        added: "Đã thêm Chính sách bảo mật thông tin"
+        changed: "Đã thay đổi Chính sách bảo mật thông tin"
+      security:
+        set: "Đã thiết lập Chính sách bảo mật"
+    removed: "Đã xóa Phiên bản hệ thống"
+    secret:
+      generator:
+        added: "Đã thêm Trình tạo khóa bí mật"
+        changed: "Đã thay đổi Trình tạo khóa bí mật"
+        removed: "Đã xóa Trình tạo khóa bí mật"
+    sms:
+      configtwilio:
+        activated: "Đã kích hoạt Cấu hình SMS Twilio"
+        added: "Đã thêm Cấu hình SMS Twilio"
+        changed: "Đã thay đổi Cấu hình SMS Twilio"
+        deactivated: "Đã vô hiệu hóa Cấu hình SMS Twilio"
+        removed: "Đã xóa Cấu hình SMS Twilio"
+        token:
+          changed: "Đã thay đổi Token cấu hình SMS Twilio"
+    smtp:
+      config:
+        added: "Đã thêm Cấu hình SMTP"
+        changed: "Đã thay đổi Cấu hình SMTP"
+        activated: "Đã kích hoạt Cấu hình SMTP"
+        deactivated: "Đã vô hiệu hóa Cấu hình SMTP"
+        password:
+          changed: "Đã thay đổi Mật khẩu cấu hình SMTP"
+        removed: "Đã xóa Cấu hình SMTP"
+  user_schema:
+    created: "Đã tạo Lược đồ người dùng"
+    updated: "Đã cập nhật Lược đồ người dùng"
+    deactivated: "Đã vô hiệu hóa Lược đồ người dùng"
+    reactivated: "Đã kích hoạt lại Lược đồ người dùng"
+    deleted: "Đã xóa Lược đồ người dùng"
+    user:
+      created: "Đã tạo Người dùng"
+      updated: "Đã cập nhật Người dùng"
+      deleted: "Đã xóa Người dùng"
+      email:
+        updated: "Đã thay đổi Địa chỉ email"
+        verified: "Đã xác minh Địa chỉ email"
+        verification:
+          failed: "Xác minh địa chỉ email thất bại"
+        code:
+          added: "Đã tạo Mã xác minh địa chỉ email"
+          sent: "Đã gửi Mã xác minh địa chỉ email"
+      phone:
+        updated: "Đã thay đổi Số điện thoại"
+        verified: "Đã xác minh Số điện thoại"
+        verification:
+          failed: "Xác minh số điện thoại thất bại"
+        code:
+          added: "Đã tạo Mã xác minh số điện thoại"
+          sent: "Đã gửi Mã xác minh số điện thoại"
+  web_key:
+    added: "Đã thêm Khóa web"
+    activated: "Đã kích hoạt Khóa web"
+    deactivated: "Đã vô hiệu hóa Khóa web"
+    removed: "Đã xóa Khóa web"
+Application:
+  OIDC:
+    UnsupportedVersion: "Phiên bản OIDC của bạn không được hỗ trợ"
+    V1:
+      NotCompliant: "Cấu hình của bạn không tuân thủ và khác với tiêu chuẩn OIDC 1.0."
+      NoRedirectUris: "Phải đăng ký ít nhất một URI chuyển hướng."
+      NotAllCombinationsAreAllowed: "Cấu hình tuân thủ tiêu chuẩn, nhưng không phải mọi tổ hợp đều được phép."
+      Code:
+        RedirectUris:
+          HttpOnlyForWeb: "Loại cấp quyền \"code\" chỉ cho phép URI chuyển hướng HTTP đối với loại ứng dụng \"web\"."
+          CustomOnlyForNative: "Loại cấp quyền \"code\" chỉ cho phép URI chuyển hướng tùy chỉnh cho loại ứng dụng \"native\" (ví dụ appname://)."
+      Implicit:
+        RedirectUris:
+          CustomNotAllowed: "Loại cấp quyền Implicit không cho phép URI chuyển hướng tùy chỉnh"
+          HttpNotAllowed: "Loại cấp quyền Implicit không cho phép URI chuyển hướng HTTP"
+          HttpLocalhostOnlyForNative: "URI chuyển hướng http://localhost chỉ được phép đối với ứng dụng native."
+      Native:
+        AuthMethodType:
+          NotNone: "Ứng dụng native nên đặt authmethodtype là none."
+        RedirectUris:
+          MustBeHttpLocalhost: "URI chuyển hướng phải bắt đầu bằng giao thức riêng của bạn, http://127.0.0.1, http://[::1] hoặc http://localhost."
+      UserAgent:
+        AuthMethodType:
+          NotNone: "Ứng dụng User Agent nên đặt authmethodtype là none."
+      GrantType:
+        Refresh:
+          NoAuthCode: "Refresh Token chỉ được phép kết hợp với Authorization Code."
+Action:
+  Flow:
+    Type:
+      Unspecified: "Chưa xác định"
+      ExternalAuthentication: "Xác thực bên ngoài"
+      CustomiseToken: "Bổ sung token"
+      InternalAuthentication: "Xác thực nội bộ"
+      CustomizeSAMLResponse: "Bổ sung SAMLResponse"
+  TriggerType:
+    Unspecified: "Chưa xác định"
+    PostAuthentication: "Sau xác thực"
+    PreCreation: "Trước khi tạo"
+    PostCreation: "Sau khi tạo"
+    PreUserinfoCreation: "Trước khi tạo UserInfo"
+    PreAccessTokenCreation: "Trước khi tạo Access Token"
+    PreSAMLResponseCreation: "Trước khi tạo SAMLResponse"
