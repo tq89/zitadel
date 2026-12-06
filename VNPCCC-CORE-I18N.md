@@ -12,7 +12,7 @@ Target: Vietnamese (vi) and Taiwan Traditional Chinese (zh-TW), preserving upstr
 | Core errors and audit events | 1018 | Complete |
 | Total | 3911 | Complete |
 
-Static parity verified for all five namespaces (no missing/extra keys, empty values relative to reference, or mismatched placeholders/HTML tags). English Core has a duplicate Errors.Instance.NotFound key; the translated catalogs follow the effective last value. Technical acronyms, product names and language self-names may remain unchanged.
+Static parity verified for all five namespaces (no missing/extra keys, empty values relative to reference, or mismatched placeholders/HTML tags). The upstream English Core had two Errors.Instance mapping blocks; the latter silently shadowed AlreadyExists and NotChanged in PyYAML. Consolidated them into a single block, retaining the detailed NotFound message and both other keys. All three catalogs now contain 1018 distinct Core keys. Technical acronyms, product names and language self-names may remain unchanged.
 
 ## Integration
 - Core reads supported languages from embedded legacy Login V1 locale file names; both locale files now exist.

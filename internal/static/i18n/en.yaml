@@ -200,10 +200,6 @@ Errors:
     RefreshToken:
       Invalid: "Refresh Token is invalid"
       NotFound: "Refresh Token not found"
-  Instance:
-    NotFound: "Instance not found"
-    AlreadyExists: "Instance already exists"
-    NotChanged: "Instance not changed"
   Org:
     AlreadyExists: "Organisation's name or id already taken"
     Invalid: "Organisation is invalid"
@@ -349,6 +345,8 @@ Errors:
       NotInactive: "Project Grant is not inactive"
   Instance:
     NotFound: "Instance not found. Make sure you got the domain right. Check out https://zitadel.com/docs/apis/introduction#domains"
+    AlreadyExists: "Instance already exists"
+    NotChanged: "Instance not changed"
     Member:
       RolesNotChanged: "Roles have not been changed"
     MemberInvalid: "Member is invalid"
