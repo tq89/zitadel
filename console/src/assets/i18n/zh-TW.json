@@ -788,6 +788,9 @@
       "TITLE": "專案",
       "GRANTED": {
         "TITLE": "已授權專案"
+      },
+      "OWNED": {
+        "TITLE": "自有專案"
       }
     },
     "USERS": {
@@ -881,6 +884,11 @@
         "TYPE": {
           "EVENTS": {
             "TITLE": "事件"
+          }
+        },
+        "CONDITION": {
+          "ALL": {
+            "TITLE": "全部"
           }
         }
       },
@@ -1262,11 +1270,55 @@
       "DETAIL": "詳細資訊",
       "PRIVATELABEL": {
         "0": {
-          "TITLE": "未指定"
+          "TITLE": "未指定",
+          "DESC": "一旦識別使用者，將優先顯示該使用者所屬組織的品牌，而非系統預設品牌。"
+        },
+        "1": {
+          "TITLE": "使用專案設定",
+          "DESC": "顯示專案擁有者組織的品牌"
+        },
+        "2": {
+          "TITLE": "使用使用者所屬組織的設定",
+          "DESC": "先顯示專案所屬組織的品牌，識別使用者後改用該使用者所屬組織的設定。"
+        },
+        "TITLE": "品牌設定",
+        "DIALOG": {
+          "TITLE": "品牌設定",
+          "DESCRIPTION": "選擇使用此專案時的登入行為。"
         }
       },
       "TYPE": {
-        "OWNED_SINGULAR": "自有專案"
+        "OWNED_SINGULAR": "自有專案",
+        "OWNED": "自有專案",
+        "GRANTED_SINGULAR": "{{name}} 的已授權專案"
+      },
+      "ID": "專案 ID",
+      "DESCRIPTION": "您可在此定義應用程式、管理角色，並授權其他組織使用您的專案。",
+      "DELETE": "刪除專案",
+      "CREATE": "建立專案",
+      "CREATE_DESC": "輸入您的專案名稱。",
+      "ROLE": "角色",
+      "NOITEMS": "沒有專案",
+      "ZITADELPROJECT": "此項目屬於 Zitadel 專案。請注意，變更後 Zitadel 可能無法正常運作。",
+      "PINNED": "已釘選",
+      "ALL": "全部",
+      "CREATEDON": "建立日期",
+      "LASTMODIFIED": "最後修改日期",
+      "ADDNEW": "建立新專案",
+      "DIALOG": {
+        "REACTIVATE": {
+          "TITLE": "重新啟用專案",
+          "DESCRIPTION": "您確定要重新啟用專案嗎？"
+        },
+        "DEACTIVATE": {
+          "TITLE": "停用專案",
+          "DESCRIPTION": "您確定要停用專案嗎？"
+        },
+        "DELETE": {
+          "TITLE": "刪除專案",
+          "DESCRIPTION": "您確定要刪除專案嗎？",
+          "TYPENAME": "輸入專案名稱以永久刪除。"
+        }
       }
     },
     "SETTINGS": {
@@ -1280,6 +1332,9 @@
       "TITLE": "狀態"
     },
     "TYPE": {
+      "0": "未知類型",
+      "1": "自有",
+      "2": "已授權",
       "TITLE": "類型"
     },
     "NAME": "名稱",
@@ -1290,17 +1345,33 @@
       "EMAIL": "電子郵件",
       "ROLES": "角色",
       "USERID": "使用者 ID",
-      "TITLE": "管理員"
+      "TITLE": "管理員",
+      "TITLEDESC": "管理員可依其角色變更此專案。",
+      "DESCRIPTION": "這些管理員可能具有編輯專案的權限。"
     },
     "GRANT": {
       "TITLE": "專案授權",
       "CREATE": {
-        "SEL_ORG_FORMFIELD": "組織"
+        "SEL_ORG_FORMFIELD": "組織",
+        "TITLE": "建立專案授權",
+        "SEL_USERS": "選擇要授予存取權限的使用者",
+        "SEL_PROJECT": "搜尋專案",
+        "SEL_ROLES": "選擇要新增至專案授權的角色",
+        "SEL_USER": "選擇使用者",
+        "SEL_ORG": "搜尋組織",
+        "SEL_ORG_DESC": "搜尋要授權的組織。",
+        "ORG_DESCRIPTION": "您即將授權 {{name}} 組織的使用者。",
+        "ORG_DESCRIPTION_DESC": "在上方頁首切換組織內容，以授權其他組織的使用者。",
+        "FOR_ORG": "此專案授權建立給："
       },
       "DETAIL": {
         "PROJECTNAME": "專案名稱",
         "RESOURCEOWNER": "資源擁有者",
-        "MEMBERTITLE": "管理員"
+        "MEMBERTITLE": "管理員",
+        "TITLE": "專案授權",
+        "DESC": "您可選擇指定組織可使用的角色，並指定管理員",
+        "MEMBERDESC": "以下是已授權組織的管理員。請在此新增需要編輯專案資料權限的使用者。",
+        "GRANTEDORG": "已授權組織"
       },
       "STATE": "狀態",
       "STATES": {
@@ -1317,10 +1388,35 @@
       "EDITTITLE": "編輯角色",
       "RESOURCEOWNER": "資源擁有者",
       "GRANTEDORGNAME": "組織名稱",
-      "MEMBERS": "管理員"
+      "MEMBERS": "管理員",
+      "EMPTY": "沒有已授權的組織。",
+      "DESCRIPTION": "允許其他組織使用您的專案。",
+      "ALL": "全部",
+      "SHOWDETAIL": "顯示詳細資訊",
+      "GRANTEDORG": "已授權組織",
+      "GRANTID": "授權 ID",
+      "CHANGEDATE": "最後修改",
+      "DATES": "日期",
+      "NOROLES": "沒有角色",
+      "TOAST": {
+        "PROJECTGRANTUSERGRANTADDED": "已建立專案授權。",
+        "PROJECTGRANTADDED": "已建立專案授權。",
+        "PROJECTGRANTCHANGED": "已變更專案授權。",
+        "PROJECTGRANTMEMBERADDED": "已新增授權管理員。",
+        "PROJECTGRANTMEMBERCHANGED": "已變更授權管理員。",
+        "PROJECTGRANTMEMBERREMOVED": "已移除授權管理員。",
+        "PROJECTGRANTUPDATED": "已更新專案授權"
+      },
+      "DIALOG": {
+        "DELETE_TITLE": "刪除專案授權",
+        "DELETE_DESCRIPTION": "您即將刪除一項專案授權。確定要繼續嗎？"
+      },
+      "ROLES": "專案角色"
     },
     "APP": {
-      "NAME": "名稱"
+      "NAME": "名稱",
+      "TITLE": "應用程式",
+      "NAMEREQUIRED": "必須輸入名稱。"
     },
     "ROLE": {
       "KEY": "鍵",
@@ -1331,8 +1427,24 @@
       "CREATIONDATE": "建立時間",
       "CHANGEDATE": "最後修改時間",
       "DIALOG": {
-        "DELETE_TITLE": "刪除角色"
-      }
+        "DELETE_TITLE": "刪除角色",
+        "DELETE_DESCRIPTION": "您即將刪除一個專案角色。確定要繼續嗎？"
+      },
+      "EMPTY": "尚未建立任何角色。",
+      "ADDNEWLINE": "新增其他角色",
+      "DESCRIPTION": "定義可用於建立專案授權的角色。",
+      "GROUP": "群組",
+      "ADDTITLE": "建立角色",
+      "ADDDESCRIPTION": "輸入新角色的資料。",
+      "EDITTITLE": "編輯角色",
+      "EDITDESCRIPTION": "輸入角色的新資料。",
+      "DELETE": "刪除角色",
+      "SELECTGROUPTOOLTIP": "選取群組 {{group}} 中的所有角色。",
+      "OPTIONS": "選項",
+      "ASSERTION": "驗證時傳回使用者角色",
+      "ASSERTION_DESCRIPTION": "使用者進行身分驗證時，其角色資訊會提供給應用程式。使用 OpenID Connect 時，可依應用程式設定從 UserInfo 端點要求角色，或在 ID 權杖或存取權杖中傳送角色。",
+      "CHECK": "僅允許獲授權的使用者進行驗證",
+      "CHECK_DESCRIPTION": "若使用者未獲指派此專案的任何角色，則拒絕驗證。允許使用者在未獲指派特定角色的情況下存取專案。"
     },
     "TABLE": {
       "ORGID": "組織 ID",
@@ -1340,7 +1452,17 @@
       "TYPE": "類型",
       "ORGNAME": "組織名稱",
       "ORGDOMAIN": "組織網域",
-      "SELECTION": "已選項目"
+      "SELECTION": "已選項目",
+      "TOTAL": "項目總數：",
+      "DEACTIVATE": "停用專案",
+      "ACTIVATE": "啟用專案",
+      "DELETE": "刪除專案",
+      "CREATIONDATE": "建立時間",
+      "CHANGEDATE": "最後修改",
+      "RESOURCEOWNER": "擁有者",
+      "SHOWTABLE": "顯示表格",
+      "SHOWGRID": "顯示格狀檢視",
+      "EMPTY": "找不到專案"
     },
     "TOAST": {
       "MEMBERREMOVED": "已移除管理員。",
@@ -1348,8 +1470,22 @@
       "MEMBERADDED": "已新增管理員。",
       "MEMBERCHANGED": "已變更管理員。",
       "ROLEREMOVED": "已移除角色。",
-      "ROLECHANGED": "已變更角色。"
-    }
+      "ROLECHANGED": "已變更角色。",
+      "ROLESCREATED": "已建立角色。",
+      "REACTIVATED": "已重新啟用。",
+      "DEACTIVATED": "已停用。",
+      "CREATED": "已建立專案。",
+      "UPDATED": "已變更專案。",
+      "GRANTUPDATED": "已變更專案授權。",
+      "DELETED": "已刪除專案。"
+    },
+    "NAMEDIALOG": {
+      "TITLE": "重新命名專案",
+      "DESCRIPTION": "輸入專案的新名稱",
+      "NAME": "新名稱"
+    },
+    "HAS_PROJECT": "僅限獲授權存取此專案的組織之使用者進行驗證",
+    "HAS_PROJECT_DESCRIPTION": "驗證使用者前，系統會確認其所屬組織是否已獲授權存取此專案。不允許未獲授權組織的使用者進行驗證。"
   },
   "IDP": {
     "DETAIL": {
@@ -1391,7 +1527,9 @@
     "AZUREADTENANTTYPES": {
       "1": "組織"
     },
-    "DELETE": "刪除"
+    "DELETE": "刪除",
+    "OWNER": "擁有者",
+    "DATES": "日期"
   },
   "MFA": {
     "LIST": {
@@ -1494,6 +1632,10 @@
       "CODE": {
         "TITLE": "驗證碼"
       }
+    },
+    "LIST": "應用程式",
+    "NAMEDIALOG": {
+      "NAME": "新名稱"
     }
   },
   "MEMBER": {
