@@ -1,0 +1,59 @@
+name: Publish VNPCCC ZITADEL v4.21.0
+
+on:
+  push:
+    branches: [publish/v4.21.0-vnpccc.1]
+    paths: [.github/workflows/vnpccc-publish-v4.21.0.yml]
+
+permissions:
+  contents: read
+  packages: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      ZITADEL_VERSION: v4.21.0
+      IMAGE_TAG: v4.21.0-vnpccc.1
+      NX_DAEMON: 'false'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-go@v6
+        with:
+          go-version-file: go.mod
+      - uses: pnpm/action-setup@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      - run: node .github/scripts/vnpccc-check-locales.mjs
+      - name: Build Core and Login V2
+        run: |
+          pnpm nx run @zitadel/api:pack-linux-amd64 --output-style=stream
+          pnpm nx run @zitadel/login:build --output-style=stream
+      - name: Build and check container images
+        run: |
+          set -euo pipefail
+          core_context="$(mktemp -d)"
+          mkdir -p "$core_context/apps/api" "$core_context/.artifacts/bin/linux/amd64"
+          cp apps/api/entrypoint.sh "$core_context/apps/api/"
+          cp .artifacts/bin/linux/amd64/zitadel "$core_context/.artifacts/bin/linux/amd64/"
+          image_source="https://github.com/${GITHUB_REPOSITORY}"
+          docker build --label "org.opencontainers.image.source=$image_source" --label "org.opencontainers.image.revision=$GITHUB_SHA" -f apps/api/Dockerfile -t "ghcr.io/${GITHUB_REPOSITORY_OWNER}/zitadel:$IMAGE_TAG" "$core_context"
+          docker build --label "org.opencontainers.image.source=$image_source" --label "org.opencontainers.image.revision=$GITHUB_SHA" -f apps/login/Dockerfile -t "ghcr.io/${GITHUB_REPOSITORY_OWNER}/zitadel-login:$IMAGE_TAG" apps/login
+          docker run --rm --network none "ghcr.io/${GITHUB_REPOSITORY_OWNER}/zitadel:$IMAGE_TAG" --version | grep -Fx "zitadel version $ZITADEL_VERSION"
+      - uses: docker/login-action@v3
+        with:
+          registry: ghcr.io
+          username: ${{ github.actor }}
+          password: ${{ secrets.GITHUB_TOKEN }}
+      - name: Publish and verify
+        run: |
+          set -euo pipefail
+          for package in zitadel zitadel-login; do
+            image="ghcr.io/${GITHUB_REPOSITORY_OWNER}/$package:$IMAGE_TAG"
+            docker push "$image"
+            docker buildx imagetools inspect "$image" | tee -a "$GITHUB_STEP_SUMMARY"
+          done
