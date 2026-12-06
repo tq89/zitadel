@@ -263,3 +263,13 @@ describe("auth-utils", () => {
     });
   });
 });
+
+
+describe("VNPCCC regional locales", () => {
+  it("preserves Vietnamese and Traditional Chinese", () => {
+    expect(getValidLocaleFromUILocales(["vi-VN"])).toBe("vi");
+    expect(getValidLocaleFromUILocales(["zh-Hant-TW"])).toBe("zh-TW");
+    expect(getValidLocaleFromUILocales(["zh-Hans-CN"])).toBe("zh");
+    expect(isValidLanguage("ZH-TW")).toBe(true);
+  });
+});
