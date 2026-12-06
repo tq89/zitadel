@@ -1,0 +1,540 @@
+Login:
+  Title: "Chào mừng bạn trở lại!"
+  Description: "Nhập thông tin đăng nhập của bạn."
+  TitleLinking: "Đăng nhập để liên kết tài khoản"
+  DescriptionLinking: "Nhập thông tin đăng nhập để liên kết tài khoản bên ngoài của bạn."
+  LoginNameLabel: "Tên đăng nhập"
+  UsernamePlaceHolder: "tên người dùng"
+  LoginnamePlaceHolder: "username@domain"
+  ExternalUserDescription: "Đăng nhập bằng tài khoản bên ngoài."
+  MustBeMemberOfOrg: "Người dùng phải là thành viên của tổ chức {{.OrgName}}."
+  RegisterButtonText: "Đăng ký"
+  NextButtonText: "Tiếp theo"
+
+LDAP:
+  Title: "Đăng nhập"
+  Description: "Nhập thông tin đăng nhập của bạn."
+  LoginNameLabel: "Tên đăng nhập"
+  PasswordLabel: "Mật khẩu"
+  NextButtonText: "Tiếp theo"
+
+SelectAccount:
+  Title: "Chọn tài khoản"
+  Description: "Sử dụng tài khoản của bạn"
+  TitleLinking: "Chọn tài khoản để liên kết"
+  DescriptionLinking: "Chọn tài khoản của bạn để liên kết với tài khoản bên ngoài."
+  OtherUser: "Tài khoản khác"
+  SessionState0: "Đang hoạt động"
+  SessionState1: "Đã đăng xuất"
+  MustBeMemberOfOrg: "Người dùng phải là thành viên của tổ chức {{.OrgName}}."
+
+Password:
+  Title: "Mật khẩu"
+  Description: "Nhập thông tin đăng nhập của bạn."
+  PasswordLabel: "Mật khẩu"
+  MinLength: "Phải có ít nhất"
+  MinLengthp2: "ký tự."
+  MaxLength: "Phải có ít hơn 70 ký tự."
+  HasUppercase: "Phải có chữ hoa."
+  HasLowercase: "Phải có chữ thường."
+  HasNumber: "Phải có chữ số."
+  HasSymbol: "Phải có ký tự đặc biệt."
+  Confirmation: "Mật khẩu xác nhận khớp."
+  ResetLinkText: "Đặt lại mật khẩu"
+  BackButtonText: "Quay lại"
+  NextButtonText: "Tiếp theo"
+
+UsernameChange:
+  Title: "Đổi tên người dùng"
+  Description: "Đặt tên người dùng mới"
+  UsernameLabel: "Tên người dùng"
+  CancelButtonText: "Hủy"
+  NextButtonText: "Tiếp theo"
+
+UsernameChangeDone:
+  Title: "Đã đổi tên người dùng"
+  Description: "Tên người dùng của bạn đã được đổi thành công."
+  NextButtonText: "Tiếp theo"
+
+InitPassword:
+  Title: "Đặt mật khẩu"
+  Description: "Bạn đã nhận được một mã. Hãy nhập mã vào biểu mẫu bên dưới để đặt mật khẩu mới."
+  CodeLabel: "Mã"
+  NewPasswordLabel: "Mật khẩu mới"
+  NewPasswordConfirmLabel: "Xác nhận mật khẩu"
+  ResendButtonText: "Gửi lại mã"
+  NextButtonText: "Tiếp theo"
+
+InitPasswordDone:
+  Title: "Đã đặt mật khẩu"
+  Description: "Đặt mật khẩu thành công"
+  NextButtonText: "Tiếp theo"
+  CancelButtonText: "Hủy"
+
+InitUser:
+  Title: "Kích hoạt tài khoản"
+  Description: "Xác minh email bằng mã bên dưới và đặt mật khẩu."
+  CodeLabel: "Mã"
+  NewPasswordLabel: "Mật khẩu mới"
+  NewPasswordConfirm: "Xác nhận mật khẩu"
+  NextButtonText: "Tiếp theo"
+  ResendButtonText: "Gửi lại mã"
+
+InitUserDone:
+  Title: "Tài khoản đã được kích hoạt"
+  Description: "Đã xác minh email và đặt mật khẩu thành công"
+  NextButtonText: "Tiếp theo"
+  CancelButtonText: "Hủy"
+
+InviteUser:
+  Title: "Kích hoạt tài khoản"
+  Description: "Xác minh email bằng mã bên dưới và đặt mật khẩu."
+  CodeLabel: "Mã"
+  NewPasswordLabel: "Mật khẩu mới"
+  NewPasswordConfirm: "Xác nhận mật khẩu"
+  NextButtonText: "Tiếp theo"
+  ResendButtonText: "Gửi lại mã"
+
+InitMFAPrompt:
+  Title: "Thiết lập xác thực hai yếu tố"
+  Description: "Xác thực hai yếu tố tăng cường bảo mật cho tài khoản của bạn, đảm bảo chỉ bạn có thể truy cập tài khoản."
+  Provider0: "Ứng dụng xác thực (ví dụ: Google/Microsoft Authenticator, Authy)"
+  Provider1: "Xác thực bằng thiết bị (ví dụ: Face ID, Windows Hello, vân tay)"
+  Provider3: "OTP qua SMS"
+  Provider4: "OTP qua email"
+  NextButtonText: "Tiếp theo"
+  SkipButtonText: "Bỏ qua"
+
+InitMFAOTP:
+  Title: "Xác minh hai yếu tố"
+  Description: "Thiết lập yếu tố xác thực thứ hai. Tải ứng dụng xác thực nếu bạn chưa có."
+  OTPDescription: "Quét mã bằng ứng dụng xác thực (ví dụ: Google/Microsoft Authenticator, Authy) hoặc sao chép khóa bí mật và nhập mã được tạo vào bên dưới."
+  SecretLabel: "Khóa bí mật"
+  CodeLabel: "Mã"
+  NextButtonText: "Tiếp theo"
+  CancelButtonText: "Hủy"
+
+InitMFAOTPSMS:
+  Title: "Xác minh hai yếu tố"
+  DescriptionPhone: "Thiết lập yếu tố xác thực thứ hai. Nhập số điện thoại để xác minh."
+  DescriptionCode: "Thiết lập yếu tố xác thực thứ hai. Nhập mã nhận được để xác minh số điện thoại."
+  CountryCodeLabel: "Quốc gia"
+  PhoneLabel: "Điện thoại"
+  CodeLabel: "Mã"
+  EditButtonText: "Chỉnh sửa"
+  ResendButtonText: "Gửi lại mã"
+  NextButtonText: "Tiếp theo"
+
+InitMFAU2F:
+  Title: "Thêm khóa bảo mật"
+  Description: "Khóa bảo mật là phương thức xác minh có thể tích hợp trong điện thoại, sử dụng Bluetooth hoặc cắm trực tiếp vào cổng USB của máy tính."
+  TokenNameLabel: "Tên khóa bảo mật / thiết bị"
+  NotSupported: "Trình duyệt không hỗ trợ WebAuthN. Hãy cập nhật trình duyệt hoặc sử dụng trình duyệt khác (ví dụ: Chrome, Safari, Firefox)."
+  RegisterTokenButtonText: "Thêm khóa bảo mật"
+  ErrorRetry: "Thử lại, tạo yêu cầu xác thực mới hoặc chọn phương thức khác."
+
+InitMFADone:
+  Title: "Đã xác minh hai yếu tố"
+  Description: "Bạn đã thiết lập thành công xác thực hai yếu tố, giúp tài khoản an toàn hơn. Bạn phải sử dụng yếu tố xác thực này mỗi lần đăng nhập."
+  NextButtonText: "Tiếp theo"
+  CancelButtonText: "Hủy"
+
+MFAProvider:
+  Provider0: "Ứng dụng xác thực (ví dụ: Google/Microsoft Authenticator, Authy)"
+  Provider1: "Xác thực bằng thiết bị (ví dụ: Face ID, Windows Hello, vân tay)"
+  Provider3: "OTP qua SMS"
+  Provider4: "OTP qua email"
+  ChooseOther: "hoặc chọn tùy chọn khác"
+
+VerifyMFAOTP:
+  Title: "Xác minh hai yếu tố"
+  Description: "Xác minh yếu tố xác thực thứ hai của bạn"
+  CodeLabel: "Mã"
+  NextButtonText: "Tiếp theo"
+
+VerifyOTP:
+  Title: "Xác minh hai yếu tố"
+  Description: "Xác minh yếu tố xác thực thứ hai của bạn"
+  CodeLabel: "Mã"
+  ResendButtonText: "Gửi lại mã"
+  NextButtonText: "Tiếp theo"
+
+VerifyMFAU2F:
+  Title: "Xác minh hai yếu tố"
+  Description: "Xác minh yếu tố xác thực thứ hai bằng thiết bị đã đăng ký (ví dụ: Face ID, Windows Hello, vân tay)."
+  NotSupported: "Trình duyệt không hỗ trợ WebAuthN. Hãy sử dụng phiên bản mới nhất hoặc chuyển sang trình duyệt được hỗ trợ (Chrome, Safari, Firefox)."
+  ErrorRetry: "Thử lại, tạo yêu cầu mới hoặc chọn phương thức khác."
+  ValidateTokenButtonText: "Xác minh hai yếu tố"
+
+Passwordless:
+  Title: "Đăng nhập không mật khẩu"
+  Description: "Đăng nhập bằng phương thức xác thực trên thiết bị như Face ID, Windows Hello hoặc vân tay."
+  NotSupported: "Trình duyệt không hỗ trợ WebAuthN. Hãy cập nhật trình duyệt hoặc sử dụng trình duyệt khác (ví dụ: Chrome, Safari, Firefox)."
+  ErrorRetry: "Thử lại, tạo yêu cầu xác thực mới hoặc chọn phương thức khác."
+  LoginWithPwButtonText: "Đăng nhập bằng mật khẩu"
+  ValidateTokenButtonText: "Đăng nhập không mật khẩu"
+
+PasswordlessPrompt:
+  Title: "Thiết lập đăng nhập không mật khẩu"
+  Description: "Bạn có muốn thiết lập đăng nhập không mật khẩu không? (Sử dụng phương thức xác thực của thiết bị như Face ID, Windows Hello hoặc vân tay.)"
+  DescriptionInit: "Bạn cần thiết lập đăng nhập không mật khẩu. Sử dụng liên kết đã được cung cấp để đăng ký thiết bị."
+  PasswordlessButtonText: "Sử dụng đăng nhập không mật khẩu"
+  NextButtonText: "Tiếp theo"
+  SkipButtonText: "Bỏ qua"
+
+PasswordlessRegistration:
+  Title: "Thiết lập đăng nhập không mật khẩu"
+  Description: "Thêm phương thức xác thực bằng cách nhập tên (ví dụ: MyMobilePhone, MacBook) rồi nhấn nút đăng ký bên dưới."
+  TokenNameLabel: "Tên thiết bị"
+  NotSupported: "Trình duyệt không hỗ trợ WebAuthN. Hãy cập nhật trình duyệt hoặc sử dụng trình duyệt khác (ví dụ: Chrome, Safari, Firefox)."
+  RegisterTokenButtonText: "Đăng ký đăng nhập không mật khẩu"
+  ErrorRetry: "Thử lại, tạo yêu cầu xác thực mới hoặc chọn phương thức khác."
+
+PasswordlessRegistrationDone:
+  Title: "Đã thiết lập đăng nhập không mật khẩu"
+  Description: "Đã thêm thiết bị đăng nhập không mật khẩu thành công."
+  DescriptionClose: "Bạn có thể đóng cửa sổ này."
+  NextButtonText: "Tiếp theo"
+  CancelButtonText: "Hủy"
+
+PasswordChange:
+  Title: "Đổi mật khẩu"
+  Description: "Đổi mật khẩu của bạn. Nhập mật khẩu cũ và mới."
+  ExpiredDescription: "Mật khẩu của bạn đã hết hạn và cần được đổi. Nhập mật khẩu cũ và mới."
+  OldPasswordLabel: "Mật khẩu cũ"
+  NewPasswordLabel: "Mật khẩu mới"
+  NewPasswordConfirmLabel: "Xác nhận mật khẩu"
+  CancelButtonText: "Hủy"
+  NextButtonText: "Tiếp theo"
+  Footer: "Chân trang"
+
+PasswordChangeDone:
+  Title: "Đổi mật khẩu"
+  Description: "Mật khẩu của bạn đã được đổi thành công."
+  NextButtonText: "Tiếp theo"
+
+PasswordResetDone:
+  Title: "Đã gửi liên kết đặt lại mật khẩu"
+  Description: "Kiểm tra email để đặt lại mật khẩu."
+  NextButtonText: "Tiếp theo"
+
+EmailVerification:
+  Title: "Xác minh email"
+  Description: "Chúng tôi đã gửi email để xác minh địa chỉ của bạn. Vui lòng nhập mã vào biểu mẫu bên dưới."
+  CodeLabel: "Mã"
+  NextButtonText: "Tiếp theo"
+  ResendButtonText: "Gửi lại mã"
+
+EmailVerificationDone:
+  Title: "Xác minh email"
+  Description: "Địa chỉ email của bạn đã được xác minh thành công."
+  NextButtonText: "Tiếp theo"
+  CancelButtonText: "Hủy"
+  LoginButtonText: "Đăng nhập"
+
+RegisterOption:
+  Title: "Tùy chọn đăng ký"
+  Description: "Chọn cách bạn muốn đăng ký"
+  RegisterUsernamePasswordButtonText: "Bằng tên người dùng và mật khẩu"
+  ExternalLoginDescription: "hoặc đăng ký bằng tài khoản bên ngoài"
+  LoginButtonText: "Đăng nhập"
+
+RegistrationUser:
+  Title: "Đăng ký"
+  Description: "Nhập thông tin người dùng. Địa chỉ email sẽ được sử dụng làm tên đăng nhập."
+  DescriptionOrgRegister: "Nhập thông tin người dùng."
+  EmailLabel: "Email"
+  UsernameLabel: "Tên người dùng"
+  FirstnameLabel: "Tên"
+  LastnameLabel: "Họ"
+  LanguageLabel: "Ngôn ngữ"
+  German: "Deutsch"
+  English: "English"
+  Italian: "Italiano"
+  French: "Français"
+  Chinese: "简体中文"
+  Polish: "Polski"
+  Japanese: "日本語"
+  Spanish: "Español"
+  Bulgarian: "Български"
+  Portuguese: "Português"
+  Macedonian: "Македонски"
+  Czech: "Čeština"
+  Russian: "Русский"
+  Dutch: "Nederlands"
+  Swedish: "Svenska"
+  Indonesian: "Bahasa Indonesia"
+  Hungarian: "Magyar"
+  Korean: "한국어"
+  Romanian: "Română"
+  Turkish: "Türkçe"
+  Ukrainian: "Українська"
+  Arabic: "العربية"
+  GenderLabel: "Giới tính"
+  Female: "Nữ"
+  Male: "Nam"
+  Diverse: "Khác / X"
+  PasswordLabel: "Mật khẩu"
+  PasswordConfirmLabel: "Xác nhận mật khẩu"
+  TosAndPrivacyLabel: "Điều khoản và điều kiện"
+  TosConfirm: "Tôi chấp nhận"
+  TosLinkText: "Điều khoản dịch vụ"
+  PrivacyConfirm: "Tôi chấp nhận"
+  PrivacyLinkText: "chính sách bảo mật"
+  ExternalLogin: "hoặc đăng ký bằng tài khoản bên ngoài"
+  BackButtonText: "Đăng nhập"
+  NextButtonText: "Tiếp theo"
+
+ExternalRegistrationUserOverview:
+  Title: "Đăng ký tài khoản bên ngoài"
+  Description: "Chúng tôi đã lấy thông tin của bạn từ nhà cung cấp đã chọn. Bạn có thể chỉnh sửa hoặc bổ sung thông tin."
+  EmailLabel: "Email"
+  UsernameLabel: "Tên người dùng"
+  FirstnameLabel: "Tên"
+  LastnameLabel: "Họ"
+  NicknameLabel: "Biệt danh"
+  PhoneLabel: "Số điện thoại"
+  LanguageLabel: "Ngôn ngữ"
+  German: "Deutsch"
+  English: "English"
+  Italian: "Italiano"
+  French: "Français"
+  Chinese: "简体中文"
+  Polish: "Polski"
+  Japanese: "日本語"
+  Spanish: "Español"
+  Bulgarian: "Български"
+  Portuguese: "Português"
+  Macedonian: "Македонски"
+  Czech: "Čeština"
+  Russian: "Русский"
+  Dutch: "Nederlands"
+  Swedish: "Svenska"
+  Indonesian: "Bahasa Indonesia"
+  Hungarian: "Magyar"
+  Korean: "한국어"
+  Romanian: "Română"
+  Turkish: "Türkçe"
+  Ukrainian: "Українська"
+  Arabic: "العربية"
+  TosAndPrivacyLabel: "Điều khoản và điều kiện"
+  TosConfirm: "Tôi chấp nhận"
+  TosLinkText: "Điều khoản dịch vụ"
+  PrivacyConfirm: "Tôi chấp nhận"
+  PrivacyLinkText: "chính sách bảo mật"
+  ExternalLogin: "hoặc đăng ký bằng tài khoản bên ngoài"
+  BackButtonText: "Quay lại"
+  NextButtonText: "Lưu"
+
+RegistrationOrg:
+  Title: "Đăng ký tổ chức"
+  Description: "Nhập tên tổ chức và thông tin người dùng."
+  OrgNameLabel: "Tên tổ chức"
+  EmailLabel: "Email"
+  UsernameLabel: "Tên người dùng"
+  FirstnameLabel: "Tên"
+  LastnameLabel: "Họ"
+  PasswordLabel: "Mật khẩu"
+  PasswordConfirmLabel: "Xác nhận mật khẩu"
+  TosAndPrivacyLabel: "Điều khoản và điều kiện"
+  TosConfirm: "Tôi chấp nhận"
+  TosLinkText: "Điều khoản dịch vụ"
+  PrivacyConfirm: "Tôi chấp nhận"
+  PrivacyLinkText: "chính sách bảo mật"
+  SaveButtonText: "Tạo tổ chức"
+
+LoginSuccess:
+  Title: "Đăng nhập thành công"
+  AutoRedirectDescription: "Bạn sẽ tự động được chuyển về ứng dụng. Nếu không, hãy nhấn nút bên dưới. Sau đó bạn có thể đóng cửa sổ."
+  RedirectedDescription: "Bạn có thể đóng cửa sổ này."
+  NextButtonText: "Tiếp theo"
+
+LogoutDone:
+  Title: "Đã đăng xuất"
+  Description: "Bạn đã đăng xuất thành công."
+  LoginButtonText: "Đăng nhập"
+
+LinkingUserPrompt:
+  Title: "Tìm thấy tài khoản hiện có"
+  Description: "Bạn có muốn liên kết tài khoản hiện có không:"
+  LinkButtonText: "Liên kết"
+  OtherButtonText: "Tùy chọn khác"
+
+LinkingUsersDone:
+  Title: "Liên kết tài khoản"
+  Description: "Đã liên kết tài khoản."
+  CancelButtonText: "Hủy"
+  NextButtonText: "Tiếp theo"
+
+ExternalNotFound:
+  Title: "Không tìm thấy tài khoản bên ngoài"
+  Description: "Không tìm thấy tài khoản bên ngoài. Bạn muốn liên kết tài khoản hay tự động đăng ký tài khoản mới?"
+  NoOptionAvailable: "Không tìm thấy tài khoản khớp với tài khoản bên ngoài và không thể tạo tài khoản mới. Vui lòng liên hệ quản trị viên hoặc bộ phận hỗ trợ."
+  LinkButtonText: "Liên kết"
+  AutoRegisterButtonText: "Đăng ký"
+  TosAndPrivacyLabel: "Điều khoản và điều kiện"
+  TosConfirm: "Tôi chấp nhận"
+  TosLinkText: "Điều khoản dịch vụ"
+  PrivacyConfirm: "Tôi chấp nhận"
+  PrivacyLinkText: "chính sách bảo mật"
+  German: "Deutsch"
+  English: "English"
+  Italian: "Italiano"
+  French: "Français"
+  Chinese: "简体中文"
+  Polish: "Polski"
+  Japanese: "日本語"
+  Spanish: "Español"
+  Bulgarian: "Български"
+  Portuguese: "Português"
+  Macedonian: "Македонски"
+  Czech: "Čeština"
+  Russian: "Русский"
+  Dutch: "Nederlands"
+  Swedish: "Svenska"
+  Indonesian: "Bahasa Indonesia"
+  Hungarian: "Magyar"
+  Korean: "한국어"
+  Romanian: "Română"
+  Turkish: "Türkçe"
+  Ukrainian: "Українська"
+  Arabic: "العربية"
+DeviceAuth:
+  Title: "Ủy quyền thiết bị"
+  UserCode:
+    Label: "Mã người dùng"
+    Description: "Nhập mã người dùng hiển thị trên thiết bị."
+    ButtonNext: "Tiếp theo"
+  Action:
+    Description: "Cấp quyền truy cập cho thiết bị."
+    GrantDevice: "Bạn sắp cấp cho thiết bị"
+    AccessToScopes: "quyền truy cập các phạm vi sau"
+    Button:
+      Allow: "Cho phép"
+      Deny: "Từ chối"
+  Done:
+    Description: "Hoàn tất."
+    Approved: "Đã chấp thuận ủy quyền thiết bị. Bạn có thể quay lại thiết bị."
+    Denied: "Đã từ chối ủy quyền thiết bị. Bạn có thể quay lại thiết bị."
+
+Footer:
+  PoweredBy: "Được cung cấp bởi"
+  Tos: "Điều khoản dịch vụ"
+  PrivacyPolicy: "Chính sách bảo mật"
+  Help: "Trợ giúp"
+  SupportEmail: "Email hỗ trợ"
+
+SignIn: "Đăng nhập bằng {{.Provider}}"
+
+Errors:
+  Internal: "Đã xảy ra lỗi nội bộ"
+  AuthRequest:
+    NotFound: "Không tìm thấy yêu cầu xác thực"
+    UserAgentNotCorresponding: "User Agent không khớp"
+    UserAgentNotFound: "Không tìm thấy ID User Agent"
+    TokenNotFound: "Không tìm thấy token"
+    RequestTypeNotSupported: "Loại yêu cầu không được hỗ trợ"
+    MissingParameters: "Thiếu tham số bắt buộc"
+  User:
+    NotFound: "Không tìm thấy người dùng"
+    AlreadyExists: "Người dùng đã tồn tại"
+    Inactive: "Người dùng không hoạt động"
+    NotFoundOnOrg: "Không tìm thấy người dùng trong tổ chức đã chọn"
+    NotAllowedOrg: "Người dùng không phải thành viên của tổ chức được yêu cầu"
+    NotMatchingUserID: "Người dùng không khớp với người dùng trong yêu cầu xác thực"
+    UserIDMissing: "ID người dùng trống"
+    Invalid: "Thông tin người dùng không hợp lệ"
+    DomainNotAllowedAsUsername: "Tên miền đã được dành riêng và không thể sử dụng"
+    NotAllowedToLink: "Người dùng không được phép liên kết với nhà cung cấp đăng nhập bên ngoài"
+    Profile:
+      NotFound: "Không tìm thấy hồ sơ"
+      NotChanged: "Hồ sơ chưa được thay đổi"
+      Empty: "Hồ sơ trống"
+      FirstNameEmpty: "Tên trong hồ sơ trống"
+      LastNameEmpty: "Họ trong hồ sơ trống"
+      IDMissing: "Thiếu ID hồ sơ"
+    Email:
+      NotFound: "Không tìm thấy email"
+      Invalid: "Email không hợp lệ"
+      AlreadyVerified: "Email đã được xác minh"
+      NotChanged: "Email chưa được thay đổi"
+      Empty: "Email trống"
+      IDMissing: "Thiếu ID email"
+    Phone:
+      NotFound: "Không tìm thấy số điện thoại"
+      Invalid: "Số điện thoại không hợp lệ"
+      AlreadyVerified: "Số điện thoại đã được xác minh"
+      Empty: "Số điện thoại trống"
+      NotChanged: "Số điện thoại chưa được thay đổi"
+    Address:
+      NotFound: "Không tìm thấy địa chỉ"
+      NotChanged: "Địa chỉ chưa được thay đổi"
+    Username:
+      AlreadyExists: "Tên người dùng đã được sử dụng"
+      Reserved: "Tên người dùng đã được sử dụng"
+      Empty: "Tên người dùng trống"
+    Password:
+      ConfirmationWrong: "Mật khẩu xác nhận không đúng"
+      Empty: "Mật khẩu trống"
+      Invalid: "Mật khẩu không hợp lệ"
+      InvalidAndLocked: "Mật khẩu không hợp lệ và người dùng đã bị khóa. Hãy liên hệ quản trị viên."
+      NotChanged: "Mật khẩu mới không được trùng mật khẩu hiện tại"
+    UsernameOrPassword:
+      Invalid: "Tên người dùng hoặc mật khẩu không hợp lệ"
+    PasswordComplexityPolicy:
+      NotFound: "Không tìm thấy chính sách mật khẩu"
+      MinLength: "Mật khẩu quá ngắn"
+      HasLower: "Mật khẩu phải có chữ thường"
+      HasUpper: "Mật khẩu phải có chữ hoa"
+      HasNumber: "Mật khẩu phải có chữ số"
+      HasSymbol: "Mật khẩu phải có ký tự đặc biệt"
+    Code:
+      Expired: "Mã đã hết hạn"
+      Invalid: "Mã không hợp lệ"
+      Empty: "Mã trống"
+      CryptoCodeNil: "Mã mật mã không tồn tại"
+      NotFound: "Không tìm thấy mã"
+      GeneratorAlgNotSupported: "Thuật toán tạo mã không được hỗ trợ"
+    EmailVerify:
+      UserIDEmpty: "ID người dùng trống"
+    ExternalData:
+      CouldNotRead: "Không thể đọc chính xác dữ liệu bên ngoài"
+    MFA:
+      NoProviders: "Không có nhà cung cấp xác thực đa yếu tố khả dụng"
+      OTP:
+        AlreadyReady: "OTP đa yếu tố (mật khẩu dùng một lần) đã được thiết lập"
+        NotExisting: "OTP đa yếu tố (mật khẩu dùng một lần) không tồn tại"
+        InvalidCode: "Mã không hợp lệ"
+        Reused: "Mã này đã được sử dụng. Vui lòng chờ mã mới"
+        NotReady: "OTP đa yếu tố (mật khẩu dùng một lần) chưa sẵn sàng"
+    Locked: "Người dùng đã bị khóa"
+    SomethingWentWrong: "Đã xảy ra lỗi"
+    NotActive: "Người dùng chưa hoạt động"
+    ExternalIDP:
+      IDPTypeNotImplemented: "Loại nhà cung cấp danh tính chưa được triển khai"
+      NotAllowed: "Không cho phép nhà cung cấp đăng nhập bên ngoài"
+      IDPConfigIDEmpty: "ID nhà cung cấp danh tính trống"
+      ExternalUserIDEmpty: "ID người dùng bên ngoài trống"
+      UserDisplayNameEmpty: "Tên hiển thị của người dùng trống"
+      NoExternalUserData: "Không nhận được dữ liệu người dùng bên ngoài"
+      CreationNotAllowed: "Nhà cung cấp này không cho phép tạo người dùng mới"
+      LinkingNotAllowed: "Nhà cung cấp này không cho phép liên kết người dùng"
+      NoOptionAllowed: "Nhà cung cấp này không cho phép tạo hoặc liên kết người dùng. Vui lòng liên hệ quản trị viên."
+      LoginFailedSwitchLocal: |
+        Đăng nhập qua nhà cung cấp danh tính bên ngoài thất bại. Chuyển sang đăng nhập cục bộ.
+                
+        Chi tiết lỗi: {{.Details}}
+    GrantRequired: "Không thể đăng nhập. Người dùng phải có ít nhất một quyền được cấp trên ứng dụng. Vui lòng liên hệ quản trị viên."
+    ProjectRequired: "Không thể đăng nhập. Tổ chức của người dùng phải được cấp quyền đối với dự án. Vui lòng liên hệ quản trị viên."
+  IdentityProvider:
+    InvalidConfig: "Cấu hình nhà cung cấp danh tính không hợp lệ"
+  IAM:
+    LockoutPolicy:
+      NotExisting: "Không tồn tại chính sách khóa tài khoản"
+  Org:
+    LoginPolicy:
+      RegistrationNotAllowed: "Không cho phép đăng ký"
+  DeviceAuth:
+    NotExisting: "Mã người dùng không tồn tại"
+
+optional: "(không bắt buộc)"
