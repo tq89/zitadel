@@ -763,5 +763,451 @@
       "TITLE": "Hoạt động",
       "DESCRIPTION": "Tại đây bạn có thể xem các sự kiện gần nhất đã tạo ra thay đổi của người dùng."
     }
+  },
+  "DESCRIPTIONS": {
+    "METADATA_TITLE": "Siêu dữ liệu",
+    "HOME": {
+      "MORE_SHORTCUTS": {
+        "DOCS": {
+          "TITLE": "Tài liệu"
+        }
+      }
+    },
+    "ORG": {
+      "TITLE": "Tổ chức"
+    },
+    "PROJECTS": {
+      "TITLE": "Dự án",
+      "GRANTED": {
+        "TITLE": "Dự án được cấp quyền"
+      }
+    },
+    "USERS": {
+      "TITLE": "Người dùng",
+      "HUMANS": {
+        "TITLE": "Người dùng"
+      },
+      "MACHINES": {
+        "TITLE": "Tài khoản dịch vụ"
+      }
+    },
+    "ROLE_ASSIGNMENTS": {
+      "TITLE": "Phân công vai trò"
+    },
+    "ACTIONS": {
+      "TITLE": "Hành động"
+    },
+    "SETTINGS": {
+      "IDPS": {
+        "TITLE": "Nhà cung cấp danh tính"
+      },
+      "BRANDING": {
+        "TITLE": "Thương hiệu"
+      },
+      "IAM_EVENTS": {
+        "TITLE": "Sự kiện"
+      },
+      "IAM_FAILED_EVENTS": {
+        "TITLE": "Sự kiện thất bại"
+      },
+      "IAM_VIEWS": {
+        "TITLE": "Lượt xem"
+      },
+      "LANGUAGES": {
+        "TITLE": "Ngôn ngữ"
+      },
+      "MESSAGE_TEXTS": {
+        "TITLE": "Nội dung thông báo"
+      },
+      "LOGIN_TEXTS": {
+        "TITLE": "Nội dung giao diện đăng nhập"
+      }
+    }
+  },
+  "HOME": {
+    "SHORTCUTS": {
+      "PROJECTS": "Dự án"
+    }
+  },
+  "ACTIONS": {
+    "ACTIONS": "Hành động",
+    "FILTER": "Lọc",
+    "SAVE": "Lưu",
+    "CREATE": "Tạo",
+    "REMOVE": "Xóa",
+    "VERIFY": "Xác minh",
+    "REACTIVATE": "Kích hoạt lại",
+    "ACTIVATE": "Kích hoạt",
+    "DEACTIVATE": "Vô hiệu hóa",
+    "PREVIOUS": "Trước",
+    "NEXT": "Tiếp"
+  },
+  "ACTIONSTWO": {
+    "EXECUTION": {
+      "TITLE": "Hành động",
+      "TYPES": {
+        "event": "Sự kiện"
+      },
+      "DIALOG": {
+        "TYPE": {
+          "EVENTS": {
+            "TITLE": "Sự kiện"
+          }
+        }
+      },
+      "TABLE": {
+        "TYPE": "Loại",
+        "CREATIONDATE": "Ngày tạo"
+      }
+    },
+    "TARGET": {
+      "TITLE": "Đích",
+      "CREATE": {
+        "NAME": "Tên",
+        "TYPE": "Loại",
+        "PAYLOAD_TYPES": {
+          "UNSPECIFIED": "Chưa xác định",
+          "JSON": "JSON"
+        }
+      },
+      "TABLE": {
+        "NAME": "Tên",
+        "CREATIONDATE": "Ngày tạo"
+      }
+    }
+  },
+  "FILTER": {
+    "TITLE": "Lọc",
+    "ORGID": "ID tổ chức",
+    "USERNAME": "Tên người dùng",
+    "PROJECTNAME": "Tên dự án"
+  },
+  "NAME": "Tên",
+  "FLOWS": {
+    "ID": "ID",
+    "NAME": "Tên",
+    "ACTIONS": "Hành động"
+  },
+  "IAM": {
+    "PAGES": {
+      "STATE": "Trạng thái"
+    },
+    "STATE": {
+      "0": "Chưa xác định"
+    },
+    "VIEWS": {
+      "VIEWNAME": "Tên",
+      "ACTIONS": "Hành động"
+    },
+    "FAILEDEVENTS": {
+      "VIEWNAME": "Tên",
+      "ACTIONS": "Hành động",
+      "DELETE": "Xóa"
+    },
+    "EVENTS": {
+      "CREATIONDATE": "Ngày tạo",
+      "TYPE": "Loại",
+      "FILTERS": {
+        "BTN": "Lọc",
+        "USER": {
+          "IDLABEL": "ID"
+        },
+        "AGGREGATE": {
+          "IDLABEL": "ID"
+        },
+        "TYPE": {
+          "TYPELABEL": "Loại"
+        },
+        "RESOURCEOWNER": {
+          "LABEL": "ID"
+        }
+      }
+    }
+  },
+  "ORG": {
+    "PAGES": {
+      "NAME": "Tên",
+      "ID": "ID tổ chức",
+      "CREATIONDATE": "Ngày tạo",
+      "DATECHANGED": "Ngày thay đổi",
+      "FILTER": "Lọc",
+      "ACTIVE": "Đang hoạt động"
+    },
+    "DOMAINS": {
+      "TITLE": "Tên miền tổ chức"
+    },
+    "STATE": {
+      "1": "Đang hoạt động"
+    },
+    "DIALOG": {
+      "DELETE": {
+        "ORGNAME": "Tên"
+      }
+    }
+  },
+  "POLICY": {
+    "PWD_COMPLEXITY": {
+      "NUMBERERROR": "Phải có chữ số."
+    },
+    "PRIVATELABELING": {
+      "VIEWS": {
+        "PREVIEW": "Xem trước"
+      }
+    },
+    "PRIVATELABELING_POLICY": {
+      "TITLE": "Thương hiệu"
+    },
+    "LOGIN_POLICY": {
+      "SAVED": "Đã lưu thành công!"
+    },
+    "PRIVACY_POLICY": {
+      "SAVED": "Đã lưu thành công!"
+    },
+    "LOGIN_TEXTS": {
+      "TITLE": "Nội dung giao diện đăng nhập",
+      "LANGUAGE": "Ngôn ngữ",
+      "LANGUAGES": {
+        "de": "Deutsch",
+        "en": "English",
+        "es": "Español",
+        "fr": "Français",
+        "it": "Italiano",
+        "ja": "日本語",
+        "pl": "Polski",
+        "zh": "简体中文",
+        "bg": "Български",
+        "pt": "Portuguese",
+        "mk": "Македонски",
+        "cs": "Čeština",
+        "ru": "Русский",
+        "nl": "Nederlands",
+        "sv": "Svenska",
+        "id": "Bahasa Indonesia",
+        "hu": "Magyar",
+        "ko": "한국어",
+        "ro": "Română",
+        "tr": "Türkçe",
+        "uk": "Українська",
+        "ar": "العربية"
+      },
+      "KEYS": {
+        "emailVerificationText": "Xác minh email",
+        "passwordText": "Mật khẩu",
+        "passwordlessText": "Passkey"
+      }
+    },
+    "MESSAGE_TEXTS": {
+      "TYPES": {
+        "PR": "Đặt lại mật khẩu",
+        "PL": "Passkey"
+      },
+      "CHIPS": {
+        "code": "Mã",
+        "nickName": "Biệt danh",
+        "loginnames": "Tên đăng nhập",
+        "domain": "Tên miền",
+        "otp": "OTP"
+      }
+    },
+    "DATA": {
+      "DESCRIPTION": "Mô tả"
+    },
+    "TOAST": {
+      "DELETESUCCESS": "Đã xóa thành công!"
+    }
+  },
+  "ORG_DETAIL": {
+    "TITLE": "Tổ chức",
+    "DETAIL": {
+      "TITLE": "Chi tiết",
+      "NAME": "Tên",
+      "DOMAIN": "Tên miền",
+      "STATE": {
+        "1": "Đang hoạt động",
+        "2": "Không hoạt động"
+      }
+    },
+    "MEMBER": {
+      "USERNAME": "Tên người dùng",
+      "DISPLAYNAME": "Tên hiển thị",
+      "EMAIL": "Email",
+      "ROLES": "Vai trò"
+    },
+    "TABLE": {
+      "DELETE": "Xóa người dùng"
+    }
+  },
+  "PROJECT": {
+    "PAGES": {
+      "TITLE": "Dự án",
+      "DETAIL": "Chi tiết",
+      "PRIVATELABEL": {
+        "0": {
+          "TITLE": "Chưa xác định"
+        }
+      }
+    },
+    "SETTINGS": {
+      "TITLE": "Cài đặt",
+      "DESCRIPTION": ""
+    },
+    "STATE": {
+      "1": "Đang hoạt động",
+      "2": "Không hoạt động",
+      "TITLE": "Trạng thái"
+    },
+    "TYPE": {
+      "TITLE": "Loại"
+    },
+    "NAME": "Tên",
+    "MEMBER": {
+      "USERNAME": "Tên người dùng",
+      "DISPLAYNAME": "Tên hiển thị",
+      "LOGINNAME": "Tên đăng nhập",
+      "EMAIL": "Email",
+      "ROLES": "Vai trò",
+      "USERID": "ID người dùng"
+    },
+    "GRANT": {
+      "TITLE": "Cấp quyền dự án",
+      "CREATE": {
+        "SEL_ORG_FORMFIELD": "Tổ chức"
+      },
+      "DETAIL": {
+        "PROJECTNAME": "Tên dự án"
+      },
+      "STATE": "Trạng thái",
+      "STATES": {
+        "1": "Đang hoạt động",
+        "2": "Không hoạt động"
+      },
+      "USER": "Người dùng",
+      "ORG": "Tổ chức",
+      "PROJECTNAME": "Tên dự án",
+      "GRANTEDORGDOMAIN": "Tên miền",
+      "CREATIONDATE": "Ngày tạo",
+      "ROLENAMESLIST": "Vai trò",
+      "TYPE": "Loại"
+    },
+    "APP": {
+      "NAME": "Tên"
+    },
+    "ROLE": {
+      "KEY": "Khóa",
+      "TITLE": "Vai trò",
+      "NAME": "Tên",
+      "DISPLAY_NAME": "Tên hiển thị",
+      "ACTIONS": "Hành động",
+      "CREATIONDATE": "Ngày tạo",
+      "CHANGEDATE": "Sửa đổi lần cuối"
+    },
+    "TABLE": {
+      "ORGID": "ID tổ chức",
+      "STATE": "Trạng thái",
+      "TYPE": "Loại"
+    }
+  },
+  "IDP": {
+    "DETAIL": {
+      "DATECREATED": "Ngày tạo",
+      "DATECHANGED": "Ngày thay đổi"
+    },
+    "OPTIONS": {
+      "AUTOLINKINGTYPE": {
+        "0": "Đã tắt"
+      }
+    },
+    "OWNERTYPES": {
+      "1": "Phiên bản hệ thống",
+      "2": "Tổ chức"
+    },
+    "EMAILVERIFIED": "Email đã xác minh",
+    "TYPE": "Loại",
+    "NAME": "Tên",
+    "CONFIG": "Cài đặt",
+    "STATE": "Trạng thái",
+    "ORGANIZATIONID": "ID tổ chức",
+    "CLIENTSECRET": "Client Secret",
+    "CREATIONDATE": "Ngày tạo",
+    "CHANGEDATE": "Sửa đổi lần cuối",
+    "DEACTIVATE": "Vô hiệu hóa",
+    "ACTIVATE": "Kích hoạt",
+    "REMOVE_WARN_TITLE": "Xóa IdP",
+    "OIDC": {
+      "GENERAL": "Thông tin chung"
+    },
+    "APPLE": {
+      "KEYID": "ID khóa"
+    }
+  },
+  "MFA": {
+    "LIST": {
+      "MULTIFACTORTITLE": "Passkey",
+      "SECONDFACTORTITLE": "Xác thực đa yếu tố"
+    },
+    "TYPE": "Loại",
+    "MULTIFACTORTYPES": {
+      "0": "Không xác định",
+      "1": "Passkey"
+    },
+    "SECONDFACTORTYPES": {
+      "0": "Không xác định",
+      "2": "Passkey"
+    }
+  },
+  "LOGINPOLICY": {
+    "IDPS": "Nhà cung cấp danh tính"
+  },
+  "SMTP": {
+    "LIST": {
+      "TITLE": "Nhà cung cấp SMTP",
+      "TYPE": "Loại"
+    }
+  },
+  "APP": {
+    "CONFIGURATION": "Cài đặt",
+    "PAGES": {
+      "STATE": "Trạng thái",
+      "DATECREATED": "Ngày tạo",
+      "DATECHANGED": "Ngày thay đổi",
+      "DETAIL": {
+        "TITLE": "Chi tiết",
+        "STATE": {
+          "1": "Đang hoạt động",
+          "2": "Không hoạt động"
+        }
+      }
+    },
+    "NAME": "Tên",
+    "OIDC": {
+      "CLIENTSECRET_DESCRIPTION": "Lưu Client Secret ở nơi an toàn vì nó sẽ không còn hiển thị sau khi đóng hộp thoại.",
+      "DEVMODE_ENABLED": "Đã bật",
+      "DEVMODE_DISABLED": "Đã tắt",
+      "RESPONSE": {
+        "0": "Mã"
+      },
+      "TOKENTYPE1": "JWT",
+      "OVERVIEWSECTION": "Tổng quan"
+    },
+    "SAML": {
+      "METADATA": "Siêu dữ liệu"
+    },
+    "AUTHMETHODS": {
+      "CODE": {
+        "TITLE": "Mã"
+      }
+    }
+  },
+  "MEMBER": {
+    "CREATIONTYPES": {
+      "1": "Dự án được cấp quyền",
+      "2": "Tổ chức",
+      "4": "Dự án"
+    }
+  },
+  "ROLESLABEL": "Vai trò",
+  "GRANTS": {
+    "TITLE": "Phân công vai trò",
+    "ADD": "Tạo phân công vai trò"
   }
 }
