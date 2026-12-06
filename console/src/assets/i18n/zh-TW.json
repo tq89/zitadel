@@ -100,7 +100,281 @@
       "DELETE_DESCRIPTION": "您即將永久刪除使用者。確定要繼續嗎？",
       "DELETE_SELF_DESCRIPTION": "您即將永久刪除個人帳號。系統將登出並刪除您的帳號。此動作無法復原！",
       "DELETE_AUTH_DESCRIPTION": "您即將永久刪除個人帳號。確定要繼續嗎？",
-      "TYPEUSERNAME": "輸入「{{value}}」以確認並刪除使用者。"
+      "TYPEUSERNAME": "輸入「{{value}}」以確認並刪除使用者。",
+      "USERNAME": "登入名稱",
+      "DELETE_BTN": "永久刪除"
+    },
+    "SENDEMAILDIALOG": {
+      "TITLE": "傳送電子郵件通知",
+      "DESCRIPTION": "點選下方按鈕以傳送通知至目前的電子郵件地址，或在欄位中變更電子郵件地址。",
+      "NEWEMAIL": "新電子郵件地址"
+    },
+    "SECRETDIALOG": {
+      "CLIENTSECRET": "用戶端密鑰",
+      "CLIENTSECRET_DESCRIPTION": "請妥善保管用戶端密鑰，關閉對話方塊後將不再顯示。"
+    },
+    "TABLE": {
+      "DEACTIVATE": "停用",
+      "ACTIVATE": "啟用",
+      "CHANGEDATE": "最後修改時間",
+      "CREATIONDATE": "建立時間",
+      "FILTER": {
+        "0": "依顯示名稱篩選",
+        "1": "依使用者名稱篩選",
+        "2": "依顯示名稱篩選",
+        "3": "依使用者名稱篩選",
+        "4": "依電子郵件篩選",
+        "5": "依顯示名稱篩選",
+        "10": "依組織名稱篩選",
+        "12": "依專案名稱篩選"
+      },
+      "EMPTY": "沒有項目"
+    },
+    "PASSWORDLESS": {
+      "SEND": "傳送註冊連結",
+      "TABLETYPE": "類型",
+      "TABLESTATE": "狀態",
+      "NAME": "名稱",
+      "EMPTY": "尚未設定裝置",
+      "TITLE": "通行金鑰驗證",
+      "DESCRIPTION": "新增基於 WebAuthn 的驗證方式，以通行金鑰登入 Zitadel。",
+      "MANAGE_DESCRIPTION": "管理使用者的第二因素驗證方式。",
+      "U2F": "新增方式",
+      "U2F_DIALOG_TITLE": "驗證驗證器",
+      "U2F_DIALOG_DESCRIPTION": "輸入所使用的通行金鑰登入方式名稱。",
+      "U2F_SUCCESS": "已成功建立通行金鑰驗證方式！",
+      "U2F_ERROR": "設定過程中發生錯誤！",
+      "U2F_NAME": "驗證器名稱",
+      "TYPE": {
+        "0": "尚未設定多因素驗證",
+        "1": "OTP",
+        "2": "通行金鑰"
+      },
+      "STATE": {
+        "0": "無狀態",
+        "1": "尚未就緒",
+        "2": "已就緒",
+        "3": "已刪除"
+      },
+      "DIALOG": {
+        "DELETE_TITLE": "移除通行金鑰",
+        "DELETE_DESCRIPTION": "您即將刪除通行金鑰。確定要繼續嗎？",
+        "ADD_TITLE": "通行金鑰驗證",
+        "ADD_DESCRIPTION": "選擇下列可用方式之一以建立通行金鑰。",
+        "SEND_DESCRIPTION": "將註冊連結傳送至您的電子郵件地址。",
+        "SEND": "傳送註冊連結",
+        "SENT": "電子郵件已成功傳送。請查看信箱以繼續設定。",
+        "QRCODE_DESCRIPTION": "產生 QR Code 供其他裝置掃描。",
+        "QRCODE": "產生 QR Code",
+        "QRCODE_SCAN": "掃描此 QR Code，以在您的裝置上繼續設定。",
+        "NEW_DESCRIPTION": "使用此裝置設定通行金鑰。",
+        "NEW": "新增"
+      }
+    },
+    "MFA": {
+      "TABLETYPE": "類型",
+      "TABLESTATE": "狀態",
+      "NAME": "名稱",
+      "EMPTY": "沒有額外驗證因素",
+      "TITLE": "多因素驗證",
+      "DESCRIPTION": "新增第二驗證因素以提升帳號安全性。",
+      "MANAGE_DESCRIPTION": "管理使用者的第二因素驗證方式。",
+      "ADD": "新增驗證因素",
+      "OTP": "TOTP 驗證器應用程式",
+      "OTP_DIALOG_TITLE": "新增 OTP",
+      "OTP_DIALOG_DESCRIPTION": "使用驗證器應用程式掃描 QR Code，並在下方輸入驗證碼以驗證及啟用 TOTP 方式。",
+      "U2F": "通行金鑰",
+      "U2F_DIALOG_TITLE": "驗證因素",
+      "U2F_DIALOG_DESCRIPTION": "輸入所使用的通用多因素驗證方式名稱。",
+      "U2F_SUCCESS": "已成功新增驗證因素！",
+      "U2F_ERROR": "設定過程中發生錯誤！",
+      "U2F_NAME": "驗證器名稱",
+      "OTPSMS": "簡訊 OTP",
+      "OTPEMAIL": "電子郵件 OTP",
+      "SETUPOTPSMSDESCRIPTION": "您要將此手機號碼設定為第二驗證因素 OTP 嗎？",
+      "OTPSMSSUCCESS": "已成功設定 OTP 驗證因素。",
+      "OTPSMSPHONEMUSTBEVERIFIED": "必須先驗證手機號碼才能使用此方式。",
+      "OTPEMAILSUCCESS": "已成功設定 OTP 驗證因素。",
+      "TYPE": {
+        "0": "尚未設定多因素驗證",
+        "1": "OTP",
+        "2": "通行金鑰"
+      },
+      "STATE": {
+        "0": "無狀態",
+        "1": "尚未就緒",
+        "2": "已就緒",
+        "3": "已刪除"
+      },
+      "DIALOG": {
+        "MFA_DELETE_TITLE": "移除第二驗證因素",
+        "MFA_DELETE_DESCRIPTION": "您即將刪除第二驗證因素。確定要繼續嗎？",
+        "ADD_MFA_TITLE": "新增第二驗證因素",
+        "ADD_MFA_DESCRIPTION": "選擇下列方式之一。"
+      }
+    },
+    "EXTERNALIDP": {
+      "TITLE": "外部身分識別提供者",
+      "DESC": "",
+      "IDPCONFIGID": "IdP 設定 ID",
+      "IDPNAME": "IdP 名稱",
+      "USERDISPLAYNAME": "外部名稱",
+      "EXTERNALUSERID": "外部使用者 ID",
+      "EMPTY": "找不到外部 IdP",
+      "DIALOG": {
+        "DELETE_TITLE": "移除 IdP",
+        "DELETE_DESCRIPTION": "您即將移除使用者的身分識別提供者。確定要繼續嗎？"
+      }
+    },
+    "CREATE": {
+      "TITLE": "建立新使用者",
+      "DESCRIPTION": "請提供必要資訊。",
+      "NAMEANDEMAILSECTION": "姓名與電子郵件",
+      "GENDERLANGSECTION": "性別與語言",
+      "PHONESECTION": "電話號碼",
+      "PASSWORDSECTION": "初始密碼",
+      "ADDRESSANDPHONESECTION": "電話號碼",
+      "INITMAILDESCRIPTION": "若同時選取兩個選項，系統將不傳送初始化郵件。若僅選取其中一個選項，系統將傳送郵件以提供或驗證資料。",
+      "SETUPAUTHENTICATIONLATER": "稍後為此使用者設定驗證。",
+      "INVITATION": "傳送邀請電子郵件以設定驗證並驗證電子郵件地址。",
+      "INITIALPASSWORD": "為使用者設定初始密碼。"
+    },
+    "CODEDIALOG": {
+      "TITLE": "驗證電話號碼",
+      "DESCRIPTION": "輸入簡訊收到的驗證碼以驗證電話號碼。",
+      "CODE": "驗證碼"
+    },
+    "DATA": {
+      "STATE": "狀態",
+      "STATE0": "未知",
+      "STATE1": "使用中",
+      "STATE2": "未啟用",
+      "STATE3": "已刪除",
+      "STATE4": "已鎖定",
+      "STATE5": "已暫停",
+      "STATE6": "初始化"
+    },
+    "PROFILE": {
+      "TITLE": "個人資料",
+      "EMAIL": "電子郵件",
+      "PHONE": "電話號碼",
+      "PHONE_HINT": "使用 + 符號加上國際電話區碼，或從下拉選單選擇國家／地區，再輸入電話號碼。",
+      "PHONE_VERIFIED": "電話號碼已驗證",
+      "SEND_SMS": "傳送驗證簡訊",
+      "SEND_EMAIL": "傳送電子郵件",
+      "USERNAME": "使用者名稱",
+      "CHANGEUSERNAME": "修改",
+      "CHANGEUSERNAME_TITLE": "變更使用者名稱",
+      "CHANGEUSERNAME_DESC": "在下方欄位輸入新名稱。",
+      "FIRSTNAME": "名字",
+      "LASTNAME": "姓氏",
+      "NICKNAME": "暱稱",
+      "DISPLAYNAME": "顯示名稱",
+      "PREFERREDLOGINNAME": "偏好的登入名稱",
+      "PREFERRED_LANGUAGE": "語言",
+      "GENDER": "性別",
+      "PASSWORD": "密碼",
+      "AVATAR": {
+        "UPLOADTITLE": "上傳您的個人頭像",
+        "UPLOADBTN": "選擇檔案",
+        "UPLOAD": "上傳",
+        "CURRENT": "目前圖片",
+        "PREVIEW": "預覽",
+        "DELETESUCCESS": "已成功刪除！",
+        "CROPPERERROR": "上傳檔案時發生錯誤。必要時請嘗試其他格式與大小。"
+      },
+      "COUNTRY": "國家／地區"
+    },
+    "MACHINE": {
+      "TITLE": "服務帳號詳細資訊",
+      "USERNAME": "使用者名稱",
+      "NAME": "名稱",
+      "DESCRIPTION": "說明",
+      "KEYSTITLE": "金鑰",
+      "KEYSDESC": "設定金鑰並選擇性新增到期日。",
+      "TOKENSTITLE": "個人存取權杖",
+      "TOKENSDESC": "個人存取權杖的運作方式與一般 OAuth 存取權杖相同。",
+      "ID": "金鑰 ID",
+      "TYPE": "類型",
+      "EXPIRATIONDATE": "到期日",
+      "CHOOSEDATEAFTER": "輸入晚於此日期的有效到期日",
+      "CHOOSEEXPIRY": "選擇到期日",
+      "CREATIONDATE": "建立日期",
+      "KEYDETAILS": "金鑰詳細資訊",
+      "ACCESSTOKENTYPE": "存取權杖類型",
+      "ACCESSTOKENTYPES": {
+        "0": "Bearer",
+        "1": "JWT"
+      },
+      "ADD": {
+        "TITLE": "新增金鑰",
+        "DESCRIPTION": "選擇金鑰類型及選填的到期日。"
+      },
+      "ADDED": {
+        "TITLE": "金鑰已建立",
+        "DESCRIPTION": "請下載金鑰，關閉此對話方塊後將不再顯示！"
+      },
+      "KEYTYPES": {
+        "1": "JSON"
+      },
+      "DIALOG": {
+        "DELETE_KEY": {
+          "TITLE": "刪除金鑰",
+          "DESCRIPTION": "您要刪除所選金鑰嗎？此動作無法復原。"
+        }
+      }
+    },
+    "PASSWORD": {
+      "TITLE": "密碼",
+      "LABEL": "安全的密碼有助於保護帳號",
+      "DESCRIPTION": "依照下列原則輸入新密碼。",
+      "OLD": "目前密碼",
+      "NEW": "新密碼",
+      "CONFIRM": "確認新密碼",
+      "NEWINITIAL": "密碼",
+      "CONFIRMINITIAL": "確認密碼",
+      "RESET": "重設目前密碼",
+      "SET": "設定新密碼",
+      "RESENDNOTIFICATION": "傳送密碼重設連結",
+      "REQUIRED": "缺少部分必填欄位。",
+      "MINLENGTHERROR": "至少須有 {{value}} 個字元。",
+      "MAXLENGTHERROR": "長度必須少於 {{value}} 個字元。"
+    },
+    "ID": "使用者 ID",
+    "EMAIL": "電子郵件",
+    "PHONE": "電話號碼",
+    "PHONEEMPTY": "尚未設定電話號碼",
+    "PHONEVERIFIED": "電話號碼已驗證。",
+    "EMAILVERIFIED": "電子郵件已驗證",
+    "NOTVERIFIED": "尚未驗證",
+    "PREFERRED_LOGINNAME": "偏好的登入名稱",
+    "ISINITIAL": "使用者尚未啟用。",
+    "LOGINMETHODS": {
+      "TITLE": "聯絡資訊",
+      "DESCRIPTION": "所提供的資訊將用於傳送重要通知，例如密碼重設郵件。",
+      "EMAIL": {
+        "TITLE": "電子郵件",
+        "VALID": "已驗證",
+        "ISVERIFIED": "電子郵件已驗證",
+        "ISVERIFIEDDESC": "若將電子郵件標記為已驗證，系統將不傳送電子郵件驗證要求。",
+        "RESEND": "重新傳送驗證郵件",
+        "EDITTITLE": "變更電子郵件",
+        "EDITDESC": "在下方欄位輸入新電子郵件地址。"
+      },
+      "PHONE": {
+        "TITLE": "電話",
+        "VALID": "已驗證",
+        "RESEND": "重新傳送驗證簡訊",
+        "EDITTITLE": "變更電話號碼",
+        "EDITVALUE": "電話號碼",
+        "EDITDESC": "在下方欄位輸入新電話號碼。",
+        "DELETETITLE": "刪除電話號碼",
+        "DELETEDESC": "您確定要刪除電話號碼嗎",
+        "OTPSMSREMOVALWARNING": "此帳號使用該電話號碼作為第二驗證因素。繼續操作後將無法再使用此方式。"
+      },
+      "RESENDCODE": "重新傳送驗證碼",
+      "ENTERCODE": "驗證",
+      "ENTERCODE_DESC": "驗證碼"
     }
   },
   "LANGUAGES": {
