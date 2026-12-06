@@ -269,6 +269,13 @@ Errors:
     DomainPolicy:
       NotFound: "找不到組織網域原則"
       Empty: "組織網域原則為空"
+      NotExisting: "組織網域原則不存在"
+      AlreadyExists: "組織網域原則已存在"
+      NotChanged: "組織網域原則未變更"
+    NotificationPolicy:
+      NotFound: "找不到預設通知原則"
+      NotChanged: "預設通知原則未變更"
+      AlreadyExists: "預設通知原則已存在"
   Org:
     AlreadyExists: "組織名稱或 ID 已被使用"
     Invalid: "組織無效"
@@ -414,14 +421,207 @@ Errors:
       NotInactive: "專案授權並非停用狀態"
   Policy:
     AlreadyExists: "原則已存在"
+    Label:
+      Invalid:
+        PrimaryColor: "主要色彩不是有效的十六進位色碼"
+        BackgroundColor: "背景色不是有效的十六進位色碼"
+        WarnColor: "警告色彩不是有效的十六進位色碼"
+        FontColor: "文字色彩不是有效的十六進位色碼"
+        PrimaryColorDark: "主要色彩（深色模式）不是有效的十六進位色碼"
+        BackgroundColorDark: "背景色（深色模式）不是有效的十六進位色碼"
+        WarnColorDark: "警告色彩（深色模式）不是有效的十六進位色碼"
+        FontColorDark: "文字色彩（深色模式）不是有效的十六進位色碼"
   UserGrant:
+    AlreadyExists: "使用者授權已存在"
+    NotFound: "找不到使用者授權"
+    Invalid: "使用者授權無效"
+    NotChanged: "使用者授權未變更"
     IDMissing: "缺少 ID"
+    NoPermissionForProject: "使用者在此專案沒有權限"
+    RoleKeyNotFound: "找不到角色"
   Member:
     AlreadyExists: "成員已存在"
   IDPConfig:
+    AlreadyExists: "具有此名稱的 IdP 設定已存在"
     NotExisting: "身分識別提供者設定不存在"
+  Changes:
+    NotFound: "找不到歷史紀錄"
+    AuditRetention: "歷史紀錄已超出稽核日誌保留期限"
+  Token:
+    NotFound: "找不到權杖"
+    Invalid: "權杖無效"
+  UserSession:
+    NotFound: "找不到使用者工作階段"
+  Key:
+    NotFound: "找不到金鑰"
+    ExpireBeforeNow: "到期日已過"
+  Login:
+    LoginPolicy:
+      MFA:
+        ForceAndNotConfigured: "已設定必須使用多因素驗證，但未設定任何可用的提供者。請聯絡系統管理員。"
+  Step:
+    Started:
+      AlreadyExists: "步驟開始紀錄已存在"
+    Done:
+      AlreadyExists: "步驟完成紀錄已存在"
+  CustomText:
+    AlreadyExists: "自訂文字已存在"
+    Invalid: "自訂文字無效"
+    NotFound: "找不到自訂文字"
+  TranslationFile:
+    ReadError: "讀取翻譯檔案時發生錯誤"
+    MergeError: "無法將翻譯檔案與自訂翻譯合併"
+    NotFound: "翻譯檔案不存在"
+  Metadata:
+    NotFound: "找不到中繼資料"
+    NoData: "中繼資料清單為空"
+    Invalid: "中繼資料無效"
+    KeyNotExisting: "一或多個鍵不存在"
+  Action:
+    Invalid: "動作無效"
+    NotFound: "找不到動作"
+    NotActive: "動作未啟用"
+    NotInactive: "動作並非停用狀態"
+    MaxAllowed: "不允許新增其他啟用中的動作"
+    NotEnabled: "「Action」功能尚未啟用"
+  Flow:
+    FlowTypeMissing: "缺少 FlowType"
+    Empty: "流程已為空"
+    WrongTriggerType: "TriggerType 無效"
+    NoChanges: "沒有變更"
+    ActionIDsNotExist: "ActionID 不存在"
+  Query:
+    CloseRows: "無法完成 SQL 陳述式"
+    SQLStatement: "無法建立 SQL 陳述式"
+    InvalidRequest: "要求無效"
+    TooManyNestingLevels: "查詢巢狀層級過多（最多 20 層）"
+    LimitExceeded: "已超過限制"
+  Quota:
+    AlreadyExists: "此單位的配額已存在"
+    NotFound: "找不到此單位的配額"
+    Invalid:
+      CallURL: "配額呼叫 URL 無效"
+      Percent: "配額百分比小於 1"
+      Unimplemented: "此單位尚未實作配額"
+      Amount: "配額數量小於 1"
+      ResetInterval: "配額重設間隔短於一分鐘"
+      Noop: "無限制配額若未設定通知，將不會產生作用"
+    Access:
+      Exhausted: "已驗證要求的配額已耗盡"
+    Execution:
+      Exhausted: "執行秒數的配額已耗盡"
+  LogStore:
+    Access:
+      StorageFailed: "將存取日誌儲存至資料庫失敗"
+      ScanFailed: "查詢已驗證要求的使用量失敗"
+    Execution:
+      StorageFailed: "將動作執行日誌儲存至資料庫失敗"
+      ScanFailed: "查詢動作執行秒數的使用量失敗"
+  Session:
+    NotExisting: "工作階段不存在"
+    Terminated: "工作階段已終止"
+    Expired: "工作階段已過期"
+    PositiveLifetime: "工作階段有效期限不得小於 0"
+    Token:
+      Invalid: "工作階段權杖無效"
+    WebAuthN:
+      NoChallenge: "工作階段沒有 WebAuthN 驗證挑戰"
+  Intent:
+    IDPMissing: "要求中缺少 IdP ID"
+    IDPInvalid: "IdP 不適用於此要求"
+    ResponseInvalid: "IdP 回應無效"
+    MissingSingleMappingAttribute: "IdP 回應未包含對應屬性，或包含多個值"
+    SuccessURLMissing: "要求中缺少成功 URL"
+    FailureURLMissing: "要求中缺少失敗 URL"
+    StateMissing: "要求中缺少 state 參數"
+    NotStarted: "意圖尚未開始或已終止"
+    NotSucceeded: "意圖尚未成功"
+    Expired: "意圖已過期"
+    TokenCreationFailed: "權杖建立失敗"
+    InvalidToken: "意圖權杖無效"
+    OtherUser: "意圖屬於其他使用者"
+  AuthRequest:
+    AlreadyExists: "驗證要求已存在"
+    NotExisting: "驗證要求不存在"
+    WrongLoginClient: "驗證要求由其他登入應用程式建立"
+    AlreadyHandled: "驗證要求已處理"
+    NotAuthenticated: "使用者尚未驗證"
   OIDCSession:
     RefreshTokenInvalid: "更新權杖無效"
+    Token:
+      Invalid: "權杖無效"
+      Expired: "權杖已過期"
+    InvalidClient: "權杖並非發行給此應用程式"
+  SAMLRequest:
+    AlreadyExists: "SAMLRequest 已存在"
+    NotExisting: "SAMLRequest 不存在"
+    WrongLoginClient: "SAMLRequest 由其他登入應用程式建立"
+    AlreadyHandled: "SAMLRequest 已處理"
+  SAMLSession:
+    InvalidClient: "SAMLResponse 並非發行給此應用程式"
+  DeviceAuth:
+    NotFound: "裝置授權要求不存在"
+    AlreadyHandled: "裝置授權要求已處理"
+  Feature:
+    NotExisting: "功能不存在"
+    TypeNotSupported: "不支援此功能類型"
+    InvalidValue: "此功能的值無效"
+  Target:
+    Invalid: "目標無效"
+    NoTimeout: "目標尚未設定逾時時間"
+    InvalidURL: "目標的 URL 無效"
+    NotFound: "找不到目標"
+    InvalidExpirationDate: "金鑰到期日必須為未來日期"
+    PublicKeyExpired: "目標公開金鑰已過期"
+    PublicKeyActive: "無法刪除使用中的目標公開金鑰"
+    InvalidPublicKey: "公開金鑰無效。必須為採 PEM 編碼之 PKCS#8 格式 RSA 或 ECDSA 公開金鑰"
+  Execution:
+    ConditionInvalid: "執行條件無效"
+    Invalid: "執行無效"
+    NotFound: "找不到執行"
+    IncludeNotFound: "找不到 Include"
+    NoTargets: "尚未定義任何目標"
+    Failed: "執行失敗"
+    ResponseIsNotValidJSON: "回應不是有效的 JSON"
+    MissingEncryptionKey: "找不到目標的加密金鑰"
+  UserSchema:
+    NotEnabled: "「User Schema」功能尚未啟用"
+    Type:
+      Missing: "缺少使用者結構描述類型"
+      AlreadyExists: "使用者結構描述類型已存在"
+    Authenticator:
+      Invalid: "驗證器類型無效"
+    NotActive: "使用者結構描述未啟用"
+    NotInactive: "使用者結構描述並非停用狀態"
+    NotExists: "使用者結構描述不存在"
+    ID:
+      Missing: "缺少使用者結構描述 ID"
+    Invalid: "使用者結構描述無效"
+    Data:
+      Invalid: "資料不符合使用者結構描述"
+  TokenExchange:
+    Token:
+      Missing: "缺少權杖"
+      Invalid: "權杖無效"
+      TypeMissing: "缺少權杖類型"
+      TypeNotAllowed: "不允許此權杖類型"
+      TypeNotSupported: "不支援此權杖類型"
+      NotForAPI: "API 不允許使用身分模擬權杖"
+    Impersonation:
+      PolicyDisabled: "執行個體安全性原則已停用身分模擬"
+  WebKey:
+    ActiveDelete: "無法刪除使用中的網頁金鑰"
+    Config: "網頁金鑰設定無效"
+    Duplicate: "網頁金鑰 ID 不唯一"
+    NoActive: "找不到使用中的網頁金鑰"
+    NotFound: "找不到網頁金鑰"
+  IDP:
+    InvalidSearchQuery: "搜尋查詢無效"
+    ClientIDMissing: "缺少 ClientID"
+    TeamIDMissing: "缺少 TeamID"
+    KeyIDMissing: "缺少 KeyID"
+    PrivateKeyMissing: "缺少私密金鑰"
+    InvalidPrivateKey: "私密金鑰格式無效"
 AggregateTypes:
   action: "動作"
   instance: "執行個體"
