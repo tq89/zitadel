@@ -269,6 +269,13 @@ Errors:
     DomainPolicy:
       NotFound: "Không tìm thấy chính sách tên miền tổ chức"
       Empty: "Chính sách tên miền tổ chức trống"
+      NotExisting: "Chính sách tên miền tổ chức không tồn tại"
+      AlreadyExists: "Chính sách tên miền tổ chức đã tồn tại"
+      NotChanged: "Chính sách tên miền tổ chức chưa thay đổi"
+    NotificationPolicy:
+      NotFound: "Không tìm thấy chính sách thông báo mặc định"
+      NotChanged: "Chính sách thông báo mặc định chưa thay đổi"
+      AlreadyExists: "Chính sách thông báo mặc định đã tồn tại"
   Org:
     AlreadyExists: "Tên hoặc ID tổ chức đã được sử dụng"
     Invalid: "Tổ chức không hợp lệ"
@@ -414,14 +421,207 @@ Errors:
       NotInactive: "Cấp quyền dự án không ở trạng thái không hoạt động"
   Policy:
     AlreadyExists: "Chính sách đã tồn tại"
+    Label:
+      Invalid:
+        PrimaryColor: "Màu chủ đạo không phải giá trị màu Hex hợp lệ"
+        BackgroundColor: "Màu nền không phải giá trị màu Hex hợp lệ"
+        WarnColor: "Màu cảnh báo không phải giá trị màu Hex hợp lệ"
+        FontColor: "Màu chữ không phải giá trị màu Hex hợp lệ"
+        PrimaryColorDark: "Màu chủ đạo (chế độ tối) không phải giá trị màu Hex hợp lệ"
+        BackgroundColorDark: "Màu nền (chế độ tối) không phải giá trị màu Hex hợp lệ"
+        WarnColorDark: "Màu cảnh báo (chế độ tối) không phải giá trị màu Hex hợp lệ"
+        FontColorDark: "Màu chữ (chế độ tối) không phải giá trị màu Hex hợp lệ"
   UserGrant:
+    AlreadyExists: "Cấp quyền người dùng đã tồn tại"
+    NotFound: "Không tìm thấy cấp quyền người dùng"
+    Invalid: "Cấp quyền người dùng không hợp lệ"
+    NotChanged: "Cấp quyền người dùng chưa thay đổi"
     IDMissing: "Thiếu ID"
+    NoPermissionForProject: "Người dùng không có quyền trên dự án này"
+    RoleKeyNotFound: "Không tìm thấy vai trò"
   Member:
     AlreadyExists: "Thành viên đã tồn tại"
   IDPConfig:
+    AlreadyExists: "Cấu hình IdP có tên này đã tồn tại"
     NotExisting: "Cấu hình nhà cung cấp danh tính không tồn tại"
+  Changes:
+    NotFound: "Không tìm thấy lịch sử"
+    AuditRetention: "Lịch sử nằm ngoài thời hạn lưu giữ nhật ký kiểm toán"
+  Token:
+    NotFound: "Không tìm thấy token"
+    Invalid: "Token không hợp lệ"
+  UserSession:
+    NotFound: "Không tìm thấy phiên người dùng"
+  Key:
+    NotFound: "Không tìm thấy khóa"
+    ExpireBeforeNow: "Ngày hết hạn nằm trong quá khứ"
+  Login:
+    LoginPolicy:
+      MFA:
+        ForceAndNotConfigured: "Xác thực đa yếu tố được đặt là bắt buộc nhưng chưa cấu hình nhà cung cấp khả dụng. Vui lòng liên hệ quản trị viên hệ thống."
+  Step:
+    Started:
+      AlreadyExists: "Bước bắt đầu đã tồn tại"
+    Done:
+      AlreadyExists: "Bước hoàn tất đã tồn tại"
+  CustomText:
+    AlreadyExists: "Nội dung tùy chỉnh đã tồn tại"
+    Invalid: "Nội dung tùy chỉnh không hợp lệ"
+    NotFound: "Không tìm thấy nội dung tùy chỉnh"
+  TranslationFile:
+    ReadError: "Lỗi khi đọc tệp bản dịch"
+    MergeError: "Không thể hợp nhất tệp bản dịch với các bản dịch tùy chỉnh"
+    NotFound: "Tệp bản dịch không tồn tại"
+  Metadata:
+    NotFound: "Không tìm thấy siêu dữ liệu"
+    NoData: "Danh sách siêu dữ liệu trống"
+    Invalid: "Siêu dữ liệu không hợp lệ"
+    KeyNotExisting: "Một hoặc nhiều khóa không tồn tại"
+  Action:
+    Invalid: "Hành động không hợp lệ"
+    NotFound: "Không tìm thấy hành động"
+    NotActive: "Hành động không hoạt động"
+    NotInactive: "Hành động không ở trạng thái không hoạt động"
+    MaxAllowed: "Không được phép thêm hành động đang hoạt động"
+    NotEnabled: "Tính năng \"Action\" chưa được bật"
+  Flow:
+    FlowTypeMissing: "Thiếu FlowType"
+    Empty: "Luồng đã trống"
+    WrongTriggerType: "TriggerType không hợp lệ"
+    NoChanges: "Không có thay đổi"
+    ActionIDsNotExist: "Các ActionID không tồn tại"
+  Query:
+    CloseRows: "Không thể hoàn tất câu lệnh SQL"
+    SQLStatement: "Không thể tạo câu lệnh SQL"
+    InvalidRequest: "Yêu cầu không hợp lệ"
+    TooManyNestingLevels: "Quá nhiều cấp truy vấn lồng nhau (tối đa 20)"
+    LimitExceeded: "Đã vượt quá giới hạn"
+  Quota:
+    AlreadyExists: "Hạn mức cho đơn vị này đã tồn tại"
+    NotFound: "Không tìm thấy hạn mức cho đơn vị này"
+    Invalid:
+      CallURL: "URL gọi hạn mức không hợp lệ"
+      Percent: "Tỷ lệ phần trăm hạn mức nhỏ hơn 1"
+      Unimplemented: "Hạn mức chưa được triển khai cho đơn vị này"
+      Amount: "Số lượng hạn mức nhỏ hơn 1"
+      ResetInterval: "Khoảng thời gian đặt lại hạn mức ngắn hơn một phút"
+      Noop: "Hạn mức không giới hạn mà không có thông báo sẽ không có tác dụng"
+    Access:
+      Exhausted: "Đã sử dụng hết hạn mức yêu cầu đã xác thực"
+    Execution:
+      Exhausted: "Đã sử dụng hết hạn mức số giây thực thi"
+  LogStore:
+    Access:
+      StorageFailed: "Không thể lưu nhật ký truy cập vào cơ sở dữ liệu"
+      ScanFailed: "Không thể truy vấn mức sử dụng yêu cầu đã xác thực"
+    Execution:
+      StorageFailed: "Không thể lưu nhật ký thực thi hành động vào cơ sở dữ liệu"
+      ScanFailed: "Không thể truy vấn mức sử dụng số giây thực thi hành động"
+  Session:
+    NotExisting: "Phiên không tồn tại"
+    Terminated: "Phiên đã kết thúc"
+    Expired: "Phiên đã hết hạn"
+    PositiveLifetime: "Thời hạn phiên không được nhỏ hơn 0"
+    Token:
+      Invalid: "Token phiên không hợp lệ"
+    WebAuthN:
+      NoChallenge: "Phiên không có WebAuthN challenge"
+  Intent:
+    IDPMissing: "Thiếu ID IdP trong yêu cầu"
+    IDPInvalid: "IdP không hợp lệ đối với yêu cầu"
+    ResponseInvalid: "Phản hồi IdP không hợp lệ"
+    MissingSingleMappingAttribute: "Phản hồi IdP không chứa thuộc tính ánh xạ hoặc chứa nhiều hơn một giá trị"
+    SuccessURLMissing: "Thiếu URL thành công trong yêu cầu"
+    FailureURLMissing: "Thiếu URL thất bại trong yêu cầu"
+    StateMissing: "Thiếu tham số state trong yêu cầu"
+    NotStarted: "Yêu cầu Intent chưa bắt đầu hoặc đã kết thúc"
+    NotSucceeded: "Yêu cầu Intent chưa thành công"
+    Expired: "Yêu cầu Intent đã hết hạn"
+    TokenCreationFailed: "Không thể tạo token"
+    InvalidToken: "Token Intent không hợp lệ"
+    OtherUser: "Intent dành cho người dùng khác"
+  AuthRequest:
+    AlreadyExists: "Yêu cầu xác thực đã tồn tại"
+    NotExisting: "Yêu cầu xác thực không tồn tại"
+    WrongLoginClient: "Yêu cầu xác thực do ứng dụng đăng nhập khác tạo"
+    AlreadyHandled: "Yêu cầu xác thực đã được xử lý"
+    NotAuthenticated: "Người dùng chưa được xác thực"
   OIDCSession:
     RefreshTokenInvalid: "Refresh Token không hợp lệ"
+    Token:
+      Invalid: "Token không hợp lệ"
+      Expired: "Token đã hết hạn"
+    InvalidClient: "Token không được cấp cho ứng dụng này"
+  SAMLRequest:
+    AlreadyExists: "SAMLRequest đã tồn tại"
+    NotExisting: "SAMLRequest không tồn tại"
+    WrongLoginClient: "SAMLRequest do ứng dụng đăng nhập khác tạo"
+    AlreadyHandled: "SAMLRequest đã được xử lý"
+  SAMLSession:
+    InvalidClient: "SAMLResponse không được cấp cho ứng dụng này"
+  DeviceAuth:
+    NotFound: "Yêu cầu ủy quyền thiết bị không tồn tại"
+    AlreadyHandled: "Yêu cầu ủy quyền thiết bị đã được xử lý"
+  Feature:
+    NotExisting: "Tính năng không tồn tại"
+    TypeNotSupported: "Loại tính năng không được hỗ trợ"
+    InvalidValue: "Giá trị không hợp lệ đối với tính năng này"
+  Target:
+    Invalid: "Đích không hợp lệ"
+    NoTimeout: "Đích chưa có thời gian chờ"
+    InvalidURL: "URL của đích không hợp lệ"
+    NotFound: "Không tìm thấy đích"
+    InvalidExpirationDate: "Ngày hết hạn khóa phải nằm trong tương lai"
+    PublicKeyExpired: "Khóa công khai của đích đã hết hạn"
+    PublicKeyActive: "Không thể xóa khóa công khai đang hoạt động của đích"
+    InvalidPublicKey: "Khóa công khai không hợp lệ. Phải là khóa công khai RSA hoặc ECDSA định dạng PKCS#8 được mã hóa PEM"
+  Execution:
+    ConditionInvalid: "Điều kiện thực thi không hợp lệ"
+    Invalid: "Thực thi không hợp lệ"
+    NotFound: "Không tìm thấy thực thi"
+    IncludeNotFound: "Không tìm thấy Include"
+    NoTargets: "Chưa xác định đích nào"
+    Failed: "Thực thi thất bại"
+    ResponseIsNotValidJSON: "Phản hồi không phải JSON hợp lệ"
+    MissingEncryptionKey: "Không tìm thấy khóa mã hóa cho đích"
+  UserSchema:
+    NotEnabled: "Tính năng \"User Schema\" chưa được bật"
+    Type:
+      Missing: "Thiếu loại lược đồ người dùng"
+      AlreadyExists: "Loại lược đồ người dùng đã tồn tại"
+    Authenticator:
+      Invalid: "Loại trình xác thực không hợp lệ"
+    NotActive: "Lược đồ người dùng không hoạt động"
+    NotInactive: "Lược đồ người dùng không ở trạng thái không hoạt động"
+    NotExists: "Lược đồ người dùng không tồn tại"
+    ID:
+      Missing: "Thiếu ID lược đồ người dùng"
+    Invalid: "Lược đồ người dùng không hợp lệ"
+    Data:
+      Invalid: "Dữ liệu không hợp lệ đối với lược đồ người dùng"
+  TokenExchange:
+    Token:
+      Missing: "Thiếu token"
+      Invalid: "Token không hợp lệ"
+      TypeMissing: "Thiếu loại token"
+      TypeNotAllowed: "Loại token không được phép"
+      TypeNotSupported: "Loại token không được hỗ trợ"
+      NotForAPI: "Không cho phép token mạo danh đối với API"
+    Impersonation:
+      PolicyDisabled: "Tính năng mạo danh bị tắt trong chính sách bảo mật của phiên bản hệ thống"
+  WebKey:
+    ActiveDelete: "Không thể xóa khóa web đang hoạt động"
+    Config: "Cấu hình khóa web không hợp lệ"
+    Duplicate: "ID khóa web không duy nhất"
+    NoActive: "Không tìm thấy khóa web đang hoạt động"
+    NotFound: "Không tìm thấy khóa web"
+  IDP:
+    InvalidSearchQuery: "Truy vấn tìm kiếm không hợp lệ"
+    ClientIDMissing: "Thiếu ClientID"
+    TeamIDMissing: "Thiếu TeamID"
+    KeyIDMissing: "Thiếu KeyID"
+    PrivateKeyMissing: "Thiếu khóa riêng tư"
+    InvalidPrivateKey: "Định dạng khóa riêng tư không hợp lệ"
 AggregateTypes:
   action: "Hành động"
   instance: "Phiên bản hệ thống"
