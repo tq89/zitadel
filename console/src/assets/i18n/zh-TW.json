@@ -885,30 +885,134 @@
     "CLEAR": "清除",
     "DELETE": "刪除",
     "LOGIN": "登入",
-    "SETUP": "設定"
+    "SETUP": "設定",
+    "SET": "設定",
+    "COPY": "複製到剪貼簿",
+    "COPIED": "已複製到剪貼簿。",
+    "RESET": "重設",
+    "RESETDEFAULT": "重設為預設值",
+    "RESETTO": "重設為：",
+    "RESETCURRENT": "重設為目前值",
+    "SHOW": "顯示",
+    "HIDE": "隱藏",
+    "SAVENOW": "立即儲存",
+    "ADD": "新增",
+    "CONTINUE": "繼續",
+    "CONTINUEWITH": "使用 {{value}} 繼續",
+    "BACK": "返回",
+    "CLOSE": "關閉",
+    "CANCEL": "取消",
+    "INFO": "資訊",
+    "OK": "確定",
+    "SELECT": "選擇",
+    "VIEW": "顯示",
+    "SELECTIONDELETE": "刪除選取項目",
+    "FINISH": "完成",
+    "FINISHED": "關閉",
+    "CHANGE": "變更",
+    "REFRESH": "重新整理",
+    "EDIT": "編輯",
+    "PIN": "釘選／取消釘選",
+    "CONFIGURE": "設定",
+    "SEND": "傳送",
+    "NEWVALUE": "新值",
+    "RESTORE": "還原",
+    "CONTINUEWITHOUTSAVE": "不儲存並繼續",
+    "OF": "共",
+    "MORE": "更多",
+    "STEP": "步驟",
+    "TEST": "測試",
+    "UNSAVEDCHANGES": "未儲存的變更",
+    "UNSAVED": {
+      "DIALOG": {
+        "DESCRIPTION": "您確定要捨棄此新動作嗎？此動作將遺失。",
+        "CANCEL": "取消",
+        "DISCARD": "捨棄"
+      }
+    },
+    "TABLE": {
+      "SHOWUSER": "顯示使用者 {{value}}"
+    },
+    "DOWNLOAD": "下載",
+    "APPLY": "套用"
   },
   "ACTIONSTWO": {
     "EXECUTION": {
       "TITLE": "動作",
       "TYPES": {
-        "event": "事件"
+        "event": "事件",
+        "request": "要求",
+        "response": "回應",
+        "function": "函式"
       },
       "DIALOG": {
         "TYPE": {
           "EVENTS": {
-            "TITLE": "事件"
+            "TITLE": "事件",
+            "DESCRIPTION": "Zitadel 內發生的事件，例如使用者建立帳號或成功登入。"
+          },
+          "DESCRIPTION": "選擇此動作的執行時機",
+          "REQUEST": {
+            "TITLE": "要求",
+            "DESCRIPTION": "Zitadel 內發生的要求，例如登入要求呼叫。"
+          },
+          "RESPONSE": {
+            "TITLE": "回應",
+            "DESCRIPTION": "Zitadel 內要求的回應，例如取得使用者資料時傳回的回應。"
+          },
+          "FUNCTIONS": {
+            "TITLE": "函式",
+            "DESCRIPTION": "可在 Zitadel 內呼叫的函式，例如傳送電子郵件或建立使用者。"
           }
         },
         "CONDITION": {
           "ALL": {
-            "TITLE": "全部"
+            "TITLE": "全部",
+            "DESCRIPTION": "若要在每個要求執行動作，請選取此項"
+          },
+          "REQ_RESP_DESCRIPTION": "選擇將此動作套用至所有要求、特定服務（例如使用者管理）或單一要求（例如建立使用者）。",
+          "ALL_EVENTS": "若要在每個事件執行動作，請選取此項",
+          "SELECT_SERVICE": {
+            "TITLE": "選擇服務",
+            "DESCRIPTION": "為您的動作選擇 Zitadel 服務。"
+          },
+          "SELECT_METHOD": {
+            "TITLE": "選擇方法",
+            "DESCRIPTION": "若僅要針對特定要求執行，請在此選擇",
+            "NOTE": "若未選擇方法，動作將在所選服務的每個要求執行。"
+          },
+          "FUNCTIONNAME": {
+            "TITLE": "函式名稱",
+            "DESCRIPTION": "選擇要執行的函式"
+          },
+          "SELECT_GROUP": {
+            "TITLE": "設定群組",
+            "DESCRIPTION": "若僅要針對一組事件執行，請在此設定群組"
+          },
+          "SELECT_EVENT": {
+            "TITLE": "選擇事件",
+            "DESCRIPTION": "若僅要針對特定事件執行，請在此指定"
+          }
+        },
+        "CREATE_TITLE": "建立動作",
+        "UPDATE_TITLE": "更新動作",
+        "TARGET": {
+          "DESCRIPTION": "您可選擇執行一個目標，或使用與其他目標相同的條件執行。",
+          "TARGET": {
+            "DESCRIPTION": "此動作要執行的目標"
+          },
+          "CONDITIONS": {
+            "DESCRIPTION": "執行條件"
           }
         }
       },
       "TABLE": {
         "TYPE": "類型",
-        "CREATIONDATE": "建立日期"
-      }
+        "CREATIONDATE": "建立日期",
+        "CONDITION": "條件",
+        "TARGET": "目標"
+      },
+      "DESCRIPTION": "Actions 可讓您執行自訂程式碼以回應 API 要求、事件或特定函式，用於擴充 Zitadel、自動化工作流程及整合其他系統。"
     },
     "TARGET": {
       "TITLE": "目標",
@@ -917,14 +1021,40 @@
         "TYPE": "類型",
         "PAYLOAD_TYPES": {
           "UNSPECIFIED": "未指定",
-          "JSON": "JSON"
-        }
+          "JSON": "JSON",
+          "JWT": "JSON Web Token (JWT)",
+          "JWE": "加密 JSON Web Token（JWE）"
+        },
+        "TITLE": "建立您的目標",
+        "DESCRIPTION": "在 Zitadel 外部建立自己的目標",
+        "NAME_DESCRIPTION": "為目標指定清楚且具描述性的名稱，以利日後識別",
+        "TYPES": {
+          "restWebhook": "REST Webhook",
+          "restCall": "REST 呼叫",
+          "restAsync": "REST 非同步"
+        },
+        "TYPES_DESCRIPTION": "Webhook：呼叫會處理狀態碼，但不使用回應。\nCall：呼叫會處理狀態碼與回應。\nAsync：呼叫不處理狀態碼或回應，但可與其他目標並行呼叫。",
+        "PAYLOAD_TYPE": "承載資料類型",
+        "PAYLOAD_TYPE_DESCRIPTION": "JSON：標準 JSON 承載資料，附帶供驗證使用的簽章標頭。\nJWT：承載資料以已簽署的 JWT 傳送，驗證使用 JWT 簽章。\nJWE：進一步加密 JWT，以防止未經授權存取承載資料。",
+        "ENDPOINT": "端點",
+        "ENDPOINT_DESCRIPTION": "輸入託管程式碼的端點，並確保我們的系統可存取！",
+        "TIMEOUT": "逾時時間",
+        "TIMEOUT_DESCRIPTION": "設定目標回應的最長時間，超時後系統將停止要求。",
+        "INTERRUPT_ON_ERROR": "發生錯誤時中止",
+        "INTERRUPT_ON_ERROR_DESCRIPTION": "目標傳回錯誤時停止所有執行",
+        "INTERRUPT_ON_ERROR_WARNING": "注意：「發生錯誤時中止」會在失敗時停止作業，可能導致無法存取帳號。請先停用此選項進行測試，以避免阻擋登入或帳號建立。",
+        "AWAIT_RESPONSE": "等待回應",
+        "AWAIT_RESPONSE_DESCRIPTION": "系統會先等待回應，再執行其他作業。適合單一動作使用多個目標的情況。"
       },
       "TABLE": {
         "NAME": "名稱",
-        "CREATIONDATE": "建立日期"
-      }
-    }
+        "CREATIONDATE": "建立日期",
+        "ENDPOINT": "端點",
+        "REORDER": "重新排序"
+      },
+      "DESCRIPTION": "目標是動作要執行之程式碼的目的地。請在此建立目標並新增至動作。"
+    },
+    "BETA_NOTE": "您目前使用新版 Actions V2，其仍處於測試階段。舊版 V1 仍可使用，但未來將停止支援。歡迎回報問題或提供意見。"
   },
   "FILTER": {
     "TITLE": "篩選",
@@ -950,10 +1080,51 @@
     "ACTIONS": "動作",
     "STATE": "狀態",
     "STATES": {
+      "0": "無狀態",
       "1": "未啟用",
       "2": "使用中"
     },
-    "TIMEOUTINSEC": "逾時時間（秒）"
+    "TIMEOUTINSEC": "逾時時間（秒）",
+    "ADDTRIGGER": "新增觸發程序",
+    "FLOWCHANGED": "已成功變更流程",
+    "FLOWCLEARED": "已成功重設流程",
+    "TIMEOUT": "逾時時間",
+    "ALLOWEDTOFAIL": "允許失敗",
+    "ALLOWEDTOFAILWARN": {
+      "TITLE": "警告",
+      "DESCRIPTION": "若停用此設定，組織內的使用者可能無法登入，且您可能無法再存取管理主控台來停用動作。建議在另一個組織建立管理員帳號，或先在開發環境或開發組織中測試指令碼。"
+    },
+    "SCRIPT": "指令碼",
+    "FLOWTYPE": "流程類型",
+    "TRIGGERTYPE": "觸發程序類型",
+    "ACTIONSMAX": "依據您的服務方案，可使用的動作數量有限（{{value}}）。請停用不需要的動作，或考慮升級方案。",
+    "DIALOG": {
+      "ADD": {
+        "TITLE": "建立動作"
+      },
+      "UPDATE": {
+        "TITLE": "更新動作"
+      },
+      "DELETEACTION": {
+        "TITLE": "刪除動作？",
+        "DESCRIPTION": "您即將刪除動作。此操作無法復原。確定要繼續嗎？",
+        "DELETE_SUCCESS": "已成功刪除動作。"
+      },
+      "CLEAR": {
+        "TITLE": "清除流程？",
+        "DESCRIPTION": "您即將重設流程及其觸發程序與動作。此變更無法復原。確定要繼續嗎？"
+      },
+      "REMOVEACTIONSLIST": {
+        "TITLE": "刪除所選動作？",
+        "DESCRIPTION": "您確定要從流程中刪除所選動作嗎？"
+      },
+      "ABOUTNAME": "動作名稱與 JavaScript 中的函式名稱必須相同"
+    },
+    "TOAST": {
+      "ACTIONSSET": "已設定動作",
+      "ACTIONREACTIVATED": "已成功重新啟用動作",
+      "ACTIONDEACTIVATED": "已成功停用動作"
+    }
   },
   "IAM": {
     "PAGES": {
@@ -1962,14 +2133,70 @@
   "SMTP": {
     "LIST": {
       "TITLE": "SMTP 提供者",
-      "TYPE": "類型"
+      "TYPE": "類型",
+      "DESCRIPTION": "以下是您 Zitadel 執行個體的 SMTP 提供者。請啟用要用於傳送使用者通知的提供者。",
+      "EMPTY": "沒有可用的 SMTP 提供者",
+      "ACTIVATED": "已啟用",
+      "ACTIVATE": "啟用提供者",
+      "DEACTIVATE": "停用提供者",
+      "TEST": "測試提供者",
+      "DIALOG": {
+        "ACTIVATED": "SMTP 提供者已啟用",
+        "ACTIVATE_WARN_TITLE": "啟用 SMTP 設定",
+        "ACTIVATE_WARN_DESCRIPTION": "您即將啟用 SMTP 提供者。系統將先停用目前啟用的提供者，再啟用此提供者。確定要繼續嗎？",
+        "DEACTIVATE_WARN_TITLE": "停用 SMTP 設定",
+        "DEACTIVATE_WARN_DESCRIPTION": "您即將停用 SMTP 提供者。確定要繼續嗎？",
+        "DEACTIVATED": "SMTP 提供者已停用",
+        "DELETE_TITLE": "刪除 SMTP 提供者",
+        "DELETE_DESCRIPTION": "您即將刪除提供者。請輸入寄件者名稱以確認操作",
+        "DELETED": "SMTP 提供者已刪除",
+        "SENDER": "輸入 {{value}} 以刪除此 SMTP 提供者。",
+        "TEST_TITLE": "測試 SMTP 設定",
+        "TEST_DESCRIPTION": "指定電子郵件地址以測試 SMTP 設定",
+        "TEST_EMAIL": "電子郵件地址",
+        "TEST_RESULT": "測試結果"
+      }
     },
     "CREATE": {
       "STEPS": {
-        "NEXT_STEPS": "後續步驟"
+        "NEXT_STEPS": "後續步驟",
+        "TITLE": "新增 {{ value }} SMTP 提供者",
+        "CREATE_DESC_TITLE": "逐步輸入 {{ value }} SMTP 設定",
+        "CURRENT_DESC_TITLE": "以下是您的 SMTP 設定",
+        "PROVIDER_SETTINGS": "SMTP 提供者設定",
+        "SENDER_SETTINGS": "寄件者設定",
+        "ACTIVATE": {
+          "TITLE": "啟用 SMTP 提供者",
+          "DESCRIPTION": "啟用前，Zitadel 無法使用此 SMTP 提供者傳送通知。啟用此提供者後，其他啟用中的提供者將被停用。"
+        },
+        "DEACTIVATE": {
+          "TITLE": "停用 SMTP 提供者",
+          "DESCRIPTION": "若停用此 SMTP 提供者，Zitadel 將無法使用它傳送通知，直到重新啟用為止。"
+        },
+        "SAVE_SETTINGS": "儲存設定",
+        "TEST": {
+          "TITLE": "測試設定",
+          "DESCRIPTION": "您可在儲存前測試 SMTP 提供者設定並檢視測試結果",
+          "RESULT": "您的電子郵件已成功傳送"
+        }
       },
-      "DESCRIPTION": "選擇下列一個或多個提供者。"
-    }
+      "DESCRIPTION": "選擇下列一個或多個提供者。",
+      "TITLE": "新增 SMTP 提供者"
+    },
+    "RESTRICTIONS": {
+      "MANAGED": "目前啟用的電子郵件提供者由 ZITADEL 營運方管理，僅供初期使用。",
+      "LIMIT": "電子郵件限制：{{duration}} 內 {{count}} 封。超過限制的郵件將不會傳送。",
+      "RESERVED_DOMAINS": "傳送至 example.com 或 .test 等測試網域的電子郵件不會送達。",
+      "HTML": "自訂訊息文字中的 HTML 僅保留簡單格式，連結、圖片與樣式將被移除。",
+      "OWN_PROVIDER": "設定您自己的提供者以供正式環境使用。",
+      "HTML_HINT": "目前啟用的電子郵件提供者僅允許訊息文字使用簡單格式，連結、圖片與樣式將被移除。",
+      "HTML_HINT_LINK": "設定您自己的提供者",
+      "ROW_TOOLTIP": "由 ZITADEL 營運方管理。此提供者啟用期間適用相關限制。"
+    },
+    "DETAIL": {
+      "TITLE": "SMTP 提供者設定"
+    },
+    "EMPTY": "沒有可用的 SMTP 提供者"
   },
   "APP": {
     "CONFIGURATION": "設定",
@@ -2422,5 +2649,31 @@
   },
   "NEXTSTEPS": {
     "TITLE": "後續步驟"
+  },
+  "MEMBERROLES": {
+    "IAM_OWNER": "可控制整個執行個體，包括所有組織",
+    "IAM_OWNER_VIEWER": "有權檢視整個執行個體，包括所有組織",
+    "IAM_ORG_MANAGER": "有權建立及管理組織",
+    "IAM_USER_MANAGER": "有權建立及管理使用者",
+    "IAM_ADMIN_IMPERSONATOR": "有權模擬所有組織的管理員及終端使用者身分",
+    "IAM_END_USER_IMPERSONATOR": "有權模擬所有組織的終端使用者身分",
+    "IAM_LOGIN_CLIENT": "有權管理登入應用程式",
+    "ORG_OWNER": "具有整個組織的權限",
+    "ORG_USER_MANAGER": "有權建立及管理組織的使用者",
+    "ORG_OWNER_VIEWER": "有權檢視整個組織",
+    "ORG_SETTINGS_MANAGER": "有權管理組織設定",
+    "ORG_USER_PERMISSION_EDITOR": "有權管理角色指派",
+    "ORG_PROJECT_PERMISSION_EDITOR": "有權管理專案授權",
+    "ORG_PROJECT_CREATOR": "有權建立自己的專案及相關設定",
+    "ORG_DYNAMIC_CLIENT_REGISTRAR": "有權動態註冊 OAuth 2.0 用戶端",
+    "ORG_ADMIN_IMPERSONATOR": "有權模擬組織管理員及終端使用者身分",
+    "ORG_END_USER_IMPERSONATOR": "有權模擬組織終端使用者身分",
+    "ORG_USER_SELF_MANAGER": "有權管理自己的使用者帳號",
+    "PROJECT_OWNER": "具有整個專案的權限",
+    "PROJECT_OWNER_VIEWER": "有權檢視整個專案",
+    "PROJECT_OWNER_GLOBAL": "具有整個專案的權限",
+    "PROJECT_OWNER_VIEWER_GLOBAL": "有權檢視整個專案",
+    "PROJECT_GRANT_OWNER": "有權管理專案授權",
+    "PROJECT_GRANT_OWNER_VIEWER": "有權檢視專案授權"
   }
 }
