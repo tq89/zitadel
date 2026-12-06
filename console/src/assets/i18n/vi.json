@@ -788,6 +788,9 @@
       "TITLE": "Dự án",
       "GRANTED": {
         "TITLE": "Dự án được cấp quyền"
+      },
+      "OWNED": {
+        "TITLE": "Dự án sở hữu"
       }
     },
     "USERS": {
@@ -881,6 +884,11 @@
         "TYPE": {
           "EVENTS": {
             "TITLE": "Sự kiện"
+          }
+        },
+        "CONDITION": {
+          "ALL": {
+            "TITLE": "Tất cả"
           }
         }
       },
@@ -1262,11 +1270,55 @@
       "DETAIL": "Chi tiết",
       "PRIVATELABEL": {
         "0": {
-          "TITLE": "Chưa xác định"
+          "TITLE": "Chưa xác định",
+          "DESC": "Ngay khi xác định được người dùng, thương hiệu của tổ chức mà người dùng đó thuộc về sẽ được hiển thị, ưu tiên hơn thương hiệu mặc định của hệ thống."
+        },
+        "1": {
+          "TITLE": "Sử dụng cài đặt dự án",
+          "DESC": "Hiển thị thương hiệu của tổ chức sở hữu dự án"
+        },
+        "2": {
+          "TITLE": "Sử dụng cài đặt tổ chức của người dùng",
+          "DESC": "Thương hiệu của tổ chức sở hữu dự án sẽ được hiển thị, nhưng ngay khi xác định được người dùng, cài đặt của tổ chức mà người dùng thuộc về sẽ được áp dụng."
+        },
+        "TITLE": "Cài đặt thương hiệu",
+        "DIALOG": {
+          "TITLE": "Cài đặt thương hiệu",
+          "DESCRIPTION": "Chọn hành vi đăng nhập khi sử dụng dự án."
         }
       },
       "TYPE": {
-        "OWNED_SINGULAR": "Dự án sở hữu"
+        "OWNED_SINGULAR": "Dự án sở hữu",
+        "OWNED": "Dự án sở hữu",
+        "GRANTED_SINGULAR": "Dự án được cấp quyền của {{name}}"
+      },
+      "ID": "ID dự án",
+      "DESCRIPTION": "Tại đây bạn có thể xác định các ứng dụng, quản lý vai trò và cấp quyền sử dụng dự án cho các tổ chức khác.",
+      "DELETE": "Xóa dự án",
+      "CREATE": "Tạo dự án",
+      "CREATE_DESC": "Nhập tên dự án của bạn.",
+      "ROLE": "Vai trò",
+      "NOITEMS": "Không có dự án",
+      "ZITADELPROJECT": "Mục này thuộc dự án Zitadel. Lưu ý: nếu thay đổi, Zitadel có thể không hoạt động như dự kiến.",
+      "PINNED": "Đã ghim",
+      "ALL": "Tất cả",
+      "CREATEDON": "Ngày tạo",
+      "LASTMODIFIED": "Sửa đổi lần cuối",
+      "ADDNEW": "Tạo dự án mới",
+      "DIALOG": {
+        "REACTIVATE": {
+          "TITLE": "Kích hoạt lại dự án",
+          "DESCRIPTION": "Bạn có thực sự muốn kích hoạt lại dự án không?"
+        },
+        "DEACTIVATE": {
+          "TITLE": "Vô hiệu hóa dự án",
+          "DESCRIPTION": "Bạn có thực sự muốn vô hiệu hóa dự án không?"
+        },
+        "DELETE": {
+          "TITLE": "Xóa dự án",
+          "DESCRIPTION": "Bạn có thực sự muốn xóa dự án không?",
+          "TYPENAME": "Nhập tên dự án để xóa vĩnh viễn."
+        }
       }
     },
     "SETTINGS": {
@@ -1280,6 +1332,9 @@
       "TITLE": "Trạng thái"
     },
     "TYPE": {
+      "0": "Loại không xác định",
+      "1": "Sở hữu",
+      "2": "Được cấp quyền",
       "TITLE": "Loại"
     },
     "NAME": "Tên",
@@ -1290,17 +1345,33 @@
       "EMAIL": "Email",
       "ROLES": "Vai trò",
       "USERID": "ID người dùng",
-      "TITLE": "Quản trị viên"
+      "TITLE": "Quản trị viên",
+      "TITLEDESC": "Quản trị viên có thể thay đổi dự án này dựa trên vai trò của họ.",
+      "DESCRIPTION": "Các quản trị viên này có thể có quyền chỉnh sửa dự án."
     },
     "GRANT": {
       "TITLE": "Cấp quyền dự án",
       "CREATE": {
-        "SEL_ORG_FORMFIELD": "Tổ chức"
+        "SEL_ORG_FORMFIELD": "Tổ chức",
+        "TITLE": "Tạo cấp quyền dự án",
+        "SEL_USERS": "Chọn những người dùng bạn muốn cấp quyền truy cập",
+        "SEL_PROJECT": "Tìm kiếm dự án",
+        "SEL_ROLES": "Chọn các vai trò muốn thêm vào cấp quyền dự án",
+        "SEL_USER": "Chọn người dùng",
+        "SEL_ORG": "Tìm kiếm tổ chức",
+        "SEL_ORG_DESC": "Tìm kiếm tổ chức cần cấp quyền.",
+        "ORG_DESCRIPTION": "Bạn sắp cấp quyền cho một người dùng thuộc tổ chức {{name}}.",
+        "ORG_DESCRIPTION_DESC": "Chuyển ngữ cảnh ở phần đầu trang để cấp quyền cho người dùng thuộc tổ chức khác.",
+        "FOR_ORG": "Cấp quyền dự án được tạo cho:"
       },
       "DETAIL": {
         "PROJECTNAME": "Tên dự án",
         "RESOURCEOWNER": "Chủ sở hữu tài nguyên",
-        "MEMBERTITLE": "Quản trị viên"
+        "MEMBERTITLE": "Quản trị viên",
+        "TITLE": "Cấp quyền dự án",
+        "DESC": "Bạn có thể chọn các vai trò mà tổ chức được chỉ định có thể sử dụng và chỉ định quản trị viên",
+        "MEMBERDESC": "Đây là các quản trị viên của tổ chức được cấp quyền. Thêm những người dùng cần quyền chỉnh sửa dữ liệu dự án tại đây.",
+        "GRANTEDORG": "Tổ chức được cấp quyền"
       },
       "STATE": "Trạng thái",
       "STATES": {
@@ -1317,10 +1388,35 @@
       "EDITTITLE": "Chỉnh sửa vai trò",
       "RESOURCEOWNER": "Chủ sở hữu tài nguyên",
       "GRANTEDORGNAME": "Tên tổ chức",
-      "MEMBERS": "Quản trị viên"
+      "MEMBERS": "Quản trị viên",
+      "EMPTY": "Không có tổ chức được cấp quyền.",
+      "DESCRIPTION": "Cho phép tổ chức khác sử dụng dự án của bạn.",
+      "ALL": "Tất cả",
+      "SHOWDETAIL": "Hiển thị chi tiết",
+      "GRANTEDORG": "Tổ chức được cấp quyền",
+      "GRANTID": "ID cấp quyền",
+      "CHANGEDATE": "Sửa đổi lần cuối",
+      "DATES": "Ngày tháng",
+      "NOROLES": "Không có vai trò",
+      "TOAST": {
+        "PROJECTGRANTUSERGRANTADDED": "Đã tạo cấp quyền dự án.",
+        "PROJECTGRANTADDED": "Đã tạo cấp quyền dự án.",
+        "PROJECTGRANTCHANGED": "Đã thay đổi cấp quyền dự án.",
+        "PROJECTGRANTMEMBERADDED": "Đã thêm quản trị viên cấp quyền.",
+        "PROJECTGRANTMEMBERCHANGED": "Đã thay đổi quản trị viên cấp quyền.",
+        "PROJECTGRANTMEMBERREMOVED": "Đã xóa quản trị viên cấp quyền.",
+        "PROJECTGRANTUPDATED": "Đã cập nhật cấp quyền dự án"
+      },
+      "DIALOG": {
+        "DELETE_TITLE": "Xóa cấp quyền dự án",
+        "DELETE_DESCRIPTION": "Bạn sắp xóa một cấp quyền dự án. Bạn có chắc chắn không?"
+      },
+      "ROLES": "Vai trò dự án"
     },
     "APP": {
-      "NAME": "Tên"
+      "NAME": "Tên",
+      "TITLE": "Ứng dụng",
+      "NAMEREQUIRED": "Bắt buộc nhập tên."
     },
     "ROLE": {
       "KEY": "Khóa",
@@ -1331,8 +1427,24 @@
       "CREATIONDATE": "Ngày tạo",
       "CHANGEDATE": "Sửa đổi lần cuối",
       "DIALOG": {
-        "DELETE_TITLE": "Xóa vai trò"
-      }
+        "DELETE_TITLE": "Xóa vai trò",
+        "DELETE_DESCRIPTION": "Bạn sắp xóa một vai trò dự án. Bạn có chắc chắn không?"
+      },
+      "EMPTY": "Chưa tạo vai trò nào.",
+      "ADDNEWLINE": "Thêm vai trò",
+      "DESCRIPTION": "Xác định các vai trò có thể dùng để tạo cấp quyền dự án.",
+      "GROUP": "Nhóm",
+      "ADDTITLE": "Tạo vai trò",
+      "ADDDESCRIPTION": "Nhập dữ liệu cho vai trò mới.",
+      "EDITTITLE": "Chỉnh sửa vai trò",
+      "EDITDESCRIPTION": "Nhập dữ liệu mới cho vai trò.",
+      "DELETE": "Xóa vai trò",
+      "SELECTGROUPTOOLTIP": "Chọn tất cả vai trò của nhóm {{group}}.",
+      "OPTIONS": "Tùy chọn",
+      "ASSERTION": "Trả về vai trò người dùng trong quá trình xác thực",
+      "ASSERTION_DESCRIPTION": "Khi người dùng xác thực, thông tin vai trò của họ được cung cấp cho ứng dụng. Với OpenID Connect, vai trò có thể được yêu cầu từ endpoint UserInfo hoặc gửi trong ID token hay access token, tùy cài đặt ứng dụng.",
+      "CHECK": "Chỉ người dùng được cấp quyền mới có thể xác thực",
+      "CHECK_DESCRIPTION": "Từ chối xác thực nếu người dùng không được phân công vai trò nào cho dự án này. Vẫn cho phép truy cập dự án khi người dùng không được phân công một vai trò cụ thể."
     },
     "TABLE": {
       "ORGID": "ID tổ chức",
@@ -1340,7 +1452,17 @@
       "TYPE": "Loại",
       "ORGNAME": "Tên tổ chức",
       "ORGDOMAIN": "Tên miền tổ chức",
-      "SELECTION": "Các mục đã chọn"
+      "SELECTION": "Các mục đã chọn",
+      "TOTAL": "Tổng số mục:",
+      "DEACTIVATE": "Vô hiệu hóa dự án",
+      "ACTIVATE": "Kích hoạt dự án",
+      "DELETE": "Xóa dự án",
+      "CREATIONDATE": "Ngày tạo",
+      "CHANGEDATE": "Sửa đổi lần cuối",
+      "RESOURCEOWNER": "Chủ sở hữu",
+      "SHOWTABLE": "Hiển thị bảng",
+      "SHOWGRID": "Hiển thị lưới",
+      "EMPTY": "Không tìm thấy dự án"
     },
     "TOAST": {
       "MEMBERREMOVED": "Đã xóa quản trị viên.",
@@ -1348,8 +1470,22 @@
       "MEMBERADDED": "Đã thêm quản trị viên.",
       "MEMBERCHANGED": "Đã thay đổi quản trị viên.",
       "ROLEREMOVED": "Đã xóa vai trò.",
-      "ROLECHANGED": "Đã thay đổi vai trò."
-    }
+      "ROLECHANGED": "Đã thay đổi vai trò.",
+      "ROLESCREATED": "Đã tạo vai trò.",
+      "REACTIVATED": "Đã kích hoạt lại.",
+      "DEACTIVATED": "Đã vô hiệu hóa.",
+      "CREATED": "Đã tạo dự án.",
+      "UPDATED": "Đã thay đổi dự án.",
+      "GRANTUPDATED": "Đã thay đổi cấp quyền dự án.",
+      "DELETED": "Đã xóa dự án."
+    },
+    "NAMEDIALOG": {
+      "TITLE": "Đổi tên dự án",
+      "DESCRIPTION": "Nhập tên mới cho dự án",
+      "NAME": "Tên mới"
+    },
+    "HAS_PROJECT": "Chỉ người dùng thuộc các tổ chức được cấp quyền truy cập dự án này mới có thể xác thực",
+    "HAS_PROJECT_DESCRIPTION": "Trước khi xác thực người dùng, hệ thống kiểm tra xem tổ chức của họ đã được cấp quyền truy cập dự án này hay chưa. Người dùng thuộc tổ chức không được cấp quyền không được phép xác thực."
   },
   "IDP": {
     "DETAIL": {
@@ -1391,7 +1527,9 @@
     "AZUREADTENANTTYPES": {
       "1": "Tổ chức"
     },
-    "DELETE": "Xóa"
+    "DELETE": "Xóa",
+    "OWNER": "Chủ sở hữu",
+    "DATES": "Ngày tháng"
   },
   "MFA": {
     "LIST": {
@@ -1494,6 +1632,10 @@
       "CODE": {
         "TITLE": "Mã"
       }
+    },
+    "LIST": "Ứng dụng",
+    "NAMEDIALOG": {
+      "NAME": "Tên mới"
     }
   },
   "MEMBER": {
