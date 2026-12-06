@@ -520,5 +520,248 @@
     "ar": "العربية",
     "vi": "Tiếng Việt",
     "zh-TW": "繁體中文"
+  },
+  "SETTINGS": {
+    "LIST": {
+      "ORGS": "Tổ chức",
+      "FEATURESETTINGS": "Tính năng",
+      "LANGUAGES": "Ngôn ngữ",
+      "LOGIN": "Hành vi đăng nhập và bảo mật",
+      "LOCKOUT": "Khóa tài khoản",
+      "AGE": "Thời hạn mật khẩu",
+      "COMPLEXITY": "Độ phức tạp mật khẩu",
+      "NOTIFICATIONS": "Thông báo",
+      "SMTP_PROVIDER": "Nhà cung cấp SMTP",
+      "SMS_PROVIDER": "Nhà cung cấp SMS/điện thoại",
+      "NOTIFICATIONS_DESC": "Cài đặt SMTP và SMS",
+      "MESSAGETEXTS": "Nội dung thông báo",
+      "IDP": "Nhà cung cấp danh tính",
+      "VERIFIED_DOMAINS": "Tên miền tổ chức",
+      "DOMAIN": "Cài đặt tên miền",
+      "LOGINTEXTS": "Nội dung giao diện đăng nhập",
+      "BRANDING": "Thương hiệu",
+      "PRIVACYPOLICY": "Liên kết bên ngoài",
+      "OIDC": "Thời hạn và hết hạn token OIDC",
+      "WEB_KEYS": "Khóa web OIDC",
+      "SECRETS": "Trình tạo khóa bí mật",
+      "SECURITY": "Cài đặt bảo mật",
+      "EVENTS": "Sự kiện",
+      "FAILEDEVENTS": "Sự kiện thất bại",
+      "VIEWS": "Lượt xem",
+      "ACTIONS": "Hành động",
+      "TARGETS": "Đích"
+    },
+    "GROUPS": {
+      "GENERAL": "Thông tin chung",
+      "NOTIFICATIONS": "Thông báo",
+      "LOGIN": "Đăng nhập và truy cập",
+      "DOMAIN": "Tên miền",
+      "TEXTS": "Nội dung và ngôn ngữ",
+      "APPEARANCE": "Giao diện",
+      "OTHER": "Khác",
+      "STORAGE": "Lưu trữ",
+      "ACTIONS": "Hành động"
+    },
+    "BETA": "BETA"
+  },
+  "SETTING": {
+    "LANGUAGES": {
+      "DEFAULT": "Ngôn ngữ mặc định",
+      "ALLOWED": "Ngôn ngữ được phép",
+      "NOT_ALLOWED": "Ngôn ngữ không được phép",
+      "ALLOW_ALL": "Cho phép tất cả",
+      "DISALLOW_ALL": "Không cho phép tất cả",
+      "SETASDEFAULT": "Đặt làm ngôn ngữ mặc định",
+      "DEFAULT_SAVED": "Đã lưu ngôn ngữ mặc định",
+      "ALLOWED_SAVED": "Đã lưu ngôn ngữ được phép",
+      "OPTIONS": {
+        "de": "Deutsch",
+        "en": "English",
+        "es": "Español",
+        "fr": "Français",
+        "it": "Italiano",
+        "ja": "日本語",
+        "pl": "Polski",
+        "zh": "简体中文",
+        "bg": "Български",
+        "pt": "Portuguese",
+        "mk": "Македонски",
+        "cs": "Čeština",
+        "ru": "Русский",
+        "nl": "Nederlands",
+        "sv": "Svenska",
+        "id": "Bahasa Indonesia",
+        "hu": "Magyar",
+        "ko": "한국어",
+        "ro": "Română",
+        "tr": "Türkçe",
+        "uk": "Українська",
+        "ar": "العربية",
+        "vi": "Tiếng Việt",
+        "zh-TW": "繁體中文"
+      }
+    },
+    "SMTP": {
+      "TITLE": "Nhà cung cấp SMTP",
+      "DESCRIPTION": "Mô tả",
+      "SENDERADDRESS": "Địa chỉ email người gửi",
+      "SENDERNAME": "Tên người gửi",
+      "REPLYTOADDRESS": "Địa chỉ trả lời",
+      "HOSTANDPORT": "Máy chủ và cổng",
+      "USER": "Người dùng",
+      "PASSWORD": "Mật khẩu",
+      "SETPASSWORD": "Đặt mật khẩu SMTP",
+      "PASSWORDSET": "Đã đặt mật khẩu SMTP thành công.",
+      "TLS": "Bảo mật tầng truyền tải (TLS)",
+      "SAVED": "Đã lưu thành công!",
+      "NOCHANGES": "Không có thay đổi!",
+      "REQUIREDWARN": "Để gửi thông báo từ tên miền của bạn, bạn phải nhập thông tin SMTP."
+    },
+    "SMS": {
+      "PROVIDERS": "Nhà cung cấp",
+      "PROVIDER": "Nhà cung cấp SMS",
+      "ADDPROVIDER": "Thêm nhà cung cấp SMS",
+      "ADDPROVIDERDESCRIPTION": "Chọn một nhà cung cấp khả dụng và nhập dữ liệu bắt buộc.",
+      "REMOVEPROVIDER": "Xóa nhà cung cấp",
+      "REMOVEPROVIDER_DESC": "Bạn sắp xóa một nhà cung cấp. Bạn muốn tiếp tục không?",
+      "SMSPROVIDERSTATE": {
+        "0": "Chưa xác định",
+        "1": "Đang hoạt động",
+        "2": "Không hoạt động"
+      },
+      "ACTIVATED": "Đã kích hoạt nhà cung cấp.",
+      "DEACTIVATED": "Đã vô hiệu hóa nhà cung cấp.",
+      "TWILIO": {
+        "SID": "SID",
+        "TOKEN": "Token",
+        "SENDERNUMBER": "Số điện thoại người gửi",
+        "VERIFYSERVICESID": "SID dịch vụ xác minh",
+        "VERIFYSERVICESID_DESCRIPTION": "Thiết lập SID dịch vụ xác minh cho phép sử dụng Twilio Verify thay cho dịch vụ tin nhắn để xác minh số điện thoại và OTP qua SMS.",
+        "ADDED": "Đã thêm Twilio thành công.",
+        "UPDATED": "Đã cập nhật Twilio thành công.",
+        "REMOVED": "Đã xóa Twilio",
+        "CHANGETOKEN": "Đổi token",
+        "SETTOKEN": "Đặt token",
+        "TOKENSET": "Đã đặt token thành công."
+      }
+    },
+    "SECRETS": {
+      "TYPES": "Loại khóa bí mật",
+      "TYPE": {
+        "1": "Email khởi tạo",
+        "2": "Xác minh email",
+        "3": "Xác minh điện thoại",
+        "4": "Đặt lại mật khẩu",
+        "5": "Khởi tạo Passkey",
+        "6": "Khóa bí mật ứng dụng",
+        "7": "OTP qua SMS",
+        "8": "OTP qua email",
+        "9": "Mã mời"
+      },
+      "EXPIRY": "Thời hạn (phút)",
+      "INCLUDEDIGITS": "Bao gồm chữ số",
+      "INCLUDESYMBOLS": "Bao gồm ký hiệu",
+      "INCLUDELOWERLETTERS": "Bao gồm chữ thường",
+      "INCLUDEUPPERLETTERS": "Bao gồm chữ hoa",
+      "LENGTH": "Độ dài",
+      "UPDATED": "Đã cập nhật cài đặt."
+    },
+    "SECURITY": {
+      "IFRAMETITLE": "iFrame",
+      "IFRAMEDESCRIPTION": "Cài đặt này thiết lập CSP để cho phép nhúng khung từ các tên miền được phép. Lưu ý rằng việc bật iFrame có thể làm tăng nguy cơ tấn công clickjacking.",
+      "IFRAMEENABLED": "Cho phép iFrame",
+      "ALLOWEDORIGINS": "URL được phép",
+      "IMPERSONATIONTITLE": "Mạo danh",
+      "IMPERSONATIONENABLED": "Cho phép mạo danh",
+      "IMPERSONATIONDESCRIPTION": "Cài đặt này cho phép sử dụng tính năng mạo danh. Lưu ý rằng người thực hiện mạo danh cũng phải được phân công vai trò `*_IMPERSONATOR` phù hợp."
+    },
+    "FEATURES": {
+      "LOGINDEFAULTORG": "Tổ chức đăng nhập mặc định",
+      "LOGINDEFAULTORG_DESCRIPTION": "Giao diện đăng nhập sẽ sử dụng cài đặt của tổ chức mặc định thay vì phiên bản hệ thống nếu chưa thiết lập ngữ cảnh tổ chức.",
+      "USERSCHEMA": "Lược đồ người dùng",
+      "USERSCHEMA_DESCRIPTION": "Lược đồ người dùng cho phép quản lý cấu trúc dữ liệu người dùng. Nếu bật tùy chọn, bạn có thể sử dụng API mới và các tính năng của API đó.",
+      "ACTIONS": "Hành động",
+      "ACTIONS_DESCRIPTION": "Actions v2 cho phép quản lý thực thi dữ liệu và đích. Nếu bật tùy chọn, bạn có thể sử dụng API mới và các tính năng của API đó.",
+      "OIDCSINGLEV1SESSIONTERMINATION": "Kết thúc một phiên OIDC V1",
+      "OIDCSINGLEV1SESSIONTERMINATION_DESCRIPTION": "Nếu bật tùy chọn, bạn có thể kết thúc một phiên từ giao diện đăng nhập bằng cách cung cấp id_token chứa claim `sid` làm id_token_hint tại endpoint end_session. Lưu ý hiện tại giao diện đăng nhập kết thúc tất cả phiên từ cùng tác nhân người dùng (trình duyệt). Các phiên được quản lý qua Session API đã hỗ trợ kết thúc từng phiên riêng lẻ.",
+      "DEBUGOIDCPARENTERROR": "Gỡ lỗi lỗi cấp trên OIDC",
+      "DEBUGOIDCPARENTERROR_DESCRIPTION": "Nếu bật tùy chọn, lỗi cấp trên OIDC sẽ được ghi vào console.",
+      "PERMISSIONCHECKV2": "Kiểm tra quyền V2",
+      "PERMISSIONCHECKV2_DESCRIPTION": "Nếu bật tùy chọn, bạn có thể sử dụng API mới và các tính năng của API đó.",
+      "STATES": {
+        "INHERITED": "Kế thừa",
+        "ENABLED": "Đã bật",
+        "DISABLED": "Đã tắt"
+      },
+      "INHERITED_DESCRIPTION": "Thao tác này đặt giá trị về giá trị mặc định của hệ thống.",
+      "INHERITEDINDICATOR_DESCRIPTION": {
+        "ENABLED": "Kế thừa trạng thái \"Đã bật\"",
+        "DISABLED": "Kế thừa trạng thái \"Đã tắt\""
+      },
+      "RESET": "Đặt tất cả thành kế thừa",
+      "CONSOLEUSEV2USERAPI": "Sử dụng API V2 trong Management Console để tạo người dùng",
+      "CONSOLEUSEV2USERAPI_DESCRIPTION": "Khi bật tùy chọn, Management Console sử dụng User API V2 để tạo người dùng mới. Với API V2, người dùng mới không bắt đầu ở trạng thái khởi tạo.",
+      "LOGINV2": "Login V2",
+      "LOGINV2_DESCRIPTION": "Bật tùy chọn này để kích hoạt giao diện đăng nhập mới dựa trên TypeScript với bảo mật, hiệu năng và khả năng tùy chỉnh được cải thiện.",
+      "LOGINV2_BASEURI": "URI cơ sở",
+      "ENABLERELATIONALTABLES": "Bảng quan hệ",
+      "ENABLERELATIONALTABLES_DESCRIPTION": "Bật để sử dụng bảng quan hệ thay cho projection khi lưu trữ dữ liệu. Hiện tại tùy chọn này chưa có tác dụng."
+    },
+    "DIALOG": {
+      "RESET": {
+        "DEFAULTTITLE": "Đặt lại cài đặt",
+        "DEFAULTDESCRIPTION": "Bạn sắp đặt lại cài đặt về mặc định của phiên bản hệ thống. Bạn có chắc chắn muốn tiếp tục không?",
+        "LOGINPOLICY_DESCRIPTION": "Cảnh báo: Nếu tiếp tục, cài đặt nhà cung cấp danh tính cũng sẽ được đặt lại theo cài đặt của phiên bản hệ thống."
+      }
+    }
+  },
+  "ERRORS": {
+    "REQUIRED": "Vui lòng điền trường này.",
+    "ATLEASTONE": "Cung cấp ít nhất một giá trị.",
+    "TOKENINVALID": {
+      "TITLE": "Token ủy quyền của bạn đã hết hạn.",
+      "DESCRIPTION": "Nhấn nút bên dưới để đăng nhập lại."
+    },
+    "EXHAUSTED": {
+      "TITLE": "Phiên bản hệ thống của bạn đã bị chặn.",
+      "DESCRIPTION": "Yêu cầu quản trị viên Zitadel cập nhật gói đăng ký."
+    },
+    "INVALID_FORMAT": "Định dạng không hợp lệ.",
+    "NOTANEMAIL": "Giá trị đã nhập không phải địa chỉ email.",
+    "MINLENGTH": "Phải có ít nhất {{requiredLength}} ký tự.",
+    "MAXLENGTH": "Phải có ít hơn {{requiredLength}} ký tự.",
+    "UPPERCASEMISSING": "Phải có chữ hoa.",
+    "LOWERCASEMISSING": "Phải có chữ thường.",
+    "SYMBOLERROR": "Phải có ký hiệu hoặc dấu câu.",
+    "NUMBERERROR": "Phải có chữ số.",
+    "PWNOTEQUAL": "Hai mật khẩu đã nhập không khớp.",
+    "PHONE": "Số điện thoại phải bắt đầu bằng dấu +."
+  },
+  "METADATA": {
+    "TITLE": "Siêu dữ liệu",
+    "KEY": "Khóa",
+    "VALUE": "Giá trị",
+    "ADD": "Mục mới",
+    "SAVE": "Lưu",
+    "EMPTY": "Không có siêu dữ liệu",
+    "SETSUCCESS": "Đã lưu mục thành công",
+    "REMOVESUCCESS": "Đã xóa mục thành công"
+  },
+  "CHANGES": {
+    "LISTTITLE": "Thay đổi gần đây",
+    "BOTTOM": "Bạn đã đến cuối danh sách.",
+    "LOADMORE": "Tải thêm",
+    "ORG": {
+      "TITLE": "Hoạt động",
+      "DESCRIPTION": "Tại đây bạn có thể xem các sự kiện gần nhất đã tạo ra thay đổi của tổ chức."
+    },
+    "PROJECT": {
+      "TITLE": "Hoạt động",
+      "DESCRIPTION": "Tại đây bạn có thể xem các sự kiện gần nhất đã tạo ra thay đổi của dự án."
+    },
+    "USER": {
+      "TITLE": "Hoạt động",
+      "DESCRIPTION": "Tại đây bạn có thể xem các sự kiện gần nhất đã tạo ra thay đổi của người dùng."
+    }
   }
 }
