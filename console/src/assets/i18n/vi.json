@@ -100,7 +100,281 @@
       "DELETE_DESCRIPTION": "Bạn sắp xóa vĩnh viễn một người dùng. Bạn có chắc chắn không?",
       "DELETE_SELF_DESCRIPTION": "Bạn sắp xóa vĩnh viễn tài khoản cá nhân. Bạn sẽ bị đăng xuất và tài khoản sẽ bị xóa. Không thể hoàn tác thao tác này!",
       "DELETE_AUTH_DESCRIPTION": "Bạn sắp xóa vĩnh viễn tài khoản cá nhân. Bạn có chắc chắn không?",
-      "TYPEUSERNAME": "Nhập '{{value}}' để xác nhận và xóa người dùng."
+      "TYPEUSERNAME": "Nhập '{{value}}' để xác nhận và xóa người dùng.",
+      "USERNAME": "Tên đăng nhập",
+      "DELETE_BTN": "Xóa vĩnh viễn"
+    },
+    "SENDEMAILDIALOG": {
+      "TITLE": "Gửi thông báo email",
+      "DESCRIPTION": "Nhấn nút bên dưới để gửi thông báo đến địa chỉ email hiện tại hoặc thay đổi địa chỉ email trong ô nhập.",
+      "NEWEMAIL": "Địa chỉ email mới"
+    },
+    "SECRETDIALOG": {
+      "CLIENTSECRET": "Client Secret",
+      "CLIENTSECRET_DESCRIPTION": "Lưu Client Secret ở nơi an toàn vì nó sẽ không còn hiển thị sau khi đóng hộp thoại."
+    },
+    "TABLE": {
+      "DEACTIVATE": "Vô hiệu hóa",
+      "ACTIVATE": "Kích hoạt",
+      "CHANGEDATE": "Sửa đổi lần cuối",
+      "CREATIONDATE": "Ngày tạo",
+      "FILTER": {
+        "0": "Lọc theo tên hiển thị",
+        "1": "Lọc theo tên người dùng",
+        "2": "Lọc theo tên hiển thị",
+        "3": "Lọc theo tên người dùng",
+        "4": "Lọc theo email",
+        "5": "Lọc theo tên hiển thị",
+        "10": "Lọc theo tên tổ chức",
+        "12": "Lọc theo tên dự án"
+      },
+      "EMPTY": "Không có mục nào"
+    },
+    "PASSWORDLESS": {
+      "SEND": "Gửi liên kết đăng ký",
+      "TABLETYPE": "Loại",
+      "TABLESTATE": "Trạng thái",
+      "NAME": "Tên",
+      "EMPTY": "Chưa thiết lập thiết bị",
+      "TITLE": "Xác thực bằng Passkey",
+      "DESCRIPTION": "Thêm phương thức xác thực dựa trên WebAuthn để đăng nhập Zitadel bằng Passkey.",
+      "MANAGE_DESCRIPTION": "Quản lý các phương thức xác thực thứ hai của người dùng.",
+      "U2F": "Thêm phương thức",
+      "U2F_DIALOG_TITLE": "Xác minh trình xác thực",
+      "U2F_DIALOG_DESCRIPTION": "Nhập tên cho phương thức đăng nhập Passkey đang sử dụng.",
+      "U2F_SUCCESS": "Đã tạo phương thức xác thực Passkey thành công!",
+      "U2F_ERROR": "Đã xảy ra lỗi trong quá trình thiết lập!",
+      "U2F_NAME": "Tên trình xác thực",
+      "TYPE": {
+        "0": "Chưa thiết lập MFA",
+        "1": "OTP",
+        "2": "Passkey"
+      },
+      "STATE": {
+        "0": "Không có trạng thái",
+        "1": "Chưa sẵn sàng",
+        "2": "Sẵn sàng",
+        "3": "Đã xóa"
+      },
+      "DIALOG": {
+        "DELETE_TITLE": "Xóa Passkey",
+        "DELETE_DESCRIPTION": "Bạn sắp xóa một Passkey. Bạn có chắc chắn không?",
+        "ADD_TITLE": "Xác thực bằng Passkey",
+        "ADD_DESCRIPTION": "Chọn một trong các tùy chọn khả dụng để tạo Passkey.",
+        "SEND_DESCRIPTION": "Gửi liên kết đăng ký đến địa chỉ email của bạn.",
+        "SEND": "Gửi liên kết đăng ký",
+        "SENT": "Email đã được gửi thành công. Kiểm tra hộp thư để tiếp tục thiết lập.",
+        "QRCODE_DESCRIPTION": "Tạo mã QR để quét bằng thiết bị khác.",
+        "QRCODE": "Tạo mã QR",
+        "QRCODE_SCAN": "Quét mã QR này để tiếp tục thiết lập trên thiết bị của bạn.",
+        "NEW_DESCRIPTION": "Sử dụng thiết bị này để thiết lập Passkey.",
+        "NEW": "Thêm mới"
+      }
+    },
+    "MFA": {
+      "TABLETYPE": "Loại",
+      "TABLESTATE": "Trạng thái",
+      "NAME": "Tên",
+      "EMPTY": "Không có yếu tố xác thực bổ sung",
+      "TITLE": "Xác thực đa yếu tố",
+      "DESCRIPTION": "Thêm yếu tố xác thực thứ hai để tăng cường bảo mật cho tài khoản.",
+      "MANAGE_DESCRIPTION": "Quản lý các phương thức xác thực thứ hai của người dùng.",
+      "ADD": "Thêm yếu tố xác thực",
+      "OTP": "Ứng dụng xác thực TOTP",
+      "OTP_DIALOG_TITLE": "Thêm OTP",
+      "OTP_DIALOG_DESCRIPTION": "Quét mã QR bằng ứng dụng xác thực và nhập mã bên dưới để xác minh và kích hoạt phương thức TOTP.",
+      "U2F": "Passkey",
+      "U2F_DIALOG_TITLE": "Xác minh yếu tố xác thực",
+      "U2F_DIALOG_DESCRIPTION": "Nhập tên cho phương thức xác thực đa yếu tố phổ quát đang sử dụng.",
+      "U2F_SUCCESS": "Đã thêm yếu tố xác thực thành công!",
+      "U2F_ERROR": "Đã xảy ra lỗi trong quá trình thiết lập!",
+      "U2F_NAME": "Tên trình xác thực",
+      "OTPSMS": "OTP qua SMS",
+      "OTPEMAIL": "OTP qua email",
+      "SETUPOTPSMSDESCRIPTION": "Bạn có muốn thiết lập số điện thoại này làm yếu tố xác thực OTP thứ hai không?",
+      "OTPSMSSUCCESS": "Đã thiết lập yếu tố xác thực OTP thành công.",
+      "OTPSMSPHONEMUSTBEVERIFIED": "Số điện thoại phải được xác minh để sử dụng phương thức này.",
+      "OTPEMAILSUCCESS": "Đã thiết lập yếu tố xác thực OTP thành công.",
+      "TYPE": {
+        "0": "Chưa thiết lập MFA",
+        "1": "OTP",
+        "2": "Passkey"
+      },
+      "STATE": {
+        "0": "Không có trạng thái",
+        "1": "Chưa sẵn sàng",
+        "2": "Sẵn sàng",
+        "3": "Đã xóa"
+      },
+      "DIALOG": {
+        "MFA_DELETE_TITLE": "Xóa yếu tố xác thực thứ hai",
+        "MFA_DELETE_DESCRIPTION": "Bạn sắp xóa một yếu tố xác thực thứ hai. Bạn có chắc chắn không?",
+        "ADD_MFA_TITLE": "Thêm yếu tố xác thực thứ hai",
+        "ADD_MFA_DESCRIPTION": "Chọn một trong các tùy chọn sau."
+      }
+    },
+    "EXTERNALIDP": {
+      "TITLE": "Nhà cung cấp danh tính bên ngoài",
+      "DESC": "",
+      "IDPCONFIGID": "ID cấu hình IdP",
+      "IDPNAME": "Tên IdP",
+      "USERDISPLAYNAME": "Tên bên ngoài",
+      "EXTERNALUSERID": "ID người dùng bên ngoài",
+      "EMPTY": "Không tìm thấy IdP bên ngoài",
+      "DIALOG": {
+        "DELETE_TITLE": "Xóa IdP",
+        "DELETE_DESCRIPTION": "Bạn sắp xóa một nhà cung cấp danh tính khỏi người dùng. Bạn có thực sự muốn tiếp tục không?"
+      }
+    },
+    "CREATE": {
+      "TITLE": "Tạo người dùng mới",
+      "DESCRIPTION": "Vui lòng cung cấp thông tin cần thiết.",
+      "NAMEANDEMAILSECTION": "Tên và email",
+      "GENDERLANGSECTION": "Giới tính và ngôn ngữ",
+      "PHONESECTION": "Số điện thoại",
+      "PASSWORDSECTION": "Mật khẩu ban đầu",
+      "ADDRESSANDPHONESECTION": "Số điện thoại",
+      "INITMAILDESCRIPTION": "Nếu chọn cả hai tùy chọn, hệ thống sẽ không gửi email khởi tạo. Nếu chỉ chọn một tùy chọn, hệ thống sẽ gửi email để cung cấp hoặc xác minh dữ liệu.",
+      "SETUPAUTHENTICATIONLATER": "Thiết lập xác thực cho người dùng này sau.",
+      "INVITATION": "Gửi email mời thiết lập xác thực và xác minh email.",
+      "INITIALPASSWORD": "Đặt mật khẩu ban đầu cho người dùng."
+    },
+    "CODEDIALOG": {
+      "TITLE": "Xác minh số điện thoại",
+      "DESCRIPTION": "Nhập mã nhận được qua tin nhắn để xác minh số điện thoại.",
+      "CODE": "Mã"
+    },
+    "DATA": {
+      "STATE": "Trạng thái",
+      "STATE0": "Không xác định",
+      "STATE1": "Đang hoạt động",
+      "STATE2": "Không hoạt động",
+      "STATE3": "Đã xóa",
+      "STATE4": "Đã khóa",
+      "STATE5": "Tạm đình chỉ",
+      "STATE6": "Khởi tạo"
+    },
+    "PROFILE": {
+      "TITLE": "Hồ sơ",
+      "EMAIL": "Email",
+      "PHONE": "Số điện thoại",
+      "PHONE_HINT": "Sử dụng dấu + theo sau là mã quốc gia hoặc chọn quốc gia trong danh sách, sau đó nhập số điện thoại.",
+      "PHONE_VERIFIED": "Số điện thoại đã xác minh",
+      "SEND_SMS": "Gửi SMS xác minh",
+      "SEND_EMAIL": "Gửi email",
+      "USERNAME": "Tên người dùng",
+      "CHANGEUSERNAME": "chỉnh sửa",
+      "CHANGEUSERNAME_TITLE": "Đổi tên người dùng",
+      "CHANGEUSERNAME_DESC": "Nhập tên mới vào ô bên dưới.",
+      "FIRSTNAME": "Tên",
+      "LASTNAME": "Họ",
+      "NICKNAME": "Biệt danh",
+      "DISPLAYNAME": "Tên hiển thị",
+      "PREFERREDLOGINNAME": "Tên đăng nhập ưu tiên",
+      "PREFERRED_LANGUAGE": "Ngôn ngữ",
+      "GENDER": "Giới tính",
+      "PASSWORD": "Mật khẩu",
+      "AVATAR": {
+        "UPLOADTITLE": "Tải ảnh hồ sơ của bạn lên",
+        "UPLOADBTN": "Chọn tệp",
+        "UPLOAD": "Tải lên",
+        "CURRENT": "Ảnh hiện tại",
+        "PREVIEW": "Xem trước",
+        "DELETESUCCESS": "Đã xóa thành công!",
+        "CROPPERERROR": "Đã xảy ra lỗi khi tải tệp lên. Thử định dạng và kích thước khác nếu cần."
+      },
+      "COUNTRY": "Quốc gia"
+    },
+    "MACHINE": {
+      "TITLE": "Chi tiết tài khoản dịch vụ",
+      "USERNAME": "Tên người dùng",
+      "NAME": "Tên",
+      "DESCRIPTION": "Mô tả",
+      "KEYSTITLE": "Khóa",
+      "KEYSDESC": "Xác định các khóa và thêm ngày hết hạn tùy chọn.",
+      "TOKENSTITLE": "Token truy cập cá nhân",
+      "TOKENSDESC": "Token truy cập cá nhân hoạt động như token truy cập OAuth thông thường.",
+      "ID": "ID khóa",
+      "TYPE": "Loại",
+      "EXPIRATIONDATE": "Ngày hết hạn",
+      "CHOOSEDATEAFTER": "Nhập ngày hết hạn hợp lệ sau",
+      "CHOOSEEXPIRY": "Chọn ngày hết hạn",
+      "CREATIONDATE": "Ngày tạo",
+      "KEYDETAILS": "Chi tiết khóa",
+      "ACCESSTOKENTYPE": "Loại token truy cập",
+      "ACCESSTOKENTYPES": {
+        "0": "Bearer",
+        "1": "JWT"
+      },
+      "ADD": {
+        "TITLE": "Thêm khóa",
+        "DESCRIPTION": "Chọn loại khóa và ngày hết hạn tùy chọn."
+      },
+      "ADDED": {
+        "TITLE": "Khóa đã được tạo",
+        "DESCRIPTION": "Tải khóa xuống vì khóa sẽ không còn hiển thị sau khi đóng hộp thoại này!"
+      },
+      "KEYTYPES": {
+        "1": "JSON"
+      },
+      "DIALOG": {
+        "DELETE_KEY": {
+          "TITLE": "Xóa khóa",
+          "DESCRIPTION": "Bạn có muốn xóa khóa đã chọn không? Không thể hoàn tác thao tác này."
+        }
+      }
+    },
+    "PASSWORD": {
+      "TITLE": "Mật khẩu",
+      "LABEL": "Mật khẩu an toàn giúp bảo vệ tài khoản",
+      "DESCRIPTION": "Nhập mật khẩu mới theo chính sách bên dưới.",
+      "OLD": "Mật khẩu hiện tại",
+      "NEW": "Mật khẩu mới",
+      "CONFIRM": "Xác nhận mật khẩu mới",
+      "NEWINITIAL": "Mật khẩu",
+      "CONFIRMINITIAL": "Xác nhận mật khẩu",
+      "RESET": "Đặt lại mật khẩu hiện tại",
+      "SET": "Đặt mật khẩu mới",
+      "RESENDNOTIFICATION": "Gửi liên kết đặt lại mật khẩu",
+      "REQUIRED": "Thiếu một số trường bắt buộc.",
+      "MINLENGTHERROR": "Phải có ít nhất {{value}} ký tự.",
+      "MAXLENGTHERROR": "Phải có ít hơn {{value}} ký tự."
+    },
+    "ID": "ID người dùng",
+    "EMAIL": "Email",
+    "PHONE": "Số điện thoại",
+    "PHONEEMPTY": "Chưa thiết lập số điện thoại",
+    "PHONEVERIFIED": "Số điện thoại đã được xác minh.",
+    "EMAILVERIFIED": "Email đã xác minh",
+    "NOTVERIFIED": "chưa xác minh",
+    "PREFERRED_LOGINNAME": "Tên đăng nhập ưu tiên",
+    "ISINITIAL": "Người dùng chưa được kích hoạt.",
+    "LOGINMETHODS": {
+      "TITLE": "Thông tin liên hệ",
+      "DESCRIPTION": "Thông tin đã cung cấp được sử dụng để gửi thông tin quan trọng cho bạn, chẳng hạn như email đặt lại mật khẩu.",
+      "EMAIL": {
+        "TITLE": "Email",
+        "VALID": "đã xác thực",
+        "ISVERIFIED": "Email đã xác minh",
+        "ISVERIFIEDDESC": "Nếu đánh dấu email đã xác minh, hệ thống sẽ không gửi yêu cầu xác minh email.",
+        "RESEND": "Gửi lại email xác minh",
+        "EDITTITLE": "Đổi email",
+        "EDITDESC": "Nhập email mới vào ô bên dưới."
+      },
+      "PHONE": {
+        "TITLE": "Điện thoại",
+        "VALID": "đã xác thực",
+        "RESEND": "Gửi lại tin nhắn xác minh",
+        "EDITTITLE": "Đổi số điện thoại",
+        "EDITVALUE": "Số điện thoại",
+        "EDITDESC": "Nhập số điện thoại mới vào ô bên dưới.",
+        "DELETETITLE": "Xóa số điện thoại",
+        "DELETEDESC": "Bạn có thực sự muốn xóa số điện thoại không",
+        "OTPSMSREMOVALWARNING": "Tài khoản này đang sử dụng số điện thoại làm yếu tố xác thực thứ hai. Sau khi tiếp tục, bạn sẽ không thể sử dụng phương thức này nữa."
+      },
+      "RESENDCODE": "Gửi lại mã",
+      "ENTERCODE": "Xác minh",
+      "ENTERCODE_DESC": "Mã xác minh"
     }
   },
   "LANGUAGES": {
