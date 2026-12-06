@@ -1,0 +1,78 @@
+name: vnpccc — build and publish main images
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/vnpccc-main-images.yml]
+
+permissions:
+  contents: read
+  packages: write
+
+concurrency:
+  group: vnpccc-main-images-${{ github.sha }}
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    if: github.repository == 'tq89/zitadel' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      NX_DAEMON: 'false'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-go@v6
+        with:
+          go-version-file: go.mod
+      - uses: pnpm/action-setup@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+          cache: pnpm
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Set the revision-specific version
+        run: |
+          echo "IMAGE_TAG=main-${GITHUB_SHA:0:12}" >> "$GITHUB_ENV"
+          echo "ZITADEL_VERSION=v4.21.0-vnpccc.main.${GITHUB_SHA:0:12}" >> "$GITHUB_ENV"
+      - name: Verify language catalogs
+        run: |
+          python -m pip install 'PyYAML==6.0.2'
+          python .github/scripts/vnpccc-check-core-locales.py
+          node .github/scripts/vnpccc-check-locales.mjs
+      - run: pnpm install --frozen-lockfile
+      - name: Build Core and Login V2
+        run: |
+          pnpm nx run @zitadel/api:pack-linux-amd64 --output-style=stream
+          pnpm nx run @zitadel/login:build --output-style=stream
+      - name: Test localized Core and Login V2
+        run: |
+          go test ./internal/i18n ./internal/webauthn
+          pnpm --dir apps/login exec vitest run src/lib/i18n.test.ts src/lib/server/auth-utils.test.ts src/components/register-passkey.test.tsx src/lib/actions/passkeys.test.ts
+      - name: Build and check both container images
+        run: |
+          set -euo pipefail
+          core_context="$(mktemp -d)"
+          mkdir -p "$core_context/apps/api" "$core_context/.artifacts/bin/linux/amd64"
+          cp apps/api/entrypoint.sh "$core_context/apps/api/"
+          cp .artifacts/bin/linux/amd64/zitadel "$core_context/.artifacts/bin/linux/amd64/"
+          image_source="https://github.com/$GITHUB_REPOSITORY"
+          docker build --label "org.opencontainers.image.source=$image_source" --label "org.opencontainers.image.revision=$GITHUB_SHA" -f apps/api/Dockerfile -t "ghcr.io/$GITHUB_REPOSITORY_OWNER/zitadel:$IMAGE_TAG" "$core_context"
+          docker build --label "org.opencontainers.image.source=$image_source" --label "org.opencontainers.image.revision=$GITHUB_SHA" -f apps/login/Dockerfile -t "ghcr.io/$GITHUB_REPOSITORY_OWNER/zitadel-login:$IMAGE_TAG" apps/login
+          docker run --rm --network none "ghcr.io/$GITHUB_REPOSITORY_OWNER/zitadel:$IMAGE_TAG" --version | grep -Fx "zitadel version $ZITADEL_VERSION"
+      - uses: docker/login-action@v3
+        with:
+          registry: ghcr.io
+          username: ${{ github.actor }}
+          password: ${{ secrets.GITHUB_TOKEN }}
+      - name: Publish and verify both images
+        run: |
+          set -euo pipefail
+          for package in zitadel zitadel-login; do
+            image="ghcr.io/$GITHUB_REPOSITORY_OWNER/$package:$IMAGE_TAG"
+            docker push "$image"
+            docker buildx imagetools inspect "$image" | tee -a "$GITHUB_STEP_SUMMARY"
+          done

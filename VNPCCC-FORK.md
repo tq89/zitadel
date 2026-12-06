@@ -1,7 +1,8 @@
 # Fork vnpccc — màn đăng nhập Zitadel 4 ngôn ngữ
 
-Fork này chỉ tồn tại vì MỘT lý do: thêm **Tiếng Việt** và **繁體中文** vào
-màn đăng nhập (Login v2) của Zitadel. Mọi thứ khác giữ nguyên upstream.
+Fork này bổ sung **Tiếng Việt** và **繁體中文** cho ZITADEL.
+Tài liệu này mô tả Login V2. Xem [bản dịch Core và Console](VNPCCC-CORE-I18N.md)
+để biết phạm vi bản dịch đầy đủ trên `main`.
 
 Dùng cho [vnpccc.com](https://vnpccc.com) — nền tảng pháp luật PCCC song ngữ
 Việt–Trung phục vụ khối FDI Đài Loan.
@@ -30,7 +31,7 @@ nên người dùng Đài Loan luôn nhận **giản thể**.
 11 ngôn ngữ còn lại của upstream vẫn giữ nguyên nhưng **không được bảo trì** —
 một số bản đang thiếu chuỗi hoặc lệch placeholder từ trước.
 
-## Đã sửa gì (7 file)
+## Bản dịch Login V2
 
 | File | Sửa |
 |---|---|
@@ -38,8 +39,8 @@ một số bản đang thiếu chuỗi hoặc lệch placeholder từ trước.
 | `apps/login/src/i18n/request.ts` | Chọn locale qua `resolveLocaleFromHeader` / `matchLanguage` thay vì cắt chuỗi tại `-` |
 | `apps/login/src/lib/server/auth-utils.ts` | `ui_locales` dùng chung `matchLanguage` |
 | `apps/login/src/app/(login)/layout.tsx` | Khớp *allowed languages* không phân biệt hoa thường |
-| `apps/login/locales/vi.json` | **MỚI** — 329 chuỗi |
-| `apps/login/locales/zh-TW.json` | **MỚI** — 329 chuỗi |
+| `apps/login/locales/vi.json` | 341 chuỗi |
+| `apps/login/locales/zh-TW.json` | 341 chuỗi |
 | `apps/login/locales/zh.json` | Vá 1 lỗi upstream: `device.request.disclaimer` mất `{appName}` |
 
 Quy tắc khớp ngôn ngữ sau khi sửa:
@@ -55,22 +56,9 @@ de-CH → de, en-US → en …             (như cũ)
 
 Ô chọn hiện **Tiếng Việt · 繁體中文** trước, rồi tới 15 ngôn ngữ của upstream.
 
-**KHÔNG lọc xuống 4 được bằng cấu hình.** Tính năng *allowed languages* của
-Zitadel so khớp **chính xác từng mã** với danh sách sinh từ tên file
-`internal/api/ui/login/static/i18n/*.yaml` nằm trong binary lõi (đã đọc source
-`v4.21.0`: `internal/i18n/languages.go` → `MustLoadSupportedLanguagesFromDir`,
-`internal/command/restrictions.go` → `LanguagesAreSupported`). Danh sách đó
-không có `vi`, cũng không có `zh-TW` (chỉ có `zh`) → gửi 2 mã này vào
-restrictions là lỗi `Errors.Languages.NotSupported`.
-
-Cắt bớt trong `LANGS` cũng đã thử và **bỏ**: nó làm hỏng 7 test gốc của
-Zitadel và chặn luôn `ui_locales=de`, đổi lấy mỗi việc ô chọn ngắn hơn. Thừa
-vài mục không hại ai. Muốn cắt thật thì sửa `LANGS` trong
-`apps/login/src/lib/i18n.ts` và sửa theo bộ test gốc.
-
-Vẫn nên đặt **ngôn ngữ mặc định của instance** hợp lý trong Console → Settings
-→ General (chỉ chọn được trong danh sách lõi hỗ trợ, nên `en`): người dùng
-không gửi `Accept-Language` khớp sẽ rơi về mặc định này.
+Bản Core của fork nhúng các catalog `vi` và `zh-TW`. Quản trị viên có thể
+chọn bốn mã `en`, `zh`, `zh-TW` và `vi` trong *allowed languages*. Login V2
+chỉ hiển thị các ngôn ngữ Core cho phép và có catalog tương ứng.
 
 ## Bảo trì
 
@@ -78,7 +66,7 @@ không gửi `Accept-Language` khớp sẽ rơi về mặc định này.
 
 | Nhánh | Là gì | Dùng để |
 |---|---|---|
-| **`main`** (mặc định) | upstream `main` + commit i18n | Xem code, và **chạy workflow theo lịch** |
+| **`main`** (mặc định) | upstream `main` + bản dịch + bản vá của fork | Dựng cặp image theo SHA và chạy workflow theo lịch |
 | **`vnpccc-i18n`** | **tag phát hành** của upstream + commit i18n | **Dựng image** |
 
 Vì sao phải tách:
@@ -86,9 +74,9 @@ Vì sao phải tách:
 - Workflow `schedule` của GitHub **chỉ chạy từ nhánh mặc định** → file
   `vnpccc-sync-upstream.yml` bắt buộc có mặt trên `main`, nếu không lịch
   không bao giờ nổ.
-- Image phải mang **đúng số hiệu bản phát hành** để khớp core Zitadel.
-  `main` nằm giữa hai bản phát hành, `git describe` trên đó cho số hiệu sai
-  (hoặc không có) → chỉ dựng image từ `vnpccc-i18n` đang bám tag.
+- Nhánh `vnpccc-i18n` dựng image theo tag phát hành upstream. Workflow
+  `vnpccc-main-images.yml` dựng cả Core và Login V2 từ cùng một commit trên
+  `main` và dùng tag `main-<SHA>` cho cả hai image.
 
 **KHÔNG bao giờ đẩy ngược lên `zitadel/zitadel`.** Workflow chỉ `fetch` từ
 upstream để lấy tag, không có bước push/PR nào về repo gốc.
@@ -128,25 +116,18 @@ Hai cái bẫy của GitHub Actions đã tính tới:
   báo *"This scheduled workflow is disabled"* thì bấm **Enable workflow**.
 
 ### Image
-`.github/workflows/vnpccc-login-image.yml` đẩy lên:
 
-```
-ghcr.io/tq89/zitadel-login:<tag upstream>   # vd v4.21.0
-ghcr.io/tq89/zitadel-login:latest
-```
-
-Đa kiến trúc `linux/amd64` + `linux/arm64`. Package đang **public** (đã kiểm
-2026-09-10: pull ẩn danh được) → VPS không cần `docker login`. Nếu về sau
-package chuyển thành private thì hoặc mở lại public (Packages →
-`zitadel-login` → Package settings → Change visibility), hoặc
-`docker login ghcr.io -u <user> -p <PAT có read:packages>` trên VPS.
-
-⚠️ **Tag image phải TRÙNG version của core Zitadel.** Trên VPS đổi cả hai:
+Cặp image có đủ bản dịch từ `main` hiện dùng `linux/amd64`. Chọn cùng một SHA
+cho cả Core và Login V2.
 
 ```yaml
-zitadel:        image: ghcr.io/zitadel/zitadel:v4.21.0
-zitadel-login:  image: ghcr.io/tq89/zitadel-login:v4.21.0   # thay ghcr.io/zitadel/zitadel-login
+zitadel:       image: ghcr.io/tq89/zitadel:main-<SHA>
+zitadel-login: image: ghcr.io/tq89/zitadel-login:main-<SHA>
 ```
+
+Các workflow trên `vnpccc-i18n` dựng image theo tag phát hành upstream cho
+`linux/amd64` và `linux/arm64`. Với bản bám tag phát hành, dùng Core và
+Login V2 của fork với cùng tag phiên bản.
 
 ### Kiểm tại chỗ
 
