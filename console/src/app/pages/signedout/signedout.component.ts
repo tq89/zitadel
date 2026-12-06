@@ -1,7 +1,6 @@
 import { Component } from '@angular/core';
-import { LabelPolicy } from 'src/app/proto/generated/zitadel/policy_pb';
 import { GrpcAuthService } from 'src/app/services/grpc-auth.service';
-const LABELPOLICY_LOCALSTORAGE_KEY = 'labelPolicyOnSignout';
+import { SignoutBrandingService } from 'src/app/services/signout-branding.service';
 
 @Component({
   selector: 'cnsl-signedout',
@@ -10,31 +9,24 @@ const LABELPOLICY_LOCALSTORAGE_KEY = 'labelPolicyOnSignout';
   standalone: false,
 })
 export class SignedoutComponent {
-  public dark: boolean = true;
+  public readonly logos: string[];
+  public logoIndex = 0;
 
-  public labelpolicy?: LabelPolicy.AsObject;
-  public queryParams = { state: '' };
-  constructor(authService: GrpcAuthService) {
-    const theme = localStorage.getItem('theme');
-    this.dark = theme === 'dark-theme' ? true : theme === 'light-theme' ? false : true;
-
-    const lP = localStorage.getItem(LABELPOLICY_LOCALSTORAGE_KEY);
-
-    if (!lP) {
-      authService.labelPolicyLoading$.next(false);
-      return;
-    }
-
-    const parsed = JSON.parse(lP);
-    localStorage.removeItem(LABELPOLICY_LOCALSTORAGE_KEY);
-
-    if (!parsed) {
-      return;
-    }
-
-    this.labelpolicy = parsed;
-    // todo: figure this one out
-    // authService.labelpolicy.next(parsed);
+  constructor(authService: GrpcAuthService, signoutBranding: SignoutBrandingService) {
+    const dark = localStorage.getItem('theme') !== 'light-theme';
+    const branding = signoutBranding.restore();
+    const candidates = dark
+      ? [branding?.logoUrlDark, branding?.logoUrl, branding?.iconUrlDark, branding?.iconUrl]
+      : [branding?.logoUrl, branding?.logoUrlDark, branding?.iconUrl, branding?.iconUrlDark];
+    const fallback = dark ? './assets/images/zitadel-logo-light.svg' : './assets/images/zitadel-logo-dark.svg';
+    this.logos = [
+      ...new Set(candidates.filter((url): url is string => typeof url === 'string' && url.length > 0)),
+      fallback,
+    ];
     authService.labelPolicyLoading$.next(false);
+  }
+
+  public useNextLogo(): void {
+    this.logoIndex = Math.min(this.logoIndex + 1, this.logos.length - 1);
   }
 }

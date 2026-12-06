@@ -309,7 +309,21 @@
         "link": "Xác thực bằng passkey"
       },
       "skip": "Bỏ qua",
-      "submit": "Tiếp tục"
+      "submit": "Tiếp tục",
+      "create": "Tạo Passkey",
+      "errors": {
+        "insecureContext": "Hãy mở trang này qua HTTPS để tạo Passkey.",
+        "unsupportedBrowser": "Trình duyệt này không hỗ trợ tạo Passkey. Hãy mở trang bằng Chrome hoặc Samsung Internet phiên bản mới.",
+        "newLink": "Liên kết thiết lập Passkey đã được sử dụng hoặc đã hết hạn. Hãy yêu cầu liên kết mới.",
+        "missingAuthorization": "Hãy đăng nhập lại hoặc mở liên kết thiết lập Passkey còn hiệu lực.",
+        "prepareFailed": "Không thể bắt đầu thiết lập Passkey. Vui lòng thử lại.",
+        "invalidDomain": "Tên miền Passkey không khớp với trang này. Hãy mở địa chỉ đăng nhập chính thức.",
+        "cancelled": "Thao tác tạo Passkey đã bị hủy, hết thời gian hoặc bị thiết bị chặn. Hãy kiểm tra khóa màn hình và thử lại.",
+        "alreadyRegistered": "Thiết bị này có thể đã lưu Passkey cho tài khoản. Hãy thử đăng nhập bằng Passkey đó hoặc dùng thiết bị khác.",
+        "authenticatorUnavailable": "Không có trình quản lý Passkey tương thích. Hãy kiểm tra cài đặt khóa màn hình và trình quản lý Passkey.",
+        "createFailed": "Không thể tạo Passkey trên thiết bị này. Vui lòng thử lại.",
+        "verifyFailed": "Không thể xác minh và lưu Passkey. Hãy đăng nhập rồi thử lại hoặc yêu cầu liên kết thiết lập mới."
+      }
     }
   },
   "u2f": {

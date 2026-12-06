@@ -4,7 +4,6 @@ import { AuthConfig } from 'angular-oauth2-oidc';
 import { SessionState as V1SessionState, User, UserState } from 'src/app/proto/generated/zitadel/user_pb';
 import { AuthenticationService } from 'src/app/services/authentication.service';
 import { GrpcAuthService } from 'src/app/services/grpc-auth.service';
-import { toSignal } from '@angular/core/rxjs-interop';
 import { SessionService } from 'src/app/services/session.service';
 import {
   catchError,
@@ -53,7 +52,6 @@ export class AccountsCardComponent {
 
   protected readonly user$ = new ReplaySubject<User.AsObject>(1);
   protected readonly UserState = UserState;
-  private readonly labelpolicy = toSignal(this.userService.labelpolicy$, { initialValue: undefined });
   protected readonly sessions$: Observable<V1AndV2Session[]>;
 
   constructor(
@@ -172,9 +170,6 @@ export class AccountsCardComponent {
   }
 
   public logout(): void {
-    const lP = JSON.stringify(this.labelpolicy());
-    localStorage.setItem('labelPolicyOnSignout', lP);
-
     this.authService.signout();
     this.closedCard.emit();
   }

@@ -309,7 +309,21 @@
         "link": "密碼金鑰驗證"
       },
       "skip": "略過",
-      "submit": "繼續"
+      "submit": "繼續",
+      "create": "建立密碼金鑰",
+      "errors": {
+        "insecureContext": "請透過 HTTPS 開啟此頁面以建立密碼金鑰。",
+        "unsupportedBrowser": "此瀏覽器不支援建立密碼金鑰。請使用最新版 Chrome 或 Samsung Internet 開啟此頁面。",
+        "newLink": "密碼金鑰設定連結已使用或已過期。請索取新連結。",
+        "missingAuthorization": "請重新登入或開啟有效的密碼金鑰設定連結。",
+        "prepareFailed": "無法開始設定密碼金鑰，請再試一次。",
+        "invalidDomain": "密碼金鑰的網域與此頁面不符。請開啟官方登入網址。",
+        "cancelled": "建立密碼金鑰的操作已取消、逾時或遭裝置封鎖。請確認已啟用螢幕鎖定，再試一次。",
+        "alreadyRegistered": "這部裝置可能已儲存此帳號的密碼金鑰。請嘗試使用該密鑰登入，或改用其他裝置。",
+        "authenticatorUnavailable": "找不到相容的密碼金鑰提供者。請檢查螢幕鎖定及密碼金鑰提供者設定。",
+        "createFailed": "無法在此裝置建立密碼金鑰，請再試一次。",
+        "verifyFailed": "無法驗證並儲存密碼金鑰。請登入後再試一次，或索取新的設定連結。"
+      }
     }
   },
   "u2f": {

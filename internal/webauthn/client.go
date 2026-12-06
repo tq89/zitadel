@@ -1,9 +1,11 @@
 package webauthn
 
 import (
+	"encoding/json"
 	"fmt"
 
 	"github.com/descope/virtualwebauthn"
+	"github.com/go-webauthn/webauthn/protocol"
 	"google.golang.org/protobuf/encoding/protojson"
 	"google.golang.org/protobuf/types/known/structpb"
 )
@@ -53,8 +55,16 @@ func (c *Client) CreateAttestationResponseData(options []byte) ([]byte, error) {
 	if err != nil {
 		return nil, fmt.Errorf("webauthn.Client.CreateAttestationResponse: %w", err)
 	}
+	var creation protocol.CredentialCreation
+	if err := json.Unmarshal(options, &creation); err != nil {
+		return nil, fmt.Errorf("webauthn.Client.CreateAttestationResponse: %w", err)
+	}
+	authenticator := c.auth
+	if creation.Response.AuthenticatorSelection.UserVerification == protocol.VerificationRequired {
+		authenticator = c.authVerifyUser
+	}
 	return []byte(virtualwebauthn.CreateAttestationResponse(
-		c.rp, c.auth, c.credential, *parsedAttestationOptions,
+		c.rp, authenticator, c.credential, *parsedAttestationOptions,
 	)), nil
 }
 
