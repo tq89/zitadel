@@ -1,0 +1,801 @@
+AggregateTypes:
+  action: "Hành động"
+  instance: "Phiên bản hệ thống"
+  key_pair: "Cặp khóa"
+  org: "Tổ chức"
+  project: "Dự án"
+  user: "Người dùng"
+  usergrant: "Cấp quyền người dùng"
+  quota: "Hạn mức"
+  feature: "Tính năng"
+  target: "Đích"
+  execution: "Thực thi"
+  user_schema: "Lược đồ người dùng"
+  auth_request: "Yêu cầu xác thực"
+  device_auth: "Xác thực thiết bị"
+  idpintent: "Yêu cầu IdP"
+  limits: "Giới hạn"
+  milestone: "Cột mốc"
+  oidc_session: "Phiên OIDC"
+  restrictions: "Hạn chế"
+  system: "Hệ thống"
+  session: "Phiên đăng nhập"
+  web_key: "Khóa web"
+  saml_request: "Yêu cầu SAML"
+  saml_session: "Phiên SAML"
+EventTypes:
+  execution:
+    set: "Đã thiết lập Thực thi"
+    removed: "Đã xóa Thực thi"
+  target:
+    added: "Đã tạo Đích"
+    changed: "Đã thay đổi Đích"
+    removed: "Đã xóa Đích"
+  user:
+    added: "Đã thêm Người dùng"
+    notification:
+      rejected: "Thông báo bị từ chối"
+    selfregistered: "Người dùng đã tự đăng ký"
+    initialization:
+      code:
+        added: "Đã tạo Mã khởi tạo"
+        sent: "Đã gửi Mã khởi tạo"
+      check:
+        succeeded: "Kiểm tra khởi tạo thành công"
+        failed: "Kiểm tra khởi tạo thất bại"
+    token:
+      added: "Đã tạo Access Token"
+      v2.added: "Đã tạo Access Token"
+      removed: "Đã xóa Access Token"
+    impersonated: "Người dùng đã bị mạo danh"
+    username:
+      reserved: "Tên người dùng đã được dành riêng"
+      released: "Tên người dùng đã được giải phóng"
+      changed: "Đã thay đổi Tên người dùng"
+    email:
+      reserved: "Địa chỉ email đã được dành riêng"
+      released: "Địa chỉ email đã được giải phóng"
+      changed: "Đã thay đổi Địa chỉ email"
+      verified: "Đã xác minh Địa chỉ email"
+      verification:
+        failed: "Xác minh địa chỉ email thất bại"
+      code:
+        added: "Đã tạo Mã xác minh địa chỉ email"
+        sent: "Đã gửi Mã xác minh địa chỉ email"
+    machine:
+      added: "Đã thêm Người dùng kỹ thuật"
+      changed: "Đã thay đổi Người dùng kỹ thuật"
+      key:
+        added: "Đã thêm Khóa"
+        removed: "Đã xóa Khóa"
+      secret:
+        set: "Đã thiết lập Khóa bí mật"
+        updated: "Đã cập nhật Giá trị băm khóa bí mật"
+        removed: "Đã xóa Khóa bí mật"
+        check:
+          succeeded: "Kiểm tra khóa bí mật thành công"
+          failed: "Kiểm tra khóa bí mật thất bại"
+    human:
+      added: "Đã thêm Cá nhân"
+      selfregistered: "Cá nhân đã tự đăng ký"
+      avatar:
+        added: "Đã thêm Ảnh đại diện"
+        removed: "Đã xóa Ảnh đại diện"
+      initialization:
+        code:
+          added: "Đã tạo Mã khởi tạo"
+          sent: "Đã gửi Mã khởi tạo"
+        check:
+          succeeded: "Kiểm tra khởi tạo thành công"
+          failed: "Kiểm tra khởi tạo thất bại"
+      invite:
+        code:
+          added: "Đã tạo Mã mời"
+          sent: "Đã gửi Mã mời"
+        check:
+          succeeded: "Kiểm tra lời mời thành công"
+          failed: "Kiểm tra lời mời thất bại"
+      username:
+        reserved: "Tên người dùng đã được dành riêng"
+        released: "Tên người dùng đã được giải phóng"
+      email:
+        changed: "Đã thay đổi Địa chỉ email"
+        verified: "Đã xác minh Địa chỉ email"
+        verification:
+          failed: "Xác minh địa chỉ email thất bại"
+        code:
+          added: "Đã tạo Mã xác minh địa chỉ email"
+          sent: "Đã gửi Mã xác minh địa chỉ email"
+      password:
+        changed: "Đã thay đổi Mật khẩu"
+        code:
+          added: "Đã tạo Mã mật khẩu"
+          sent: "Đã gửi Mã mật khẩu"
+        check:
+          succeeded: "Kiểm tra mật khẩu thành công"
+          failed: "Kiểm tra mật khẩu thất bại"
+        change:
+          sent: "Đã gửi Thay đổi mật khẩu"
+        hash:
+          updated: "Đã cập nhật Giá trị băm mật khẩu"
+      externallogin:
+        check:
+          succeeded: "Đăng nhập bên ngoài thành công"
+      externalidp:
+        added: "Đã thêm IdP bên ngoài"
+        removed: "Đã xóa IdP bên ngoài"
+        cascade:
+          removed: "Đã xóa dây chuyền IdP bên ngoài"
+        id:
+          migrated: "ID người dùng bên ngoài của IdP đã được di chuyển"
+      phone:
+        changed: "Đã thay đổi Số điện thoại"
+        verified: "Đã xác minh Số điện thoại"
+        verification:
+          failed: "Xác minh số điện thoại thất bại"
+        code:
+          added: "Đã tạo Mã xác minh số điện thoại"
+          sent: "Đã gửi Mã xác minh số điện thoại"
+        removed: "Đã xóa Số điện thoại"
+      profile:
+        changed: "Đã thay đổi Hồ sơ người dùng"
+      address:
+        changed: "Đã thay đổi Địa chỉ người dùng"
+      mfa:
+        otp:
+          added: "Đã thêm OTP đa yếu tố"
+          verified: "Đã xác minh OTP đa yếu tố"
+          removed: "Đã xóa OTP đa yếu tố"
+          check:
+            succeeded: "Kiểm tra OTP đa yếu tố thành công"
+            failed: "Kiểm tra OTP đa yếu tố thất bại"
+            reused: "Mã OTP đa yếu tố đã được sử dụng lại"
+          sms:
+            added: "Đã thêm OTP SMS đa yếu tố"
+            removed: "Đã xóa OTP SMS đa yếu tố"
+            code:
+              added: "Đã thêm Mã OTP SMS đa yếu tố"
+              sent: "Đã gửi Mã OTP SMS đa yếu tố"
+            check:
+              succeeded: "Kiểm tra OTP SMS đa yếu tố thành công"
+              failed: "Kiểm tra OTP SMS đa yếu tố thất bại"
+          email:
+            added: "Đã thêm OTP email đa yếu tố"
+            removed: "Đã xóa OTP email đa yếu tố"
+            code:
+              added: "Đã thêm Mã OTP email đa yếu tố"
+              sent: "Đã gửi Mã OTP email đa yếu tố"
+            check:
+              succeeded: "Kiểm tra OTP email đa yếu tố thành công"
+              failed: "Kiểm tra OTP email đa yếu tố thất bại"
+        u2f:
+          token:
+            added: "Đã thêm Token U2F đa yếu tố"
+            verified: "Đã xác minh Token U2F đa yếu tố"
+            removed: "Đã xóa Token U2F đa yếu tố"
+            begin:
+              login: "Đã bắt đầu kiểm tra U2F đa yếu tố"
+            check:
+              succeeded: "Kiểm tra U2F đa yếu tố thành công"
+              failed: "Kiểm tra U2F đa yếu tố thất bại"
+            signcount:
+              changed: "Đã thay đổi Giá trị kiểm tra của token U2F đa yếu tố"
+        init:
+          skipped: "Đã bỏ qua khởi tạo xác thực đa yếu tố"
+      passwordless:
+        token:
+          added: "Đã thêm Token đăng nhập Passkey"
+          verified: "Đã xác minh Token đăng nhập Passkey"
+          removed: "Đã xóa Token đăng nhập Passkey"
+          begin:
+            login: "Đã bắt đầu kiểm tra đăng nhập Passkey"
+          check:
+            succeeded: "Kiểm tra đăng nhập Passkey thành công"
+            failed: "Kiểm tra đăng nhập Passkey thất bại"
+          signcount:
+            changed: "Đã thay đổi Giá trị kiểm tra của token đăng nhập Passkey"
+        initialization:
+          code:
+            added: "Đã thêm Mã khởi tạo Passkey"
+            sent: "Đã gửi Mã khởi tạo Passkey"
+            requested: "Đã yêu cầu Mã khởi tạo Passkey"
+            check:
+              succeeded: "Đã kiểm tra thành công mã khởi tạo Passkey"
+              failed: "Kiểm tra mã khởi tạo Passkey thất bại"
+      signed:
+        out: "Người dùng đã đăng xuất"
+      refresh:
+        token:
+          added: "Đã tạo Refresh Token"
+          renewed: "Đã gia hạn Refresh Token"
+          removed: "Đã xóa Refresh Token"
+    locked: "Đã khóa Người dùng"
+    unlocked: "Đã mở khóa Người dùng"
+    deactivated: "Đã vô hiệu hóa Người dùng"
+    reactivated: "Đã kích hoạt lại Người dùng"
+    removed: "Đã xóa Người dùng"
+    password:
+      changed: "Đã thay đổi Mật khẩu"
+      code:
+        added: "Đã tạo Mã mật khẩu"
+        sent: "Đã gửi Mã mật khẩu"
+      check:
+        succeeded: "Kiểm tra mật khẩu thành công"
+        failed: "Kiểm tra mật khẩu thất bại"
+    phone:
+      changed: "Đã thay đổi Số điện thoại"
+      verified: "Đã xác minh Số điện thoại"
+      verification:
+        failed: "Xác minh số điện thoại thất bại"
+      code:
+        added: "Đã tạo Mã xác minh số điện thoại"
+        sent: "Đã gửi Mã xác minh số điện thoại"
+    profile:
+      changed: "Đã thay đổi Hồ sơ người dùng"
+    address:
+      changed: "Đã thay đổi Địa chỉ người dùng"
+    mfa:
+      otp:
+        added: "Đã thêm OTP đa yếu tố"
+        verified: "Đã xác minh OTP đa yếu tố"
+        removed: "Đã xóa OTP đa yếu tố"
+        check:
+          succeeded: "Kiểm tra OTP đa yếu tố thành công"
+          failed: "Kiểm tra OTP đa yếu tố thất bại"
+        init:
+          skipped: "Đã bỏ qua khởi tạo OTP đa yếu tố"
+      init:
+        skipped: "Đã bỏ qua khởi tạo xác thực đa yếu tố"
+    signed:
+      out: "Người dùng đã đăng xuất"
+    grant:
+      added: "Đã thêm Ủy quyền"
+      changed: "Đã thay đổi Ủy quyền"
+      removed: "Đã xóa Ủy quyền"
+      deactivated: "Đã vô hiệu hóa Ủy quyền"
+      reactivated: "Đã kích hoạt lại Ủy quyền"
+      reserved: "Đã dành riêng quyền ủy quyền"
+      released: "Đã giải phóng quyền ủy quyền"
+      cascade:
+        removed: "Đã xóa Ủy quyền"
+        changed: "Đã thay đổi Ủy quyền"
+    metadata:
+      set: "Đã thiết lập Siêu dữ liệu người dùng"
+      removed: "Đã xóa Siêu dữ liệu người dùng"
+      removed.all: "Đã xóa Toàn bộ siêu dữ liệu người dùng"
+    domain:
+      claimed: "Đã xác nhận quyền sở hữu tên miền"
+      claimed.sent: "Đã gửi Thông báo xác nhận quyền sở hữu tên miền"
+    pat:
+      added: "Đã thêm Token truy cập cá nhân"
+      removed: "Đã xóa Token truy cập cá nhân"
+  org:
+    added: "Đã thêm Tổ chức"
+    changed: "Đã thay đổi Tổ chức"
+    deactivated: "Đã vô hiệu hóa Tổ chức"
+    reactivated: "Đã kích hoạt lại Tổ chức"
+    removed: "Đã xóa Tổ chức"
+    domain:
+      added: "Đã thêm Tên miền"
+      verification:
+        added: "Đã thêm Xác minh tên miền"
+        failed: "Xác minh tên miền thất bại"
+      verified: "Đã xác minh Tên miền"
+      removed: "Đã xóa Tên miền"
+      primary:
+        set: "Đã thiết lập Tên miền tổ chức"
+      reserved: "Tên miền đã được dành riêng"
+      released: "Tên miền đã được giải phóng"
+    name:
+      reserved: "Tên tổ chức đã được dành riêng"
+      released: "Tên tổ chức đã được giải phóng"
+    member:
+      added: "Đã thêm Thành viên tổ chức"
+      changed: "Đã thay đổi Thành viên tổ chức"
+      removed: "Đã xóa Thành viên tổ chức"
+      cascade:
+        removed: "Đã xóa dây chuyền Thành viên tổ chức"
+    iam:
+      policy:
+        added: "Đã thêm Chính sách hệ thống"
+        changed: "Đã thay đổi Chính sách hệ thống"
+        removed: "Đã xóa Chính sách hệ thống"
+    idp:
+      config:
+        added: "Đã thêm Cấu hình IdP"
+        changed: "Đã thay đổi Cấu hình IdP"
+        removed: "Đã xóa Cấu hình IdP"
+        deactivated: "Đã vô hiệu hóa Cấu hình IdP"
+        reactivated: "Đã kích hoạt lại Cấu hình IdP"
+      oidc:
+        config:
+          added: "Đã thêm Cấu hình IdP OIDC"
+          changed: "Đã thay đổi Cấu hình IdP OIDC"
+      saml:
+        config:
+          added: "Đã thêm Cấu hình IdP SAML"
+          changed: "Đã thay đổi Cấu hình IdP SAML"
+      jwt:
+        config:
+          added: "Đã thêm Cấu hình IdP JWT"
+          changed: "Đã thay đổi Cấu hình IdP JWT"
+    customtext:
+      set: "Đã thiết lập Nội dung tùy chỉnh"
+      removed: "Đã xóa Nội dung tùy chỉnh"
+      template:
+        removed: "Đã xóa Mẫu nội dung tùy chỉnh"
+    policy:
+      login:
+        added: "Đã thêm Chính sách đăng nhập"
+        changed: "Đã thay đổi Chính sách đăng nhập"
+        removed: "Đã xóa Chính sách đăng nhập"
+        idpprovider:
+          added: "Đã thêm nhà cung cấp danh tính vào chính sách đăng nhập"
+          removed: "Đã xóa nhà cung cấp danh tính khỏi chính sách đăng nhập"
+          cascade:
+            removed: "Đã xóa dây chuyền nhà cung cấp danh tính khỏi chính sách đăng nhập"
+        secondfactor:
+          added: "Đã thêm yếu tố xác thực thứ hai vào chính sách đăng nhập"
+          removed: "Đã xóa yếu tố xác thực thứ hai khỏi chính sách đăng nhập"
+        multifactor:
+          added: "Đã thêm xác thực đa yếu tố vào chính sách đăng nhập"
+          removed: "Đã xóa xác thực đa yếu tố khỏi chính sách đăng nhập"
+      password:
+        complexity:
+          added: "Đã thêm Chính sách độ phức tạp mật khẩu"
+          changed: "Đã thay đổi Chính sách độ phức tạp mật khẩu"
+          removed: "Đã xóa Chính sách độ phức tạp mật khẩu"
+        age:
+          added: "Đã thêm Chính sách thời hạn mật khẩu"
+          changed: "Đã thay đổi Chính sách thời hạn mật khẩu"
+          removed: "Đã xóa Chính sách thời hạn mật khẩu"
+        lockout:
+          added: "Đã thêm Chính sách khóa do mật khẩu"
+          changed: "Đã thay đổi Chính sách khóa do mật khẩu"
+          removed: "Đã xóa Chính sách khóa do mật khẩu"
+      label:
+        added: "Đã thêm Chính sách thương hiệu"
+        changed: "Đã thay đổi Chính sách thương hiệu"
+        activated: "Đã kích hoạt Chính sách thương hiệu"
+        removed: "Đã xóa Chính sách thương hiệu"
+        logo:
+          added: "Đã thêm logo vào chính sách thương hiệu"
+          removed: "Đã xóa logo khỏi chính sách thương hiệu"
+          dark:
+            added: "Đã thêm logo chế độ tối vào chính sách thương hiệu"
+            removed: "Đã xóa logo chế độ tối khỏi chính sách thương hiệu"
+        icon:
+          added: "Đã thêm biểu tượng vào chính sách thương hiệu"
+          removed: "Đã xóa biểu tượng khỏi chính sách thương hiệu"
+          dark:
+            added: "Đã thêm biểu tượng chế độ tối vào chính sách thương hiệu"
+            removed: "Đã xóa biểu tượng chế độ tối khỏi chính sách thương hiệu"
+        font:
+          added: "Đã thêm phông chữ vào chính sách thương hiệu"
+          removed: "Đã xóa phông chữ khỏi chính sách thương hiệu"
+        assets:
+          removed: "Đã xóa tài nguyên khỏi chính sách thương hiệu"
+      privacy:
+        added: "Đã thêm Chính sách bảo mật và điều khoản dịch vụ"
+        changed: "Đã thay đổi Chính sách bảo mật và điều khoản dịch vụ"
+        removed: "Đã xóa Chính sách bảo mật và điều khoản dịch vụ"
+      domain:
+        added: "Đã thêm Chính sách tên miền"
+        changed: "Đã thay đổi Chính sách tên miền"
+        removed: "Đã xóa Chính sách tên miền"
+      lockout:
+        added: "Đã thêm Chính sách khóa tài khoản"
+        changed: "Đã thay đổi Chính sách khóa tài khoản"
+        removed: "Đã xóa Chính sách khóa tài khoản"
+      notification:
+        added: "Đã thêm Chính sách thông báo"
+        changed: "Đã thay đổi Chính sách thông báo"
+        removed: "Đã xóa Chính sách thông báo"
+    flow:
+      trigger_actions:
+        set: "Đã thiết lập Hành động"
+        cascade:
+          removed: "Đã xóa dây chuyền Các hành động"
+        removed: "Đã xóa Các hành động"
+      cleared: "Đã xóa nội dung luồng"
+    mail:
+      template:
+        added: "Đã thêm Mẫu email"
+        changed: "Đã thay đổi Mẫu email"
+        removed: "Đã xóa Mẫu email"
+      text:
+        added: "Đã thêm Nội dung email"
+        changed: "Đã thay đổi Nội dung email"
+        removed: "Đã xóa Nội dung email"
+    metadata:
+      removed: "Đã xóa Siêu dữ liệu"
+      removed.all: "Đã xóa Toàn bộ siêu dữ liệu"
+      set: "Đã thiết lập Siêu dữ liệu"
+  project:
+    added: "Đã thêm Dự án"
+    changed: "Đã thay đổi Dự án"
+    deactivated: "Đã vô hiệu hóa Dự án"
+    reactivated: "Đã kích hoạt lại Dự án"
+    removed: "Đã xóa Dự án"
+    member:
+      added: "Đã thêm Thành viên dự án"
+      changed: "Đã thay đổi Thành viên dự án"
+      removed: "Đã xóa Thành viên dự án"
+      cascade:
+        removed: "Đã xóa dây chuyền Thành viên dự án"
+    role:
+      added: "Đã thêm Vai trò dự án"
+      changed: "Đã thay đổi Vai trò dự án"
+      removed: "Đã xóa Vai trò dự án"
+    grant:
+      added: "Đã thêm Quyền truy cập quản trị"
+      changed: "Đã thay đổi Quyền truy cập quản trị"
+      removed: "Đã xóa Quyền truy cập quản trị"
+      deactivated: "Đã vô hiệu hóa Quyền truy cập quản trị"
+      reactivated: "Đã kích hoạt lại Quyền truy cập quản trị"
+      cascade:
+        changed: "Đã thay đổi Quyền truy cập quản trị"
+      member:
+        added: "Đã thêm Thành viên có quyền truy cập quản trị"
+        changed: "Đã thay đổi Thành viên có quyền truy cập quản trị"
+        removed: "Đã xóa Thành viên có quyền truy cập quản trị"
+        cascade:
+          removed: "Đã xóa dây chuyền Quyền truy cập quản trị"
+    application:
+      added: "Đã thêm Ứng dụng"
+      changed: "Đã thay đổi Ứng dụng"
+      removed: "Đã xóa Ứng dụng"
+      deactivated: "Đã vô hiệu hóa Ứng dụng"
+      reactivated: "Đã kích hoạt lại Ứng dụng"
+      oidc:
+        secret:
+          check:
+            succeeded: "Kiểm tra Client Secret OIDC thành công"
+            failed: "Kiểm tra Client Secret OIDC thất bại"
+        key:
+          added: "Đã thêm Khóa ứng dụng OIDC"
+          removed: "Đã xóa Khóa ứng dụng OIDC"
+      api:
+        secret:
+          check:
+            succeeded: "Kiểm tra khóa bí mật API thành công"
+            failed: "Kiểm tra khóa bí mật API thất bại"
+        key:
+          added: "Đã thêm Khóa ứng dụng"
+          removed: "Đã xóa Khóa ứng dụng"
+      config:
+        saml:
+          added: "Đã thêm Cấu hình SAML"
+          changed: "Đã thay đổi Cấu hình SAML"
+        oidc:
+          added: "Đã thêm Cấu hình OIDC"
+          changed: "Đã thay đổi Cấu hình OIDC"
+          secret:
+            changed: "Đã thay đổi Khóa bí mật OIDC"
+            updated: "Đã cập nhật Giá trị băm khóa bí mật OIDC"
+        api:
+          added: "Đã thêm Cấu hình API"
+          changed: "Đã thay đổi Cấu hình API"
+          secret:
+            changed: "Đã thay đổi Khóa bí mật API"
+            updated: "Đã cập nhật Giá trị băm khóa bí mật API"
+  policy:
+    password:
+      complexity:
+        added: "Đã thêm Chính sách độ phức tạp mật khẩu"
+        changed: "Đã thay đổi Chính sách độ phức tạp mật khẩu"
+      age:
+        added: "Đã thêm Chính sách thời hạn mật khẩu"
+        changed: "Đã thay đổi Chính sách thời hạn mật khẩu"
+      lockout:
+        added: "Đã thêm Chính sách khóa do mật khẩu"
+        changed: "Đã thay đổi Chính sách khóa do mật khẩu"
+  iam:
+    setup:
+      started: "Đã bắt đầu thiết lập Zitadel"
+      done: "Đã hoàn tất thiết lập Zitadel"
+    global:
+      org:
+        set: "Đã thiết lập Tổ chức toàn cục"
+    project:
+      iam:
+        set: "Đã thiết lập Dự án Zitadel"
+    member:
+      added: "Đã thêm Thành viên Zitadel"
+      changed: "Đã thay đổi Thành viên Zitadel"
+      removed: "Đã xóa Thành viên Zitadel"
+      cascade:
+        removed: "Đã xóa dây chuyền Thành viên Zitadel"
+    idp:
+      config:
+        added: "Đã thêm Cấu hình IdP"
+        changed: "Đã thay đổi Cấu hình IdP"
+        removed: "Đã xóa Cấu hình IdP"
+        deactivated: "Đã vô hiệu hóa Cấu hình IdP"
+        reactivated: "Đã kích hoạt lại Cấu hình IdP"
+      oidc:
+        config:
+          added: "Đã thêm Cấu hình IdP OIDC"
+          changed: "Đã thay đổi Cấu hình IdP OIDC"
+      saml:
+        config:
+          added: "Đã thêm Cấu hình IdP SAML"
+          changed: "Đã thay đổi Cấu hình IdP SAML"
+      jwt:
+        config:
+          added: "Đã thêm Cấu hình JWT tới nhà cung cấp danh tính"
+          changed: "Đã xóa Cấu hình JWT từ nhà cung cấp danh tính"
+    customtext:
+      set: "Đã thiết lập Nội dung"
+      removed: "Đã xóa Nội dung"
+    policy:
+      login:
+        added: "Đã thêm Chính sách đăng nhập mặc định"
+        changed: "Đã thay đổi Chính sách đăng nhập mặc định"
+        idpprovider:
+          added: "Đã thêm nhà cung cấp danh tính vào chính sách đăng nhập mặc định"
+          removed: "Đã xóa nhà cung cấp danh tính khỏi chính sách đăng nhập mặc định"
+      label:
+        added: "Đã thêm Chính sách thương hiệu"
+        changed: "Đã thay đổi Chính sách thương hiệu"
+        activated: "Đã kích hoạt Chính sách thương hiệu"
+        logo:
+          added: "Đã thêm logo vào chính sách thương hiệu"
+          removed: "Đã xóa logo khỏi chính sách thương hiệu"
+          dark:
+            added: "Đã thêm logo chế độ tối vào chính sách thương hiệu"
+            removed: "Đã xóa logo chế độ tối khỏi chính sách thương hiệu"
+        icon:
+          added: "Đã thêm biểu tượng vào chính sách thương hiệu"
+          removed: "Đã xóa biểu tượng khỏi chính sách thương hiệu"
+          dark:
+            added: "Đã thêm biểu tượng chế độ tối vào chính sách thương hiệu"
+            removed: "Đã xóa biểu tượng chế độ tối khỏi chính sách thương hiệu"
+        font:
+          added: "Đã thêm phông chữ vào chính sách thương hiệu"
+          removed: "Đã xóa phông chữ khỏi chính sách thương hiệu"
+        assets:
+          removed: "Đã xóa tài nguyên khỏi chính sách thương hiệu"
+    default:
+      language:
+        set: "Đã thiết lập Ngôn ngữ mặc định"
+    oidc:
+      settings:
+        added: "Đã thêm Cấu hình OIDC"
+        changed: "Đã thay đổi Cấu hình OIDC"
+        removed: "Đã xóa Cấu hình OIDC"
+    secret:
+      generator:
+        added: "Đã thêm Trình tạo khóa bí mật"
+        changed: "Đã thay đổi Trình tạo khóa bí mật"
+        removed: "Đã xóa Trình tạo khóa bí mật"
+    smtp:
+      config:
+        added: "Đã thêm Cấu hình SMTP"
+        changed: "Đã thay đổi Cấu hình SMTP"
+        activated: "Đã kích hoạt Cấu hình SMTP"
+        deactivated: "Đã vô hiệu hóa Cấu hình SMTP"
+        removed: "Đã xóa Cấu hình SMTP"
+        password:
+          changed: "Đã thay đổi Khóa bí mật cấu hình SMTP"
+    sms:
+      config:
+        twilio:
+          added: "Đã thêm Nhà cung cấp SMS Twilio"
+          changed: "Đã thay đổi Nhà cung cấp SMS Twilio"
+          token:
+            changed: "Đã thay đổi Token của nhà cung cấp SMS Twilio"
+          removed: "Đã xóa Nhà cung cấp SMS Twilio"
+          activated: "Đã kích hoạt Nhà cung cấp SMS Twilio"
+          deactivated: "Đã vô hiệu hóa Nhà cung cấp SMS Twilio"
+  key_pair:
+    added: "Đã thêm Cặp khóa"
+    certificate:
+      added: "Đã thêm Chứng chỉ"
+  action:
+    added: "Đã thêm Hành động"
+    changed: "Đã thay đổi Hành động"
+    deactivated: "Đã vô hiệu hóa Hành động"
+    reactivated: "Đã kích hoạt lại Hành động"
+    removed: "Đã xóa Hành động"
+  instance:
+    added: "Đã thêm Phiên bản hệ thống"
+    changed: "Đã thay đổi Phiên bản hệ thống"
+    customtext:
+      removed: "Đã xóa Nội dung tùy chỉnh"
+      set: "Đã thiết lập Nội dung tùy chỉnh"
+      template:
+        removed: "Đã xóa Mẫu nội dung tùy chỉnh"
+    default:
+      language:
+        set: "Đã thiết lập Ngôn ngữ mặc định"
+      org:
+        set: "Đã thiết lập Tổ chức mặc định"
+    domain:
+      added: "Đã thêm Tên miền"
+      primary:
+        set: "Đã thiết lập Tên miền chính"
+      removed: "Đã xóa Tên miền"
+    iam:
+      console:
+        set: "Đã thiết lập Ứng dụng Management Console Zitadel"
+      project:
+        set: "Đã thiết lập Dự án Zitadel"
+    mail:
+      template:
+        added: "Đã thêm Mẫu email"
+        changed: "Đã thay đổi Mẫu email"
+      text:
+        added: "Đã thêm Nội dung email"
+        changed: "Đã thay đổi Nội dung email"
+    member:
+      added: "Đã thêm Thành viên phiên bản hệ thống"
+      changed: "Đã thay đổi Thành viên phiên bản hệ thống"
+      removed: "Đã xóa Thành viên phiên bản hệ thống"
+      cascade:
+        removed: "Đã xóa dây chuyền Thành viên phiên bản hệ thống"
+    notification:
+      provider:
+        debug:
+          fileadded: "Đã thêm Nhà cung cấp thông báo gỡ lỗi dạng tệp"
+          filechanged: "Đã thay đổi Nhà cung cấp thông báo gỡ lỗi dạng tệp"
+          fileremoved: "Đã xóa Nhà cung cấp thông báo gỡ lỗi dạng tệp"
+          logadded: "Đã thêm Nhà cung cấp thông báo gỡ lỗi dạng nhật ký"
+          logchanged: "Đã thay đổi Nhà cung cấp thông báo gỡ lỗi dạng nhật ký"
+          logremoved: "Đã xóa Nhà cung cấp thông báo gỡ lỗi dạng nhật ký"
+    oidc:
+      settings:
+        added: "Đã thêm Cài đặt OIDC"
+        changed: "Đã thay đổi Cài đặt OIDC"
+    policy:
+      domain:
+        added: "Đã thêm Chính sách tên miền"
+        changed: "Đã thay đổi Chính sách tên miền"
+      label:
+        activated: "Đã kích hoạt Chính sách thương hiệu"
+        added: "Đã thêm Chính sách thương hiệu"
+        assets:
+          removed: "Đã xóa Tài nguyên từ chính sách thương hiệu"
+        changed: "Đã thay đổi Chính sách thương hiệu"
+        font:
+          added: "Đã thêm phông chữ vào chính sách thương hiệu"
+          removed: "Đã xóa phông chữ khỏi chính sách thương hiệu"
+        icon:
+          added: "Đã thêm biểu tượng vào chính sách thương hiệu"
+          removed: "Đã xóa biểu tượng khỏi chính sách thương hiệu"
+          dark:
+            added: "Đã thêm biểu tượng vào chính sách thương hiệu tối"
+            removed: "Đã xóa biểu tượng khỏi chính sách thương hiệu tối"
+        logo:
+          added: "Đã thêm logo vào chính sách thương hiệu"
+          removed: "Đã xóa logo khỏi chính sách thương hiệu"
+          dark:
+            added: "Đã thêm logo vào chính sách thương hiệu tối"
+            removed: "Đã xóa logo khỏi chính sách thương hiệu tối"
+      lockout:
+        added: "Đã thêm Chính sách khóa tài khoản"
+        changed: "Đã thay đổi Chính sách khóa tài khoản"
+      login:
+        added: "Đã thêm Chính sách đăng nhập"
+        changed: "Đã thay đổi Chính sách đăng nhập"
+        idpprovider:
+          added: "Đã thêm nhà cung cấp danh tính vào chính sách đăng nhập"
+          cascade:
+            removed: "Đã xóa dây chuyền nhà cung cấp danh tính khỏi chính sách đăng nhập"
+          removed: "Đã xóa nhà cung cấp danh tính khỏi chính sách đăng nhập"
+        multifactor:
+          added: "Đã thêm xác thực đa yếu tố vào chính sách đăng nhập"
+          removed: "Đã xóa xác thực đa yếu tố khỏi chính sách đăng nhập"
+        secondfactor:
+          added: "Đã thêm yếu tố xác thực thứ hai vào chính sách đăng nhập"
+          removed: "Đã xóa yếu tố xác thực thứ hai khỏi chính sách đăng nhập"
+      password:
+        age:
+          added: "Đã thêm Chính sách thời hạn mật khẩu"
+          changed: "Đã thay đổi Chính sách thời hạn mật khẩu"
+        complexity:
+          added: "Đã thêm Chính sách độ phức tạp mật khẩu"
+          changed: "Đã xóa Chính sách độ phức tạp mật khẩu"
+      privacy:
+        added: "Đã thêm Chính sách bảo mật thông tin"
+        changed: "Đã thay đổi Chính sách bảo mật thông tin"
+      security:
+        set: "Đã thiết lập Chính sách bảo mật"
+    removed: "Đã xóa Phiên bản hệ thống"
+    secret:
+      generator:
+        added: "Đã thêm Trình tạo khóa bí mật"
+        changed: "Đã thay đổi Trình tạo khóa bí mật"
+        removed: "Đã xóa Trình tạo khóa bí mật"
+    sms:
+      configtwilio:
+        activated: "Đã kích hoạt Cấu hình SMS Twilio"
+        added: "Đã thêm Cấu hình SMS Twilio"
+        changed: "Đã thay đổi Cấu hình SMS Twilio"
+        deactivated: "Đã vô hiệu hóa Cấu hình SMS Twilio"
+        removed: "Đã xóa Cấu hình SMS Twilio"
+        token:
+          changed: "Đã thay đổi Token cấu hình SMS Twilio"
+    smtp:
+      config:
+        added: "Đã thêm Cấu hình SMTP"
+        changed: "Đã thay đổi Cấu hình SMTP"
+        activated: "Đã kích hoạt Cấu hình SMTP"
+        deactivated: "Đã vô hiệu hóa Cấu hình SMTP"
+        password:
+          changed: "Đã thay đổi Mật khẩu cấu hình SMTP"
+        removed: "Đã xóa Cấu hình SMTP"
+  user_schema:
+    created: "Đã tạo Lược đồ người dùng"
+    updated: "Đã cập nhật Lược đồ người dùng"
+    deactivated: "Đã vô hiệu hóa Lược đồ người dùng"
+    reactivated: "Đã kích hoạt lại Lược đồ người dùng"
+    deleted: "Đã xóa Lược đồ người dùng"
+    user:
+      created: "Đã tạo Người dùng"
+      updated: "Đã cập nhật Người dùng"
+      deleted: "Đã xóa Người dùng"
+      email:
+        updated: "Đã thay đổi Địa chỉ email"
+        verified: "Đã xác minh Địa chỉ email"
+        verification:
+          failed: "Xác minh địa chỉ email thất bại"
+        code:
+          added: "Đã tạo Mã xác minh địa chỉ email"
+          sent: "Đã gửi Mã xác minh địa chỉ email"
+      phone:
+        updated: "Đã thay đổi Số điện thoại"
+        verified: "Đã xác minh Số điện thoại"
+        verification:
+          failed: "Xác minh số điện thoại thất bại"
+        code:
+          added: "Đã tạo Mã xác minh số điện thoại"
+          sent: "Đã gửi Mã xác minh số điện thoại"
+  web_key:
+    added: "Đã thêm Khóa web"
+    activated: "Đã kích hoạt Khóa web"
+    deactivated: "Đã vô hiệu hóa Khóa web"
+    removed: "Đã xóa Khóa web"
+Application:
+  OIDC:
+    UnsupportedVersion: "Phiên bản OIDC của bạn không được hỗ trợ"
+    V1:
+      NotCompliant: "Cấu hình của bạn không tuân thủ và khác với tiêu chuẩn OIDC 1.0."
+      NoRedirectUris: "Phải đăng ký ít nhất một URI chuyển hướng."
+      NotAllCombinationsAreAllowed: "Cấu hình tuân thủ tiêu chuẩn, nhưng không phải mọi tổ hợp đều được phép."
+      Code:
+        RedirectUris:
+          HttpOnlyForWeb: "Loại cấp quyền \"code\" chỉ cho phép URI chuyển hướng HTTP đối với loại ứng dụng \"web\"."
+          CustomOnlyForNative: "Loại cấp quyền \"code\" chỉ cho phép URI chuyển hướng tùy chỉnh cho loại ứng dụng \"native\" (ví dụ appname://)."
+      Implicit:
+        RedirectUris:
+          CustomNotAllowed: "Loại cấp quyền Implicit không cho phép URI chuyển hướng tùy chỉnh"
+          HttpNotAllowed: "Loại cấp quyền Implicit không cho phép URI chuyển hướng HTTP"
+          HttpLocalhostOnlyForNative: "URI chuyển hướng http://localhost chỉ được phép đối với ứng dụng native."
+      Native:
+        AuthMethodType:
+          NotNone: "Ứng dụng native nên đặt authmethodtype là none."
+        RedirectUris:
+          MustBeHttpLocalhost: "URI chuyển hướng phải bắt đầu bằng giao thức riêng của bạn, http://127.0.0.1, http://[::1] hoặc http://localhost."
+      UserAgent:
+        AuthMethodType:
+          NotNone: "Ứng dụng User Agent nên đặt authmethodtype là none."
+      GrantType:
+        Refresh:
+          NoAuthCode: "Refresh Token chỉ được phép kết hợp với Authorization Code."
+Action:
+  Flow:
+    Type:
+      Unspecified: "Chưa xác định"
+      ExternalAuthentication: "Xác thực bên ngoài"
+      CustomiseToken: "Bổ sung token"
+      InternalAuthentication: "Xác thực nội bộ"
+      CustomizeSAMLResponse: "Bổ sung SAMLResponse"
+  TriggerType:
+    Unspecified: "Chưa xác định"
+    PostAuthentication: "Sau xác thực"
+    PreCreation: "Trước khi tạo"
+    PostCreation: "Sau khi tạo"
+    PreUserinfoCreation: "Trước khi tạo UserInfo"
+    PreAccessTokenCreation: "Trước khi tạo Access Token"
+    PreSAMLResponseCreation: "Trước khi tạo SAMLResponse"
