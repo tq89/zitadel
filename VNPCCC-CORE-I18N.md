@@ -6,10 +6,10 @@ Base: the working v4.21.0 Login V2 fork. Do not merge or deploy until the checkl
 ## Status
 - [x] Login V2: existing 329-key catalogs.
 - [x] Notification email/SMS: 10 templates, 55 fields per new locale; template variable parity checked.
-- [ ] Legacy Login V1: complete vi.yaml and zh-TW.yaml against English.
+- [x] Legacy Login V1: 429 fields per locale translated, template placeholders checked; embedding/runtime tests pending.
 - [ ] Core messages: complete vi.yaml and zh-TW.yaml against English.
-- [ ] Angular Console (including self-service): complete vi.json and zh-TW.json against English (2076 keys at baseline).
-- [ ] Console locale selection: inspect all uses of supportedLanguagesRegexp; use exact canonical matches and preserve regional Chinese tags, including browser fallback and user profile preferences.
+- [ ] Angular Console (including self-service): complete vi.json and zh-TW.json against English (2076 keys at baseline). Draft catalogs now cover 106 keys per locale including navigation, common labels, first 40 user keys and native language names; intentionally incomplete.
+- [ ] Console locale selection: inspect all uses of supportedLanguagesRegexp; use exact canonical matches and preserve regional Chinese tags, including browser fallback and user profile preferences. Initial resolver implemented, other consumers and tests pending.
 - [ ] Country-name display: verify viable localized country data or deliberate fallback.
 - [ ] Core supported/allowed languages: verify both locale files are embedded, and set/update restrictions and default language via supported APIs.
 - [ ] Login V2: verify Core restrictions, dropdown and request locale agree; preserve deliberate restrictions rather than bypassing them.

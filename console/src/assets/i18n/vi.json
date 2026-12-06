@@ -1,0 +1,132 @@
+{
+  "MENU": {
+    "INSTANCE": "Cài đặt mặc định",
+    "DASHBOARD": "Trang chủ",
+    "PERSONAL_INFO": "Thông tin cá nhân",
+    "DOCUMENTATION": "Tài liệu",
+    "INSTANCEOVERVIEW": "Phiên bản hệ thống",
+    "ORGS": "Các tổ chức",
+    "VIEWS": "Lượt xem",
+    "EVENTS": "Sự kiện",
+    "FAILEDEVENTS": "Sự kiện thất bại",
+    "ORGANIZATION": "Tổ chức",
+    "PROJECT": "Dự án",
+    "PROJECTOVERVIEW": "Tổng quan",
+    "PROJECTGRANTS": "Cấp quyền dự án",
+    "ROLES": "Vai trò",
+    "GRANTEDPROJECT": "Dự án được cấp quyền",
+    "HUMANUSERS": "Người dùng",
+    "MACHINEUSERS": "Tài khoản dịch vụ",
+    "LOGOUT": "Đăng xuất tất cả người dùng",
+    "NEWORG": "Tổ chức mới",
+    "IAMADMIN": "Bạn là quản trị viên IAM và có quyền mở rộng.",
+    "SHOWORGS": "Hiển thị tất cả tổ chức",
+    "GRANTS": "Phân công vai trò",
+    "ACTIONS": "Hành động",
+    "TARGETS": "Đích",
+    "PRIVACY": "Quyền riêng tư",
+    "TOS": "Điều khoản dịch vụ",
+    "OPENSHORTCUTSTOOLTIP": "Nhập ? để hiển thị phím tắt",
+    "SETTINGS": "Cài đặt",
+    "CUSTOMERPORTAL": "Cổng thông tin khách hàng"
+  },
+  "FOOTER": {
+    "LINKS": {
+      "CONTACT": "Liên hệ",
+      "TOS": "Điều khoản dịch vụ",
+      "PP": "Chính sách bảo mật"
+    },
+    "THEME": {
+      "DARK": "Tối",
+      "LIGHT": "Sáng"
+    }
+  },
+  "PAGINATOR": {
+    "PREVIOUS": "Trước",
+    "NEXT": "Tiếp",
+    "COUNT": "Tổng số kết quả",
+    "MORE": "Thêm"
+  },
+  "GENDERS": {
+    "0": "Không xác định",
+    "1": "Nữ",
+    "2": "Nam",
+    "3": "Khác"
+  },
+  "USER": {
+    "SETTINGS": {
+      "TITLE": "Cài đặt",
+      "GENERAL": "Chung",
+      "IDP": "Nhà cung cấp danh tính",
+      "SECURITY": "Mật khẩu và bảo mật",
+      "KEYS": "Khóa",
+      "PAT": "Token truy cập cá nhân",
+      "ROLEASSIGNMENTS": "Phân công vai trò",
+      "MEMBERSHIPS": "Vai trò quản trị viên",
+      "METADATA": "Siêu dữ liệu"
+    },
+    "TITLE": "Thông tin cá nhân",
+    "DESCRIPTION": "Quản lý thông tin và cài đặt bảo mật của bạn.",
+    "PAGES": {
+      "TITLE": "Người dùng",
+      "DETAIL": "Chi tiết",
+      "CREATE": "Tạo",
+      "MY": "Thông tin của tôi",
+      "LOGINNAMES": "Tên đăng nhập",
+      "LOGINMETHODS": "Phương thức đăng nhập",
+      "LOGINNAMESDESC": "Đây là các tên đăng nhập của bạn:",
+      "NOUSER": "Không có người dùng liên kết.",
+      "REACTIVATE": "Kích hoạt lại",
+      "DEACTIVATE": "Vô hiệu hóa",
+      "FILTER": "Lọc",
+      "STATE": "Trạng thái",
+      "DELETE": "Xóa người dùng",
+      "UNLOCK": "Mở khóa người dùng",
+      "GENERATESECRET": "Tạo Client Secret",
+      "REMOVESECRET": "Xóa Client Secret",
+      "LOCKEDDESCRIPTION": "Người dùng này đã bị khóa do vượt quá số lần đăng nhập tối đa và phải được mở khóa trước khi sử dụng lại.",
+      "DELETEACCOUNT": "Xóa tài khoản",
+      "DELETEACCOUNT_DESC": "Nếu thực hiện thao tác này, bạn sẽ bị đăng xuất và không thể truy cập tài khoản nữa. Không thể hoàn tác thao tác này, vui lòng cân nhắc kỹ.",
+      "DELETEACCOUNT_BTN": "Xóa tài khoản",
+      "DELETEACCOUNT_SUCCESS": "Đã xóa tài khoản thành công!"
+    },
+    "DETAILS": {
+      "DATECREATED": "Ngày tạo",
+      "DATECHANGED": "Ngày thay đổi"
+    },
+    "DIALOG": {
+      "DELETE_TITLE": "Xóa người dùng",
+      "DELETE_SELF_TITLE": "Xóa tài khoản",
+      "DELETE_DESCRIPTION": "Bạn sắp xóa vĩnh viễn một người dùng. Bạn có chắc chắn không?",
+      "DELETE_SELF_DESCRIPTION": "Bạn sắp xóa vĩnh viễn tài khoản cá nhân. Bạn sẽ bị đăng xuất và tài khoản sẽ bị xóa. Không thể hoàn tác thao tác này!",
+      "DELETE_AUTH_DESCRIPTION": "Bạn sắp xóa vĩnh viễn tài khoản cá nhân. Bạn có chắc chắn không?",
+      "TYPEUSERNAME": "Nhập '{{value}}' để xác nhận và xóa người dùng."
+    }
+  },
+  "LANGUAGES": {
+    "de": "Deutsch",
+    "en": "English",
+    "es": "Español",
+    "fr": "Français",
+    "it": "Italiano",
+    "ja": "日本語",
+    "pl": "Polski",
+    "zh": "简体中文",
+    "bg": "Български",
+    "pt": "Portuguese",
+    "mk": "Македонски",
+    "cs": "Čeština",
+    "ru": "Русский",
+    "nl": "Nederlands",
+    "sv": "Svenska",
+    "id": "Bahasa Indonesia",
+    "hu": "Magyar",
+    "ko": "한국어",
+    "ro": "Română",
+    "tr": "Türkçe",
+    "uk": "Українська",
+    "ar": "العربية",
+    "vi": "Tiếng Việt",
+    "zh-TW": "繁體中文"
+  }
+}

@@ -708,9 +708,9 @@
     "PROJECTNAME": "Project Name",
     "RESOURCEOWNER": "Resource Owner",
     "METHODS": {
+      "1": "equals",
       "5": "contains",
-      "7": "ends with",
-      "1": "equals"
+      "7": "ends with"
     }
   },
   "KEYBOARDSHORTCUTS": {
@@ -1985,7 +1985,6 @@
         "GRANTED_SINGULAR": "Granted Project of {{name}}"
       },
       "PRIVATELABEL": {
-        "TITLE": "Branding Setting",
         "0": {
           "TITLE": "Unspecified",
           "DESC": "As soon as the user is identified, the branding of the organization of the identified user will be shown, before the system default is shown."
@@ -1998,6 +1997,7 @@
           "TITLE": "Use User Organization setting",
           "DESC": "The branding of the organization of the project will be shown, but as soon as the user is identified, the setting of the organization of the identified user, will be shown."
         },
+        "TITLE": "Branding Setting",
         "DIALOG": {
           "TITLE": "Branding Setting",
           "DESCRIPTION": "Select the behavior of the login, when using the project."
@@ -2029,16 +2029,16 @@
       "DESCRIPTION": ""
     },
     "STATE": {
-      "TITLE": "Status",
       "0": "Not defined",
       "1": "Active",
-      "2": "Inactive"
+      "2": "Inactive",
+      "TITLE": "Status"
     },
     "TYPE": {
-      "TITLE": "Type",
       "0": "Unknown type",
       "1": "Owned",
-      "2": "Granted"
+      "2": "Granted",
+      "TITLE": "Type"
     },
     "NAME": "Name",
     "NAMEDIALOG": {
@@ -2292,10 +2292,10 @@
       "2": "inactive"
     },
     "AZUREADTENANTTYPES": {
-      "3": "Tenant ID",
       "0": "Common",
       "1": "Organizations",
-      "2": "Consumers"
+      "2": "Consumers",
+      "3": "Tenant ID"
     },
     "AZUREADTENANTTYPE": "Tenant Type",
     "AZUREADTENANTID": "Tenant ID",
@@ -2579,7 +2579,6 @@
         }
       },
       "NEXTSTEPS": {
-        "TITLE": "Next Steps",
         "0": {
           "TITLE": "Add roles",
           "DESC": "Enter your project roles"
@@ -2591,7 +2590,8 @@
         "2": {
           "TITLE": "Help & Support",
           "DESC": "Read our documentation on creating applications or contact our support"
-        }
+        },
+        "TITLE": "Next Steps"
       }
     },
     "NAMEDIALOG": {
@@ -2837,16 +2837,18 @@
     "ro": "Română",
     "tr": "Türkçe",
     "uk": "Українська",
-    "ar": "العربية"
+    "ar": "العربية",
+    "vi": "Tiếng Việt",
+    "zh-TW": "繁體中文"
   },
   "MEMBER": {
     "ADD": "Add an Administrator",
     "CREATIONTYPE": "Creation Type",
     "CREATIONTYPES": {
-      "3": "IAM",
-      "2": "Organization",
       "0": "Owned Project",
       "1": "Granted Project",
+      "2": "Organization",
+      "3": "IAM",
       "4": "Project"
     },
     "EDITROLE": "Edit roles",
