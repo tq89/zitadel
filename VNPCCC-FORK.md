@@ -12,7 +12,7 @@ API `SetHostedLoginTranslation` của Zitadel cho phép nạp bản dịch tuỳ
 **chỉ ghi đè nội dung cho ngôn ngữ đã có sẵn**. Danh sách ngôn ngữ chọn được là
 hằng số `LANGS` trong chính app login (`apps/login/src/lib/i18n.ts`), và cài
 đặt *allowed languages* của instance chỉ **lọc bớt** trong danh sách đó chứ
-không thêm được. Nạp 295 chuỗi tiếng Việt qua API vẫn không bao giờ hiện, vì
+không thêm được. Nạp 329 chuỗi tiếng Việt qua API vẫn không bao giờ hiện, vì
 `vi` không nằm trong `LANGS`.
 
 Thêm nữa, upstream cắt `Accept-Language` tại dấu `-` đầu tiên (`zh-TW` → `zh`),
@@ -36,10 +36,10 @@ một số bản đang thiếu chuỗi hoặc lệch placeholder từ trước.
 |---|---|
 | `apps/login/src/lib/i18n.ts` | Thêm `zh-TW` + `vi` vào `LANGS`; thêm `matchLanguage()` và `resolveLocaleFromHeader()` để khớp biến thể vùng/chữ viết |
 | `apps/login/src/i18n/request.ts` | Chọn locale qua `resolveLocaleFromHeader` / `matchLanguage` thay vì cắt chuỗi tại `-` |
-| `apps/login/src/lib/auth-utils.ts` | `ui_locales` dùng chung `matchLanguage` |
+| `apps/login/src/lib/server/auth-utils.ts` | `ui_locales` dùng chung `matchLanguage` |
 | `apps/login/src/app/(login)/layout.tsx` | Khớp *allowed languages* không phân biệt hoa thường |
-| `apps/login/locales/vi.json` | **MỚI** — 295 chuỗi |
-| `apps/login/locales/zh-TW.json` | **MỚI** — 295 chuỗi |
+| `apps/login/locales/vi.json` | **MỚI** — 329 chuỗi |
+| `apps/login/locales/zh-TW.json` | **MỚI** — 329 chuỗi |
 | `apps/login/locales/zh.json` | Vá 1 lỗi upstream: `device.request.disclaimer` mất `{appName}` |
 
 Quy tắc khớp ngôn ngữ sau khi sửa:
@@ -58,7 +58,7 @@ de-CH → de, en-US → en …             (như cũ)
 **KHÔNG lọc xuống 4 được bằng cấu hình.** Tính năng *allowed languages* của
 Zitadel so khớp **chính xác từng mã** với danh sách sinh từ tên file
 `internal/api/ui/login/static/i18n/*.yaml` nằm trong binary lõi (đã đọc source
-`v4.16.1`: `internal/i18n/languages.go` → `MustLoadSupportedLanguagesFromDir`,
+`v4.21.0`: `internal/i18n/languages.go` → `MustLoadSupportedLanguagesFromDir`,
 `internal/command/restrictions.go` → `LanguagesAreSupported`). Danh sách đó
 không có `vi`, cũng không có `zh-TW` (chỉ có `zh`) → gửi 2 mã này vào
 restrictions là lỗi `Errors.Languages.NotSupported`.
@@ -131,7 +131,7 @@ Hai cái bẫy của GitHub Actions đã tính tới:
 `.github/workflows/vnpccc-login-image.yml` đẩy lên:
 
 ```
-ghcr.io/tq89/zitadel-login:<tag upstream>   # vd v4.16.1
+ghcr.io/tq89/zitadel-login:<tag upstream>   # vd v4.21.0
 ghcr.io/tq89/zitadel-login:latest
 ```
 
@@ -144,8 +144,8 @@ package chuyển thành private thì hoặc mở lại public (Packages →
 ⚠️ **Tag image phải TRÙNG version của core Zitadel.** Trên VPS đổi cả hai:
 
 ```yaml
-zitadel:        image: ghcr.io/zitadel/zitadel:v4.16.1
-zitadel-login:  image: ghcr.io/tq89/zitadel-login:v4.16.1   # thay ghcr.io/zitadel/zitadel-login
+zitadel:        image: ghcr.io/zitadel/zitadel:v4.21.0
+zitadel-login:  image: ghcr.io/tq89/zitadel-login:v4.21.0   # thay ghcr.io/zitadel/zitadel-login
 ```
 
 ### Kiểm tại chỗ
@@ -153,7 +153,7 @@ zitadel-login:  image: ghcr.io/tq89/zitadel-login:v4.16.1   # thay ghcr.io/zitad
 ```bash
 pnpm install --frozen-lockfile
 node .github/scripts/vnpccc-check-locales.mjs          # đủ khoá + đúng placeholder
-cd apps/login && npx vitest --run src/lib/i18n.test.ts src/lib/auth-utils.test.ts
+cd apps/login && npx vitest --run src/lib/i18n.test.ts src/lib/server/auth-utils.test.ts
 ```
 
 Build image cần `buf generate` tải plugin từ buf.build — chạy trong GitHub

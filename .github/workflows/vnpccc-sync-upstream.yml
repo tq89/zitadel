@@ -27,6 +27,7 @@ concurrency:
 permissions:
   contents: write
   issues: write
+  actions: write
 
 jobs:
   sync:
@@ -71,7 +72,7 @@ jobs:
           set -euo pipefail
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          if git rebase "${{ steps.find.outputs.target }}"; then
+          if git rebase --onto "${{ steps.find.outputs.target }}" "${{ steps.find.outputs.current }}"; then
             echo "ok=true" >> "$GITHUB_OUTPUT"
           else
             git rebase --abort || true
@@ -93,7 +94,7 @@ jobs:
               `Upstream đã sửa một trong các file ta cũng sửa:`,
               `- \`apps/login/src/lib/i18n.ts\` (LANGS + matchLanguage)`,
               `- \`apps/login/src/i18n/request.ts\` (chọn locale)`,
-              `- \`apps/login/src/lib/auth-utils.ts\` (ui_locales)`,
+              `- \`apps/login/src/lib/server/auth-utils.ts\` (ui_locales)`,
               `- \`apps/login/src/app/(login)/layout.tsx\` (danh sách ngôn ngữ)`,
               ``,
               `Làm tay:`,
@@ -101,7 +102,7 @@ jobs:
               `git fetch upstream --tags`,
               `git checkout vnpccc-i18n`,
               `git rebase ${target}   # giải quyết đụng độ`,
-              `cd apps/login && npx vitest --run src/lib/i18n.test.ts src/lib/auth-utils.test.ts`,
+              `cd apps/login && npx vitest --run src/lib/i18n.test.ts src/lib/server/auth-utils.test.ts`,
               `git push --force-with-lease`,
               '```',
             ].join("\n");
@@ -131,7 +132,7 @@ jobs:
         run: |
           set -euo pipefail
           node .github/scripts/vnpccc-check-locales.mjs | tee locale-report.txt
-          (cd apps/login && npx vitest --run src/lib/i18n.test.ts src/lib/auth-utils.test.ts)
+          (cd apps/login && npx vitest --run src/lib/i18n.test.ts src/lib/server/auth-utils.test.ts)
 
       - name: Push nhánh
         if: steps.rebase.outputs.ok == 'true'

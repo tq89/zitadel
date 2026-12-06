@@ -70,7 +70,7 @@ jobs:
 
       - name: Test đơn vị phần i18n
         working-directory: apps/login
-        run: npx vitest --run src/lib/i18n.test.ts src/lib/auth-utils.test.ts
+        run: npx vitest --run src/lib/i18n.test.ts src/lib/server/auth-utils.test.ts
 
       - name: Build Login standalone
         run: pnpm nx run --nxBail @zitadel/login:build

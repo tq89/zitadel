@@ -152,7 +152,9 @@
       "failedPrecondition": "Điều kiện tiên quyết không thoả",
       "sessionNotValid": "Phiên đăng nhập không hợp lệ",
       "passwordVerificationMissing": "Chưa xác minh mật khẩu.",
-      "passwordVerificationTooOld": "Lần xác minh mật khẩu đã quá cũ. Vui lòng xác minh lại mật khẩu."
+      "passwordVerificationTooOld": "Lần xác minh mật khẩu đã quá cũ. Vui lòng xác minh lại mật khẩu.",
+      "passwordResetNotAllowed": "Không được phép đặt lại mật khẩu. Vui lòng liên hệ quản trị viên để biết thêm thông tin.",
+      "localAuthenticationNotAllowed": "Không được phép xác thực cục bộ! Vui lòng liên hệ quản trị viên để biết thêm thông tin."
     }
   },
   "idp": {
@@ -164,6 +166,7 @@
     "signInWithAzureAD": "Đăng nhập bằng AzureAD",
     "signInWithGithub": "Đăng nhập bằng GitHub",
     "signInWithGitlab": "Đăng nhập bằng GitLab",
+    "signInWithZitadel": "Đăng nhập bằng Zitadel",
     "loginError": {
       "title": "Đăng nhập thất bại",
       "description": "Đã xảy ra lỗi khi đăng nhập."
@@ -239,6 +242,7 @@
       "emailDescription": "Nhập mã bạn nhận được qua email.",
       "noCodeReceived": "Chưa nhận được mã?",
       "resendCode": "Gửi lại mã",
+      "resendCodeIn": "Gửi lại mã ({seconds} giây)",
       "submit": "Tiếp tục",
       "labels": {
         "code": "Mã xác nhận"
@@ -253,6 +257,11 @@
       "smsDescription": "Nhập số điện thoại để nhận mã qua SMS.",
       "emailDescription": "Nhập địa chỉ email để nhận mã qua email.",
       "totpRegisterDescription": "Quét mã QR hoặc tự mở đường dẫn.",
+      "emailAddDescription": "Sử dụng mã dùng một lần được gửi đến địa chỉ email đã xác minh làm yếu tố xác thực thứ hai.",
+      "smsAddDescription": "Sử dụng mã dùng một lần được gửi đến số điện thoại đã xác minh làm yếu tố xác thực thứ hai.",
+      "add": "Thêm",
+      "emailAdded": "Đã thêm phương thức nhận mã qua email.",
+      "smsAdded": "Đã thêm phương thức nhận mã qua SMS.",
       "submit": "Tiếp tục",
       "labels": {
         "code": "Mã xác nhận"
@@ -260,6 +269,16 @@
       "required": {
         "code": "Trường này là bắt buộc"
       }
+    },
+    "errors": {
+      "couldNotRequestChallenge": "Không thể yêu cầu mã OTP",
+      "couldNotVerifyCode": "Không thể xác minh mã OTP",
+      "couldNotGetSession": "Không thể tải phiên đăng nhập. Vui lòng đăng nhập lại.",
+      "invalidMethod": "Yếu tố xác thực thứ hai này không được hỗ trợ.",
+      "couldNotAddEmail": "Không thể thêm phương thức nhận mã qua email.",
+      "couldNotAddSms": "Không thể thêm phương thức nhận mã qua SMS.",
+      "emailNotVerified": "Hãy xác minh địa chỉ email trước khi thêm phương thức nhận mã qua email.",
+      "phoneNotVerified": "Hãy xác minh số điện thoại trước khi thêm phương thức nhận mã qua SMS."
     }
   },
   "passkey": {
@@ -353,7 +372,8 @@
       "couldNotCreateSession": "Không tạo được phiên đăng nhập",
       "userNotFound": "Không tìm thấy người dùng trong hệ thống",
       "couldNotLinkIDP": "Không liên kết được nhà cung cấp danh tính với người dùng",
-      "couldNotRegisterUser": "Không đăng ký được người dùng"
+      "couldNotRegisterUser": "Không đăng ký được người dùng",
+      "sessionMismatch": "Quá trình đăng ký đã được bắt đầu trên một trình duyệt khác. Vui lòng đăng nhập lại bằng nhà cung cấp danh tính của bạn."
     }
   },
   "invite": {
@@ -421,7 +441,15 @@
     "description": "Chọn phương thức bạn muốn dùng để xác thực",
     "noMethodsAvailable": "Không có phương thức xác thực nào khả dụng",
     "allSetup": "Bạn đã thiết lập phương thức xác thực rồi!",
-    "linkWithIDP": "hoặc liên kết với nhà cung cấp danh tính"
+    "linkWithIDP": "hoặc liên kết với nhà cung cấp danh tính",
+    "methods": {
+      "totp": "Ứng dụng xác thực",
+      "u2f": "Yếu tố xác thực thứ hai phổ quát (U2F)",
+      "otpEmail": "Mã qua email",
+      "otpSms": "Mã qua SMS",
+      "passkey": "Khóa truy cập (Passkey)",
+      "password": "Mật khẩu"
+    }
   },
   "device": {
     "usercode": {
@@ -439,6 +467,7 @@
       "title": "{appName} muốn kết nối",
       "description": "{appName} sẽ được truy cập:",
       "disclaimer": "Khi nhấn Cho phép, bạn cho phép {appName} và Zitadel sử dụng thông tin của bạn theo điều khoản dịch vụ và chính sách bảo mật của mỗi bên. Bạn có thể thu hồi quyền này bất cứ lúc nào.",
+      "usercode": "Mã hiển thị trên thiết bị của bạn:",
       "submit": "Cho phép",
       "deny": "Từ chối"
     },
@@ -453,9 +482,20 @@
     "noUserCode": "Không có mã người dùng!",
     "noDeviceRequest": "Không tìm thấy yêu cầu từ thiết bị.",
     "unknownContext": "Không lấy được ngữ cảnh của người dùng. Hãy nhập tên người dùng trước hoặc cung cấp loginName trong tham số truy vấn.",
-    "sessionExpired": "Phiên đăng nhập hiện tại đã hết hạn. Vui lòng đăng nhập lại.",
+    "sessionExpired": "Phiên đăng nhập đã hết hạn hoặc yêu cầu xác thực lại. Vui lòng đăng nhập lại.",
+    "sessionResolution": {
+      "cookieMissing": "Không tìm thấy phiên trình duyệt cần thiết để tiếp tục. Vui lòng bắt đầu lại quá trình đăng nhập.",
+      "cookieInvalid": "Phiên trình duyệt không còn hợp lệ. Vui lòng bắt đầu lại quá trình đăng nhập.",
+      "entryNotFound": "Phiên đăng nhập của tài khoản này không còn khả dụng. Vui lòng đăng nhập lại.",
+      "sessionNotFound": "Phiên đăng nhập này đã kết thúc hoặc hết hạn. Vui lòng đăng nhập lại.",
+      "lookupFailed": "Không thể xác minh phiên đăng nhập của bạn. Vui lòng thử lại.",
+      "restart": "Bắt đầu lại đăng nhập"
+    },
     "failedLoading": "Tải dữ liệu thất bại. Vui lòng thử lại.",
     "tryagain": "Thử lại",
-    "couldNotContinueSession": "Không tiếp tục được phiên đăng nhập - thiếu thông tin người dùng"
+    "couldNotContinueSession": "Không tiếp tục được phiên đăng nhập - thiếu thông tin người dùng",
+    "couldNotClearSession": "Không thể kết thúc phiên. Vui lòng thử lại.",
+    "secondFactorRequired": "Hãy xác minh yếu tố xác thực thứ hai trước khi thiết lập phương thức xác thực mới.",
+    "authenticatorNotAllowed": "Tổ chức của bạn không cho phép phương thức xác thực này."
   }
 }

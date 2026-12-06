@@ -1,8 +1,8 @@
 import { LANGS, LANGUAGE_COOKIE_NAME, LANGUAGE_HEADER_NAME, matchLanguage, resolveLocaleFromHeader } from "@/lib/i18n";
-import { getServiceConfig } from "@/lib/service-url";
-import { getAllowedLanguages, getHostedLoginTranslation } from "@/lib/zitadel";
+import { mergeMessages } from "@/lib/server/merge-messages";
+import { getServiceConfig } from "@/lib/server/service-url";
+import { getAllowedLanguages, getHostedLoginTranslation } from "@/lib/server/zitadel";
 import { JsonObject } from "@zitadel/client";
-import deepmerge from "deepmerge";
 import { getRequestConfig } from "next-intl/server";
 import { cookies, headers } from "next/headers";
 
@@ -33,8 +33,6 @@ export default getRequestConfig(async () => {
 
   const languageHeader = await (await headers()).get(LANGUAGE_HEADER_NAME);
   if (languageHeader) {
-    // vnpccc fork: keep regional variants ("zh-TW" must not collapse into
-    // "zh") and walk every tag the browser sent, not only the first one.
     const headerLocale = resolveLocaleFromHeader(languageHeader, allowedLanguages);
     if (headerLocale) {
       locale = headerLocale;
@@ -87,6 +85,6 @@ export default getRequestConfig(async () => {
 
   return {
     locale,
-    messages: deepmerge.all([fallbackMessages, localeMessages, customMessages]) as Record<string, string>,
+    messages: mergeMessages(fallbackMessages, localeMessages, customMessages) as Record<string, string>,
   };
 });

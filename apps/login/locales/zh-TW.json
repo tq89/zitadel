@@ -152,7 +152,9 @@
       "failedPrecondition": "前置條件不成立",
       "sessionNotValid": "工作階段無效",
       "passwordVerificationMissing": "尚未完成密碼驗證。",
-      "passwordVerificationTooOld": "密碼驗證已過期，請重新驗證密碼。"
+      "passwordVerificationTooOld": "密碼驗證已過期，請重新驗證密碼。",
+      "passwordResetNotAllowed": "不允許重設密碼。請聯絡管理員以取得更多資訊。",
+      "localAuthenticationNotAllowed": "不允許本機身分驗證！請聯絡管理員以取得更多資訊。"
     }
   },
   "idp": {
@@ -164,6 +166,7 @@
     "signInWithAzureAD": "使用 AzureAD 登入",
     "signInWithGithub": "使用 GitHub 登入",
     "signInWithGitlab": "使用 GitLab 登入",
+    "signInWithZitadel": "使用 Zitadel 登入",
     "loginError": {
       "title": "登入失敗",
       "description": "登入時發生錯誤。"
@@ -239,6 +242,7 @@
       "emailDescription": "請輸入您透過電子郵件收到的驗證碼。",
       "noCodeReceived": "沒有收到驗證碼？",
       "resendCode": "重新寄送驗證碼",
+      "resendCodeIn": "重新傳送驗證碼（{seconds} 秒）",
       "submit": "繼續",
       "labels": {
         "code": "驗證碼"
@@ -253,6 +257,11 @@
       "smsDescription": "請輸入您的電話號碼以透過簡訊接收驗證碼。",
       "emailDescription": "請輸入您的電子郵件地址以透過電子郵件接收驗證碼。",
       "totpRegisterDescription": "掃描 QR Code 或手動開啟該網址。",
+      "emailAddDescription": "使用傳送至已驗證電子郵件地址的一次性驗證碼作為第二驗證因素。",
+      "smsAddDescription": "使用傳送至已驗證手機號碼的一次性驗證碼作為第二驗證因素。",
+      "add": "新增",
+      "emailAdded": "已新增電子郵件驗證碼。",
+      "smsAdded": "已新增簡訊驗證碼。",
       "submit": "繼續",
       "labels": {
         "code": "驗證碼"
@@ -260,6 +269,16 @@
       "required": {
         "code": "此欄位為必填"
       }
+    },
+    "errors": {
+      "couldNotRequestChallenge": "無法要求 OTP 驗證碼",
+      "couldNotVerifyCode": "無法驗證 OTP 驗證碼",
+      "couldNotGetSession": "無法載入您的工作階段。請重新登入。",
+      "invalidMethod": "不支援此第二驗證因素。",
+      "couldNotAddEmail": "無法新增電子郵件驗證碼。",
+      "couldNotAddSms": "無法新增簡訊驗證碼。",
+      "emailNotVerified": "請先驗證您的電子郵件地址，再新增電子郵件驗證碼。",
+      "phoneNotVerified": "請先驗證您的手機號碼，再新增簡訊驗證碼。"
     }
   },
   "passkey": {
@@ -353,7 +372,8 @@
       "couldNotCreateSession": "無法建立工作階段",
       "userNotFound": "系統中找不到此使用者",
       "couldNotLinkIDP": "無法將身分提供者連結至使用者",
-      "couldNotRegisterUser": "無法註冊使用者"
+      "couldNotRegisterUser": "無法註冊使用者",
+      "sessionMismatch": "註冊程序已在其他瀏覽器啟動。請使用您的身分識別提供者重新登入。"
     }
   },
   "invite": {
@@ -421,7 +441,15 @@
     "description": "請選擇您要使用的驗證方式",
     "noMethodsAvailable": "沒有可用的驗證方式",
     "allSetup": "您已設定過驗證方式！",
-    "linkWithIDP": "或連結身分提供者"
+    "linkWithIDP": "或連結身分提供者",
+    "methods": {
+      "totp": "驗證器應用程式",
+      "u2f": "通用第二驗證因素（U2F）",
+      "otpEmail": "電子郵件驗證碼",
+      "otpSms": "簡訊驗證碼",
+      "passkey": "通行金鑰",
+      "password": "密碼"
+    }
   },
   "device": {
     "usercode": {
@@ -439,6 +467,7 @@
       "title": "{appName} 想要連線",
       "description": "{appName} 將可存取：",
       "disclaimer": "點選「允許」即表示您允許 {appName} 與 Zitadel 依各自的服務條款與隱私權政策使用您的資訊。您可以隨時撤銷此存取權限。",
+      "usercode": "您裝置上顯示的代碼：",
       "submit": "允許",
       "deny": "拒絕"
     },
@@ -453,9 +482,20 @@
     "noUserCode": "未提供使用者代碼！",
     "noDeviceRequest": "找不到裝置要求。",
     "unknownContext": "無法取得使用者的內容。請先輸入使用者名稱，或在查詢參數中提供 loginName。",
-    "sessionExpired": "您目前的工作階段已過期，請重新登入。",
+    "sessionExpired": "您的工作階段已過期或需要重新驗證身分。請重新登入。",
+    "sessionResolution": {
+      "cookieMissing": "找不到繼續操作所需的瀏覽器工作階段。請重新開始登入程序。",
+      "cookieInvalid": "您的瀏覽器工作階段已失效。請重新開始登入程序。",
+      "entryNotFound": "此帳號的登入工作階段已無法使用。請重新登入。",
+      "sessionNotFound": "此登入工作階段已結束或過期。請重新登入。",
+      "lookupFailed": "無法驗證您的登入工作階段。請再試一次。",
+      "restart": "重新開始登入"
+    },
     "failedLoading": "載入資料失敗，請再試一次。",
     "tryagain": "再試一次",
-    "couldNotContinueSession": "無法繼續工作階段 - 缺少使用者資訊"
+    "couldNotContinueSession": "無法繼續工作階段 - 缺少使用者資訊",
+    "couldNotClearSession": "無法結束工作階段。請再試一次。",
+    "secondFactorRequired": "請先驗證第二驗證因素，再設定新的身分驗證方式。",
+    "authenticatorNotAllowed": "您的組織不允許使用此身分驗證方式。"
   }
 }
