@@ -840,6 +840,9 @@
         "REFRESH_TOKEN": {
           "TITLE": "Refresh Token"
         }
+      },
+      "PW_COMPLEXITY": {
+        "TITLE": "Độ phức tạp mật khẩu"
       }
     }
   },
@@ -880,7 +883,9 @@
     "RENAME": "Đổi tên",
     "NEW": "Mới",
     "CLEAR": "Xóa",
-    "DELETE": "Xóa"
+    "DELETE": "Xóa",
+    "LOGIN": "Đăng nhập",
+    "SETUP": "Thiết lập"
   },
   "ACTIONSTWO": {
     "EXECUTION": {
@@ -1175,22 +1180,84 @@
   },
   "POLICY": {
     "PWD_COMPLEXITY": {
-      "NUMBERERROR": "Phải có chữ số."
+      "NUMBERERROR": "Phải có chữ số.",
+      "TITLE": "Độ phức tạp mật khẩu",
+      "DESCRIPTION": "Đảm bảo mọi mật khẩu được đặt đều đáp ứng mẫu quy định",
+      "SYMBOLANDNUMBERERROR": "Phải chứa chữ số và ký hiệu hoặc dấu câu.",
+      "SYMBOLERROR": "Phải chứa ký hiệu hoặc dấu câu.",
+      "PATTERNERROR": "Mật khẩu không đáp ứng mẫu yêu cầu."
     },
     "PRIVATELABELING": {
       "VIEWS": {
-        "PREVIEW": "Xem trước"
+        "PREVIEW": "Xem trước",
+        "CURRENT": "Cài đặt hiện tại"
+      },
+      "DESCRIPTION": "Cá nhân hóa giao diện đăng nhập và điều chỉnh hành vi của giao diện.",
+      "PREVIEW_DESCRIPTION": "Các thay đổi chính sách sẽ tự động được triển khai lên môi trường xem trước.",
+      "BTN": "Chọn tệp",
+      "ACTIVATEPREVIEW": "Áp dụng cài đặt",
+      "DARK": "Chế độ tối",
+      "LIGHT": "Chế độ sáng",
+      "CHANGEVIEW": "Đổi chế độ xem",
+      "ACTIVATED": "Các thay đổi chính sách đã được áp dụng chính thức",
+      "THEME": "Chủ đề",
+      "COLORS": "Màu sắc",
+      "FONT": "Phông chữ",
+      "ADVANCEDBEHAVIOR": "Hành vi nâng cao",
+      "DROP": "Thả ảnh vào đây hoặc",
+      "RELEASE": "Thả ra",
+      "DROPFONT": "Thả tệp phông chữ vào đây",
+      "RELEASEFONT": "Thả ra",
+      "USEOFLOGO": "Logo được sử dụng trong giao diện đăng nhập và email, còn biểu tượng được sử dụng cho các thành phần nhỏ hơn như bộ chuyển đổi tổ chức trong Console.",
+      "MAXSIZE": "Kích thước tối đa là 524 kB",
+      "EMAILNOSVG": "Email không hỗ trợ định dạng SVG. Vì vậy, hãy tải lên logo dạng PNG hoặc định dạng được hỗ trợ khác.",
+      "MAXSIZEEXCEEDED": "Vượt quá kích thước tối đa 524 kB.",
+      "NOSVGSUPPORTED": "Không hỗ trợ SVG!",
+      "FONTINLOGINONLY": "Phông chữ hiện chỉ hiển thị trong giao diện đăng nhập.",
+      "BACKGROUNDCOLOR": "Màu nền",
+      "PRIMARYCOLOR": "Màu chủ đạo",
+      "WARNCOLOR": "Màu cảnh báo",
+      "FONTCOLOR": "Màu chữ",
+      "PREVIEW": {
+        "TITLE": "Đăng nhập",
+        "SECOND": "đăng nhập bằng tài khoản Zitadel.",
+        "ERROR": "Không tìm thấy người dùng!",
+        "PRIMARYBUTTON": "tiếp theo",
+        "SECONDARYBUTTON": "đăng ký"
+      },
+      "THEMEMODE": {
+        "THEME_MODE_AUTO": "Chế độ tự động",
+        "THEME_MODE_LIGHT": "Chỉ chế độ sáng",
+        "THEME_MODE_DARK": "Chỉ chế độ tối"
       }
     },
     "PRIVATELABELING_POLICY": {
-      "TITLE": "Thương hiệu"
+      "TITLE": "Thương hiệu",
+      "BTN": "Chọn tệp",
+      "DESCRIPTION": "Tùy chỉnh giao diện đăng nhập",
+      "ACTIVATEPREVIEW": "Kích hoạt cài đặt"
     },
     "LOGIN_POLICY": {
       "SAVED": "Đã lưu thành công!",
-      "TITLE": "Cài đặt đăng nhập"
+      "TITLE": "Cài đặt đăng nhập",
+      "DESCRIPTION": "Xác định cách người dùng được xác thực và cấu hình nhà cung cấp danh tính",
+      "DESCRIPTIONCREATEADMIN": "Người dùng có thể chọn từ các nhà cung cấp danh tính khả dụng bên dưới.",
+      "DESCRIPTIONCREATEMGMT": "Người dùng có thể chọn từ các nhà cung cấp danh tính khả dụng bên dưới. Lưu ý: Bạn có thể sử dụng nhà cung cấp được thiết lập ở cấp hệ thống hoặc riêng cho tổ chức.",
+      "LIFETIME_INVALID": "Biểu mẫu chứa giá trị không hợp lệ.",
+      "PROVIDER_ADDED": "Đã kích hoạt nhà cung cấp danh tính."
     },
     "PRIVACY_POLICY": {
-      "SAVED": "Đã lưu thành công!"
+      "SAVED": "Đã lưu thành công!",
+      "DESCRIPTION": "Thiết lập liên kết chính sách bảo mật và điều khoản dịch vụ",
+      "TOSLINK": "Liên kết điều khoản dịch vụ",
+      "POLICYLINK": "Liên kết chính sách bảo mật",
+      "HELPLINK": "Liên kết trợ giúp",
+      "SUPPORTEMAIL": "Email hỗ trợ",
+      "DOCSLINK": "Liên kết tài liệu (Management Console)",
+      "CUSTOMLINK": "Liên kết tùy chỉnh (Management Console)",
+      "CUSTOMLINKTEXT": "Văn bản liên kết tùy chỉnh (Management Console)",
+      "RESET_TITLE": "Khôi phục giá trị mặc định",
+      "RESET_DESCRIPTION": "Bạn sắp khôi phục các liên kết mặc định cho điều khoản dịch vụ và chính sách bảo mật. Bạn có thực sự muốn tiếp tục không?"
     },
     "LOGIN_TEXTS": {
       "TITLE": "Nội dung giao diện đăng nhập",
@@ -1222,28 +1289,150 @@
       "KEYS": {
         "emailVerificationText": "Xác minh email",
         "passwordText": "Mật khẩu",
-        "passwordlessText": "Passkey"
-      }
+        "passwordlessText": "Passkey",
+        "emailVerificationDoneText": "Hoàn tất xác minh email",
+        "externalUserNotFoundText": "Không tìm thấy người dùng bên ngoài",
+        "footerText": "Chân trang",
+        "initMfaDoneText": "Hoàn tất khởi tạo MFA",
+        "initMfaOtpText": "Khởi tạo MFA",
+        "initMfaPromptText": "Nhắc khởi tạo MFA",
+        "initMfaU2fText": "Khởi tạo yếu tố xác thực thứ hai phổ quát",
+        "initPasswordDoneText": "Hoàn tất khởi tạo mật khẩu",
+        "initPasswordText": "Khởi tạo mật khẩu",
+        "initializeDoneText": "Hoàn tất khởi tạo người dùng",
+        "initializeUserText": "Khởi tạo người dùng",
+        "linkingUserDoneText": "Hoàn tất liên kết người dùng",
+        "loginText": "Đăng nhập",
+        "logoutText": "Đăng xuất",
+        "mfaProvidersText": "Nhà cung cấp MFA",
+        "passwordChangeDoneText": "Hoàn tất đổi mật khẩu",
+        "passwordChangeText": "Đổi mật khẩu",
+        "passwordResetDoneText": "Hoàn tất đặt lại mật khẩu",
+        "registrationOptionText": "Tùy chọn đăng ký",
+        "registrationOrgText": "Đăng ký tổ chức",
+        "registrationUserText": "Đăng ký người dùng",
+        "selectAccountText": "Chọn tài khoản",
+        "successLoginText": "Đăng nhập thành công",
+        "usernameChangeDoneText": "Hoàn tất đổi tên người dùng",
+        "usernameChangeText": "Đổi tên người dùng",
+        "verifyMfaOtpText": "Xác minh OTP",
+        "verifyMfaU2fText": "Xác minh yếu tố xác thực thứ hai phổ quát",
+        "passwordlessPromptText": "Nhắc thiết lập Passkey",
+        "passwordlessRegistrationDoneText": "Hoàn tất đăng ký Passkey",
+        "passwordlessRegistrationText": "Đăng ký Passkey",
+        "externalRegistrationUserOverviewText": "Tổng quan đăng ký người dùng bên ngoài"
+      },
+      "DESCRIPTION": "Xác định nội dung cho các giao diện đăng nhập. Nếu để trống, giá trị mặc định hiển thị dưới dạng gợi ý sẽ được sử dụng.",
+      "DESCRIPTION_SHORT": "Xác định nội dung cho các giao diện đăng nhập.",
+      "NEWERVERSIONEXISTS": "Có phiên bản mới hơn",
+      "CURRENTDATE": "Cài đặt hiện tại",
+      "CHANGEDATE": "Phiên bản mới hơn từ",
+      "KEYNAME": "Màn hình / giao diện đăng nhập",
+      "RESET_TITLE": "Khôi phục giá trị mặc định",
+      "RESET_DESCRIPTION": "Bạn sắp khôi phục tất cả giá trị mặc định. Mọi thay đổi của bạn sẽ bị xóa vĩnh viễn. Bạn có thực sự muốn tiếp tục không?",
+      "UNSAVED_TITLE": "Tiếp tục mà không lưu?",
+      "UNSAVED_DESCRIPTION": "Bạn đã thực hiện thay đổi chưa được lưu. Bạn có muốn lưu ngay không?",
+      "ACTIVE_LANGUAGE_NOT_ALLOWED": "Bạn đã chọn ngôn ngữ không được phép. Bạn vẫn có thể chỉnh sửa nội dung. Tuy nhiên, để người dùng thực sự sử dụng ngôn ngữ này, hãy thay đổi giới hạn ngôn ngữ của phiên bản hệ thống.",
+      "LANGUAGES_NOT_ALLOWED": "Không được phép:"
     },
     "MESSAGE_TEXTS": {
       "TYPES": {
         "PR": "Đặt lại mật khẩu",
-        "PL": "Passkey"
+        "PL": "Passkey",
+        "INIT": "Khởi tạo",
+        "VE": "Xác minh email",
+        "VP": "Xác minh điện thoại",
+        "VSO": "Xác minh OTP qua SMS",
+        "VEO": "Xác minh OTP qua email",
+        "DC": "Xác nhận quyền sở hữu tên miền",
+        "PC": "Đổi mật khẩu",
+        "IU": "Mời người dùng"
       },
       "CHIPS": {
         "code": "Mã",
         "nickName": "Biệt danh",
         "loginnames": "Tên đăng nhập",
         "domain": "Tên miền",
-        "otp": "OTP"
+        "otp": "OTP",
+        "firstname": "Tên",
+        "lastname": "Họ",
+        "preferredLoginName": "Tên đăng nhập ưu tiên",
+        "displayName": "Tên hiển thị",
+        "lastEmail": "Email trước đó",
+        "lastPhone": "Số điện thoại trước đó",
+        "verifiedEmail": "Email đã xác minh",
+        "verifiedPhone": "Điện thoại đã xác minh",
+        "changedate": "Ngày thay đổi",
+        "username": "Tên người dùng",
+        "tempUsername": "Tên người dùng tạm thời",
+        "verifyUrl": "URL xác minh OTP",
+        "expiry": "Thời hạn",
+        "applicationName": "Tên ứng dụng"
+      },
+      "TYPE": "Thông báo",
+      "TOAST": {
+        "UPDATED": "Đã lưu nội dung tùy chỉnh."
       }
     },
     "DATA": {
-      "DESCRIPTION": "Mô tả"
+      "DESCRIPTION": "Mô tả",
+      "MINLENGTH": "phải đạt độ dài tối thiểu",
+      "HASNUMBER": "phải có chữ số",
+      "HASSYMBOL": "phải có ký hiệu",
+      "HASLOWERCASE": "phải có chữ thường",
+      "HASUPPERCASE": "phải có chữ hoa",
+      "SHOWLOCKOUTFAILURES": "hiển thị lỗi khóa tài khoản",
+      "MAXPASSWORDATTEMPTS": "Số lần thử mật khẩu tối đa",
+      "MAXOTPATTEMPTS": "Số lần thử OTP tối đa",
+      "EXPIREWARNDAYS": "Cảnh báo hết hạn sau số ngày",
+      "MAXAGEDAYS": "Thời hạn hiệu lực tối đa (ngày)",
+      "USERLOGINMUSTBEDOMAIN": "Thêm tên miền tổ chức làm hậu tố cho tên đăng nhập",
+      "USERLOGINMUSTBEDOMAIN_DESCRIPTION": "Nếu bật cài đặt này, mọi tên đăng nhập sẽ có hậu tố tên miền tổ chức. Nếu tắt, bạn phải đảm bảo tên người dùng là duy nhất trên tất cả tổ chức.",
+      "VALIDATEORGDOMAINS": "Yêu cầu xác minh tên miền tổ chức (DNS hoặc HTTP challenge)",
+      "SMTPSENDERADDRESSMATCHESINSTANCEDOMAIN": "Địa chỉ người gửi SMTP khớp tên miền phiên bản hệ thống",
+      "ALLOWUSERNAMEPASSWORD_DESC": "Cho phép đăng nhập truyền thống bằng tên người dùng và mật khẩu.",
+      "ALLOWEXTERNALIDP_DESC": "Cho phép đăng nhập qua các nhà cung cấp danh tính tương ứng",
+      "ALLOWREGISTER_DESC": "Nếu chọn tùy chọn này, quy trình đăng nhập sẽ hiển thị thêm bước đăng ký người dùng.",
+      "FORCEMFA": "Bắt buộc MFA cho tất cả người dùng",
+      "FORCEMFALOCALONLY": "Chỉ bắt buộc MFA cho người dùng xác thực cục bộ",
+      "FORCEMFALOCALONLY_DESC": "Nếu chọn tùy chọn này, người dùng xác thực cục bộ phải cấu hình yếu tố thứ hai để đăng nhập.",
+      "HIDEPASSWORDRESET_DESC": "Nếu chọn tùy chọn này, người dùng không thể đặt lại mật khẩu trong quy trình đăng nhập.",
+      "HIDELOGINNAMESUFFIX": "Ẩn hậu tố tên đăng nhập",
+      "HIDELOGINNAMESUFFIX_DESC": "Ẩn hậu tố tên đăng nhập trong giao diện đăng nhập",
+      "IGNOREUNKNOWNUSERNAMES_DESC": "Nếu chọn tùy chọn này, màn hình nhập mật khẩu vẫn hiển thị dù không tìm thấy người dùng. Lỗi khi kiểm tra mật khẩu sẽ không tiết lộ tên người dùng hay mật khẩu bị sai.",
+      "ALLOWDOMAINDISCOVERY_DESC": "Nếu chọn tùy chọn này, hậu tố (@domain.com) của tên người dùng không xác định được nhập trên màn hình đăng nhập sẽ được đối chiếu với tên miền tổ chức và chuyển hướng đến trang đăng ký của tổ chức đó nếu khớp.",
+      "DEFAULTREDIRECTURI": "URI chuyển hướng mặc định",
+      "DEFAULTREDIRECTURI_DESC": "Xác định nơi chuyển hướng người dùng nếu đăng nhập bắt đầu mà không có ngữ cảnh ứng dụng (ví dụ từ email)",
+      "ERRORMSGPOPUP": "Hiển thị lỗi trong hộp thoại",
+      "DISABLEWATERMARK": "Ẩn watermark",
+      "DISABLEWATERMARK_DESC": "Ẩn watermark Powered by Zitadel trong giao diện đăng nhập"
     },
     "TOAST": {
-      "DELETESUCCESS": "Đã xóa thành công!"
-    }
+      "DELETESUCCESS": "Đã xóa thành công!",
+      "SET": "Đã thiết lập chính sách thành công!",
+      "RESETSUCCESS": "Đã đặt lại chính sách thành công!",
+      "UPLOADSUCCESS": "Đã tải lên thành công!",
+      "UPLOADFAILED": "Tải lên thất bại!"
+    },
+    "APPLIEDTO": "Áp dụng cho",
+    "NOTIFICATION": {
+      "TITLE": "Thông báo",
+      "DESCRIPTION": "Xác định các thay đổi sẽ kích hoạt gửi thông báo.",
+      "PASSWORDCHANGE": "Đã thay đổi mật khẩu"
+    },
+    "PWD_AGE": {
+      "TITLE": "Thời hạn mật khẩu",
+      "DESCRIPTION": "Bạn có thể đặt chính sách hết hạn mật khẩu. Chính sách này buộc người dùng đổi mật khẩu ở lần đăng nhập tiếp theo sau khi hết hạn. Không có cảnh báo hoặc thông báo tự động."
+    },
+    "PWD_LOCKOUT": {
+      "TITLE": "Chính sách khóa tài khoản",
+      "DESCRIPTION": "Đặt số lần thử lại mật khẩu tối đa, sau đó tài khoản sẽ bị khóa."
+    },
+    "DEFAULTLABEL": "Cài đặt hiện tại tương ứng với cấu hình tiêu chuẩn của phiên bản hệ thống.",
+    "BTN_INSTALL": "Thiết lập",
+    "BTN_EDIT": "Chỉnh sửa",
+    "RESET": "Đặt lại về mặc định của phiên bản hệ thống",
+    "CREATECUSTOM": "Tạo chính sách tùy chỉnh"
   },
   "ORG_DETAIL": {
     "TITLE": "Tổ chức",

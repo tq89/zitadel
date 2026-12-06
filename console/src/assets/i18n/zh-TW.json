@@ -840,6 +840,9 @@
         "REFRESH_TOKEN": {
           "TITLE": "更新權杖"
         }
+      },
+      "PW_COMPLEXITY": {
+        "TITLE": "密碼複雜度"
       }
     }
   },
@@ -880,7 +883,9 @@
     "RENAME": "重新命名",
     "NEW": "新增",
     "CLEAR": "清除",
-    "DELETE": "刪除"
+    "DELETE": "刪除",
+    "LOGIN": "登入",
+    "SETUP": "設定"
   },
   "ACTIONSTWO": {
     "EXECUTION": {
@@ -1175,22 +1180,84 @@
   },
   "POLICY": {
     "PWD_COMPLEXITY": {
-      "NUMBERERROR": "必須包含數字。"
+      "NUMBERERROR": "必須包含數字。",
+      "TITLE": "密碼複雜度",
+      "DESCRIPTION": "確保所有設定的密碼皆符合指定格式",
+      "SYMBOLANDNUMBERERROR": "必須包含數字及符號或標點符號。",
+      "SYMBOLERROR": "必須包含符號或標點符號。",
+      "PATTERNERROR": "密碼不符合要求的格式。"
     },
     "PRIVATELABELING": {
       "VIEWS": {
-        "PREVIEW": "預覽"
+        "PREVIEW": "預覽",
+        "CURRENT": "目前設定"
+      },
+      "DESCRIPTION": "自訂登入介面風格及其行為。",
+      "PREVIEW_DESCRIPTION": "原則變更將自動部署至預覽環境。",
+      "BTN": "選擇檔案",
+      "ACTIVATEPREVIEW": "套用設定",
+      "DARK": "深色模式",
+      "LIGHT": "淺色模式",
+      "CHANGEVIEW": "切換檢視",
+      "ACTIVATED": "原則變更已正式生效",
+      "THEME": "主題",
+      "COLORS": "色彩",
+      "FONT": "字型",
+      "ADVANCEDBEHAVIOR": "進階行為",
+      "DROP": "將圖片拖曳至此處，或",
+      "RELEASE": "放開",
+      "DROPFONT": "將字型檔案拖曳至此處",
+      "RELEASEFONT": "放開",
+      "USEOFLOGO": "標誌會用於登入介面及電子郵件，圖示則用於較小的介面元素，例如管理主控台中的組織切換器。",
+      "MAXSIZE": "大小上限為 524 kB",
+      "EMAILNOSVG": "電子郵件不支援 SVG 格式，因此請上傳 PNG 或其他支援格式的標誌。",
+      "MAXSIZEEXCEEDED": "超過 524 kB 的大小上限。",
+      "NOSVGSUPPORTED": "不支援 SVG！",
+      "FONTINLOGINONLY": "目前字型僅顯示於登入介面。",
+      "BACKGROUNDCOLOR": "背景色",
+      "PRIMARYCOLOR": "主要色彩",
+      "WARNCOLOR": "警告色彩",
+      "FONTCOLOR": "文字色彩",
+      "PREVIEW": {
+        "TITLE": "登入",
+        "SECOND": "使用您的 Zitadel 帳號登入。",
+        "ERROR": "找不到使用者！",
+        "PRIMARYBUTTON": "下一步",
+        "SECONDARYBUTTON": "註冊"
+      },
+      "THEMEMODE": {
+        "THEME_MODE_AUTO": "自動模式",
+        "THEME_MODE_LIGHT": "僅淺色模式",
+        "THEME_MODE_DARK": "僅深色模式"
       }
     },
     "PRIVATELABELING_POLICY": {
-      "TITLE": "品牌識別"
+      "TITLE": "品牌識別",
+      "BTN": "選擇檔案",
+      "DESCRIPTION": "自訂登入介面的外觀",
+      "ACTIVATEPREVIEW": "啟用設定"
     },
     "LOGIN_POLICY": {
       "SAVED": "已成功儲存！",
-      "TITLE": "登入設定"
+      "TITLE": "登入設定",
+      "DESCRIPTION": "設定使用者的驗證方式及身分識別提供者",
+      "DESCRIPTIONCREATEADMIN": "使用者可從下方可用的身分識別提供者中選擇。",
+      "DESCRIPTIONCREATEMGMT": "使用者可從下方可用的身分識別提供者中選擇。注意：您可使用系統設定的提供者，以及僅為您的組織設定的提供者。",
+      "LIFETIME_INVALID": "表單包含無效值。",
+      "PROVIDER_ADDED": "已啟用身分識別提供者。"
     },
     "PRIVACY_POLICY": {
-      "SAVED": "已成功儲存！"
+      "SAVED": "已成功儲存！",
+      "DESCRIPTION": "設定隱私權政策與服務條款連結",
+      "TOSLINK": "服務條款連結",
+      "POLICYLINK": "隱私權政策連結",
+      "HELPLINK": "說明連結",
+      "SUPPORTEMAIL": "支援電子郵件",
+      "DOCSLINK": "文件連結（管理主控台）",
+      "CUSTOMLINK": "自訂連結（管理主控台）",
+      "CUSTOMLINKTEXT": "自訂連結文字（管理主控台）",
+      "RESET_TITLE": "還原預設值",
+      "RESET_DESCRIPTION": "您即將還原服務條款與隱私權政策的預設連結。確定要繼續嗎？"
     },
     "LOGIN_TEXTS": {
       "TITLE": "登入介面文字",
@@ -1222,28 +1289,150 @@
       "KEYS": {
         "emailVerificationText": "驗證電子郵件",
         "passwordText": "密碼",
-        "passwordlessText": "通行金鑰"
-      }
+        "passwordlessText": "通行金鑰",
+        "emailVerificationDoneText": "電子郵件驗證完成",
+        "externalUserNotFoundText": "找不到外部使用者",
+        "footerText": "頁尾",
+        "initMfaDoneText": "多因素驗證初始化完成",
+        "initMfaOtpText": "初始化多因素驗證",
+        "initMfaPromptText": "多因素驗證初始化提示",
+        "initMfaU2fText": "初始化通用第二驗證因素",
+        "initPasswordDoneText": "密碼初始化完成",
+        "initPasswordText": "初始化密碼",
+        "initializeDoneText": "使用者初始化完成",
+        "initializeUserText": "初始化使用者",
+        "linkingUserDoneText": "使用者連結完成",
+        "loginText": "登入",
+        "logoutText": "登出",
+        "mfaProvidersText": "多因素驗證提供者",
+        "passwordChangeDoneText": "密碼變更完成",
+        "passwordChangeText": "變更密碼",
+        "passwordResetDoneText": "密碼重設完成",
+        "registrationOptionText": "註冊選項",
+        "registrationOrgText": "註冊組織",
+        "registrationUserText": "註冊使用者",
+        "selectAccountText": "選擇帳號",
+        "successLoginText": "登入成功",
+        "usernameChangeDoneText": "使用者名稱變更完成",
+        "usernameChangeText": "變更使用者名稱",
+        "verifyMfaOtpText": "驗證 OTP",
+        "verifyMfaU2fText": "驗證通用第二驗證因素",
+        "passwordlessPromptText": "通行金鑰提示",
+        "passwordlessRegistrationDoneText": "通行金鑰註冊完成",
+        "passwordlessRegistrationText": "註冊通行金鑰",
+        "externalRegistrationUserOverviewText": "外部使用者註冊總覽"
+      },
+      "DESCRIPTION": "設定登入介面文字。若留空，將使用提示文字所顯示的預設值。",
+      "DESCRIPTION_SHORT": "設定登入介面的文字。",
+      "NEWERVERSIONEXISTS": "已有較新的版本",
+      "CURRENTDATE": "目前設定",
+      "CHANGEDATE": "較新版本來自",
+      "KEYNAME": "登入畫面／介面",
+      "RESET_TITLE": "還原預設值",
+      "RESET_DESCRIPTION": "您即將還原所有預設值。您所做的所有變更將永久刪除。確定要繼續嗎？",
+      "UNSAVED_TITLE": "不儲存並繼續嗎？",
+      "UNSAVED_DESCRIPTION": "您有尚未儲存的變更。要立即儲存嗎？",
+      "ACTIVE_LANGUAGE_NOT_ALLOWED": "您選取了不允許的語言。仍可繼續編輯文字，但若要讓使用者實際使用此語言，請變更執行個體的語言限制。",
+      "LANGUAGES_NOT_ALLOWED": "不允許："
     },
     "MESSAGE_TEXTS": {
       "TYPES": {
         "PR": "重設密碼",
-        "PL": "通行金鑰"
+        "PL": "通行金鑰",
+        "INIT": "初始化",
+        "VE": "驗證電子郵件",
+        "VP": "驗證電話號碼",
+        "VSO": "驗證簡訊 OTP",
+        "VEO": "驗證電子郵件 OTP",
+        "DC": "網域認領",
+        "PC": "變更密碼",
+        "IU": "邀請使用者"
       },
       "CHIPS": {
         "code": "驗證碼",
         "nickName": "暱稱",
         "loginnames": "登入名稱",
         "domain": "網域",
-        "otp": "OTP"
+        "otp": "OTP",
+        "firstname": "名字",
+        "lastname": "姓氏",
+        "preferredLoginName": "偏好的登入名稱",
+        "displayName": "顯示名稱",
+        "lastEmail": "上一個電子郵件地址",
+        "lastPhone": "上一個電話號碼",
+        "verifiedEmail": "已驗證的電子郵件",
+        "verifiedPhone": "已驗證的電話號碼",
+        "changedate": "變更日期",
+        "username": "使用者名稱",
+        "tempUsername": "暫時使用者名稱",
+        "verifyUrl": "OTP 驗證 URL",
+        "expiry": "有效期限",
+        "applicationName": "應用程式名稱"
+      },
+      "TYPE": "通知",
+      "TOAST": {
+        "UPDATED": "已儲存自訂文字。"
       }
     },
     "DATA": {
-      "DESCRIPTION": "說明"
+      "DESCRIPTION": "說明",
+      "MINLENGTH": "必須符合最小長度",
+      "HASNUMBER": "必須包含數字",
+      "HASSYMBOL": "必須包含符號",
+      "HASLOWERCASE": "必須包含小寫字母",
+      "HASUPPERCASE": "必須包含大寫字母",
+      "SHOWLOCKOUTFAILURES": "顯示帳號鎖定錯誤",
+      "MAXPASSWORDATTEMPTS": "密碼嘗試次數上限",
+      "MAXOTPATTEMPTS": "OTP 嘗試次數上限",
+      "EXPIREWARNDAYS": "到期警告天數",
+      "MAXAGEDAYS": "最長有效期限（天）",
+      "USERLOGINMUSTBEDOMAIN": "將組織網域附加至登入名稱作為後綴",
+      "USERLOGINMUSTBEDOMAIN_DESCRIPTION": "啟用此設定後，所有登入名稱都會附加組織網域後綴。若停用，您必須確保使用者名稱在所有組織中皆為唯一。",
+      "VALIDATEORGDOMAINS": "要求驗證組織網域（DNS 或 HTTP 驗證挑戰）",
+      "SMTPSENDERADDRESSMATCHESINSTANCEDOMAIN": "SMTP 寄件者地址符合執行個體網域",
+      "ALLOWUSERNAMEPASSWORD_DESC": "允許使用者名稱與密碼的傳統登入方式。",
+      "ALLOWEXTERNALIDP_DESC": "允許透過相關身分識別提供者登入",
+      "ALLOWREGISTER_DESC": "選取此選項後，登入流程將額外顯示使用者註冊步驟。",
+      "FORCEMFA": "強制所有使用者使用多因素驗證",
+      "FORCEMFALOCALONLY": "僅強制本機驗證的使用者使用多因素驗證",
+      "FORCEMFALOCALONLY_DESC": "選取此選項後，本機驗證的使用者必須設定第二驗證因素才能登入。",
+      "HIDEPASSWORDRESET_DESC": "選取此選項後，使用者無法在登入流程中重設密碼。",
+      "HIDELOGINNAMESUFFIX": "隱藏登入名稱後綴",
+      "HIDELOGINNAMESUFFIX_DESC": "在登入介面隱藏登入名稱後綴",
+      "IGNOREUNKNOWNUSERNAMES_DESC": "選取此選項後，即使找不到使用者，登入流程仍會顯示密碼畫面。密碼檢查錯誤不會透露是使用者名稱還是密碼有誤。",
+      "ALLOWDOMAINDISCOVERY_DESC": "選取此選項後，登入畫面輸入的未知使用者名稱之後綴（@domain.com）將與組織網域比對，若相符則導向該組織的註冊頁面。",
+      "DEFAULTREDIRECTURI": "預設重新導向 URI",
+      "DEFAULTREDIRECTURI_DESC": "設定在沒有應用程式內容的情況下啟動登入時（例如透過郵件），使用者將被重新導向的位置",
+      "ERRORMSGPOPUP": "在對話方塊顯示錯誤",
+      "DISABLEWATERMARK": "隱藏浮水印",
+      "DISABLEWATERMARK_DESC": "隱藏登入介面的 Powered by Zitadel 浮水印"
     },
     "TOAST": {
-      "DELETESUCCESS": "已成功刪除！"
-    }
+      "DELETESUCCESS": "已成功刪除！",
+      "SET": "已成功設定原則！",
+      "RESETSUCCESS": "已成功重設原則！",
+      "UPLOADSUCCESS": "已成功上傳！",
+      "UPLOADFAILED": "上傳失敗！"
+    },
+    "APPLIEDTO": "適用於",
+    "NOTIFICATION": {
+      "TITLE": "通知",
+      "DESCRIPTION": "決定哪些變更會觸發通知。",
+      "PASSWORDCHANGE": "密碼已變更"
+    },
+    "PWD_AGE": {
+      "TITLE": "密碼有效期限",
+      "DESCRIPTION": "您可設定密碼到期原則。此原則會強制使用者在密碼到期後的下次登入時變更密碼。不會自動發出警告或通知。"
+    },
+    "PWD_LOCKOUT": {
+      "TITLE": "帳號鎖定原則",
+      "DESCRIPTION": "設定密碼重試次數上限，超過後將鎖定帳號。"
+    },
+    "DEFAULTLABEL": "目前設定符合執行個體的標準設定。",
+    "BTN_INSTALL": "設定",
+    "BTN_EDIT": "修改",
+    "RESET": "重設為執行個體預設值",
+    "CREATECUSTOM": "建立自訂原則"
   },
   "ORG_DETAIL": {
     "TITLE": "組織",
