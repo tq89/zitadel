@@ -865,7 +865,11 @@
     "ACTIVATE": "Kích hoạt",
     "DEACTIVATE": "Vô hiệu hóa",
     "PREVIOUS": "Trước",
-    "NEXT": "Tiếp"
+    "NEXT": "Tiếp",
+    "RENAME": "Đổi tên",
+    "NEW": "Mới",
+    "CLEAR": "Xóa",
+    "DELETE": "Xóa"
   },
   "ACTIONSTWO": {
     "EXECUTION": {
@@ -927,19 +931,40 @@
   },
   "IAM": {
     "PAGES": {
-      "STATE": "Trạng thái"
+      "STATE": "Trạng thái",
+      "DOMAINLIST": "Tên miền tùy chỉnh"
     },
     "STATE": {
-      "0": "Chưa xác định"
+      "0": "Chưa xác định",
+      "1": "Đang tạo",
+      "2": "Đang chạy",
+      "3": "Đang dừng",
+      "4": "Đã dừng"
     },
     "VIEWS": {
       "VIEWNAME": "Tên",
-      "ACTIONS": "Hành động"
+      "ACTIONS": "Hành động",
+      "DATABASE": "Cơ sở dữ liệu",
+      "SEQUENCE": "Số thứ tự",
+      "EVENTTIMESTAMP": "Dấu thời gian",
+      "LASTSPOOL": "Xử lý hàng đợi thành công",
+      "CLEAR": "Xóa",
+      "CLEARED": "Đã xóa dữ liệu view thành công!",
+      "DIALOG": {
+        "VIEW_CLEAR_TITLE": "Xóa dữ liệu view",
+        "VIEW_CLEAR_DESCRIPTION": "Bạn sắp xóa dữ liệu của một view. Thao tác này khởi động quá trình mà trong đó dữ liệu có thể không khả dụng đối với người dùng cuối. Bạn có thực sự chắc chắn không?"
+      }
     },
     "FAILEDEVENTS": {
       "VIEWNAME": "Tên",
       "ACTIONS": "Hành động",
-      "DELETE": "Xóa"
+      "DELETE": "Xóa",
+      "DATABASE": "Cơ sở dữ liệu",
+      "FAILEDSEQUENCE": "Số thứ tự thất bại",
+      "FAILURECOUNT": "Số lần thất bại",
+      "LASTFAILED": "Lần thất bại gần nhất",
+      "ERRORMESSAGE": "Thông báo lỗi",
+      "DELETESUCCESS": "Đã xóa các sự kiện thất bại."
     },
     "EVENTS": {
       "CREATIONDATE": "Ngày tạo",
@@ -947,19 +972,71 @@
       "FILTERS": {
         "BTN": "Lọc",
         "USER": {
-          "IDLABEL": "ID"
+          "IDLABEL": "ID",
+          "CHECKBOX": "Lọc theo người chỉnh sửa"
         },
         "AGGREGATE": {
-          "IDLABEL": "ID"
+          "IDLABEL": "ID",
+          "TYPELABEL": "Loại Aggregate",
+          "CHECKBOX": "Lọc theo Aggregate"
         },
         "TYPE": {
-          "TYPELABEL": "Loại"
+          "TYPELABEL": "Loại",
+          "CHECKBOX": "Lọc theo loại"
         },
         "RESOURCEOWNER": {
-          "LABEL": "ID"
-        }
+          "LABEL": "ID",
+          "CHECKBOX": "Lọc theo chủ sở hữu tài nguyên"
+        },
+        "SEQUENCE": {
+          "LABEL": "Số thứ tự",
+          "CHECKBOX": "Lọc theo số thứ tự"
+        },
+        "SORT": "Sắp xếp",
+        "ASC": "Tăng dần",
+        "DESC": "Giảm dần",
+        "CREATIONDATE": {
+          "RADIO_FROM": "Từ",
+          "RADIO_RANGE": "Khoảng",
+          "LABEL_SINCE": "Kể từ",
+          "LABEL_UNTIL": "Đến"
+        },
+        "OTHER": "khác",
+        "OTHERS": "khác"
       },
-      "RESOURCEOWNER": "Chủ sở hữu tài nguyên"
+      "RESOURCEOWNER": "Chủ sở hữu tài nguyên",
+      "EDITOR": "Người chỉnh sửa",
+      "EDITORID": "ID người chỉnh sửa",
+      "AGGREGATE": "Aggregate",
+      "AGGREGATEID": "ID Aggregate",
+      "AGGREGATETYPE": "Loại Aggregate",
+      "SEQUENCE": "Số thứ tự",
+      "PAYLOAD": "Dữ liệu sự kiện",
+      "DIALOG": {
+        "TITLE": "Chi tiết sự kiện"
+      }
+    },
+    "POLICIES": {
+      "TITLE": "Chính sách hệ thống và cài đặt truy cập",
+      "DESCRIPTION": "Quản lý chính sách toàn cục và cài đặt quyền truy cập quản trị."
+    },
+    "EVENTSTORE": {
+      "TITLE": "Quản trị lưu trữ IAM",
+      "DESCRIPTION": "Quản lý các view dữ liệu và sự kiện thất bại của Zitadel."
+    },
+    "MEMBER": {
+      "TITLE": "Quản trị viên",
+      "DESCRIPTION": "Các quản trị viên này được phép thực hiện thay đổi trong phiên bản hệ thống."
+    },
+    "TOAST": {
+      "MEMBERREMOVED": "Đã xóa quản trị viên.",
+      "MEMBERSADDED": "Đã thêm các quản trị viên.",
+      "MEMBERADDED": "Đã thêm quản trị viên.",
+      "MEMBERCHANGED": "Đã thay đổi quản trị viên.",
+      "ROLEREMOVED": "Đã xóa vai trò.",
+      "ROLECHANGED": "Đã thay đổi vai trò.",
+      "REACTIVATED": "Đã kích hoạt lại",
+      "DEACTIVATED": "Đã vô hiệu hóa"
     }
   },
   "ORG": {
@@ -971,18 +1048,108 @@
       "FILTER": "Lọc",
       "ACTIVE": "Đang hoạt động",
       "PRIMARYDOMAIN": "Tên miền tổ chức",
-      "STATE": "Trạng thái"
+      "STATE": "Trạng thái",
+      "FILTERPLACEHOLDER": "Lọc theo tên",
+      "LIST": "Tổ chức",
+      "LISTDESCRIPTION": "Chọn một tổ chức.",
+      "CREATE": "Tạo tổ chức",
+      "DEACTIVATE": "Vô hiệu hóa tổ chức",
+      "REACTIVATE": "Kích hoạt lại tổ chức",
+      "NOPERMISSION": "Bạn không có quyền truy cập cài đặt tổ chức.",
+      "USERSELFACCOUNT": "Sử dụng tài khoản cá nhân của bạn làm chủ sở hữu tổ chức",
+      "ORGDETAIL_TITLE": "Nhập tên và tên miền của tổ chức mới.",
+      "ORGDETAIL_TITLE_WITHOUT_DOMAIN": "Nhập tên của tổ chức mới.",
+      "ORGDETAILUSER_TITLE": "Cấu hình chủ sở hữu tổ chức",
+      "DELETE": "Xóa tổ chức",
+      "DEFAULTLABEL": "Mặc định",
+      "SETASDEFAULT": "Đặt làm tổ chức mặc định",
+      "DEFAULTORGSET": "Đã thay đổi tổ chức mặc định thành công",
+      "RENAME": {
+        "ACTION": "Đổi tên",
+        "TITLE": "Đổi tên tổ chức",
+        "DESCRIPTION": "Nhập tên mới cho tổ chức",
+        "BTN": "Đổi tên"
+      },
+      "ORGDOMAIN": {
+        "TITLE": "Xác minh quyền sở hữu {{value}}",
+        "VERIFICATION": "Chúng tôi cung cấp hai phương thức xác minh tên miền thủ công:",
+        "VERIFICATION_HTML": "- HTTP. Lưu trữ tệp xác minh tạm thời trên trang web của bạn",
+        "VERIFICATION_DNS": "- DNS. Tạo bản ghi TXT trong DNS",
+        "VERIFICATION_DNS_DESC": "Nếu quản lý {{ value }} và có quyền truy cập bản ghi DNS, bạn có thể tạo bản ghi TXT mới với các giá trị sau:",
+        "VERIFICATION_DNS_HOST_LABEL": "Máy chủ:",
+        "VERIFICATION_DNS_CHALLENGE_LABEL": "Sử dụng mã này làm giá trị của bản ghi TXT:",
+        "VERIFICATION_HTTP_DESC": "Nếu có quyền truy cập dịch vụ lưu trữ trang web, chỉ cần tải tệp xác minh xuống và tải lên tại URL được cung cấp",
+        "VERIFICATION_HTTP_URL_LABEL": "URL dự kiến:",
+        "VERIFICATION_HTTP_FILE_LABEL": "Tệp xác minh:",
+        "VERIFICATION_SKIP": "Bạn có thể bỏ qua xác minh và tiếp tục tạo tổ chức, nhưng cần hoàn thành bước này để sử dụng tên miền!",
+        "VERIFICATION_VALIDATION_DESC": "Không xóa mã xác minh vì Zitadel sẽ định kỳ kiểm tra lại quyền sở hữu tên miền của bạn.",
+        "VERIFICATION_NEWTOKEN_TITLE": "Yêu cầu token mới",
+        "VERIFICATION_VALIDATION_ONGOING": "Phương thức {{ value }} đã được chọn để xác minh tên miền tổ chức. Nhấn nút để kích hoạt kiểm tra xác minh hoặc đặt lại quá trình xác minh.",
+        "VERIFICATION_SUCCESSFUL": "Đã xác minh tên miền thành công!",
+        "RESETMETHOD": "Đặt lại phương thức xác minh"
+      },
+      "DOWNLOAD_FILE": "Tải tệp xuống",
+      "SELECTORGTOOLTIP": "Chọn tổ chức này.",
+      "USEPASSWORD": "Đặt mật khẩu ban đầu",
+      "USEPASSWORDDESC": "Người dùng không cần đặt mật khẩu trong quá trình khởi tạo."
     },
     "DOMAINS": {
-      "TITLE": "Tên miền tổ chức"
+      "TITLE": "Tên miền tổ chức",
+      "NEW": "Thêm tên miền",
+      "DESCRIPTION": "Cấu hình tên miền tổ chức. Tên miền này có thể dùng để nhận diện tổ chức và làm hậu tố tên người dùng.",
+      "SETPRIMARY": "Đặt làm tên miền tổ chức",
+      "DELETE": {
+        "TITLE": "Xóa tên miền",
+        "DESCRIPTION": "Bạn sắp xóa một trong các tên miền của mình."
+      },
+      "ADD": {
+        "TITLE": "Thêm tên miền",
+        "DESCRIPTION": "Bạn sắp thêm tên miền cho tổ chức. Sau khi hoàn tất, tên miền có thể dùng để nhận diện tổ chức và làm hậu tố tên người dùng."
+      }
     },
     "STATE": {
-      "1": "Đang hoạt động"
+      "0": "Chưa xác định",
+      "1": "Đang hoạt động",
+      "2": "Đã vô hiệu hóa"
     },
     "DIALOG": {
       "DELETE": {
-        "ORGNAME": "Tên"
+        "ORGNAME": "Tên",
+        "TITLE": "Xóa tổ chức",
+        "DESCRIPTION": "Bạn sắp xóa tổ chức. Thao tác này khởi động quá trình xóa toàn bộ dữ liệu liên quan đến tổ chức. Hiện không thể hoàn tác thao tác này.",
+        "TYPENAME": "Nhập '{{value}}' để xóa tổ chức của bạn.",
+        "BTN": "Xóa"
+      },
+      "DEACTIVATE": {
+        "TITLE": "Vô hiệu hóa tổ chức",
+        "DESCRIPTION": "Bạn sắp vô hiệu hóa tổ chức. Sau đó người dùng sẽ không thể đăng nhập. Bạn có chắc chắn muốn tiếp tục không?"
+      },
+      "REACTIVATE": {
+        "TITLE": "Kích hoạt lại tổ chức",
+        "DESCRIPTION": "Bạn sắp kích hoạt lại tổ chức. Người dùng sẽ có thể đăng nhập trở lại. Bạn có chắc chắn muốn tiếp tục không?"
       }
+    },
+    "LIST": {
+      "TITLE": "Tổ chức",
+      "DESCRIPTION": "Đây là các tổ chức trong phiên bản hệ thống của bạn"
+    },
+    "MEMBER": {
+      "TITLE": "Quản trị viên tổ chức",
+      "DESCRIPTION": "Xác định những người dùng có thể thay đổi tùy chọn của tổ chức."
+    },
+    "TOAST": {
+      "UPDATED": "Đã cập nhật tổ chức thành công.",
+      "DEACTIVATED": "Đã vô hiệu hóa tổ chức.",
+      "REACTIVATED": "Đã kích hoạt lại tổ chức.",
+      "DOMAINADDED": "Đã thêm tên miền.",
+      "DOMAINREMOVED": "Đã xóa tên miền.",
+      "MEMBERADDED": "Đã thêm quản trị viên.",
+      "MEMBERREMOVED": "Đã xóa quản trị viên.",
+      "MEMBERCHANGED": "Đã thay đổi quản trị viên.",
+      "SETPRIMARY": "Đã thiết lập tên miền tổ chức thành công.",
+      "DELETED": "Đã xóa tổ chức thành công",
+      "DEFAULTORGNOTFOUND": "Không tìm thấy tổ chức mặc định",
+      "ORG_WAS_DELETED": "Tổ chức đã bị xóa."
     }
   },
   "POLICY": {
@@ -1064,6 +1231,7 @@
       "NAME": "Tên",
       "DOMAIN": "Tên miền",
       "STATE": {
+        "0": "Chưa xác định",
         "1": "Đang hoạt động",
         "2": "Không hoạt động"
       }
@@ -1073,11 +1241,20 @@
       "DISPLAYNAME": "Tên hiển thị",
       "EMAIL": "Email",
       "ROLES": "Vai trò",
-      "ADD": "Thêm quản trị viên"
+      "ADD": "Thêm quản trị viên",
+      "TITLE": "Quản trị viên",
+      "LOGINNAME": "Tên đăng nhập",
+      "ADDDESCRIPTION": "Nhập tên những người dùng cần thêm."
     },
     "TABLE": {
-      "DELETE": "Xóa người dùng"
-    }
+      "DELETE": "Xóa người dùng",
+      "TOTAL": "Tổng số mục",
+      "SELECTION": "Các mục đã chọn",
+      "DEACTIVATE": "Vô hiệu hóa người dùng",
+      "ACTIVATE": "Kích hoạt người dùng",
+      "CLEAR": "Bỏ chọn"
+    },
+    "DESCRIPTION": "Tại đây bạn có thể chỉnh sửa cài đặt tổ chức và quản lý thành viên."
   },
   "PROJECT": {
     "PAGES": {
@@ -1097,6 +1274,7 @@
       "DESCRIPTION": ""
     },
     "STATE": {
+      "0": "Chưa xác định",
       "1": "Đang hoạt động",
       "2": "Không hoạt động",
       "TITLE": "Trạng thái"
@@ -1111,7 +1289,8 @@
       "LOGINNAME": "Tên đăng nhập",
       "EMAIL": "Email",
       "ROLES": "Vai trò",
-      "USERID": "ID người dùng"
+      "USERID": "ID người dùng",
+      "TITLE": "Quản trị viên"
     },
     "GRANT": {
       "TITLE": "Cấp quyền dự án",
@@ -1120,7 +1299,8 @@
       },
       "DETAIL": {
         "PROJECTNAME": "Tên dự án",
-        "RESOURCEOWNER": "Chủ sở hữu tài nguyên"
+        "RESOURCEOWNER": "Chủ sở hữu tài nguyên",
+        "MEMBERTITLE": "Quản trị viên"
       },
       "STATE": "Trạng thái",
       "STATES": {
@@ -1136,7 +1316,8 @@
       "TYPE": "Loại",
       "EDITTITLE": "Chỉnh sửa vai trò",
       "RESOURCEOWNER": "Chủ sở hữu tài nguyên",
-      "GRANTEDORGNAME": "Tên tổ chức"
+      "GRANTEDORGNAME": "Tên tổ chức",
+      "MEMBERS": "Quản trị viên"
     },
     "APP": {
       "NAME": "Tên"
@@ -1158,7 +1339,16 @@
       "STATE": "Trạng thái",
       "TYPE": "Loại",
       "ORGNAME": "Tên tổ chức",
-      "ORGDOMAIN": "Tên miền tổ chức"
+      "ORGDOMAIN": "Tên miền tổ chức",
+      "SELECTION": "Các mục đã chọn"
+    },
+    "TOAST": {
+      "MEMBERREMOVED": "Đã xóa quản trị viên.",
+      "MEMBERSADDED": "Đã thêm các quản trị viên.",
+      "MEMBERADDED": "Đã thêm quản trị viên.",
+      "MEMBERCHANGED": "Đã thay đổi quản trị viên.",
+      "ROLEREMOVED": "Đã xóa vai trò.",
+      "ROLECHANGED": "Đã thay đổi vai trò."
     }
   },
   "IDP": {
@@ -1197,7 +1387,11 @@
     "ORGANIZATIONDOMAIN": "Tên miền tổ chức",
     "TOAST": {
       "ADDED": "Đã thêm thành công."
-    }
+    },
+    "AZUREADTENANTTYPES": {
+      "1": "Tổ chức"
+    },
+    "DELETE": "Xóa"
   },
   "MFA": {
     "LIST": {
@@ -1270,6 +1464,7 @@
       "DETAIL": {
         "TITLE": "Chi tiết",
         "STATE": {
+          "0": "Chưa xác định",
           "1": "Đang hoạt động",
           "2": "Không hoạt động"
         }
@@ -1322,7 +1517,42 @@
   "ROLESLABEL": "Vai trò",
   "GRANTS": {
     "TITLE": "Phân công vai trò",
-    "ADD": "Tạo phân công vai trò"
+    "ADD": "Tạo phân công vai trò",
+    "DESC": "Đây là tất cả phân công vai trò trong tổ chức.",
+    "DELETE": "Xóa phân công vai trò",
+    "EMPTY": "Không tìm thấy phân công vai trò",
+    "ADD_BTN": "Mới",
+    "PROJECT": {
+      "TITLE": "Phân công vai trò",
+      "DESCRIPTION": "Xác định phân công vai trò cho dự án đã chỉ định. Lưu ý rằng bạn chỉ có thể xem các mục của dự án và người dùng mà bạn có quyền truy cập."
+    },
+    "USER": {
+      "TITLE": "Phân công vai trò",
+      "DESCRIPTION": "Xác định phân công vai trò cho người dùng đã chỉ định. Lưu ý rằng bạn chỉ có thể xem các mục của dự án và người dùng mà bạn có quyền truy cập."
+    },
+    "CREATE": {
+      "TITLE": "Tạo phân công vai trò",
+      "DESCRIPTION": "Tìm kiếm tổ chức, dự án và các vai trò tương ứng."
+    },
+    "EDIT": {
+      "TITLE": "Thay đổi phân công vai trò"
+    },
+    "DETAIL": {
+      "TITLE": "Chi tiết phân công vai trò",
+      "DESCRIPTION": "Tại đây bạn có thể xem mọi chi tiết của phân công vai trò."
+    },
+    "TOAST": {
+      "UPDATED": "Đã cập nhật phân công vai trò.",
+      "REMOVED": "Đã xóa phân công vai trò",
+      "BULKREMOVED": "Đã xóa các phân công vai trò.",
+      "CANTSHOWINFO": "Bạn không thể truy cập hồ sơ người dùng này vì bạn không phải quản trị viên của tổ chức mà người dùng thuộc về"
+    },
+    "DIALOG": {
+      "DELETE_TITLE": "Xóa phân công vai trò",
+      "DELETE_DESCRIPTION": "Bạn sắp xóa một phân công vai trò. Bạn muốn tiếp tục không?",
+      "BULK_DELETE_TITLE": "Xóa các phân công vai trò",
+      "BULK_DELETE_DESCRIPTION": "Bạn sắp xóa nhiều phân công vai trò. Bạn muốn tiếp tục không?"
+    }
   },
   "APP_NAME": "Zitadel",
   "ONBOARDING": {

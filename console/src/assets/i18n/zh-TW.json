@@ -865,7 +865,11 @@
     "ACTIVATE": "啟用",
     "DEACTIVATE": "停用",
     "PREVIOUS": "上一頁",
-    "NEXT": "下一頁"
+    "NEXT": "下一頁",
+    "RENAME": "重新命名",
+    "NEW": "新增",
+    "CLEAR": "清除",
+    "DELETE": "刪除"
   },
   "ACTIONSTWO": {
     "EXECUTION": {
@@ -927,19 +931,40 @@
   },
   "IAM": {
     "PAGES": {
-      "STATE": "狀態"
+      "STATE": "狀態",
+      "DOMAINLIST": "自訂網域"
     },
     "STATE": {
-      "0": "未指定"
+      "0": "未指定",
+      "1": "建立中",
+      "2": "執行中",
+      "3": "停止中",
+      "4": "已停止"
     },
     "VIEWS": {
       "VIEWNAME": "名稱",
-      "ACTIONS": "動作"
+      "ACTIONS": "動作",
+      "DATABASE": "資料庫",
+      "SEQUENCE": "序號",
+      "EVENTTIMESTAMP": "時間戳記",
+      "LASTSPOOL": "佇列處理成功",
+      "CLEAR": "清除",
+      "CLEARED": "已成功清除檢視資料！",
+      "DIALOG": {
+        "VIEW_CLEAR_TITLE": "清除檢視資料",
+        "VIEW_CLEAR_DESCRIPTION": "您即將清除檢視資料。此操作會啟動一項程序，在此期間終端使用者可能無法存取資料。您確定要繼續嗎？"
+      }
     },
     "FAILEDEVENTS": {
       "VIEWNAME": "名稱",
       "ACTIONS": "動作",
-      "DELETE": "移除"
+      "DELETE": "移除",
+      "DATABASE": "資料庫",
+      "FAILEDSEQUENCE": "失敗序號",
+      "FAILURECOUNT": "失敗次數",
+      "LASTFAILED": "最後失敗時間",
+      "ERRORMESSAGE": "錯誤訊息",
+      "DELETESUCCESS": "已移除失敗事件。"
     },
     "EVENTS": {
       "CREATIONDATE": "建立時間",
@@ -947,19 +972,71 @@
       "FILTERS": {
         "BTN": "篩選",
         "USER": {
-          "IDLABEL": "ID"
+          "IDLABEL": "ID",
+          "CHECKBOX": "依編輯者篩選"
         },
         "AGGREGATE": {
-          "IDLABEL": "ID"
+          "IDLABEL": "ID",
+          "TYPELABEL": "彙總物件類型",
+          "CHECKBOX": "依彙總物件篩選"
         },
         "TYPE": {
-          "TYPELABEL": "類型"
+          "TYPELABEL": "類型",
+          "CHECKBOX": "依類型篩選"
         },
         "RESOURCEOWNER": {
-          "LABEL": "ID"
-        }
+          "LABEL": "ID",
+          "CHECKBOX": "依資源擁有者篩選"
+        },
+        "SEQUENCE": {
+          "LABEL": "序號",
+          "CHECKBOX": "依序號篩選"
+        },
+        "SORT": "排序",
+        "ASC": "遞增",
+        "DESC": "遞減",
+        "CREATIONDATE": {
+          "RADIO_FROM": "從",
+          "RADIO_RANGE": "範圍",
+          "LABEL_SINCE": "起始時間",
+          "LABEL_UNTIL": "截止時間"
+        },
+        "OTHER": "其他",
+        "OTHERS": "其他"
       },
-      "RESOURCEOWNER": "資源擁有者"
+      "RESOURCEOWNER": "資源擁有者",
+      "EDITOR": "編輯者",
+      "EDITORID": "編輯者 ID",
+      "AGGREGATE": "彙總物件",
+      "AGGREGATEID": "彙總物件 ID",
+      "AGGREGATETYPE": "彙總物件類型",
+      "SEQUENCE": "序號",
+      "PAYLOAD": "事件承載資料",
+      "DIALOG": {
+        "TITLE": "事件詳細資訊"
+      }
+    },
+    "POLICIES": {
+      "TITLE": "系統原則與存取設定",
+      "DESCRIPTION": "管理全域原則及管理存取設定。"
+    },
+    "EVENTSTORE": {
+      "TITLE": "IAM 儲存管理",
+      "DESCRIPTION": "管理 Zitadel 的資料檢視與失敗事件。"
+    },
+    "MEMBER": {
+      "TITLE": "管理員",
+      "DESCRIPTION": "這些管理員可變更您的執行個體設定。"
+    },
+    "TOAST": {
+      "MEMBERREMOVED": "已移除管理員。",
+      "MEMBERSADDED": "已新增管理員。",
+      "MEMBERADDED": "已新增管理員。",
+      "MEMBERCHANGED": "已變更管理員。",
+      "ROLEREMOVED": "已移除角色。",
+      "ROLECHANGED": "已變更角色。",
+      "REACTIVATED": "已重新啟用",
+      "DEACTIVATED": "已停用"
     }
   },
   "ORG": {
@@ -971,18 +1048,108 @@
       "FILTER": "篩選",
       "ACTIVE": "使用中",
       "PRIMARYDOMAIN": "組織網域",
-      "STATE": "狀態"
+      "STATE": "狀態",
+      "FILTERPLACEHOLDER": "依名稱篩選",
+      "LIST": "組織",
+      "LISTDESCRIPTION": "選擇一個組織。",
+      "CREATE": "建立組織",
+      "DEACTIVATE": "停用組織",
+      "REACTIVATE": "重新啟用組織",
+      "NOPERMISSION": "您沒有存取組織設定的權限。",
+      "USERSELFACCOUNT": "使用您的個人帳號作為組織擁有者",
+      "ORGDETAIL_TITLE": "輸入新組織的名稱及網域。",
+      "ORGDETAIL_TITLE_WITHOUT_DOMAIN": "輸入新組織的名稱。",
+      "ORGDETAILUSER_TITLE": "設定組織擁有者",
+      "DELETE": "刪除組織",
+      "DEFAULTLABEL": "預設",
+      "SETASDEFAULT": "設為預設組織",
+      "DEFAULTORGSET": "已成功變更預設組織",
+      "RENAME": {
+        "ACTION": "重新命名",
+        "TITLE": "重新命名組織",
+        "DESCRIPTION": "輸入組織的新名稱",
+        "BTN": "重新命名"
+      },
+      "ORGDOMAIN": {
+        "TITLE": "驗證 {{value}} 的擁有權",
+        "VERIFICATION": "我們提供兩種手動驗證網域的方式：",
+        "VERIFICATION_HTML": "- HTTP。將暫時驗證檔案放置於您的網站",
+        "VERIFICATION_DNS": "- DNS。建立 DNS TXT 記錄",
+        "VERIFICATION_DNS_DESC": "若您管理 {{ value }} 且可存取 DNS 記錄，便可使用下列值建立新的 TXT 記錄：",
+        "VERIFICATION_DNS_HOST_LABEL": "主機：",
+        "VERIFICATION_DNS_CHALLENGE_LABEL": "使用此代碼作為 TXT 記錄的值：",
+        "VERIFICATION_HTTP_DESC": "若您可存取網站主機，只需下載驗證檔案，並上傳至提供的 URL",
+        "VERIFICATION_HTTP_URL_LABEL": "預期 URL：",
+        "VERIFICATION_HTTP_FILE_LABEL": "驗證檔案：",
+        "VERIFICATION_SKIP": "您可暫時略過驗證並繼續建立組織，但必須完成此步驟才能使用網域！",
+        "VERIFICATION_VALIDATION_DESC": "請勿刪除驗證碼，因為 Zitadel 會不定期重新確認您的網域擁有權。",
+        "VERIFICATION_NEWTOKEN_TITLE": "要求新的權杖",
+        "VERIFICATION_VALIDATION_ONGOING": "已選擇 {{ value }} 方式驗證組織網域。點選按鈕以觸發驗證檢查或重設驗證程序。",
+        "VERIFICATION_SUCCESSFUL": "網域已成功驗證！",
+        "RESETMETHOD": "重設驗證方式"
+      },
+      "DOWNLOAD_FILE": "下載檔案",
+      "SELECTORGTOOLTIP": "選擇此組織。",
+      "USEPASSWORD": "設定初始密碼",
+      "USEPASSWORDDESC": "使用者不必在初始化期間設定密碼。"
     },
     "DOMAINS": {
-      "TITLE": "組織網域"
+      "TITLE": "組織網域",
+      "NEW": "新增網域",
+      "DESCRIPTION": "設定組織網域。此網域可用於網域探索及使用者名稱後綴。",
+      "SETPRIMARY": "設為組織網域",
+      "DELETE": {
+        "TITLE": "刪除網域",
+        "DESCRIPTION": "您即將刪除其中一個網域。"
+      },
+      "ADD": {
+        "TITLE": "新增網域",
+        "DESCRIPTION": "您即將新增組織網域。完成後，此網域可用於網域探索及使用者名稱後綴。"
+      }
     },
     "STATE": {
-      "1": "使用中"
+      "0": "尚未定義",
+      "1": "使用中",
+      "2": "已停用"
     },
     "DIALOG": {
       "DELETE": {
-        "ORGNAME": "名稱"
+        "ORGNAME": "名稱",
+        "TITLE": "刪除組織",
+        "DESCRIPTION": "您即將刪除組織。此操作會啟動刪除所有組織相關資料的程序，目前無法復原。",
+        "TYPENAME": "輸入「{{value}}」以刪除您的組織。",
+        "BTN": "刪除"
+      },
+      "DEACTIVATE": {
+        "TITLE": "停用組織",
+        "DESCRIPTION": "您即將停用組織，之後使用者將無法登入。確定要繼續嗎？"
+      },
+      "REACTIVATE": {
+        "TITLE": "重新啟用組織",
+        "DESCRIPTION": "您即將重新啟用組織，使用者將能再次登入。確定要繼續嗎？"
       }
+    },
+    "LIST": {
+      "TITLE": "組織",
+      "DESCRIPTION": "以下是您執行個體中的組織"
+    },
+    "MEMBER": {
+      "TITLE": "組織管理員",
+      "DESCRIPTION": "設定可變更組織偏好設定的使用者。"
+    },
+    "TOAST": {
+      "UPDATED": "已成功更新組織。",
+      "DEACTIVATED": "已停用組織。",
+      "REACTIVATED": "已重新啟用組織。",
+      "DOMAINADDED": "已新增網域。",
+      "DOMAINREMOVED": "已移除網域。",
+      "MEMBERADDED": "已新增管理員。",
+      "MEMBERREMOVED": "已移除管理員。",
+      "MEMBERCHANGED": "已變更管理員。",
+      "SETPRIMARY": "已成功設定組織網域。",
+      "DELETED": "已成功刪除組織",
+      "DEFAULTORGNOTFOUND": "找不到預設組織",
+      "ORG_WAS_DELETED": "組織已刪除。"
     }
   },
   "POLICY": {
@@ -1064,6 +1231,7 @@
       "NAME": "名稱",
       "DOMAIN": "網域",
       "STATE": {
+        "0": "尚未定義",
         "1": "使用中",
         "2": "未啟用"
       }
@@ -1073,11 +1241,20 @@
       "DISPLAYNAME": "顯示名稱",
       "EMAIL": "電子郵件",
       "ROLES": "角色",
-      "ADD": "新增管理員"
+      "ADD": "新增管理員",
+      "TITLE": "管理員",
+      "LOGINNAME": "登入名稱",
+      "ADDDESCRIPTION": "輸入要新增的使用者名稱。"
     },
     "TABLE": {
-      "DELETE": "刪除使用者"
-    }
+      "DELETE": "刪除使用者",
+      "TOTAL": "項目總數",
+      "SELECTION": "已選項目",
+      "DEACTIVATE": "停用使用者",
+      "ACTIVATE": "啟用使用者",
+      "CLEAR": "清除選取"
+    },
+    "DESCRIPTION": "您可在此編輯組織設定及管理成員。"
   },
   "PROJECT": {
     "PAGES": {
@@ -1097,6 +1274,7 @@
       "DESCRIPTION": ""
     },
     "STATE": {
+      "0": "尚未定義",
       "1": "使用中",
       "2": "未啟用",
       "TITLE": "狀態"
@@ -1111,7 +1289,8 @@
       "LOGINNAME": "登入名稱",
       "EMAIL": "電子郵件",
       "ROLES": "角色",
-      "USERID": "使用者 ID"
+      "USERID": "使用者 ID",
+      "TITLE": "管理員"
     },
     "GRANT": {
       "TITLE": "專案授權",
@@ -1120,7 +1299,8 @@
       },
       "DETAIL": {
         "PROJECTNAME": "專案名稱",
-        "RESOURCEOWNER": "資源擁有者"
+        "RESOURCEOWNER": "資源擁有者",
+        "MEMBERTITLE": "管理員"
       },
       "STATE": "狀態",
       "STATES": {
@@ -1136,7 +1316,8 @@
       "TYPE": "類型",
       "EDITTITLE": "編輯角色",
       "RESOURCEOWNER": "資源擁有者",
-      "GRANTEDORGNAME": "組織名稱"
+      "GRANTEDORGNAME": "組織名稱",
+      "MEMBERS": "管理員"
     },
     "APP": {
       "NAME": "名稱"
@@ -1158,7 +1339,16 @@
       "STATE": "狀態",
       "TYPE": "類型",
       "ORGNAME": "組織名稱",
-      "ORGDOMAIN": "組織網域"
+      "ORGDOMAIN": "組織網域",
+      "SELECTION": "已選項目"
+    },
+    "TOAST": {
+      "MEMBERREMOVED": "已移除管理員。",
+      "MEMBERSADDED": "已新增管理員。",
+      "MEMBERADDED": "已新增管理員。",
+      "MEMBERCHANGED": "已變更管理員。",
+      "ROLEREMOVED": "已移除角色。",
+      "ROLECHANGED": "已變更角色。"
     }
   },
   "IDP": {
@@ -1197,7 +1387,11 @@
     "ORGANIZATIONDOMAIN": "組織網域",
     "TOAST": {
       "ADDED": "已成功新增。"
-    }
+    },
+    "AZUREADTENANTTYPES": {
+      "1": "組織"
+    },
+    "DELETE": "刪除"
   },
   "MFA": {
     "LIST": {
@@ -1270,6 +1464,7 @@
       "DETAIL": {
         "TITLE": "詳細資訊",
         "STATE": {
+          "0": "尚未定義",
           "1": "使用中",
           "2": "未啟用"
         }
@@ -1322,7 +1517,42 @@
   "ROLESLABEL": "角色",
   "GRANTS": {
     "TITLE": "角色指派",
-    "ADD": "建立角色指派"
+    "ADD": "建立角色指派",
+    "DESC": "以下是您組織中的所有角色指派。",
+    "DELETE": "刪除角色指派",
+    "EMPTY": "找不到角色指派",
+    "ADD_BTN": "新增",
+    "PROJECT": {
+      "TITLE": "角色指派",
+      "DESCRIPTION": "設定指定專案的角色指派。請注意，您只能查看具有權限的專案及使用者項目。"
+    },
+    "USER": {
+      "TITLE": "角色指派",
+      "DESCRIPTION": "設定指定使用者的角色指派。請注意，您只能查看具有權限的專案及使用者項目。"
+    },
+    "CREATE": {
+      "TITLE": "建立角色指派",
+      "DESCRIPTION": "搜尋組織、專案及對應角色。"
+    },
+    "EDIT": {
+      "TITLE": "變更角色指派"
+    },
+    "DETAIL": {
+      "TITLE": "角色指派詳細資訊",
+      "DESCRIPTION": "您可在此查看角色指派的所有詳細資訊。"
+    },
+    "TOAST": {
+      "UPDATED": "已更新角色指派。",
+      "REMOVED": "已移除角色指派",
+      "BULKREMOVED": "已移除角色指派。",
+      "CANTSHOWINFO": "您無法查看此使用者的個人資料，因為您不是該使用者所屬組織的管理員"
+    },
+    "DIALOG": {
+      "DELETE_TITLE": "刪除角色指派",
+      "DELETE_DESCRIPTION": "您即將刪除一項角色指派。要繼續嗎？",
+      "BULK_DELETE_TITLE": "刪除多項角色指派",
+      "BULK_DELETE_DESCRIPTION": "您即將刪除多項角色指派。要繼續嗎？"
+    }
   },
   "APP_NAME": "Zitadel",
   "ONBOARDING": {
