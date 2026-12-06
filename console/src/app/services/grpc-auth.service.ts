@@ -100,6 +100,7 @@ import { Org, OrgFieldName, OrgIDQuery, OrgQuery } from '../proto/generated/zita
 import { LabelPolicy, PrivacyPolicy } from '../proto/generated/zitadel/policy_pb';
 import { Gender, MembershipQuery, User, WebAuthNVerification } from '../proto/generated/zitadel/user_pb';
 import { GrpcService } from './grpc.service';
+import { SignoutBrandingService } from './signout-branding.service';
 import { StorageKey, StorageLocation, StorageService } from './storage.service';
 
 const ORG_LIMIT = 10;
@@ -129,11 +130,18 @@ export class GrpcAuthService {
     private readonly grpcService: GrpcService,
     private oauthService: OAuthService,
     private storage: StorageService,
+    private readonly signoutBranding: SignoutBrandingService,
   ) {
     this.labelpolicy$ = this.activeOrgChanged.pipe(
-      tap(() => this.labelPolicyLoading$.next(true)),
+      tap(() => {
+        this.signoutBranding.update();
+        this.labelPolicyLoading$.next(true);
+      }),
       switchMap((org) => this.getMyLabelPolicy(org ? org.id : '')),
-      tap(() => this.labelPolicyLoading$.next(false)),
+      tap((policy) => {
+        this.signoutBranding.update(policy);
+        this.labelPolicyLoading$.next(false);
+      }),
       finalize(() => this.labelPolicyLoading$.next(false)),
       filter((policy) => !!policy),
       shareReplay({ refCount: true, bufferSize: 1 }),

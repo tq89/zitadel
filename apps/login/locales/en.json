@@ -309,7 +309,21 @@
         "link": "Passkey Authentication"
       },
       "skip": "Skip",
-      "submit": "Continue"
+      "submit": "Continue",
+      "create": "Create passkey",
+      "errors": {
+        "insecureContext": "Open this page over HTTPS to create a passkey.",
+        "unsupportedBrowser": "This browser does not support creating passkeys. Open the page in an up-to-date version of Chrome or Samsung Internet.",
+        "newLink": "The passkey setup link was used or expired. Request a new link.",
+        "missingAuthorization": "Sign in again or open a valid passkey setup link.",
+        "prepareFailed": "Could not start passkey setup. Try again.",
+        "invalidDomain": "The passkey domain does not match this page. Open the official sign-in address.",
+        "cancelled": "Passkey creation was cancelled, timed out, or blocked by your device. Check that screen lock is enabled and try again.",
+        "alreadyRegistered": "A passkey for this account may already be on this device. Try signing in with it or use another device.",
+        "authenticatorUnavailable": "No compatible passkey provider is available. Check screen lock and your passkey provider settings.",
+        "createFailed": "Could not create a passkey on this device. Try again.",
+        "verifyFailed": "Could not verify and save the passkey. Sign in and try again, or request a new setup link."
+      }
     }
   },
   "u2f": {

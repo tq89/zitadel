@@ -1,0 +1,2918 @@
+{
+  "MENU": {
+    "INSTANCE": "預設設定",
+    "DASHBOARD": "首頁",
+    "PERSONAL_INFO": "個人資訊",
+    "DOCUMENTATION": "文件",
+    "INSTANCEOVERVIEW": "執行個體",
+    "ORGS": "組織",
+    "VIEWS": "檢視",
+    "EVENTS": "事件",
+    "FAILEDEVENTS": "失敗事件",
+    "ORGANIZATION": "組織",
+    "PROJECT": "專案",
+    "PROJECTOVERVIEW": "總覽",
+    "PROJECTGRANTS": "專案授權",
+    "ROLES": "角色",
+    "GRANTEDPROJECT": "已授權專案",
+    "HUMANUSERS": "使用者",
+    "MACHINEUSERS": "服務帳號",
+    "LOGOUT": "登出所有使用者",
+    "NEWORG": "新增組織",
+    "IAMADMIN": "您是 IAM 管理員，擁有額外權限。",
+    "SHOWORGS": "顯示所有組織",
+    "GRANTS": "角色指派",
+    "ACTIONS": "動作",
+    "TARGETS": "目標",
+    "PRIVACY": "隱私權",
+    "TOS": "服務條款",
+    "OPENSHORTCUTSTOOLTIP": "輸入 ? 以顯示鍵盤快速鍵",
+    "SETTINGS": "設定",
+    "CUSTOMERPORTAL": "客戶入口網站"
+  },
+  "FOOTER": {
+    "LINKS": {
+      "CONTACT": "聯絡我們",
+      "TOS": "服務條款",
+      "PP": "隱私權政策"
+    },
+    "THEME": {
+      "DARK": "深色",
+      "LIGHT": "淺色"
+    }
+  },
+  "PAGINATOR": {
+    "PREVIOUS": "上一頁",
+    "NEXT": "下一頁",
+    "COUNT": "結果總數",
+    "MORE": "更多"
+  },
+  "GENDERS": {
+    "0": "未知",
+    "1": "女性",
+    "2": "男性",
+    "3": "其他"
+  },
+  "USER": {
+    "SETTINGS": {
+      "TITLE": "設定",
+      "GENERAL": "一般",
+      "IDP": "身分識別提供者",
+      "SECURITY": "密碼與安全性",
+      "KEYS": "金鑰",
+      "PAT": "個人存取權杖",
+      "ROLEASSIGNMENTS": "角色指派",
+      "MEMBERSHIPS": "管理員角色",
+      "METADATA": "中繼資料"
+    },
+    "TITLE": "個人資訊",
+    "DESCRIPTION": "管理您的資訊與安全性設定。",
+    "PAGES": {
+      "TITLE": "使用者",
+      "DETAIL": "詳細資訊",
+      "CREATE": "建立",
+      "MY": "我的資訊",
+      "LOGINNAMES": "登入名稱",
+      "LOGINMETHODS": "登入方式",
+      "LOGINNAMESDESC": "以下是您的登入名稱：",
+      "NOUSER": "沒有關聯的使用者。",
+      "REACTIVATE": "重新啟用",
+      "DEACTIVATE": "停用",
+      "FILTER": "篩選",
+      "STATE": "狀態",
+      "DELETE": "刪除使用者",
+      "UNLOCK": "解除使用者鎖定",
+      "GENERATESECRET": "產生用戶端密鑰",
+      "REMOVESECRET": "移除用戶端密鑰",
+      "LOCKEDDESCRIPTION": "此使用者因超過登入嘗試次數上限而被鎖定，必須解除鎖定才能再次使用。",
+      "DELETEACCOUNT": "刪除帳號",
+      "DELETEACCOUNT_DESC": "執行此動作後，您將被登出且無法再存取帳號。此動作無法復原，請謹慎操作。",
+      "DELETEACCOUNT_BTN": "刪除帳號",
+      "DELETEACCOUNT_SUCCESS": "帳號已成功刪除！"
+    },
+    "DETAILS": {
+      "DATECREATED": "建立時間",
+      "DATECHANGED": "變更時間"
+    },
+    "DIALOG": {
+      "DELETE_TITLE": "刪除使用者",
+      "DELETE_SELF_TITLE": "刪除帳號",
+      "DELETE_DESCRIPTION": "您即將永久刪除使用者。確定要繼續嗎？",
+      "DELETE_SELF_DESCRIPTION": "您即將永久刪除個人帳號。系統將登出並刪除您的帳號。此動作無法復原！",
+      "DELETE_AUTH_DESCRIPTION": "您即將永久刪除個人帳號。確定要繼續嗎？",
+      "TYPEUSERNAME": "輸入「{{value}}」以確認並刪除使用者。",
+      "USERNAME": "登入名稱",
+      "DELETE_BTN": "永久刪除"
+    },
+    "SENDEMAILDIALOG": {
+      "TITLE": "傳送電子郵件通知",
+      "DESCRIPTION": "點選下方按鈕以傳送通知至目前的電子郵件地址，或在欄位中變更電子郵件地址。",
+      "NEWEMAIL": "新電子郵件地址"
+    },
+    "SECRETDIALOG": {
+      "CLIENTSECRET": "用戶端密鑰",
+      "CLIENTSECRET_DESCRIPTION": "請妥善保管用戶端密鑰，關閉對話方塊後將不再顯示。"
+    },
+    "TABLE": {
+      "DEACTIVATE": "停用",
+      "ACTIVATE": "啟用",
+      "CHANGEDATE": "最後修改時間",
+      "CREATIONDATE": "建立時間",
+      "FILTER": {
+        "0": "依顯示名稱篩選",
+        "1": "依使用者名稱篩選",
+        "2": "依顯示名稱篩選",
+        "3": "依使用者名稱篩選",
+        "4": "依電子郵件篩選",
+        "5": "依顯示名稱篩選",
+        "10": "依組織名稱篩選",
+        "12": "依專案名稱篩選"
+      },
+      "EMPTY": "沒有項目"
+    },
+    "PASSWORDLESS": {
+      "SEND": "傳送註冊連結",
+      "TABLETYPE": "類型",
+      "TABLESTATE": "狀態",
+      "NAME": "名稱",
+      "EMPTY": "尚未設定裝置",
+      "TITLE": "通行金鑰驗證",
+      "DESCRIPTION": "新增基於 WebAuthn 的驗證方式，以通行金鑰登入 Zitadel。",
+      "MANAGE_DESCRIPTION": "管理使用者的第二因素驗證方式。",
+      "U2F": "新增方式",
+      "U2F_DIALOG_TITLE": "驗證驗證器",
+      "U2F_DIALOG_DESCRIPTION": "輸入所使用的通行金鑰登入方式名稱。",
+      "U2F_SUCCESS": "已成功建立通行金鑰驗證方式！",
+      "U2F_ERROR": "設定過程中發生錯誤！",
+      "U2F_NAME": "驗證器名稱",
+      "TYPE": {
+        "0": "尚未設定多因素驗證",
+        "1": "OTP",
+        "2": "通行金鑰"
+      },
+      "STATE": {
+        "0": "無狀態",
+        "1": "尚未就緒",
+        "2": "已就緒",
+        "3": "已刪除"
+      },
+      "DIALOG": {
+        "DELETE_TITLE": "移除通行金鑰",
+        "DELETE_DESCRIPTION": "您即將刪除通行金鑰。確定要繼續嗎？",
+        "ADD_TITLE": "通行金鑰驗證",
+        "ADD_DESCRIPTION": "選擇下列可用方式之一以建立通行金鑰。",
+        "SEND_DESCRIPTION": "將註冊連結傳送至您的電子郵件地址。",
+        "SEND": "傳送註冊連結",
+        "SENT": "電子郵件已成功傳送。請查看信箱以繼續設定。",
+        "QRCODE_DESCRIPTION": "產生 QR Code 供其他裝置掃描。",
+        "QRCODE": "產生 QR Code",
+        "QRCODE_SCAN": "掃描此 QR Code，以在您的裝置上繼續設定。",
+        "NEW_DESCRIPTION": "使用此裝置設定通行金鑰。",
+        "NEW": "新增"
+      }
+    },
+    "MFA": {
+      "TABLETYPE": "類型",
+      "TABLESTATE": "狀態",
+      "NAME": "名稱",
+      "EMPTY": "沒有額外驗證因素",
+      "TITLE": "多因素驗證",
+      "DESCRIPTION": "新增第二驗證因素以提升帳號安全性。",
+      "MANAGE_DESCRIPTION": "管理使用者的第二因素驗證方式。",
+      "ADD": "新增驗證因素",
+      "OTP": "TOTP 驗證器應用程式",
+      "OTP_DIALOG_TITLE": "新增 OTP",
+      "OTP_DIALOG_DESCRIPTION": "使用驗證器應用程式掃描 QR Code，並在下方輸入驗證碼以驗證及啟用 TOTP 方式。",
+      "U2F": "通行金鑰",
+      "U2F_DIALOG_TITLE": "驗證因素",
+      "U2F_DIALOG_DESCRIPTION": "輸入所使用的通用多因素驗證方式名稱。",
+      "U2F_SUCCESS": "已成功新增驗證因素！",
+      "U2F_ERROR": "設定過程中發生錯誤！",
+      "U2F_NAME": "驗證器名稱",
+      "OTPSMS": "簡訊 OTP",
+      "OTPEMAIL": "電子郵件 OTP",
+      "SETUPOTPSMSDESCRIPTION": "您要將此手機號碼設定為第二驗證因素 OTP 嗎？",
+      "OTPSMSSUCCESS": "已成功設定 OTP 驗證因素。",
+      "OTPSMSPHONEMUSTBEVERIFIED": "必須先驗證手機號碼才能使用此方式。",
+      "OTPEMAILSUCCESS": "已成功設定 OTP 驗證因素。",
+      "TYPE": {
+        "0": "尚未設定多因素驗證",
+        "1": "OTP",
+        "2": "通行金鑰"
+      },
+      "STATE": {
+        "0": "無狀態",
+        "1": "尚未就緒",
+        "2": "已就緒",
+        "3": "已刪除"
+      },
+      "DIALOG": {
+        "MFA_DELETE_TITLE": "移除第二驗證因素",
+        "MFA_DELETE_DESCRIPTION": "您即將刪除第二驗證因素。確定要繼續嗎？",
+        "ADD_MFA_TITLE": "新增第二驗證因素",
+        "ADD_MFA_DESCRIPTION": "選擇下列方式之一。"
+      }
+    },
+    "EXTERNALIDP": {
+      "TITLE": "外部身分識別提供者",
+      "DESC": "",
+      "IDPCONFIGID": "IdP 設定 ID",
+      "IDPNAME": "IdP 名稱",
+      "USERDISPLAYNAME": "外部名稱",
+      "EXTERNALUSERID": "外部使用者 ID",
+      "EMPTY": "找不到外部 IdP",
+      "DIALOG": {
+        "DELETE_TITLE": "移除 IdP",
+        "DELETE_DESCRIPTION": "您即將移除使用者的身分識別提供者。確定要繼續嗎？"
+      }
+    },
+    "CREATE": {
+      "TITLE": "建立新使用者",
+      "DESCRIPTION": "請提供必要資訊。",
+      "NAMEANDEMAILSECTION": "姓名與電子郵件",
+      "GENDERLANGSECTION": "性別與語言",
+      "PHONESECTION": "電話號碼",
+      "PASSWORDSECTION": "初始密碼",
+      "ADDRESSANDPHONESECTION": "電話號碼",
+      "INITMAILDESCRIPTION": "若同時選取兩個選項，系統將不傳送初始化郵件。若僅選取其中一個選項，系統將傳送郵件以提供或驗證資料。",
+      "SETUPAUTHENTICATIONLATER": "稍後為此使用者設定驗證。",
+      "INVITATION": "傳送邀請電子郵件以設定驗證並驗證電子郵件地址。",
+      "INITIALPASSWORD": "為使用者設定初始密碼。"
+    },
+    "CODEDIALOG": {
+      "TITLE": "驗證電話號碼",
+      "DESCRIPTION": "輸入簡訊收到的驗證碼以驗證電話號碼。",
+      "CODE": "驗證碼"
+    },
+    "DATA": {
+      "STATE": "狀態",
+      "STATE0": "未知",
+      "STATE1": "使用中",
+      "STATE2": "未啟用",
+      "STATE3": "已刪除",
+      "STATE4": "已鎖定",
+      "STATE5": "已暫停",
+      "STATE6": "初始化"
+    },
+    "PROFILE": {
+      "TITLE": "個人資料",
+      "EMAIL": "電子郵件",
+      "PHONE": "電話號碼",
+      "PHONE_HINT": "使用 + 符號加上國際電話區碼，或從下拉選單選擇國家／地區，再輸入電話號碼。",
+      "PHONE_VERIFIED": "電話號碼已驗證",
+      "SEND_SMS": "傳送驗證簡訊",
+      "SEND_EMAIL": "傳送電子郵件",
+      "USERNAME": "使用者名稱",
+      "CHANGEUSERNAME": "修改",
+      "CHANGEUSERNAME_TITLE": "變更使用者名稱",
+      "CHANGEUSERNAME_DESC": "在下方欄位輸入新名稱。",
+      "FIRSTNAME": "名字",
+      "LASTNAME": "姓氏",
+      "NICKNAME": "暱稱",
+      "DISPLAYNAME": "顯示名稱",
+      "PREFERREDLOGINNAME": "偏好的登入名稱",
+      "PREFERRED_LANGUAGE": "語言",
+      "GENDER": "性別",
+      "PASSWORD": "密碼",
+      "AVATAR": {
+        "UPLOADTITLE": "上傳您的個人頭像",
+        "UPLOADBTN": "選擇檔案",
+        "UPLOAD": "上傳",
+        "CURRENT": "目前圖片",
+        "PREVIEW": "預覽",
+        "DELETESUCCESS": "已成功刪除！",
+        "CROPPERERROR": "上傳檔案時發生錯誤。必要時請嘗試其他格式與大小。"
+      },
+      "COUNTRY": "國家／地區"
+    },
+    "MACHINE": {
+      "TITLE": "服務帳號詳細資訊",
+      "USERNAME": "使用者名稱",
+      "NAME": "名稱",
+      "DESCRIPTION": "說明",
+      "KEYSTITLE": "金鑰",
+      "KEYSDESC": "設定金鑰並選擇性新增到期日。",
+      "TOKENSTITLE": "個人存取權杖",
+      "TOKENSDESC": "個人存取權杖的運作方式與一般 OAuth 存取權杖相同。",
+      "ID": "金鑰 ID",
+      "TYPE": "類型",
+      "EXPIRATIONDATE": "到期日",
+      "CHOOSEDATEAFTER": "輸入晚於此日期的有效到期日",
+      "CHOOSEEXPIRY": "選擇到期日",
+      "CREATIONDATE": "建立日期",
+      "KEYDETAILS": "金鑰詳細資訊",
+      "ACCESSTOKENTYPE": "存取權杖類型",
+      "ACCESSTOKENTYPES": {
+        "0": "Bearer",
+        "1": "JWT"
+      },
+      "ADD": {
+        "TITLE": "新增金鑰",
+        "DESCRIPTION": "選擇金鑰類型及選填的到期日。"
+      },
+      "ADDED": {
+        "TITLE": "金鑰已建立",
+        "DESCRIPTION": "請下載金鑰，關閉此對話方塊後將不再顯示！"
+      },
+      "KEYTYPES": {
+        "1": "JSON"
+      },
+      "DIALOG": {
+        "DELETE_KEY": {
+          "TITLE": "刪除金鑰",
+          "DESCRIPTION": "您要刪除所選金鑰嗎？此動作無法復原。"
+        }
+      }
+    },
+    "PASSWORD": {
+      "TITLE": "密碼",
+      "LABEL": "安全的密碼有助於保護帳號",
+      "DESCRIPTION": "依照下列原則輸入新密碼。",
+      "OLD": "目前密碼",
+      "NEW": "新密碼",
+      "CONFIRM": "確認新密碼",
+      "NEWINITIAL": "密碼",
+      "CONFIRMINITIAL": "確認密碼",
+      "RESET": "重設目前密碼",
+      "SET": "設定新密碼",
+      "RESENDNOTIFICATION": "傳送密碼重設連結",
+      "REQUIRED": "缺少部分必填欄位。",
+      "MINLENGTHERROR": "至少須有 {{value}} 個字元。",
+      "MAXLENGTHERROR": "長度必須少於 {{value}} 個字元。"
+    },
+    "ID": "使用者 ID",
+    "EMAIL": "電子郵件",
+    "PHONE": "電話號碼",
+    "PHONEEMPTY": "尚未設定電話號碼",
+    "PHONEVERIFIED": "電話號碼已驗證。",
+    "EMAILVERIFIED": "電子郵件已驗證",
+    "NOTVERIFIED": "尚未驗證",
+    "PREFERRED_LOGINNAME": "偏好的登入名稱",
+    "ISINITIAL": "使用者尚未啟用。",
+    "LOGINMETHODS": {
+      "TITLE": "聯絡資訊",
+      "DESCRIPTION": "所提供的資訊將用於傳送重要通知，例如密碼重設郵件。",
+      "EMAIL": {
+        "TITLE": "電子郵件",
+        "VALID": "已驗證",
+        "ISVERIFIED": "電子郵件已驗證",
+        "ISVERIFIEDDESC": "若將電子郵件標記為已驗證，系統將不傳送電子郵件驗證要求。",
+        "RESEND": "重新傳送驗證郵件",
+        "EDITTITLE": "變更電子郵件",
+        "EDITDESC": "在下方欄位輸入新電子郵件地址。"
+      },
+      "PHONE": {
+        "TITLE": "電話",
+        "VALID": "已驗證",
+        "RESEND": "重新傳送驗證簡訊",
+        "EDITTITLE": "變更電話號碼",
+        "EDITVALUE": "電話號碼",
+        "EDITDESC": "在下方欄位輸入新電話號碼。",
+        "DELETETITLE": "刪除電話號碼",
+        "DELETEDESC": "您確定要刪除電話號碼嗎",
+        "OTPSMSREMOVALWARNING": "此帳號使用該電話號碼作為第二驗證因素。繼續操作後將無法再使用此方式。"
+      },
+      "RESENDCODE": "重新傳送驗證碼",
+      "ENTERCODE": "驗證",
+      "ENTERCODE_DESC": "驗證碼"
+    },
+    "GRANTS": {
+      "TITLE": "角色指派",
+      "DESCRIPTION": "授予此使用者存取特定專案的權限",
+      "CREATE": {
+        "TITLE": "建立角色指派",
+        "DESCRIPTION": "搜尋組織、專案及對應的專案角色。"
+      },
+      "PROJECTNAME": "專案名稱",
+      "PROJECT-OWNED": "專案",
+      "PROJECT-GRANTED": "已授權專案",
+      "FILTER": {
+        "0": "依使用者篩選",
+        "1": "依網域篩選",
+        "2": "依專案名稱篩選",
+        "3": "依角色名稱篩選"
+      }
+    },
+    "STATE": {
+      "0": "未知",
+      "1": "使用中",
+      "2": "未啟用",
+      "3": "已刪除",
+      "4": "已鎖定",
+      "5": "已暫停",
+      "6": "初始化"
+    },
+    "STATEV2": {
+      "0": "未知",
+      "1": "使用中",
+      "2": "未啟用",
+      "3": "已刪除",
+      "4": "已鎖定",
+      "5": "初始化"
+    },
+    "SEARCH": {
+      "ADDITIONAL": "登入名稱（目前組織）",
+      "ADDITIONAL-EXTERNAL": "登入名稱（外部組織）"
+    },
+    "TARGET": {
+      "SELF": "若您要將角色指派給其他組織的使用者",
+      "EXTERNAL": "若要將角色指派給您組織的使用者",
+      "CLICKHERE": "請點選此處"
+    },
+    "SIGNEDOUT": "您已登出。請點選「登入」按鈕重新登入。",
+    "SIGNEDOUT_BTN": "登入",
+    "EDITACCOUNT": "編輯帳號",
+    "ADDACCOUNT": "使用其他帳號登入",
+    "RESENDINITIALEMAIL": "重新傳送啟用郵件",
+    "RESENDEMAILNOTIFICATION": "重新傳送電子郵件通知",
+    "TOAST": {
+      "CREATED": "已成功建立使用者。",
+      "SAVED": "已成功儲存個人資料。",
+      "USERNAMECHANGED": "已變更使用者名稱。",
+      "EMAILSAVED": "已成功儲存電子郵件地址。",
+      "INITEMAILSENT": "已傳送初始化郵件。",
+      "PHONESAVED": "已成功儲存電話號碼。",
+      "PHONEREMOVED": "已移除電話號碼。",
+      "PHONEVERIFIED": "電話號碼已成功驗證。",
+      "PHONEVERIFICATIONSENT": "已傳送電話號碼驗證碼。",
+      "EMAILVERIFICATIONSENT": "已傳送電子郵件驗證碼。",
+      "OTPREMOVED": "已移除 OTP。",
+      "U2FREMOVED": "已移除驗證因素。",
+      "PASSWORDLESSREMOVED": "已移除通行金鑰。",
+      "INITIALPASSWORDSET": "已設定初始密碼。",
+      "PASSWORDNOTIFICATIONSENT": "已傳送密碼變更通知。",
+      "PASSWORDCHANGED": "已成功變更密碼。",
+      "REACTIVATED": "已重新啟用使用者。",
+      "DEACTIVATED": "已停用使用者。",
+      "SELECTEDREACTIVATED": "已重新啟用所選使用者。",
+      "SELECTEDDEACTIVATED": "已停用所選使用者。",
+      "SELECTEDKEYSDELETED": "已刪除所選金鑰。",
+      "KEYADDED": "已新增金鑰！",
+      "MACHINEADDED": "已建立服務帳號！",
+      "DELETED": "已成功刪除使用者！",
+      "UNLOCKED": "已成功解除使用者鎖定！",
+      "PASSWORDLESSREGISTRATIONSENT": "已成功傳送註冊連結。",
+      "SECRETGENERATED": "已成功產生密鑰！",
+      "SECRETREMOVED": "已成功移除密鑰！"
+    },
+    "MEMBERSHIPS": {
+      "TITLE": "Zitadel 管理員角色",
+      "DESCRIPTION": "這些是使用者的所有管理員角色。您也可以在組織、專案或 IAM 詳細資訊頁面修改這些角色。",
+      "ORGCONTEXT": "您目前看到與所選組織相關的所有組織與專案。",
+      "USERCONTEXT": "您目前看到所有獲授權的組織與專案，包括其他組織。",
+      "CREATIONDATE": "建立日期",
+      "CHANGEDATE": "最後修改時間",
+      "DISPLAYNAME": "顯示名稱",
+      "REMOVE": "移除",
+      "TYPE": "類型",
+      "ORGID": "組織 ID",
+      "UPDATED": "已更新管理員角色。",
+      "NOPERMISSIONTOEDIT": "您缺少編輯角色所需的權限！",
+      "TYPES": {
+        "UNKNOWN": "未知",
+        "ORG": "組織",
+        "PROJECT": "專案",
+        "GRANTEDPROJECT": "已授權專案"
+      }
+    },
+    "PERSONALACCESSTOKEN": {
+      "ID": "ID",
+      "TOKEN": "權杖",
+      "ADD": {
+        "TITLE": "產生新的個人存取權杖",
+        "DESCRIPTION": "設定權杖的自訂到期時間。",
+        "CHOOSEEXPIRY": "選擇到期日",
+        "CHOOSEDATEAFTER": "輸入晚於此日期的有效到期日"
+      },
+      "ADDED": {
+        "TITLE": "個人存取權杖",
+        "DESCRIPTION": "請務必複製個人存取權杖，之後將無法再次查看！"
+      },
+      "DELETE": {
+        "TITLE": "刪除權杖",
+        "DESCRIPTION": "您即將刪除個人存取權杖。確定要繼續嗎？"
+      },
+      "DELETED": "已成功刪除權杖。"
+    }
+  },
+  "LANGUAGES": {
+    "de": "Deutsch",
+    "en": "English",
+    "es": "Español",
+    "fr": "Français",
+    "it": "Italiano",
+    "ja": "日本語",
+    "pl": "Polski",
+    "zh": "简体中文",
+    "bg": "Български",
+    "pt": "Portuguese",
+    "mk": "Македонски",
+    "cs": "Čeština",
+    "ru": "Русский",
+    "nl": "Nederlands",
+    "sv": "Svenska",
+    "id": "Bahasa Indonesia",
+    "hu": "Magyar",
+    "ko": "한국어",
+    "ro": "Română",
+    "tr": "Türkçe",
+    "uk": "Українська",
+    "ar": "العربية",
+    "vi": "Tiếng Việt",
+    "zh-TW": "繁體中文"
+  },
+  "SETTINGS": {
+    "LIST": {
+      "ORGS": "組織",
+      "FEATURESETTINGS": "功能",
+      "LANGUAGES": "語言",
+      "LOGIN": "登入行為與安全性",
+      "LOCKOUT": "帳號鎖定",
+      "AGE": "密碼有效期限",
+      "COMPLEXITY": "密碼複雜度",
+      "NOTIFICATIONS": "通知",
+      "SMTP_PROVIDER": "SMTP 提供者",
+      "SMS_PROVIDER": "簡訊／電話提供者",
+      "NOTIFICATIONS_DESC": "SMTP 與簡訊設定",
+      "MESSAGETEXTS": "訊息文字",
+      "IDP": "身分識別提供者",
+      "VERIFIED_DOMAINS": "組織網域",
+      "DOMAIN": "網域設定",
+      "LOGINTEXTS": "登入介面文字",
+      "BRANDING": "品牌識別",
+      "PRIVACYPOLICY": "外部連結",
+      "OIDC": "OIDC 權杖有效期限與到期",
+      "WEB_KEYS": "OIDC 網頁金鑰",
+      "SECRETS": "密鑰產生器",
+      "SECURITY": "安全性設定",
+      "EVENTS": "事件",
+      "FAILEDEVENTS": "失敗事件",
+      "VIEWS": "檢視",
+      "ACTIONS": "動作",
+      "TARGETS": "目標"
+    },
+    "GROUPS": {
+      "GENERAL": "一般資訊",
+      "NOTIFICATIONS": "通知",
+      "LOGIN": "登入與存取",
+      "DOMAIN": "網域",
+      "TEXTS": "文字與語言",
+      "APPEARANCE": "外觀",
+      "OTHER": "其他",
+      "STORAGE": "儲存",
+      "ACTIONS": "動作"
+    },
+    "BETA": "BETA"
+  },
+  "SETTING": {
+    "LANGUAGES": {
+      "DEFAULT": "預設語言",
+      "ALLOWED": "允許的語言",
+      "NOT_ALLOWED": "不允許的語言",
+      "ALLOW_ALL": "全部允許",
+      "DISALLOW_ALL": "全部不允許",
+      "SETASDEFAULT": "設為預設語言",
+      "DEFAULT_SAVED": "已儲存預設語言",
+      "ALLOWED_SAVED": "已儲存允許的語言",
+      "OPTIONS": {
+        "de": "Deutsch",
+        "en": "English",
+        "es": "Español",
+        "fr": "Français",
+        "it": "Italiano",
+        "ja": "日本語",
+        "pl": "Polski",
+        "zh": "简体中文",
+        "bg": "Български",
+        "pt": "Portuguese",
+        "mk": "Македонски",
+        "cs": "Čeština",
+        "ru": "Русский",
+        "nl": "Nederlands",
+        "sv": "Svenska",
+        "id": "Bahasa Indonesia",
+        "hu": "Magyar",
+        "ko": "한국어",
+        "ro": "Română",
+        "tr": "Türkçe",
+        "uk": "Українська",
+        "ar": "العربية",
+        "vi": "Tiếng Việt",
+        "zh-TW": "繁體中文"
+      }
+    },
+    "SMTP": {
+      "TITLE": "SMTP 提供者",
+      "DESCRIPTION": "說明",
+      "SENDERADDRESS": "寄件者電子郵件地址",
+      "SENDERNAME": "寄件者名稱",
+      "REPLYTOADDRESS": "回覆地址",
+      "HOSTANDPORT": "主機與連接埠",
+      "USER": "使用者",
+      "PASSWORD": "密碼",
+      "SETPASSWORD": "設定 SMTP 密碼",
+      "PASSWORDSET": "已成功設定 SMTP 密碼。",
+      "TLS": "傳輸層安全性（TLS）",
+      "SAVED": "已成功儲存！",
+      "NOCHANGES": "沒有變更！",
+      "REQUIREDWARN": "若要從您的網域傳送通知，必須輸入 SMTP 資訊。"
+    },
+    "SMS": {
+      "PROVIDERS": "提供者",
+      "PROVIDER": "簡訊提供者",
+      "ADDPROVIDER": "新增簡訊提供者",
+      "ADDPROVIDERDESCRIPTION": "選擇可用的提供者並輸入必要資料。",
+      "REMOVEPROVIDER": "移除提供者",
+      "REMOVEPROVIDER_DESC": "您即將刪除提供者。要繼續嗎？",
+      "SMSPROVIDERSTATE": {
+        "0": "未指定",
+        "1": "使用中",
+        "2": "未啟用"
+      },
+      "ACTIVATED": "已啟用提供者。",
+      "DEACTIVATED": "已停用提供者。",
+      "TWILIO": {
+        "SID": "SID",
+        "TOKEN": "權杖",
+        "SENDERNUMBER": "發送者號碼",
+        "VERIFYSERVICESID": "驗證服務 SID",
+        "VERIFYSERVICESID_DESCRIPTION": "設定驗證服務 SID 後，可使用 Twilio Verify 服務取代訊息服務，以驗證電話號碼及簡訊 OTP。",
+        "ADDED": "已成功新增 Twilio。",
+        "UPDATED": "已成功更新 Twilio。",
+        "REMOVED": "已移除 Twilio",
+        "CHANGETOKEN": "變更權杖",
+        "SETTOKEN": "設定權杖",
+        "TOKENSET": "已成功設定權杖。"
+      }
+    },
+    "SECRETS": {
+      "TYPES": "密鑰類型",
+      "TYPE": {
+        "1": "初始化郵件",
+        "2": "驗證電子郵件",
+        "3": "驗證電話號碼",
+        "4": "重設密碼",
+        "5": "初始化通行金鑰",
+        "6": "應用程式密鑰",
+        "7": "簡訊 OTP",
+        "8": "電子郵件 OTP",
+        "9": "邀請碼"
+      },
+      "EXPIRY": "有效期限（分鐘）",
+      "INCLUDEDIGITS": "包含數字",
+      "INCLUDESYMBOLS": "包含符號",
+      "INCLUDELOWERLETTERS": "包含小寫字母",
+      "INCLUDEUPPERLETTERS": "包含大寫字母",
+      "LENGTH": "長度",
+      "UPDATED": "已更新設定。"
+    },
+    "SECURITY": {
+      "IFRAMETITLE": "iFrame",
+      "IFRAMEDESCRIPTION": "此設定會設定 CSP，允許指定網域嵌入框架。請注意，啟用 iFrame 可能會增加點擊劫持攻擊的風險。",
+      "IFRAMEENABLED": "允許 iFrame",
+      "ALLOWEDORIGINS": "允許的 URL",
+      "IMPERSONATIONTITLE": "身分模擬",
+      "IMPERSONATIONENABLED": "允許身分模擬",
+      "IMPERSONATIONDESCRIPTION": "此設定允許使用身分模擬功能。請注意，執行身分模擬的人員也必須獲指派適當的 `*_IMPERSONATOR` 角色。"
+    },
+    "FEATURES": {
+      "LOGINDEFAULTORG": "預設登入組織",
+      "LOGINDEFAULTORG_DESCRIPTION": "若未設定組織內容，登入介面將使用預設組織的設定，而非執行個體設定。",
+      "USERSCHEMA": "使用者結構描述",
+      "USERSCHEMA_DESCRIPTION": "使用者結構描述可管理使用者資料結構。啟用此選項後，即可使用新的 API 及其功能。",
+      "ACTIONS": "動作",
+      "ACTIONS_DESCRIPTION": "Actions v2 可管理資料執行與目標。啟用此選項後，即可使用新的 API 及其功能。",
+      "OIDCSINGLEV1SESSIONTERMINATION": "終止單一 OIDC V1 工作階段",
+      "OIDCSINGLEV1SESSIONTERMINATION_DESCRIPTION": "啟用此選項後，可在 end_session 端點提供含有 `sid` 宣告的 id_token 作為 id_token_hint，從登入介面終止單一工作階段。請注意，目前登入介面會終止相同使用者代理程式（瀏覽器）的所有工作階段。透過 Session API 管理的工作階段已支援個別終止。",
+      "DEBUGOIDCPARENTERROR": "偵錯 OIDC 上層錯誤",
+      "DEBUGOIDCPARENTERROR_DESCRIPTION": "啟用此選項後，OIDC 上層錯誤將記錄於主控台。",
+      "PERMISSIONCHECKV2": "權限檢查 V2",
+      "PERMISSIONCHECKV2_DESCRIPTION": "啟用此選項後，即可使用新的 API 及其功能。",
+      "STATES": {
+        "INHERITED": "繼承",
+        "ENABLED": "已啟用",
+        "DISABLED": "已停用"
+      },
+      "INHERITED_DESCRIPTION": "此操作會將值設為系統預設值。",
+      "INHERITEDINDICATOR_DESCRIPTION": {
+        "ENABLED": "繼承「已啟用」",
+        "DISABLED": "繼承「已停用」"
+      },
+      "RESET": "全部設為繼承",
+      "CONSOLEUSEV2USERAPI": "在管理主控台使用 V2 API 建立使用者",
+      "CONSOLEUSEV2USERAPI_DESCRIPTION": "啟用此選項後，管理主控台將使用 User API V2 建立新使用者。使用 V2 API 時，新使用者不會從初始化狀態開始。",
+      "LOGINV2": "Login V2",
+      "LOGINV2_DESCRIPTION": "啟用此選項將啟動以 TypeScript 為基礎的新登入介面，提供更佳的安全性、效能及自訂能力。",
+      "LOGINV2_BASEURI": "基礎 URI",
+      "ENABLERELATIONALTABLES": "關聯式資料表",
+      "ENABLERELATIONALTABLES_DESCRIPTION": "啟用後將使用關聯式資料表取代 projection 儲存資料。目前此開關尚無作用。"
+    },
+    "DIALOG": {
+      "RESET": {
+        "DEFAULTTITLE": "重設設定",
+        "DEFAULTDESCRIPTION": "您即將將設定重設為執行個體的預設值。確定要繼續嗎？",
+        "LOGINPOLICY_DESCRIPTION": "警告：若繼續，身分識別提供者設定也會重設為執行個體的設定。"
+      }
+    }
+  },
+  "ERRORS": {
+    "REQUIRED": "請填寫此欄位。",
+    "ATLEASTONE": "請至少提供一個值。",
+    "TOKENINVALID": {
+      "TITLE": "您的授權權杖已過期。",
+      "DESCRIPTION": "點選下方按鈕重新登入。"
+    },
+    "EXHAUSTED": {
+      "TITLE": "您的執行個體已被封鎖。",
+      "DESCRIPTION": "請聯絡您的 Zitadel 執行個體管理員更新訂閱。"
+    },
+    "INVALID_FORMAT": "格式無效。",
+    "NOTANEMAIL": "輸入的值不是電子郵件地址。",
+    "MINLENGTH": "至少須有 {{requiredLength}} 個字元。",
+    "MAXLENGTH": "長度必須少於 {{requiredLength}} 個字元。",
+    "UPPERCASEMISSING": "必須包含大寫字母。",
+    "LOWERCASEMISSING": "必須包含小寫字母。",
+    "SYMBOLERROR": "必須包含符號或標點符號。",
+    "NUMBERERROR": "必須包含數字。",
+    "PWNOTEQUAL": "輸入的密碼不相符。",
+    "PHONE": "電話號碼必須以 + 開頭。"
+  },
+  "METADATA": {
+    "TITLE": "中繼資料",
+    "KEY": "鍵",
+    "VALUE": "值",
+    "ADD": "新增項目",
+    "SAVE": "儲存",
+    "EMPTY": "沒有中繼資料",
+    "SETSUCCESS": "已成功儲存項目",
+    "REMOVESUCCESS": "已成功刪除項目"
+  },
+  "CHANGES": {
+    "LISTTITLE": "最近變更",
+    "BOTTOM": "您已到達清單底部。",
+    "LOADMORE": "載入更多",
+    "ORG": {
+      "TITLE": "活動",
+      "DESCRIPTION": "您可在此查看造成組織變更的最新事件。"
+    },
+    "PROJECT": {
+      "TITLE": "活動",
+      "DESCRIPTION": "您可在此查看造成專案變更的最新事件。"
+    },
+    "USER": {
+      "TITLE": "活動",
+      "DESCRIPTION": "您可在此查看造成使用者變更的最新事件。"
+    }
+  },
+  "DESCRIPTIONS": {
+    "METADATA_TITLE": "中繼資料",
+    "HOME": {
+      "MORE_SHORTCUTS": {
+        "DOCS": {
+          "TITLE": "文件",
+          "DESCRIPTION": "探索 Zitadel 知識庫，熟悉核心概念與理念。瞭解 Zitadel 的運作方式及使用方法。"
+        },
+        "GET_STARTED": {
+          "TITLE": "開始使用",
+          "DESCRIPTION": "依照快速入門的逐步指南，立即開始建置。"
+        },
+        "EXAMPLES": {
+          "TITLE": "範例與軟體開發套件",
+          "DESCRIPTION": "瀏覽範例及 SDK，搭配您偏好的程式語言與工具使用 Zitadel。"
+        }
+      },
+      "TITLE": "開始使用 Zitadel",
+      "NEXT": {
+        "TITLE": "您的後續步驟",
+        "CREATE_PROJECT": {
+          "TITLE": "建立專案",
+          "DESCRIPTION": "新增專案並定義其角色及角色指派。"
+        },
+        "DESCRIPTION": "完成下列步驟以保護您的應用程式。"
+      }
+    },
+    "ORG": {
+      "TITLE": "組織",
+      "DESCRIPTION": "組織包含使用者、含應用程式的專案、身分識別提供者及公司品牌等設定。若要跨多個組織共用設定，請設定預設值。",
+      "METADATA": "為組織新增自訂屬性，例如地點或其他系統中的識別碼。您可在動作中使用這些資訊。"
+    },
+    "PROJECTS": {
+      "TITLE": "專案",
+      "GRANTED": {
+        "TITLE": "已授權專案",
+        "DESCRIPTION": "這些是其他組織授權給您的專案。透過已授權專案，您可讓自己的使用者存取其他組織的應用程式。"
+      },
+      "OWNED": {
+        "TITLE": "自有專案",
+        "DESCRIPTION": "這些是您擁有的專案。您可管理其設定、角色指派及應用程式。"
+      },
+      "DESCRIPTION": "專案包含一或多個用於驗證使用者的應用程式。例如，一個專案可包含三個應用程式：網頁前端、行動應用程式及後端服務。您也可透過專案授權使用者。若要讓其他組織的使用者登入您的應用程式，請授予其專案存取權限。<br/><br/>若找不到專案，請聯絡專案擁有者或具備相應權限的人員，以取得存取權限。"
+    },
+    "USERS": {
+      "TITLE": "使用者",
+      "HUMANS": {
+        "TITLE": "使用者",
+        "DESCRIPTION": "使用者透過登入提示，在瀏覽器工作階段進行互動式驗證。",
+        "METADATA": "為使用者新增自訂屬性，例如部門。您可在動作中使用此資訊。"
+      },
+      "MACHINES": {
+        "TITLE": "服務帳號",
+        "DESCRIPTION": "服務帳號使用私密金鑰簽署的 JWT Bearer 權杖進行非互動式驗證，也可使用個人存取權杖。",
+        "METADATA": "為帳號新增自訂屬性，例如驗證系統。您可在動作中使用此資訊。"
+      },
+      "DESCRIPTION": "使用者是可存取應用程式的人員或服務帳號。",
+      "SELF": {
+        "METADATA": "為您的使用者新增自訂屬性，例如部門。您可在組織的動作中使用此資訊。"
+      }
+    },
+    "ROLE_ASSIGNMENTS": {
+      "TITLE": "角色指派",
+      "DESCRIPTION": "角色指派定義使用者對專案的存取權限。您可授予使用者專案存取權限，並定義其在專案中的角色。"
+    },
+    "ACTIONS": {
+      "TITLE": "動作",
+      "DESCRIPTION": "在使用者於 Zitadel 驗證時發生的事件上執行自訂程式碼。自動化程序、擴充使用者中繼資料與權杖，或通知外部系統。",
+      "SCRIPTS": {
+        "TITLE": "指令碼",
+        "DESCRIPTION": "撰寫一次 JavaScript 程式碼，即可在多個流程中觸發。"
+      },
+      "FLOWS": {
+        "TITLE": "流程",
+        "DESCRIPTION": "選擇驗證流程，並在此流程的特定事件觸發您的動作。"
+      },
+      "ACTIONSTWO_NOTE": "新版且經改良的 Actions V2 現已推出。目前版本仍可存取，但未來開發將著重新版，並最終取代目前版本。"
+    },
+    "SETTINGS": {
+      "IDPS": {
+        "TITLE": "身分識別提供者",
+        "DESCRIPTION": "建立並啟用外部身分識別提供者。選擇知名提供者，或設定任何相容 OIDC、OAuth 或 SAML 的提供者。您也可透過設定 JWT 身分識別提供者，將現有 JWT 權杖用作聯合身分。",
+        "NEXT": "下一步？",
+        "SAML": {
+          "TITLE": "設定 SAML 身分識別提供者",
+          "DESCRIPTION": "Zitadel 已完成設定，接下來需設定 SAML 身分識別提供者。多數提供者允許上傳完整的 Zitadel XML 中繼資料，其他提供者則要求個別 URL，例如實體 ID（中繼資料 URL）、Assertion Consumer Service（ACS）URL 或單一登出 URL。"
+        },
+        "CALLBACK": {
+          "TITLE": "設定 {{ provider }} 身分識別提供者",
+          "DESCRIPTION": "設定 Zitadel 前，請將此 URL 提供給身分識別提供者，讓瀏覽器能在驗證後重新導向 Zitadel。"
+        },
+        "JWT": {
+          "TITLE": "將 JWT 用作聯合身分",
+          "DESCRIPTION": "JWT 身分識別提供者可讓您將現有 JWT 權杖用作聯合身分。若您已有 JWT 簽發者，此功能相當實用。透過 JWT IdP，可即時使用 JWT 在 Zitadel 建立及更新使用者。"
+        },
+        "LDAP": {
+          "TITLE": "設定 Zitadel 連線至 LDAP 身分識別提供者",
+          "DESCRIPTION": "提供 LDAP 伺服器連線資訊，並設定 LDAP 屬性與 Zitadel 屬性的對應。"
+        },
+        "AUTOFILL": {
+          "TITLE": "自動填入使用者資料",
+          "DESCRIPTION": "使用動作改善使用者體驗。您可利用身分識別提供者的值預先填入 Zitadel 註冊表單。"
+        },
+        "ACTIVATE": {
+          "TITLE": "啟用 IdP",
+          "DESCRIPTION": "您的 IdP 尚未啟用。請啟用以允許使用者登入。"
+        }
+      },
+      "BRANDING": {
+        "TITLE": "品牌識別",
+        "DESCRIPTION": "自訂登入表單的外觀與操作體驗。完成後請記得套用設定。"
+      },
+      "IAM_EVENTS": {
+        "TITLE": "事件",
+        "DESCRIPTION": "此頁顯示執行個體稽核軌跡保留範圍內的所有狀態變更。可依時間範圍篩選以偵錯，或依彙總物件篩選以進行稽核。"
+      },
+      "IAM_FAILED_EVENTS": {
+        "TITLE": "失敗事件",
+        "DESCRIPTION": "此頁顯示執行個體中的所有失敗事件。若 Zitadel 運作不如預期，請先檢查此清單。"
+      },
+      "IAM_VIEWS": {
+        "TITLE": "檢視",
+        "DESCRIPTION": "此頁顯示所有資料庫檢視及其最近處理事件的時間。若資料缺漏，請確認檢視是否為最新狀態。"
+      },
+      "LANGUAGES": {
+        "TITLE": "語言",
+        "DESCRIPTION": "限制登入表單與通知訊息的翻譯語言。若要停用部分語言，請將其拖曳至不允許的語言區域。您可指定一種允許的語言作為預設語言。若使用者偏好的語言不被允許，則使用預設語言。"
+      },
+      "MESSAGE_TEXTS": {
+        "TITLE": "訊息文字",
+        "DESCRIPTION": "自訂通知電子郵件或簡訊文字。若要停用部分語言，請在執行個體的語言設定中限制。",
+        "TYPE_DESCRIPTIONS": {
+          "DC": "為組織認領網域時，登入名稱未使用該網域的使用者將收到提示，要求變更登入名稱以符合已認領網域。",
+          "INIT": "建立使用者時，其將收到包含密碼設定連結的電子郵件。",
+          "PC": "使用者變更密碼時，若已在通知設定啟用此功能，其將收到變更通知。",
+          "PL": "使用者新增通行金鑰驗證方式時，必須點選電子郵件中的連結以啟用。",
+          "PR": "使用者重設密碼時，將收到包含新密碼設定連結的電子郵件。",
+          "VE": "使用者變更電子郵件地址時，將收到包含驗證新地址連結的電子郵件。",
+          "VP": "使用者變更電話號碼時，將收到含有驗證新號碼之驗證碼的簡訊。",
+          "VEO": "使用者新增電子郵件 OTP 方式時，須輸入傳送至電子郵件地址的驗證碼以啟用。",
+          "VSO": "使用者新增簡訊 OTP 方式時，須輸入傳送至電話號碼的驗證碼以啟用。",
+          "IU": "建立使用者邀請碼時，使用者將收到含驗證方式設定連結的電子郵件。"
+        }
+      },
+      "LOGIN_TEXTS": {
+        "TITLE": "登入介面文字",
+        "DESCRIPTION": "自訂登入表單文字。若文字留空，提示文字將顯示預設值。若要停用部分語言，請在執行個體的語言設定中限制。"
+      },
+      "OIDC": {
+        "ID_TOKEN": {
+          "TITLE": "ID 權杖",
+          "DESCRIPTION": "ID 權杖是包含使用者宣告的 JSON Web Token（JWT）。ID 權杖的有效期限不應超過存取權杖。"
+        },
+        "REFRESH_TOKEN": {
+          "TITLE": "更新權杖",
+          "DESCRIPTION": "更新權杖用於取得新的存取權杖，是更新存取權杖的長期權杖。更新權杖到期後，使用者必須手動重新驗證。"
+        },
+        "TITLE": "OpenID Connect 設定",
+        "DESCRIPTION": "設定 OIDC 權杖有效期限。較短期限可提升使用者安全性，較長期限則可提升便利性。",
+        "LABEL_HOURS": "最長有效期限（小時）",
+        "LABEL_DAYS": "最長有效期限（天）",
+        "ACCESS_TOKEN": {
+          "TITLE": "存取權杖",
+          "DESCRIPTION": "存取權杖用於驗證使用者，是存取使用者資料的短期權杖。使用較短有效期限以降低未經授權存取的風險。存取權杖可透過更新權杖自動更新。"
+        },
+        "REFRESH_TOKEN_IDLE": {
+          "TITLE": "更新權杖閒置期限",
+          "DESCRIPTION": "更新權杖閒置期限是更新權杖可保持未使用狀態的最長時間。"
+        }
+      },
+      "PW_COMPLEXITY": {
+        "TITLE": "密碼複雜度",
+        "DESCRIPTION": "透過定義複雜度規則，確保使用者使用高強度密碼。"
+      },
+      "INSTANCE": {
+        "TITLE": "執行個體設定",
+        "DESCRIPTION": "所有組織的預設設定。具備適當權限時，可在組織設定中覆寫其中部分設定。"
+      },
+      "ORG": {
+        "TITLE": "組織設定",
+        "DESCRIPTION": "自訂您組織的設定。"
+      },
+      "FEATURES": {
+        "TITLE": "功能設定",
+        "DESCRIPTION": "為您的執行個體解鎖功能。"
+      },
+      "PRIVACY_POLICY": {
+        "TITLE": "外部連結",
+        "DESCRIPTION": "引導使用者前往登入頁面顯示的自訂外部資源。使用者註冊前必須接受服務條款及隱私權政策。變更文件連結，或設為空字串以隱藏管理主控台的文件按鈕。可在管理主控台新增自訂外部連結及其文字，或將兩者留空以隱藏該按鈕。"
+      },
+      "SMTP_PROVIDER": {
+        "TITLE": "SMTP 設定",
+        "DESCRIPTION": "設定 SMTP 伺服器，讓寄件者地址使用使用者熟悉且信任的網域。"
+      },
+      "SMS_PROVIDER": {
+        "TITLE": "簡訊設定",
+        "DESCRIPTION": "若要解鎖 Zitadel 的所有功能，請設定 Twilio 以傳送簡訊給使用者。"
+      },
+      "SECRET_GENERATORS": {
+        "TITLE": "密鑰產生器",
+        "DESCRIPTION": "設定密鑰的複雜度及有效期限。較高的複雜度與有效期限可提升安全性，較低則可改善解密效能。"
+      },
+      "SECURITY": {
+        "TITLE": "安全性設定",
+        "DESCRIPTION": "啟用可能影響安全性的 Zitadel 功能。變更設定前，請務必瞭解相關影響。"
+      },
+      "WEB_KEYS": {
+        "DESCRIPTION": "管理 OIDC 網頁金鑰，以安全簽署及驗證 Zitadel 執行個體的權杖。",
+        "TABLE": {
+          "TITLE": "使用中及未來的網頁金鑰",
+          "DESCRIPTION": "目前使用中及即將使用的網頁金鑰。啟用新金鑰將停用目前的金鑰。",
+          "NOTE": "注意：OIDC JWKs 端點傳回可快取的回應（預設 5 分鐘）。避免過早啟用金鑰，因為快取及應用程式可能尚未取得該金鑰。",
+          "ACTIVATE": "啟用下一個網頁金鑰",
+          "ACTIVE": "目前使用中",
+          "NEXT": "佇列中的下一個",
+          "FUTURE": "未來",
+          "WARNING": "網頁金鑰建立未滿 5 分鐘"
+        },
+        "CREATE": {
+          "TITLE": "建立新的網頁金鑰",
+          "DESCRIPTION": "建立新的網頁金鑰會將其加入清單。Zitadel 預設使用 RSA2048 金鑰與 SHA256 雜湊演算法。",
+          "KEY_TYPE": "金鑰類型",
+          "BITS": "位元數",
+          "HASHER": "雜湊演算法",
+          "CURVE": "曲線"
+        },
+        "PREVIOUS_TABLE": {
+          "TITLE": "先前的網頁金鑰",
+          "DESCRIPTION": "這些是先前使用且已停用的網頁金鑰。",
+          "DEACTIVATED_ON": "停用時間"
+        }
+      },
+      "DOMAINS": {
+        "TITLE": "網域設定",
+        "DESCRIPTION": "定義網域限制並設定登入名稱格式。",
+        "REQUIRE_VERIFICATION": {
+          "TITLE": "要求驗證自訂網域",
+          "DESCRIPTION": "啟用後，組織網域必須先經驗證，才能用於網域探索或使用者名稱後綴。"
+        },
+        "LOGIN_NAME_PATTERN": {
+          "TITLE": "登入名稱格式",
+          "DESCRIPTION": "控制使用者登入名稱的格式。使用者輸入登入名稱時，Zitadel 即會選擇其組織。因此登入名稱必須在所有組織中皆為唯一。若使用者在多個網域擁有帳號，可將組織網域附加至登入名稱作為後綴，以確保唯一性。"
+        },
+        "DOMAIN_VERIFICATION": {
+          "TITLE": "網域驗證",
+          "DESCRIPTION": "僅允許組織使用其實際控制的網域。啟用後，組織網域須定期透過 DNS 或 HTTP 驗證挑戰確認，才能使用。此安全功能可防止網域劫持。"
+        },
+        "SMTP_SENDER_ADDRESS": {
+          "TITLE": "SMTP 寄件者地址",
+          "DESCRIPTION": "僅允許符合任一執行個體網域的 SMTP 寄件者地址。"
+        }
+      },
+      "LOGIN": {
+        "LIFETIMES": {
+          "TITLE": "登入有效期限",
+          "DESCRIPTION": "縮短部分登入相關的最長有效期限，以強化安全性。",
+          "LABEL": "最長有效期限（小時）",
+          "PW_CHECK": {
+            "TITLE": "密碼檢查",
+            "DESCRIPTION": "使用者必須在此期限後以密碼重新驗證。"
+          },
+          "EXT_LOGIN_CHECK": {
+            "TITLE": "外部登入檢查",
+            "DESCRIPTION": "在這些期限後，使用者將被重新導向外部身分識別提供者。"
+          },
+          "MULTI_FACTOR_INIT": {
+            "TITLE": "多因素驗證初始化檢查",
+            "DESCRIPTION": "若尚未設定第二因素或多因素驗證，使用者會在這些期限後收到設定提示。將期限設為 0 可停用此提示。"
+          },
+          "SECOND_FACTOR_CHECK": {
+            "TITLE": "第二驗證因素檢查",
+            "DESCRIPTION": "使用者必須依這些時間間隔重新驗證第二因素。"
+          },
+          "MULTI_FACTOR_CHECK": {
+            "TITLE": "多因素驗證檢查",
+            "DESCRIPTION": "使用者必須依這些時間間隔重新進行多因素驗證。"
+          }
+        },
+        "FORM": {
+          "TITLE": "登入表單",
+          "DESCRIPTION": "自訂登入表單。",
+          "LOCAL_AUTHENTICATION_ALLOWED": {
+            "TITLE": "允許本機驗證",
+            "DESCRIPTION": "允許使用者以使用者名稱與密碼，或通行金鑰驗證登入。若停用，使用者只能透過外部身分識別提供者登入。"
+          },
+          "USER_REGISTRATION_ALLOWED": {
+            "TITLE": "允許使用者註冊",
+            "DESCRIPTION": "允許匿名使用者建立帳號。"
+          },
+          "ORG_REGISTRATION_ALLOWED": {
+            "TITLE": "允許組織註冊",
+            "DESCRIPTION": "允許匿名使用者建立組織。"
+          },
+          "EXTERNAL_LOGIN_ALLOWED": {
+            "TITLE": "允許外部登入",
+            "DESCRIPTION": "允許使用者透過外部身分識別提供者登入，而非使用 Zitadel 使用者帳號。"
+          },
+          "HIDE_PASSWORD_RESET": {
+            "TITLE": "隱藏密碼重設",
+            "DESCRIPTION": "不允許使用者重設密碼。"
+          },
+          "DOMAIN_DISCOVERY_ALLOWED": {
+            "TITLE": "允許網域探索",
+            "DESCRIPTION": "依據使用者登入名稱的網域尋找其組織，例如電子郵件地址的網域。"
+          },
+          "IGNORE_UNKNOWN_USERNAMES": {
+            "TITLE": "忽略未知使用者名稱",
+            "DESCRIPTION": "啟用後，若使用者名稱未知，登入表單不會顯示錯誤訊息。這有助於防止猜測使用者名稱。"
+          },
+          "DISABLE_EMAIL_LOGIN": {
+            "TITLE": "停用電子郵件登入",
+            "DESCRIPTION": "啟用後，使用者無法使用電子郵件地址登入。請注意，若停用此選項，使用者的電子郵件地址必須在所有組織中皆為唯一，才能登入。"
+          },
+          "DISABLE_PHONE_LOGIN": {
+            "TITLE": "停用電話號碼登入",
+            "DESCRIPTION": "啟用後，使用者無法使用電話號碼登入。請注意，若停用此選項，使用者的電話號碼必須在所有組織中皆為唯一，才能登入。"
+          }
+        }
+      }
+    }
+  },
+  "HOME": {
+    "SHORTCUTS": {
+      "PROJECTS": "專案",
+      "SHORTCUTS": "捷徑",
+      "SETTINGS": "可用捷徑",
+      "REORDER": "按住並拖曳方塊以移動",
+      "ADD": "按住並拖曳方塊以新增"
+    },
+    "WELCOME": "開始使用 Zitadel",
+    "DISCLAIMER": "Zitadel 以保密且安全的方式處理您的資料。",
+    "DISCLAIMERLINK": "更多資訊",
+    "DOCUMENTATION": {
+      "DESCRIPTION": "快速開始使用 Zitadel。"
+    },
+    "GETSTARTED": {
+      "DESCRIPTION": "快速開始使用 Zitadel。"
+    },
+    "QUICKSTARTS": {
+      "LABEL": "初始步驟",
+      "DESCRIPTION": "快速開始使用 Zitadel。"
+    }
+  },
+  "ACTIONS": {
+    "ACTIONS": "動作",
+    "FILTER": "篩選",
+    "SAVE": "儲存",
+    "CREATE": "建立",
+    "REMOVE": "移除",
+    "VERIFY": "驗證",
+    "REACTIVATE": "重新啟用",
+    "ACTIVATE": "啟用",
+    "DEACTIVATE": "停用",
+    "PREVIOUS": "上一頁",
+    "NEXT": "下一頁",
+    "RENAME": "重新命名",
+    "NEW": "新增",
+    "CLEAR": "清除",
+    "DELETE": "刪除",
+    "LOGIN": "登入",
+    "SETUP": "設定",
+    "SET": "設定",
+    "COPY": "複製到剪貼簿",
+    "COPIED": "已複製到剪貼簿。",
+    "RESET": "重設",
+    "RESETDEFAULT": "重設為預設值",
+    "RESETTO": "重設為：",
+    "RESETCURRENT": "重設為目前值",
+    "SHOW": "顯示",
+    "HIDE": "隱藏",
+    "SAVENOW": "立即儲存",
+    "ADD": "新增",
+    "CONTINUE": "繼續",
+    "CONTINUEWITH": "使用 {{value}} 繼續",
+    "BACK": "返回",
+    "CLOSE": "關閉",
+    "CANCEL": "取消",
+    "INFO": "資訊",
+    "OK": "確定",
+    "SELECT": "選擇",
+    "VIEW": "顯示",
+    "SELECTIONDELETE": "刪除選取項目",
+    "FINISH": "完成",
+    "FINISHED": "關閉",
+    "CHANGE": "變更",
+    "REFRESH": "重新整理",
+    "EDIT": "編輯",
+    "PIN": "釘選／取消釘選",
+    "CONFIGURE": "設定",
+    "SEND": "傳送",
+    "NEWVALUE": "新值",
+    "RESTORE": "還原",
+    "CONTINUEWITHOUTSAVE": "不儲存並繼續",
+    "OF": "共",
+    "MORE": "更多",
+    "STEP": "步驟",
+    "TEST": "測試",
+    "UNSAVEDCHANGES": "未儲存的變更",
+    "UNSAVED": {
+      "DIALOG": {
+        "DESCRIPTION": "您確定要捨棄此新動作嗎？此動作將遺失。",
+        "CANCEL": "取消",
+        "DISCARD": "捨棄"
+      }
+    },
+    "TABLE": {
+      "SHOWUSER": "顯示使用者 {{value}}"
+    },
+    "DOWNLOAD": "下載",
+    "APPLY": "套用"
+  },
+  "ACTIONSTWO": {
+    "EXECUTION": {
+      "TITLE": "動作",
+      "TYPES": {
+        "event": "事件",
+        "request": "要求",
+        "response": "回應",
+        "function": "函式"
+      },
+      "DIALOG": {
+        "TYPE": {
+          "EVENTS": {
+            "TITLE": "事件",
+            "DESCRIPTION": "Zitadel 內發生的事件，例如使用者建立帳號或成功登入。"
+          },
+          "DESCRIPTION": "選擇此動作的執行時機",
+          "REQUEST": {
+            "TITLE": "要求",
+            "DESCRIPTION": "Zitadel 內發生的要求，例如登入要求呼叫。"
+          },
+          "RESPONSE": {
+            "TITLE": "回應",
+            "DESCRIPTION": "Zitadel 內要求的回應，例如取得使用者資料時傳回的回應。"
+          },
+          "FUNCTIONS": {
+            "TITLE": "函式",
+            "DESCRIPTION": "可在 Zitadel 內呼叫的函式，例如傳送電子郵件或建立使用者。"
+          }
+        },
+        "CONDITION": {
+          "ALL": {
+            "TITLE": "全部",
+            "DESCRIPTION": "若要在每個要求執行動作，請選取此項"
+          },
+          "REQ_RESP_DESCRIPTION": "選擇將此動作套用至所有要求、特定服務（例如使用者管理）或單一要求（例如建立使用者）。",
+          "ALL_EVENTS": "若要在每個事件執行動作，請選取此項",
+          "SELECT_SERVICE": {
+            "TITLE": "選擇服務",
+            "DESCRIPTION": "為您的動作選擇 Zitadel 服務。"
+          },
+          "SELECT_METHOD": {
+            "TITLE": "選擇方法",
+            "DESCRIPTION": "若僅要針對特定要求執行，請在此選擇",
+            "NOTE": "若未選擇方法，動作將在所選服務的每個要求執行。"
+          },
+          "FUNCTIONNAME": {
+            "TITLE": "函式名稱",
+            "DESCRIPTION": "選擇要執行的函式"
+          },
+          "SELECT_GROUP": {
+            "TITLE": "設定群組",
+            "DESCRIPTION": "若僅要針對一組事件執行，請在此設定群組"
+          },
+          "SELECT_EVENT": {
+            "TITLE": "選擇事件",
+            "DESCRIPTION": "若僅要針對特定事件執行，請在此指定"
+          }
+        },
+        "CREATE_TITLE": "建立動作",
+        "UPDATE_TITLE": "更新動作",
+        "TARGET": {
+          "DESCRIPTION": "您可選擇執行一個目標，或使用與其他目標相同的條件執行。",
+          "TARGET": {
+            "DESCRIPTION": "此動作要執行的目標"
+          },
+          "CONDITIONS": {
+            "DESCRIPTION": "執行條件"
+          }
+        }
+      },
+      "TABLE": {
+        "TYPE": "類型",
+        "CREATIONDATE": "建立日期",
+        "CONDITION": "條件",
+        "TARGET": "目標"
+      },
+      "DESCRIPTION": "Actions 可讓您執行自訂程式碼以回應 API 要求、事件或特定函式，用於擴充 Zitadel、自動化工作流程及整合其他系統。"
+    },
+    "TARGET": {
+      "TITLE": "目標",
+      "CREATE": {
+        "NAME": "名稱",
+        "TYPE": "類型",
+        "PAYLOAD_TYPES": {
+          "UNSPECIFIED": "未指定",
+          "JSON": "JSON",
+          "JWT": "JSON Web Token (JWT)",
+          "JWE": "加密 JSON Web Token（JWE）"
+        },
+        "TITLE": "建立您的目標",
+        "DESCRIPTION": "在 Zitadel 外部建立自己的目標",
+        "NAME_DESCRIPTION": "為目標指定清楚且具描述性的名稱，以利日後識別",
+        "TYPES": {
+          "restWebhook": "REST Webhook",
+          "restCall": "REST 呼叫",
+          "restAsync": "REST 非同步"
+        },
+        "TYPES_DESCRIPTION": "Webhook：呼叫會處理狀態碼，但不使用回應。\nCall：呼叫會處理狀態碼與回應。\nAsync：呼叫不處理狀態碼或回應，但可與其他目標並行呼叫。",
+        "PAYLOAD_TYPE": "承載資料類型",
+        "PAYLOAD_TYPE_DESCRIPTION": "JSON：標準 JSON 承載資料，附帶供驗證使用的簽章標頭。\nJWT：承載資料以已簽署的 JWT 傳送，驗證使用 JWT 簽章。\nJWE：進一步加密 JWT，以防止未經授權存取承載資料。",
+        "ENDPOINT": "端點",
+        "ENDPOINT_DESCRIPTION": "輸入託管程式碼的端點，並確保我們的系統可存取！",
+        "TIMEOUT": "逾時時間",
+        "TIMEOUT_DESCRIPTION": "設定目標回應的最長時間，超時後系統將停止要求。",
+        "INTERRUPT_ON_ERROR": "發生錯誤時中止",
+        "INTERRUPT_ON_ERROR_DESCRIPTION": "目標傳回錯誤時停止所有執行",
+        "INTERRUPT_ON_ERROR_WARNING": "注意：「發生錯誤時中止」會在失敗時停止作業，可能導致無法存取帳號。請先停用此選項進行測試，以避免阻擋登入或帳號建立。",
+        "AWAIT_RESPONSE": "等待回應",
+        "AWAIT_RESPONSE_DESCRIPTION": "系統會先等待回應，再執行其他作業。適合單一動作使用多個目標的情況。"
+      },
+      "TABLE": {
+        "NAME": "名稱",
+        "CREATIONDATE": "建立日期",
+        "ENDPOINT": "端點",
+        "REORDER": "重新排序"
+      },
+      "DESCRIPTION": "目標是動作要執行之程式碼的目的地。請在此建立目標並新增至動作。"
+    },
+    "BETA_NOTE": "您目前使用新版 Actions V2，其仍處於測試階段。舊版 V1 仍可使用，但未來將停止支援。歡迎回報問題或提供意見。"
+  },
+  "FILTER": {
+    "TITLE": "篩選",
+    "ORGID": "組織 ID",
+    "USERNAME": "使用者名稱",
+    "PROJECTNAME": "專案名稱",
+    "ORGNAME": "組織名稱",
+    "STATE": "狀態",
+    "PRIMARYDOMAIN": "組織網域",
+    "DISPLAYNAME": "使用者顯示名稱",
+    "EMAIL": "電子郵件",
+    "RESOURCEOWNER": "資源擁有者",
+    "METHODS": {
+      "1": "等於",
+      "5": "包含",
+      "7": "結尾為"
+    }
+  },
+  "NAME": "名稱",
+  "FLOWS": {
+    "ID": "ID",
+    "NAME": "名稱",
+    "ACTIONS": "動作",
+    "STATE": "狀態",
+    "STATES": {
+      "0": "無狀態",
+      "1": "未啟用",
+      "2": "使用中"
+    },
+    "TIMEOUTINSEC": "逾時時間（秒）",
+    "ADDTRIGGER": "新增觸發程序",
+    "FLOWCHANGED": "已成功變更流程",
+    "FLOWCLEARED": "已成功重設流程",
+    "TIMEOUT": "逾時時間",
+    "ALLOWEDTOFAIL": "允許失敗",
+    "ALLOWEDTOFAILWARN": {
+      "TITLE": "警告",
+      "DESCRIPTION": "若停用此設定，組織內的使用者可能無法登入，且您可能無法再存取管理主控台來停用動作。建議在另一個組織建立管理員帳號，或先在開發環境或開發組織中測試指令碼。"
+    },
+    "SCRIPT": "指令碼",
+    "FLOWTYPE": "流程類型",
+    "TRIGGERTYPE": "觸發程序類型",
+    "ACTIONSMAX": "依據您的服務方案，可使用的動作數量有限（{{value}}）。請停用不需要的動作，或考慮升級方案。",
+    "DIALOG": {
+      "ADD": {
+        "TITLE": "建立動作"
+      },
+      "UPDATE": {
+        "TITLE": "更新動作"
+      },
+      "DELETEACTION": {
+        "TITLE": "刪除動作？",
+        "DESCRIPTION": "您即將刪除動作。此操作無法復原。確定要繼續嗎？",
+        "DELETE_SUCCESS": "已成功刪除動作。"
+      },
+      "CLEAR": {
+        "TITLE": "清除流程？",
+        "DESCRIPTION": "您即將重設流程及其觸發程序與動作。此變更無法復原。確定要繼續嗎？"
+      },
+      "REMOVEACTIONSLIST": {
+        "TITLE": "刪除所選動作？",
+        "DESCRIPTION": "您確定要從流程中刪除所選動作嗎？"
+      },
+      "ABOUTNAME": "動作名稱與 JavaScript 中的函式名稱必須相同"
+    },
+    "TOAST": {
+      "ACTIONSSET": "已設定動作",
+      "ACTIONREACTIVATED": "已成功重新啟用動作",
+      "ACTIONDEACTIVATED": "已成功停用動作"
+    }
+  },
+  "IAM": {
+    "PAGES": {
+      "STATE": "狀態",
+      "DOMAINLIST": "自訂網域"
+    },
+    "STATE": {
+      "0": "未指定",
+      "1": "建立中",
+      "2": "執行中",
+      "3": "停止中",
+      "4": "已停止"
+    },
+    "VIEWS": {
+      "VIEWNAME": "名稱",
+      "ACTIONS": "動作",
+      "DATABASE": "資料庫",
+      "SEQUENCE": "序號",
+      "EVENTTIMESTAMP": "時間戳記",
+      "LASTSPOOL": "佇列處理成功",
+      "CLEAR": "清除",
+      "CLEARED": "已成功清除檢視資料！",
+      "DIALOG": {
+        "VIEW_CLEAR_TITLE": "清除檢視資料",
+        "VIEW_CLEAR_DESCRIPTION": "您即將清除檢視資料。此操作會啟動一項程序，在此期間終端使用者可能無法存取資料。您確定要繼續嗎？"
+      }
+    },
+    "FAILEDEVENTS": {
+      "VIEWNAME": "名稱",
+      "ACTIONS": "動作",
+      "DELETE": "移除",
+      "DATABASE": "資料庫",
+      "FAILEDSEQUENCE": "失敗序號",
+      "FAILURECOUNT": "失敗次數",
+      "LASTFAILED": "最後失敗時間",
+      "ERRORMESSAGE": "錯誤訊息",
+      "DELETESUCCESS": "已移除失敗事件。"
+    },
+    "EVENTS": {
+      "CREATIONDATE": "建立時間",
+      "TYPE": "類型",
+      "FILTERS": {
+        "BTN": "篩選",
+        "USER": {
+          "IDLABEL": "ID",
+          "CHECKBOX": "依編輯者篩選"
+        },
+        "AGGREGATE": {
+          "IDLABEL": "ID",
+          "TYPELABEL": "彙總物件類型",
+          "CHECKBOX": "依彙總物件篩選"
+        },
+        "TYPE": {
+          "TYPELABEL": "類型",
+          "CHECKBOX": "依類型篩選"
+        },
+        "RESOURCEOWNER": {
+          "LABEL": "ID",
+          "CHECKBOX": "依資源擁有者篩選"
+        },
+        "SEQUENCE": {
+          "LABEL": "序號",
+          "CHECKBOX": "依序號篩選"
+        },
+        "SORT": "排序",
+        "ASC": "遞增",
+        "DESC": "遞減",
+        "CREATIONDATE": {
+          "RADIO_FROM": "從",
+          "RADIO_RANGE": "範圍",
+          "LABEL_SINCE": "起始時間",
+          "LABEL_UNTIL": "截止時間"
+        },
+        "OTHER": "其他",
+        "OTHERS": "其他"
+      },
+      "RESOURCEOWNER": "資源擁有者",
+      "EDITOR": "編輯者",
+      "EDITORID": "編輯者 ID",
+      "AGGREGATE": "彙總物件",
+      "AGGREGATEID": "彙總物件 ID",
+      "AGGREGATETYPE": "彙總物件類型",
+      "SEQUENCE": "序號",
+      "PAYLOAD": "事件承載資料",
+      "DIALOG": {
+        "TITLE": "事件詳細資訊"
+      }
+    },
+    "POLICIES": {
+      "TITLE": "系統原則與存取設定",
+      "DESCRIPTION": "管理全域原則及管理存取設定。"
+    },
+    "EVENTSTORE": {
+      "TITLE": "IAM 儲存管理",
+      "DESCRIPTION": "管理 Zitadel 的資料檢視與失敗事件。"
+    },
+    "MEMBER": {
+      "TITLE": "管理員",
+      "DESCRIPTION": "這些管理員可變更您的執行個體設定。"
+    },
+    "TOAST": {
+      "MEMBERREMOVED": "已移除管理員。",
+      "MEMBERSADDED": "已新增管理員。",
+      "MEMBERADDED": "已新增管理員。",
+      "MEMBERCHANGED": "已變更管理員。",
+      "ROLEREMOVED": "已移除角色。",
+      "ROLECHANGED": "已變更角色。",
+      "REACTIVATED": "已重新啟用",
+      "DEACTIVATED": "已停用"
+    }
+  },
+  "ORG": {
+    "PAGES": {
+      "NAME": "名稱",
+      "ID": "組織 ID",
+      "CREATIONDATE": "建立日期",
+      "DATECHANGED": "變更時間",
+      "FILTER": "篩選",
+      "ACTIVE": "使用中",
+      "PRIMARYDOMAIN": "組織網域",
+      "STATE": "狀態",
+      "FILTERPLACEHOLDER": "依名稱篩選",
+      "LIST": "組織",
+      "LISTDESCRIPTION": "選擇一個組織。",
+      "CREATE": "建立組織",
+      "DEACTIVATE": "停用組織",
+      "REACTIVATE": "重新啟用組織",
+      "NOPERMISSION": "您沒有存取組織設定的權限。",
+      "USERSELFACCOUNT": "使用您的個人帳號作為組織擁有者",
+      "ORGDETAIL_TITLE": "輸入新組織的名稱及網域。",
+      "ORGDETAIL_TITLE_WITHOUT_DOMAIN": "輸入新組織的名稱。",
+      "ORGDETAILUSER_TITLE": "設定組織擁有者",
+      "DELETE": "刪除組織",
+      "DEFAULTLABEL": "預設",
+      "SETASDEFAULT": "設為預設組織",
+      "DEFAULTORGSET": "已成功變更預設組織",
+      "RENAME": {
+        "ACTION": "重新命名",
+        "TITLE": "重新命名組織",
+        "DESCRIPTION": "輸入組織的新名稱",
+        "BTN": "重新命名"
+      },
+      "ORGDOMAIN": {
+        "TITLE": "驗證 {{value}} 的擁有權",
+        "VERIFICATION": "我們提供兩種手動驗證網域的方式：",
+        "VERIFICATION_HTML": "- HTTP。將暫時驗證檔案放置於您的網站",
+        "VERIFICATION_DNS": "- DNS。建立 DNS TXT 記錄",
+        "VERIFICATION_DNS_DESC": "若您管理 {{ value }} 且可存取 DNS 記錄，便可使用下列值建立新的 TXT 記錄：",
+        "VERIFICATION_DNS_HOST_LABEL": "主機：",
+        "VERIFICATION_DNS_CHALLENGE_LABEL": "使用此代碼作為 TXT 記錄的值：",
+        "VERIFICATION_HTTP_DESC": "若您可存取網站主機，只需下載驗證檔案，並上傳至提供的 URL",
+        "VERIFICATION_HTTP_URL_LABEL": "預期 URL：",
+        "VERIFICATION_HTTP_FILE_LABEL": "驗證檔案：",
+        "VERIFICATION_SKIP": "您可暫時略過驗證並繼續建立組織，但必須完成此步驟才能使用網域！",
+        "VERIFICATION_VALIDATION_DESC": "請勿刪除驗證碼，因為 Zitadel 會不定期重新確認您的網域擁有權。",
+        "VERIFICATION_NEWTOKEN_TITLE": "要求新的權杖",
+        "VERIFICATION_VALIDATION_ONGOING": "已選擇 {{ value }} 方式驗證組織網域。點選按鈕以觸發驗證檢查或重設驗證程序。",
+        "VERIFICATION_SUCCESSFUL": "網域已成功驗證！",
+        "RESETMETHOD": "重設驗證方式"
+      },
+      "DOWNLOAD_FILE": "下載檔案",
+      "SELECTORGTOOLTIP": "選擇此組織。",
+      "USEPASSWORD": "設定初始密碼",
+      "USEPASSWORDDESC": "使用者不必在初始化期間設定密碼。"
+    },
+    "DOMAINS": {
+      "TITLE": "組織網域",
+      "NEW": "新增網域",
+      "DESCRIPTION": "設定組織網域。此網域可用於網域探索及使用者名稱後綴。",
+      "SETPRIMARY": "設為組織網域",
+      "DELETE": {
+        "TITLE": "刪除網域",
+        "DESCRIPTION": "您即將刪除其中一個網域。"
+      },
+      "ADD": {
+        "TITLE": "新增網域",
+        "DESCRIPTION": "您即將新增組織網域。完成後，此網域可用於網域探索及使用者名稱後綴。"
+      }
+    },
+    "STATE": {
+      "0": "尚未定義",
+      "1": "使用中",
+      "2": "已停用"
+    },
+    "DIALOG": {
+      "DELETE": {
+        "ORGNAME": "名稱",
+        "TITLE": "刪除組織",
+        "DESCRIPTION": "您即將刪除組織。此操作會啟動刪除所有組織相關資料的程序，目前無法復原。",
+        "TYPENAME": "輸入「{{value}}」以刪除您的組織。",
+        "BTN": "刪除"
+      },
+      "DEACTIVATE": {
+        "TITLE": "停用組織",
+        "DESCRIPTION": "您即將停用組織，之後使用者將無法登入。確定要繼續嗎？"
+      },
+      "REACTIVATE": {
+        "TITLE": "重新啟用組織",
+        "DESCRIPTION": "您即將重新啟用組織，使用者將能再次登入。確定要繼續嗎？"
+      }
+    },
+    "LIST": {
+      "TITLE": "組織",
+      "DESCRIPTION": "以下是您執行個體中的組織"
+    },
+    "MEMBER": {
+      "TITLE": "組織管理員",
+      "DESCRIPTION": "設定可變更組織偏好設定的使用者。"
+    },
+    "TOAST": {
+      "UPDATED": "已成功更新組織。",
+      "DEACTIVATED": "已停用組織。",
+      "REACTIVATED": "已重新啟用組織。",
+      "DOMAINADDED": "已新增網域。",
+      "DOMAINREMOVED": "已移除網域。",
+      "MEMBERADDED": "已新增管理員。",
+      "MEMBERREMOVED": "已移除管理員。",
+      "MEMBERCHANGED": "已變更管理員。",
+      "SETPRIMARY": "已成功設定組織網域。",
+      "DELETED": "已成功刪除組織",
+      "DEFAULTORGNOTFOUND": "找不到預設組織",
+      "ORG_WAS_DELETED": "組織已刪除。"
+    }
+  },
+  "POLICY": {
+    "PWD_COMPLEXITY": {
+      "NUMBERERROR": "必須包含數字。",
+      "TITLE": "密碼複雜度",
+      "DESCRIPTION": "確保所有設定的密碼皆符合指定格式",
+      "SYMBOLANDNUMBERERROR": "必須包含數字及符號或標點符號。",
+      "SYMBOLERROR": "必須包含符號或標點符號。",
+      "PATTERNERROR": "密碼不符合要求的格式。"
+    },
+    "PRIVATELABELING": {
+      "VIEWS": {
+        "PREVIEW": "預覽",
+        "CURRENT": "目前設定"
+      },
+      "DESCRIPTION": "自訂登入介面風格及其行為。",
+      "PREVIEW_DESCRIPTION": "原則變更將自動部署至預覽環境。",
+      "BTN": "選擇檔案",
+      "ACTIVATEPREVIEW": "套用設定",
+      "DARK": "深色模式",
+      "LIGHT": "淺色模式",
+      "CHANGEVIEW": "切換檢視",
+      "ACTIVATED": "原則變更已正式生效",
+      "THEME": "主題",
+      "COLORS": "色彩",
+      "FONT": "字型",
+      "ADVANCEDBEHAVIOR": "進階行為",
+      "DROP": "將圖片拖曳至此處，或",
+      "RELEASE": "放開",
+      "DROPFONT": "將字型檔案拖曳至此處",
+      "RELEASEFONT": "放開",
+      "USEOFLOGO": "標誌會用於登入介面及電子郵件，圖示則用於較小的介面元素，例如管理主控台中的組織切換器。",
+      "MAXSIZE": "大小上限為 524 kB",
+      "EMAILNOSVG": "電子郵件不支援 SVG 格式，因此請上傳 PNG 或其他支援格式的標誌。",
+      "MAXSIZEEXCEEDED": "超過 524 kB 的大小上限。",
+      "NOSVGSUPPORTED": "不支援 SVG！",
+      "FONTINLOGINONLY": "目前字型僅顯示於登入介面。",
+      "BACKGROUNDCOLOR": "背景色",
+      "PRIMARYCOLOR": "主要色彩",
+      "WARNCOLOR": "警告色彩",
+      "FONTCOLOR": "文字色彩",
+      "PREVIEW": {
+        "TITLE": "登入",
+        "SECOND": "使用您的 Zitadel 帳號登入。",
+        "ERROR": "找不到使用者！",
+        "PRIMARYBUTTON": "下一步",
+        "SECONDARYBUTTON": "註冊"
+      },
+      "THEMEMODE": {
+        "THEME_MODE_AUTO": "自動模式",
+        "THEME_MODE_LIGHT": "僅淺色模式",
+        "THEME_MODE_DARK": "僅深色模式"
+      }
+    },
+    "PRIVATELABELING_POLICY": {
+      "TITLE": "品牌識別",
+      "BTN": "選擇檔案",
+      "DESCRIPTION": "自訂登入介面的外觀",
+      "ACTIVATEPREVIEW": "啟用設定"
+    },
+    "LOGIN_POLICY": {
+      "SAVED": "已成功儲存！",
+      "TITLE": "登入設定",
+      "DESCRIPTION": "設定使用者的驗證方式及身分識別提供者",
+      "DESCRIPTIONCREATEADMIN": "使用者可從下方可用的身分識別提供者中選擇。",
+      "DESCRIPTIONCREATEMGMT": "使用者可從下方可用的身分識別提供者中選擇。注意：您可使用系統設定的提供者，以及僅為您的組織設定的提供者。",
+      "LIFETIME_INVALID": "表單包含無效值。",
+      "PROVIDER_ADDED": "已啟用身分識別提供者。"
+    },
+    "PRIVACY_POLICY": {
+      "SAVED": "已成功儲存！",
+      "DESCRIPTION": "設定隱私權政策與服務條款連結",
+      "TOSLINK": "服務條款連結",
+      "POLICYLINK": "隱私權政策連結",
+      "HELPLINK": "說明連結",
+      "SUPPORTEMAIL": "支援電子郵件",
+      "DOCSLINK": "文件連結（管理主控台）",
+      "CUSTOMLINK": "自訂連結（管理主控台）",
+      "CUSTOMLINKTEXT": "自訂連結文字（管理主控台）",
+      "RESET_TITLE": "還原預設值",
+      "RESET_DESCRIPTION": "您即將還原服務條款與隱私權政策的預設連結。確定要繼續嗎？"
+    },
+    "LOGIN_TEXTS": {
+      "TITLE": "登入介面文字",
+      "LANGUAGE": "語言",
+      "LANGUAGES": {
+        "de": "Deutsch",
+        "en": "English",
+        "es": "Español",
+        "fr": "Français",
+        "it": "Italiano",
+        "ja": "日本語",
+        "pl": "Polski",
+        "zh": "简体中文",
+        "bg": "Български",
+        "pt": "Portuguese",
+        "mk": "Македонски",
+        "cs": "Čeština",
+        "ru": "Русский",
+        "nl": "Nederlands",
+        "sv": "Svenska",
+        "id": "Bahasa Indonesia",
+        "hu": "Magyar",
+        "ko": "한국어",
+        "ro": "Română",
+        "tr": "Türkçe",
+        "uk": "Українська",
+        "ar": "العربية"
+      },
+      "KEYS": {
+        "emailVerificationText": "驗證電子郵件",
+        "passwordText": "密碼",
+        "passwordlessText": "通行金鑰",
+        "emailVerificationDoneText": "電子郵件驗證完成",
+        "externalUserNotFoundText": "找不到外部使用者",
+        "footerText": "頁尾",
+        "initMfaDoneText": "多因素驗證初始化完成",
+        "initMfaOtpText": "初始化多因素驗證",
+        "initMfaPromptText": "多因素驗證初始化提示",
+        "initMfaU2fText": "初始化通用第二驗證因素",
+        "initPasswordDoneText": "密碼初始化完成",
+        "initPasswordText": "初始化密碼",
+        "initializeDoneText": "使用者初始化完成",
+        "initializeUserText": "初始化使用者",
+        "linkingUserDoneText": "使用者連結完成",
+        "loginText": "登入",
+        "logoutText": "登出",
+        "mfaProvidersText": "多因素驗證提供者",
+        "passwordChangeDoneText": "密碼變更完成",
+        "passwordChangeText": "變更密碼",
+        "passwordResetDoneText": "密碼重設完成",
+        "registrationOptionText": "註冊選項",
+        "registrationOrgText": "註冊組織",
+        "registrationUserText": "註冊使用者",
+        "selectAccountText": "選擇帳號",
+        "successLoginText": "登入成功",
+        "usernameChangeDoneText": "使用者名稱變更完成",
+        "usernameChangeText": "變更使用者名稱",
+        "verifyMfaOtpText": "驗證 OTP",
+        "verifyMfaU2fText": "驗證通用第二驗證因素",
+        "passwordlessPromptText": "通行金鑰提示",
+        "passwordlessRegistrationDoneText": "通行金鑰註冊完成",
+        "passwordlessRegistrationText": "註冊通行金鑰",
+        "externalRegistrationUserOverviewText": "外部使用者註冊總覽"
+      },
+      "DESCRIPTION": "設定登入介面文字。若留空，將使用提示文字所顯示的預設值。",
+      "DESCRIPTION_SHORT": "設定登入介面的文字。",
+      "NEWERVERSIONEXISTS": "已有較新的版本",
+      "CURRENTDATE": "目前設定",
+      "CHANGEDATE": "較新版本來自",
+      "KEYNAME": "登入畫面／介面",
+      "RESET_TITLE": "還原預設值",
+      "RESET_DESCRIPTION": "您即將還原所有預設值。您所做的所有變更將永久刪除。確定要繼續嗎？",
+      "UNSAVED_TITLE": "不儲存並繼續嗎？",
+      "UNSAVED_DESCRIPTION": "您有尚未儲存的變更。要立即儲存嗎？",
+      "ACTIVE_LANGUAGE_NOT_ALLOWED": "您選取了不允許的語言。仍可繼續編輯文字，但若要讓使用者實際使用此語言，請變更執行個體的語言限制。",
+      "LANGUAGES_NOT_ALLOWED": "不允許："
+    },
+    "MESSAGE_TEXTS": {
+      "TYPES": {
+        "PR": "重設密碼",
+        "PL": "通行金鑰",
+        "INIT": "初始化",
+        "VE": "驗證電子郵件",
+        "VP": "驗證電話號碼",
+        "VSO": "驗證簡訊 OTP",
+        "VEO": "驗證電子郵件 OTP",
+        "DC": "網域認領",
+        "PC": "變更密碼",
+        "IU": "邀請使用者"
+      },
+      "CHIPS": {
+        "code": "驗證碼",
+        "nickName": "暱稱",
+        "loginnames": "登入名稱",
+        "domain": "網域",
+        "otp": "OTP",
+        "firstname": "名字",
+        "lastname": "姓氏",
+        "preferredLoginName": "偏好的登入名稱",
+        "displayName": "顯示名稱",
+        "lastEmail": "上一個電子郵件地址",
+        "lastPhone": "上一個電話號碼",
+        "verifiedEmail": "已驗證的電子郵件",
+        "verifiedPhone": "已驗證的電話號碼",
+        "changedate": "變更日期",
+        "username": "使用者名稱",
+        "tempUsername": "暫時使用者名稱",
+        "verifyUrl": "OTP 驗證 URL",
+        "expiry": "有效期限",
+        "applicationName": "應用程式名稱"
+      },
+      "TYPE": "通知",
+      "TOAST": {
+        "UPDATED": "已儲存自訂文字。"
+      }
+    },
+    "DATA": {
+      "DESCRIPTION": "說明",
+      "MINLENGTH": "必須符合最小長度",
+      "HASNUMBER": "必須包含數字",
+      "HASSYMBOL": "必須包含符號",
+      "HASLOWERCASE": "必須包含小寫字母",
+      "HASUPPERCASE": "必須包含大寫字母",
+      "SHOWLOCKOUTFAILURES": "顯示帳號鎖定錯誤",
+      "MAXPASSWORDATTEMPTS": "密碼嘗試次數上限",
+      "MAXOTPATTEMPTS": "OTP 嘗試次數上限",
+      "EXPIREWARNDAYS": "到期警告天數",
+      "MAXAGEDAYS": "最長有效期限（天）",
+      "USERLOGINMUSTBEDOMAIN": "將組織網域附加至登入名稱作為後綴",
+      "USERLOGINMUSTBEDOMAIN_DESCRIPTION": "啟用此設定後，所有登入名稱都會附加組織網域後綴。若停用，您必須確保使用者名稱在所有組織中皆為唯一。",
+      "VALIDATEORGDOMAINS": "要求驗證組織網域（DNS 或 HTTP 驗證挑戰）",
+      "SMTPSENDERADDRESSMATCHESINSTANCEDOMAIN": "SMTP 寄件者地址符合執行個體網域",
+      "ALLOWUSERNAMEPASSWORD_DESC": "允許使用者名稱與密碼的傳統登入方式。",
+      "ALLOWEXTERNALIDP_DESC": "允許透過相關身分識別提供者登入",
+      "ALLOWREGISTER_DESC": "選取此選項後，登入流程將額外顯示使用者註冊步驟。",
+      "FORCEMFA": "強制所有使用者使用多因素驗證",
+      "FORCEMFALOCALONLY": "僅強制本機驗證的使用者使用多因素驗證",
+      "FORCEMFALOCALONLY_DESC": "選取此選項後，本機驗證的使用者必須設定第二驗證因素才能登入。",
+      "HIDEPASSWORDRESET_DESC": "選取此選項後，使用者無法在登入流程中重設密碼。",
+      "HIDELOGINNAMESUFFIX": "隱藏登入名稱後綴",
+      "HIDELOGINNAMESUFFIX_DESC": "在登入介面隱藏登入名稱後綴",
+      "IGNOREUNKNOWNUSERNAMES_DESC": "選取此選項後，即使找不到使用者，登入流程仍會顯示密碼畫面。密碼檢查錯誤不會透露是使用者名稱還是密碼有誤。",
+      "ALLOWDOMAINDISCOVERY_DESC": "選取此選項後，登入畫面輸入的未知使用者名稱之後綴（@domain.com）將與組織網域比對，若相符則導向該組織的註冊頁面。",
+      "DEFAULTREDIRECTURI": "預設重新導向 URI",
+      "DEFAULTREDIRECTURI_DESC": "設定在沒有應用程式內容的情況下啟動登入時（例如透過郵件），使用者將被重新導向的位置",
+      "ERRORMSGPOPUP": "在對話方塊顯示錯誤",
+      "DISABLEWATERMARK": "隱藏浮水印",
+      "DISABLEWATERMARK_DESC": "隱藏登入介面的 Powered by Zitadel 浮水印"
+    },
+    "TOAST": {
+      "DELETESUCCESS": "已成功刪除！",
+      "SET": "已成功設定原則！",
+      "RESETSUCCESS": "已成功重設原則！",
+      "UPLOADSUCCESS": "已成功上傳！",
+      "UPLOADFAILED": "上傳失敗！"
+    },
+    "APPLIEDTO": "適用於",
+    "NOTIFICATION": {
+      "TITLE": "通知",
+      "DESCRIPTION": "決定哪些變更會觸發通知。",
+      "PASSWORDCHANGE": "密碼已變更"
+    },
+    "PWD_AGE": {
+      "TITLE": "密碼有效期限",
+      "DESCRIPTION": "您可設定密碼到期原則。此原則會強制使用者在密碼到期後的下次登入時變更密碼。不會自動發出警告或通知。"
+    },
+    "PWD_LOCKOUT": {
+      "TITLE": "帳號鎖定原則",
+      "DESCRIPTION": "設定密碼重試次數上限，超過後將鎖定帳號。"
+    },
+    "DEFAULTLABEL": "目前設定符合執行個體的標準設定。",
+    "BTN_INSTALL": "設定",
+    "BTN_EDIT": "修改",
+    "RESET": "重設為執行個體預設值",
+    "CREATECUSTOM": "建立自訂原則"
+  },
+  "ORG_DETAIL": {
+    "TITLE": "組織",
+    "DETAIL": {
+      "TITLE": "詳細資訊",
+      "NAME": "名稱",
+      "DOMAIN": "網域",
+      "STATE": {
+        "0": "尚未定義",
+        "1": "使用中",
+        "2": "未啟用"
+      }
+    },
+    "MEMBER": {
+      "USERNAME": "使用者名稱",
+      "DISPLAYNAME": "顯示名稱",
+      "EMAIL": "電子郵件",
+      "ROLES": "角色",
+      "ADD": "新增管理員",
+      "TITLE": "管理員",
+      "LOGINNAME": "登入名稱",
+      "ADDDESCRIPTION": "輸入要新增的使用者名稱。"
+    },
+    "TABLE": {
+      "DELETE": "刪除使用者",
+      "TOTAL": "項目總數",
+      "SELECTION": "已選項目",
+      "DEACTIVATE": "停用使用者",
+      "ACTIVATE": "啟用使用者",
+      "CLEAR": "清除選取"
+    },
+    "DESCRIPTION": "您可在此編輯組織設定及管理成員。"
+  },
+  "PROJECT": {
+    "PAGES": {
+      "TITLE": "專案",
+      "DETAIL": "詳細資訊",
+      "PRIVATELABEL": {
+        "0": {
+          "TITLE": "未指定",
+          "DESC": "一旦識別使用者，將優先顯示該使用者所屬組織的品牌，而非系統預設品牌。"
+        },
+        "1": {
+          "TITLE": "使用專案設定",
+          "DESC": "顯示專案擁有者組織的品牌"
+        },
+        "2": {
+          "TITLE": "使用使用者所屬組織的設定",
+          "DESC": "先顯示專案所屬組織的品牌，識別使用者後改用該使用者所屬組織的設定。"
+        },
+        "TITLE": "品牌設定",
+        "DIALOG": {
+          "TITLE": "品牌設定",
+          "DESCRIPTION": "選擇使用此專案時的登入行為。"
+        }
+      },
+      "TYPE": {
+        "OWNED_SINGULAR": "自有專案",
+        "OWNED": "自有專案",
+        "GRANTED_SINGULAR": "{{name}} 的已授權專案"
+      },
+      "ID": "專案 ID",
+      "DESCRIPTION": "您可在此定義應用程式、管理角色，並授權其他組織使用您的專案。",
+      "DELETE": "刪除專案",
+      "CREATE": "建立專案",
+      "CREATE_DESC": "輸入您的專案名稱。",
+      "ROLE": "角色",
+      "NOITEMS": "沒有專案",
+      "ZITADELPROJECT": "此項目屬於 Zitadel 專案。請注意，變更後 Zitadel 可能無法正常運作。",
+      "PINNED": "已釘選",
+      "ALL": "全部",
+      "CREATEDON": "建立日期",
+      "LASTMODIFIED": "最後修改日期",
+      "ADDNEW": "建立新專案",
+      "DIALOG": {
+        "REACTIVATE": {
+          "TITLE": "重新啟用專案",
+          "DESCRIPTION": "您確定要重新啟用專案嗎？"
+        },
+        "DEACTIVATE": {
+          "TITLE": "停用專案",
+          "DESCRIPTION": "您確定要停用專案嗎？"
+        },
+        "DELETE": {
+          "TITLE": "刪除專案",
+          "DESCRIPTION": "您確定要刪除專案嗎？",
+          "TYPENAME": "輸入專案名稱以永久刪除。"
+        }
+      }
+    },
+    "SETTINGS": {
+      "TITLE": "設定",
+      "DESCRIPTION": ""
+    },
+    "STATE": {
+      "0": "尚未定義",
+      "1": "使用中",
+      "2": "未啟用",
+      "TITLE": "狀態"
+    },
+    "TYPE": {
+      "0": "未知類型",
+      "1": "自有",
+      "2": "已授權",
+      "TITLE": "類型"
+    },
+    "NAME": "名稱",
+    "MEMBER": {
+      "USERNAME": "使用者名稱",
+      "DISPLAYNAME": "顯示名稱",
+      "LOGINNAME": "登入名稱",
+      "EMAIL": "電子郵件",
+      "ROLES": "角色",
+      "USERID": "使用者 ID",
+      "TITLE": "管理員",
+      "TITLEDESC": "管理員可依其角色變更此專案。",
+      "DESCRIPTION": "這些管理員可能具有編輯專案的權限。"
+    },
+    "GRANT": {
+      "TITLE": "專案授權",
+      "CREATE": {
+        "SEL_ORG_FORMFIELD": "組織",
+        "TITLE": "建立專案授權",
+        "SEL_USERS": "選擇要授予存取權限的使用者",
+        "SEL_PROJECT": "搜尋專案",
+        "SEL_ROLES": "選擇要新增至專案授權的角色",
+        "SEL_USER": "選擇使用者",
+        "SEL_ORG": "搜尋組織",
+        "SEL_ORG_DESC": "搜尋要授權的組織。",
+        "ORG_DESCRIPTION": "您即將授權 {{name}} 組織的使用者。",
+        "ORG_DESCRIPTION_DESC": "在上方頁首切換組織內容，以授權其他組織的使用者。",
+        "FOR_ORG": "此專案授權建立給："
+      },
+      "DETAIL": {
+        "PROJECTNAME": "專案名稱",
+        "RESOURCEOWNER": "資源擁有者",
+        "MEMBERTITLE": "管理員",
+        "TITLE": "專案授權",
+        "DESC": "您可選擇指定組織可使用的角色，並指定管理員",
+        "MEMBERDESC": "以下是已授權組織的管理員。請在此新增需要編輯專案資料權限的使用者。",
+        "GRANTEDORG": "已授權組織"
+      },
+      "STATE": "狀態",
+      "STATES": {
+        "1": "使用中",
+        "2": "未啟用"
+      },
+      "USER": "使用者",
+      "ORG": "組織",
+      "PROJECTNAME": "專案名稱",
+      "GRANTEDORGDOMAIN": "網域",
+      "CREATIONDATE": "建立日期",
+      "ROLENAMESLIST": "角色",
+      "TYPE": "類型",
+      "EDITTITLE": "編輯角色",
+      "RESOURCEOWNER": "資源擁有者",
+      "GRANTEDORGNAME": "組織名稱",
+      "MEMBERS": "管理員",
+      "EMPTY": "沒有已授權的組織。",
+      "DESCRIPTION": "允許其他組織使用您的專案。",
+      "ALL": "全部",
+      "SHOWDETAIL": "顯示詳細資訊",
+      "GRANTEDORG": "已授權組織",
+      "GRANTID": "授權 ID",
+      "CHANGEDATE": "最後修改",
+      "DATES": "日期",
+      "NOROLES": "沒有角色",
+      "TOAST": {
+        "PROJECTGRANTUSERGRANTADDED": "已建立專案授權。",
+        "PROJECTGRANTADDED": "已建立專案授權。",
+        "PROJECTGRANTCHANGED": "已變更專案授權。",
+        "PROJECTGRANTMEMBERADDED": "已新增授權管理員。",
+        "PROJECTGRANTMEMBERCHANGED": "已變更授權管理員。",
+        "PROJECTGRANTMEMBERREMOVED": "已移除授權管理員。",
+        "PROJECTGRANTUPDATED": "已更新專案授權"
+      },
+      "DIALOG": {
+        "DELETE_TITLE": "刪除專案授權",
+        "DELETE_DESCRIPTION": "您即將刪除一項專案授權。確定要繼續嗎？"
+      },
+      "ROLES": "專案角色"
+    },
+    "APP": {
+      "NAME": "名稱",
+      "TITLE": "應用程式",
+      "NAMEREQUIRED": "必須輸入名稱。"
+    },
+    "ROLE": {
+      "KEY": "鍵",
+      "TITLE": "角色",
+      "NAME": "名稱",
+      "DISPLAY_NAME": "顯示名稱",
+      "ACTIONS": "動作",
+      "CREATIONDATE": "建立時間",
+      "CHANGEDATE": "最後修改時間",
+      "DIALOG": {
+        "DELETE_TITLE": "刪除角色",
+        "DELETE_DESCRIPTION": "您即將刪除一個專案角色。確定要繼續嗎？"
+      },
+      "EMPTY": "尚未建立任何角色。",
+      "ADDNEWLINE": "新增其他角色",
+      "DESCRIPTION": "定義可用於建立專案授權的角色。",
+      "GROUP": "群組",
+      "ADDTITLE": "建立角色",
+      "ADDDESCRIPTION": "輸入新角色的資料。",
+      "EDITTITLE": "編輯角色",
+      "EDITDESCRIPTION": "輸入角色的新資料。",
+      "DELETE": "刪除角色",
+      "SELECTGROUPTOOLTIP": "選取群組 {{group}} 中的所有角色。",
+      "OPTIONS": "選項",
+      "ASSERTION": "驗證時傳回使用者角色",
+      "ASSERTION_DESCRIPTION": "使用者進行身分驗證時，其角色資訊會提供給應用程式。使用 OpenID Connect 時，可依應用程式設定從 UserInfo 端點要求角色，或在 ID 權杖或存取權杖中傳送角色。",
+      "CHECK": "僅允許獲授權的使用者進行驗證",
+      "CHECK_DESCRIPTION": "若使用者未獲指派此專案的任何角色，則拒絕驗證。允許使用者在未獲指派特定角色的情況下存取專案。"
+    },
+    "TABLE": {
+      "ORGID": "組織 ID",
+      "STATE": "狀態",
+      "TYPE": "類型",
+      "ORGNAME": "組織名稱",
+      "ORGDOMAIN": "組織網域",
+      "SELECTION": "已選項目",
+      "TOTAL": "項目總數：",
+      "DEACTIVATE": "停用專案",
+      "ACTIVATE": "啟用專案",
+      "DELETE": "刪除專案",
+      "CREATIONDATE": "建立時間",
+      "CHANGEDATE": "最後修改",
+      "RESOURCEOWNER": "擁有者",
+      "SHOWTABLE": "顯示表格",
+      "SHOWGRID": "顯示格狀檢視",
+      "EMPTY": "找不到專案"
+    },
+    "TOAST": {
+      "MEMBERREMOVED": "已移除管理員。",
+      "MEMBERSADDED": "已新增管理員。",
+      "MEMBERADDED": "已新增管理員。",
+      "MEMBERCHANGED": "已變更管理員。",
+      "ROLEREMOVED": "已移除角色。",
+      "ROLECHANGED": "已變更角色。",
+      "ROLESCREATED": "已建立角色。",
+      "REACTIVATED": "已重新啟用。",
+      "DEACTIVATED": "已停用。",
+      "CREATED": "已建立專案。",
+      "UPDATED": "已變更專案。",
+      "GRANTUPDATED": "已變更專案授權。",
+      "DELETED": "已刪除專案。"
+    },
+    "NAMEDIALOG": {
+      "TITLE": "重新命名專案",
+      "DESCRIPTION": "輸入專案的新名稱",
+      "NAME": "新名稱"
+    },
+    "HAS_PROJECT": "僅限獲授權存取此專案的組織之使用者進行驗證",
+    "HAS_PROJECT_DESCRIPTION": "驗證使用者前，系統會確認其所屬組織是否已獲授權存取此專案。不允許未獲授權組織的使用者進行驗證。"
+  },
+  "IDP": {
+    "DETAIL": {
+      "DATECREATED": "建立時間",
+      "DATECHANGED": "變更時間",
+      "TITLE": "身分識別提供者",
+      "DESCRIPTION": "更新提供者設定"
+    },
+    "OPTIONS": {
+      "AUTOLINKINGTYPE": {
+        "0": "已停用",
+        "1": "檢查現有使用者名稱",
+        "2": "檢查現有電子郵件地址"
+      },
+      "ISAUTOCREATION": "自動建立帳號",
+      "ISAUTOCREATION_DESC": "選取後，若帳號不存在則自動建立。",
+      "ISAUTOUPDATE": "自動更新",
+      "ISAUTOUPDATE_DESC": "選取後，重新驗證時將更新帳號。",
+      "ISCREATIONALLOWED": "允許手動建立帳號",
+      "ISCREATIONALLOWED_DESC": "決定是否可使用外部帳號建立帳號。若啟用 auto_creation 時不應允許使用者編輯帳號資訊，請停用此選項。",
+      "ISLINKINGALLOWED": "允許手動連結帳號",
+      "ISLINKINGALLOWED_DESC": "決定是否可手動將身分連結至現有帳號。若啟用 auto_linking 時僅允許使用者連結建議的帳號，請停用此選項。",
+      "AUTOLINKING_DESC": "決定是否提示將身分連結至現有帳號。"
+    },
+    "OWNERTYPES": {
+      "0": "未知",
+      "1": "執行個體",
+      "2": "組織"
+    },
+    "EMAILVERIFIED": "電子郵件已驗證",
+    "TYPE": "類型",
+    "NAME": "名稱",
+    "CONFIG": "設定",
+    "STATE": "狀態",
+    "ORGANIZATIONID": "組織 ID",
+    "CLIENTSECRET": "用戶端密鑰",
+    "CREATIONDATE": "建立時間",
+    "CHANGEDATE": "最後修改時間",
+    "DEACTIVATE": "停用",
+    "ACTIVATE": "啟用",
+    "REMOVE_WARN_TITLE": "移除 IdP",
+    "OIDC": {
+      "GENERAL": "一般資訊",
+      "TITLE": "OIDC 設定",
+      "DESCRIPTION": "輸入 OIDC 身分識別提供者的資料。"
+    },
+    "APPLE": {
+      "KEYID": "金鑰 ID",
+      "TEAMID": "團隊 ID",
+      "PRIVATEKEY": "私密金鑰",
+      "UPDATEPRIVATEKEY": "更新私密金鑰",
+      "UPLOADPRIVATEKEY": "上傳私密金鑰",
+      "KEYMAXSIZEEXCEEDED": "超過 5 kB 的大小上限。"
+    },
+    "ADD": "新增身分識別提供者",
+    "ORGANIZATIONDOMAIN": "組織網域",
+    "TOAST": {
+      "ADDED": "已成功新增。",
+      "SAVED": "已成功儲存。",
+      "REACTIVATED": "已重新啟用 IdP。",
+      "DEACTIVATED": "已停用 IdP。",
+      "SELECTEDREACTIVATED": "已重新啟用所選 IdP。",
+      "SELECTEDDEACTIVATED": "已停用所選 IdP。",
+      "SELECTEDKEYSDELETED": "已刪除所選 IdP。",
+      "DELETED": "已成功移除 IdP！",
+      "REMOVED": "已成功移除。"
+    },
+    "AZUREADTENANTTYPES": {
+      "0": "通用",
+      "1": "組織",
+      "2": "個人使用者",
+      "3": "租用戶 ID"
+    },
+    "DELETE": "刪除",
+    "OWNER": "擁有者",
+    "DATES": "日期",
+    "LIST": {
+      "ACTIVETITLE": "使用中的身分識別提供者"
+    },
+    "CREATE": {
+      "TITLE": "新增提供者",
+      "DESCRIPTION": "選擇下列一個或多個提供者。",
+      "STEPPERTITLE": "建立提供者",
+      "OIDC": {
+        "TITLE": "OIDC 提供者",
+        "DESCRIPTION": "輸入 OIDC 提供者所需的資料。"
+      },
+      "OAUTH": {
+        "TITLE": "OAuth 提供者",
+        "DESCRIPTION": "輸入 OAuth 提供者所需的資料。"
+      },
+      "JWT": {
+        "TITLE": "JWT 提供者",
+        "DESCRIPTION": "輸入 JWT 提供者所需的資料。"
+      },
+      "GOOGLE": {
+        "TITLE": "Google 提供者",
+        "DESCRIPTION": "輸入 Google 身分識別提供者的憑證"
+      },
+      "GITLAB": {
+        "TITLE": "GitLab 提供者",
+        "DESCRIPTION": "輸入 GitLab 身分識別提供者的憑證"
+      },
+      "GITLABSELFHOSTED": {
+        "TITLE": "自行架設 GitLab 提供者",
+        "DESCRIPTION": "輸入自行架設 GitLab 身分識別提供者的憑證"
+      },
+      "GITHUBES": {
+        "TITLE": "GitHub Enterprise Server 提供者",
+        "DESCRIPTION": "輸入 GitHub Enterprise Server 身分識別提供者的憑證"
+      },
+      "GITHUB": {
+        "TITLE": "GitHub 提供者",
+        "DESCRIPTION": "輸入 GitHub 身分識別提供者的憑證"
+      },
+      "AZUREAD": {
+        "TITLE": "Microsoft 提供者",
+        "DESCRIPTION": "輸入 Microsoft 身分識別提供者的憑證"
+      },
+      "LDAP": {
+        "TITLE": "Active Directory / LDAP",
+        "DESCRIPTION": "輸入 LDAP 提供者的憑證"
+      },
+      "APPLE": {
+        "TITLE": "使用 Apple 登入",
+        "DESCRIPTION": "輸入 Apple 提供者的憑證"
+      },
+      "SAML": {
+        "TITLE": "使用 SAML 登入",
+        "DESCRIPTION": "輸入 SAML 提供者的憑證"
+      },
+      "ZITADEL": {
+        "TITLE": "ZITADEL",
+        "DESCRIPTION": "輸入必要資料，允許其他 ZITADEL 執行個體的使用者進行驗證。"
+      }
+    },
+    "STATES": {
+      "1": "使用中",
+      "2": "未啟用"
+    },
+    "AZUREADTENANTTYPE": "租用戶類型",
+    "AZUREADTENANTID": "租用戶 ID",
+    "NAMEHINT": "若有指定，將顯示於登入介面。",
+    "OPTIONAL": "選填",
+    "LDAPATTRIBUTES": "LDAP 屬性",
+    "UPDATEBINDPASSWORD": "更新繫結密碼",
+    "UPDATECLIENTSECRET": "更新用戶端密鑰",
+    "ID": "身分識別提供者 ID",
+    "AUTHORIZATIONENDPOINT": "授權端點",
+    "TOKENENDPOINT": "權杖端點",
+    "USERENDPOINT": "使用者端點",
+    "IDATTRIBUTE": "ID 屬性",
+    "AVAILABILITY": "可用性",
+    "AVAILABLE": "可用",
+    "AVAILABLEBUTINACTIVE": "可用但未啟用",
+    "SETAVAILABLE": "設為可用",
+    "SETUNAVAILABLE": "設為不可用",
+    "ISSUER": "簽發者（Issuer）",
+    "SCOPESLIST": "範圍清單",
+    "INSTANCEROLESINFO": "執行個體角色對應",
+    "INSTANCEROLESINFO_DESC": "透過此提供者驗證的使用者，會獲授其在遠端 ZITADEL 執行個體所列組織中持有的執行個體成員角色（IAM_ 前綴）。組織 ID 與主要網域均須相符。",
+    "CLIENTID": "用戶端 ID",
+    "LDAPCONNECTION": "連線",
+    "LDAPUSERBINDING": "使用者繫結",
+    "BASEDN": "Base DN",
+    "BINDDN": "Bind DN",
+    "BINDPASSWORD": "繫結密碼",
+    "SERVERS": "伺服器",
+    "STARTTLS": "Start TLS",
+    "TIMEOUT": "逾時時間（秒）",
+    "USERBASE": "使用者搜尋基底",
+    "USERFILTERS": "使用者篩選條件",
+    "USEROBJECTCLASSES": "使用者物件類別",
+    "REQUIRED": "必填",
+    "LDAPIDATTRIBUTE": "ID 屬性",
+    "AVATARURLATTRIBUTE": "頭像 URL 屬性",
+    "DISPLAYNAMEATTRIBUTE": "顯示名稱屬性",
+    "EMAILATTRIBUTEATTRIBUTE": "電子郵件屬性",
+    "EMAILVERIFIEDATTRIBUTE": "電子郵件已驗證屬性",
+    "FIRSTNAMEATTRIBUTE": "名字屬性",
+    "LASTNAMEATTRIBUTE": "姓氏屬性",
+    "NICKNAMEATTRIBUTE": "暱稱屬性",
+    "PHONEATTRIBUTE": "電話號碼屬性",
+    "PHONEVERIFIEDATTRIBUTE": "電話號碼已驗證屬性",
+    "PREFERREDLANGUAGEATTRIBUTE": "偏好語言屬性",
+    "PREFERREDUSERNAMEATTRIBUTE": "偏好使用者名稱屬性",
+    "PROFILEATTRIBUTE": "個人資料屬性",
+    "IDPDISPLAYNAMMAPPING": "IdP 顯示名稱對應",
+    "USERNAMEMAPPING": "使用者名稱對應",
+    "DELETE_TITLE": "刪除 IdP",
+    "DELETE_DESCRIPTION": "您即將刪除身分識別提供者。所造成的變更無法復原。確定要執行嗎？",
+    "REMOVE_WARN_DESCRIPTION": "您即將移除身分識別提供者。使用者將無法再選擇此 IdP，已註冊的使用者也將無法再次透過此方式登入。確定要繼續嗎？",
+    "DELETE_SELECTION_TITLE": "刪除 IdP",
+    "DELETE_SELECTION_DESCRIPTION": "您即將刪除身分識別提供者。所造成的變更無法復原。確定要執行嗎？",
+    "FEDERATEDLOGOUTENABLED": "啟用聯合登出",
+    "FEDERATEDLOGOUTENABLED_DESC": "啟用後，使用者在 Zitadel 結束工作階段時，也會從 IdP 登出。",
+    "EMPTY": "沒有可用的 IdP",
+    "JWT": {
+      "TITLE": "JWT 設定",
+      "DESCRIPTION": "輸入 JWT 身分識別提供者的資料。",
+      "HEADERNAME": "標頭名稱",
+      "JWTENDPOINT": "JWT 端點",
+      "JWTKEYSENDPOINT": "JWT 金鑰端點",
+      "AUDIENCE": "接收對象（Audience）"
+    },
+    "SAML": {
+      "METADATAXML": "XML 中繼資料",
+      "METADATAURL": "中繼資料 URL",
+      "BINDING": "繫結方式",
+      "SIGNEDREQUEST": "已簽署的要求",
+      "SIGNATUREALGORITHM": "簽章演算法",
+      "NAMEIDFORMAT": "NameID 格式",
+      "TRANSIENTMAPPINGATTRIBUTENAME": "自訂對應屬性名稱",
+      "TRANSIENTMAPPINGATTRIBUTENAME_DESC": "當傳回的 `nameid-format` 為 `transient` 時，用於對應使用者的替代屬性名稱，例如 `http://schemas.xmlsoap.org/ws/2005/05/identity/claims/emailaddress`"
+    },
+    "ISIDTOKENMAPPING": "從 ID 權杖對應",
+    "ISIDTOKENMAPPING_DESC": "選取後，提供者資訊將從 ID 權杖對應，而非 UserInfo 端點。",
+    "USEPKCE": "使用 PKCE",
+    "USEPKCE_DESC": "決定是否在驗證要求中加入 code_challenge 與 code_challenge_method 參數"
+  },
+  "MFA": {
+    "LIST": {
+      "MULTIFACTORTITLE": "通行金鑰",
+      "SECONDFACTORTITLE": "多因素驗證",
+      "MULTIFACTORDESCRIPTION": "在此設定通行金鑰的多因素驗證。",
+      "SECONDFACTORDESCRIPTION": "設定可用於保護密碼驗證的其他因素。"
+    },
+    "TYPE": "類型",
+    "MULTIFACTORTYPES": {
+      "0": "未知",
+      "1": "通行金鑰"
+    },
+    "SECONDFACTORTYPES": {
+      "0": "未知",
+      "1": "TOTP（驗證器應用程式）",
+      "2": "通行金鑰",
+      "3": "電子郵件 OTP",
+      "4": "簡訊 OTP",
+      "5": "復原碼"
+    },
+    "CREATE": {
+      "TITLE": "新增驗證因素",
+      "DESCRIPTION": "選擇新驗證因素的類型。"
+    },
+    "DELETE": {
+      "TITLE": "刪除驗證因素",
+      "DESCRIPTION": "您即將從登入設定中刪除驗證因素。確定要繼續嗎？"
+    },
+    "TOAST": {
+      "ADDED": "已成功新增。",
+      "SAVED": "已成功儲存。",
+      "DELETED": "已成功移除"
+    }
+  },
+  "LOGINPOLICY": {
+    "IDPS": "身分識別提供者",
+    "CREATE": {
+      "TITLE": "登入設定",
+      "DESCRIPTION": "設定組織內使用者的驗證方式。"
+    },
+    "ADDIDP": {
+      "TITLE": "新增身分識別提供者",
+      "DESCRIPTION": "您可選擇預先定義或自行建立的驗證提供者。",
+      "SELECTIDPS": "身分識別提供者"
+    },
+    "PASSWORDLESS": "通行金鑰登入",
+    "PASSWORDLESSTYPE": {
+      "0": "不允許",
+      "1": "允許"
+    }
+  },
+  "SMTP": {
+    "LIST": {
+      "TITLE": "SMTP 提供者",
+      "TYPE": "類型",
+      "DESCRIPTION": "以下是您 Zitadel 執行個體的 SMTP 提供者。請啟用要用於傳送使用者通知的提供者。",
+      "EMPTY": "沒有可用的 SMTP 提供者",
+      "ACTIVATED": "已啟用",
+      "ACTIVATE": "啟用提供者",
+      "DEACTIVATE": "停用提供者",
+      "TEST": "測試提供者",
+      "DIALOG": {
+        "ACTIVATED": "SMTP 提供者已啟用",
+        "ACTIVATE_WARN_TITLE": "啟用 SMTP 設定",
+        "ACTIVATE_WARN_DESCRIPTION": "您即將啟用 SMTP 提供者。系統將先停用目前啟用的提供者，再啟用此提供者。確定要繼續嗎？",
+        "DEACTIVATE_WARN_TITLE": "停用 SMTP 設定",
+        "DEACTIVATE_WARN_DESCRIPTION": "您即將停用 SMTP 提供者。確定要繼續嗎？",
+        "DEACTIVATED": "SMTP 提供者已停用",
+        "DELETE_TITLE": "刪除 SMTP 提供者",
+        "DELETE_DESCRIPTION": "您即將刪除提供者。請輸入寄件者名稱以確認操作",
+        "DELETED": "SMTP 提供者已刪除",
+        "SENDER": "輸入 {{value}} 以刪除此 SMTP 提供者。",
+        "TEST_TITLE": "測試 SMTP 設定",
+        "TEST_DESCRIPTION": "指定電子郵件地址以測試 SMTP 設定",
+        "TEST_EMAIL": "電子郵件地址",
+        "TEST_RESULT": "測試結果"
+      }
+    },
+    "CREATE": {
+      "STEPS": {
+        "NEXT_STEPS": "後續步驟",
+        "TITLE": "新增 {{ value }} SMTP 提供者",
+        "CREATE_DESC_TITLE": "逐步輸入 {{ value }} SMTP 設定",
+        "CURRENT_DESC_TITLE": "以下是您的 SMTP 設定",
+        "PROVIDER_SETTINGS": "SMTP 提供者設定",
+        "SENDER_SETTINGS": "寄件者設定",
+        "ACTIVATE": {
+          "TITLE": "啟用 SMTP 提供者",
+          "DESCRIPTION": "啟用前，Zitadel 無法使用此 SMTP 提供者傳送通知。啟用此提供者後，其他啟用中的提供者將被停用。"
+        },
+        "DEACTIVATE": {
+          "TITLE": "停用 SMTP 提供者",
+          "DESCRIPTION": "若停用此 SMTP 提供者，Zitadel 將無法使用它傳送通知，直到重新啟用為止。"
+        },
+        "SAVE_SETTINGS": "儲存設定",
+        "TEST": {
+          "TITLE": "測試設定",
+          "DESCRIPTION": "您可在儲存前測試 SMTP 提供者設定並檢視測試結果",
+          "RESULT": "您的電子郵件已成功傳送"
+        }
+      },
+      "DESCRIPTION": "選擇下列一個或多個提供者。",
+      "TITLE": "新增 SMTP 提供者"
+    },
+    "RESTRICTIONS": {
+      "MANAGED": "目前啟用的電子郵件提供者由 ZITADEL 營運方管理，僅供初期使用。",
+      "LIMIT": "電子郵件限制：{{duration}} 內 {{count}} 封。超過限制的郵件將不會傳送。",
+      "RESERVED_DOMAINS": "傳送至 example.com 或 .test 等測試網域的電子郵件不會送達。",
+      "HTML": "自訂訊息文字中的 HTML 僅保留簡單格式，連結、圖片與樣式將被移除。",
+      "OWN_PROVIDER": "設定您自己的提供者以供正式環境使用。",
+      "HTML_HINT": "目前啟用的電子郵件提供者僅允許訊息文字使用簡單格式，連結、圖片與樣式將被移除。",
+      "HTML_HINT_LINK": "設定您自己的提供者",
+      "ROW_TOOLTIP": "由 ZITADEL 營運方管理。此提供者啟用期間適用相關限制。"
+    },
+    "DETAIL": {
+      "TITLE": "SMTP 提供者設定"
+    },
+    "EMPTY": "沒有可用的 SMTP 提供者"
+  },
+  "APP": {
+    "CONFIGURATION": "設定",
+    "PAGES": {
+      "STATE": "狀態",
+      "DATECREATED": "建立時間",
+      "DATECHANGED": "變更時間",
+      "DETAIL": {
+        "TITLE": "詳細資訊",
+        "STATE": {
+          "0": "尚未定義",
+          "1": "使用中",
+          "2": "未啟用"
+        }
+      },
+      "NEXTSTEPS": {
+        "0": {
+          "TITLE": "新增角色",
+          "DESC": "輸入專案角色"
+        },
+        "1": {
+          "TITLE": "新增使用者",
+          "DESC": "新增您組織的使用者"
+        },
+        "2": {
+          "TITLE": "說明與支援",
+          "DESC": "閱讀建立應用程式的文件，或聯絡支援人員"
+        },
+        "TITLE": "後續步驟"
+      },
+      "TITLE": "應用程式",
+      "ID": "應用程式 ID",
+      "DESCRIPTION": "您可在此編輯應用程式資料與設定。",
+      "CREATE": "建立應用程式",
+      "CREATE_SELECT_PROJECT": "請先選擇專案",
+      "CREATE_NEW_PROJECT": "或輸入新專案的名稱",
+      "CREATE_DESC_TITLE": "逐步輸入應用程式詳細資訊",
+      "CREATE_DESC_SUB": "系統將自動產生建議設定。",
+      "URLS": "URL",
+      "DELETE": "刪除應用程式",
+      "JUMPTOPROJECT": "若要設定角色、角色指派等項目，請前往專案。",
+      "DIALOG": {
+        "CONFIG": {
+          "TITLE": "變更 OIDC 設定"
+        },
+        "DELETE": {
+          "TITLE": "刪除應用程式",
+          "DESCRIPTION": "您確定要刪除此應用程式嗎？"
+        }
+      }
+    },
+    "NAME": "名稱",
+    "OIDC": {
+      "CLIENTSECRET_DESCRIPTION": "請妥善保管用戶端密鑰，關閉對話方塊後將不再顯示。",
+      "DEVMODE_ENABLED": "已啟用",
+      "DEVMODE_DISABLED": "已停用",
+      "RESPONSE": {
+        "0": "驗證碼",
+        "1": "ID 權杖",
+        "2": "權杖-ID 權杖"
+      },
+      "TOKENTYPE1": "JWT",
+      "OVERVIEWSECTION": "總覽",
+      "INFO": {
+        "ISSUER": "簽發者（Issuer）",
+        "CLIENTID": "用戶端 ID"
+      },
+      "TITLE": "OIDC 設定",
+      "CLIENTID": "用戶端 ID",
+      "TEAMID": "團隊 ID",
+      "WELLKNOWN": "可從 <a href='{{url}}' title='Discovery endpoint' target='_blank'>探索端點</a> 取得更多連結。",
+      "CURRENT": "目前設定",
+      "TOKENSECTIONTITLE": "驗證權杖選項",
+      "REDIRECTSECTIONTITLE": "重新導向設定",
+      "REDIRECTTITLE": "指定登入後重新導向的 URI。",
+      "POSTREDIRECTTITLE": "這是登出後的重新導向 URI。",
+      "REDIRECTDESCRIPTIONWEB": "重新導向 URI 必須以 https:// 開頭。僅在啟用開發模式時才允許 http://。",
+      "REDIRECTDESCRIPTIONNATIVE": "重新導向 URI 必須以您的自訂通訊協定、http://127.0.0.1、http://[::1] 或 http://localhost 開頭。",
+      "REDIRECTNOTVALID": "此重新導向 URI 無效。",
+      "COMMAORENTERSEPERATION": "以 ↵ 分隔",
+      "TYPEREQUIRED": "必須選擇類型。",
+      "CLIENTDETAILS": "用戶端詳細資訊",
+      "CLIENTSECRET_NOSECRET": "您選擇的驗證流程不需要密鑰，因此不提供密鑰。",
+      "REGENERATESECRET": "重新產生用戶端密鑰",
+      "DEVMODE": "開發模式",
+      "DEVMODEDESC": "注意：啟用開發模式後，將不驗證重新導向 URI。",
+      "SKIPNATIVEAPPSUCCESSPAGE": "略過登入成功頁面",
+      "SKIPNATIVEAPPSUCCESSPAGE_DESCRIPTION": "登入此原生應用程式後略過成功頁面。",
+      "APPLINKSSECTION": "原生應用程式連結",
+      "APPLINKSDESC": "設定 iOS 與 Android 關聯，讓此執行個體能為原生應用程式提供通行金鑰信任檔案。",
+      "IOSTITLE": "iOS",
+      "IOSDESC": "在 apple-app-site-association 中以 webcredentials 項目 TEAMID.BUNDLEID 提供。",
+      "TEAMIDPLACEHOLDER": "ABCDE12345",
+      "TEAMIDDESC": "Apple Team ID 必須正好為 10 個英數字元，例如 ABCDE12345。",
+      "TEAMIDLENGTH": "Team ID 必須正好為 10 個英數字元。",
+      "BUNDLEID": "套件組合 ID",
+      "BUNDLEIDPLACEHOLDER": "com.example.app",
+      "BUNDLEIDDESC": "iOS 套件組合識別碼（CFBundleIdentifier），例如 com.example.app。請勿包含 Team ID 前綴。",
+      "ANDROIDTITLE": "Android",
+      "ANDROIDDESC": "在 assetlinks.json 中提供 Digital Asset Links／通行金鑰憑證。",
+      "PACKAGENAME": "套件名稱",
+      "PACKAGENAMEPLACEHOLDER": "com.example.app",
+      "PACKAGENAMEDESC": "Android applicationId／套件名稱，例如 com.example.app。",
+      "FINGERPRINTS": "SHA-256 憑證指紋",
+      "FINGERPRINTSPLACEHOLDER": "AA:BB:CC:DD:EE:FF:00:11:22:33:44:55:66:77:88:99:AA:BB:CC:DD:EE:FF:00:11:22:33:44:55:66:77:88:99",
+      "FINGERPRINTSDESC": "每行一個指紋（64 個十六進位字元，可選用冒號）。依需求包含偵錯與正式發行版本。",
+      "IOSAPPLINKINCOMPLETE": "iOS Team ID 與 Bundle ID 必須同時設定或同時留空。",
+      "ANDROIDPACKAGEREQUIRED": "設定憑證指紋時，必須輸入 Android 套件名稱。",
+      "REDIRECT": "重新導向 URI",
+      "REDIRECTSECTION": "重新導向 URI",
+      "POSTLOGOUTREDIRECT": "登出後 URI",
+      "RESPONSESECTION": "回應類型",
+      "GRANTSECTION": "授權類型",
+      "GRANTTITLE": "選擇授權類型。注意：Implicit 僅適用於瀏覽器應用程式。",
+      "APPTYPE": {
+        "0": "網頁",
+        "1": "使用者代理程式",
+        "2": "原生"
+      },
+      "RESPONSETYPE": "回應類型",
+      "REFRESHTOKEN": "更新權杖",
+      "GRANTTYPE": "授權類型",
+      "GRANT": {
+        "0": "授權碼",
+        "1": "隱含授權",
+        "2": "更新權杖",
+        "3": "裝置碼",
+        "4": "權杖交換"
+      },
+      "AUTHMETHOD": {
+        "0": "基本",
+        "1": "Post",
+        "2": "無",
+        "3": "私密金鑰 JWT"
+      },
+      "TOKENTYPE": "驗證權杖類型",
+      "TOKENTYPE0": "Bearer 權杖",
+      "UNSECUREREDIRECT": "請確認您清楚了解目前的操作。",
+      "OVERVIEWTITLE": "您已完成。請檢視設定。",
+      "ACCESSTOKENROLEASSERTION": "將使用者角色加入存取權杖",
+      "ACCESSTOKENROLEASSERTION_DESCRIPTION": "選取後，已驗證使用者的所要求角色將加入存取權杖。",
+      "IDTOKENROLEASSERTION": "ID 權杖中的使用者角色",
+      "IDTOKENROLEASSERTION_DESCRIPTION": "啟用此選項後，已驗證使用者的指派角色將直接加入 ID 權杖。請確認啟用專案設定「驗證時指派使用者角色」，或透過自訂 scope 要求。",
+      "IDTOKENUSERINFOASSERTION": "在 ID 權杖中包含使用者個人資料",
+      "IDTOKENUSERINFOASSERTION_DESCRIPTION": "允許應用程式從 ID 權杖取得個人資料、電子郵件、電話與地址宣告。",
+      "CLOCKSKEW": "允許應用程式處理 OP 與應用程式之間的時鐘偏差。此時間（0-5 秒）將加至 exp 宣告，並從 iats、auth_time 與 nbf 扣除。",
+      "RECOMMENDED": "建議",
+      "NOTRECOMMENDED": "不建議",
+      "SELECTION": {
+        "APPTYPE": {
+          "WEB": {
+            "TITLE": "網頁",
+            "DESCRIPTION": "一般網頁應用程式，例如 .NET、PHP、Node.js、Java 等。"
+          },
+          "NATIVE": {
+            "TITLE": "原生",
+            "DESCRIPTION": "行動應用程式、桌面應用程式、智慧裝置等。"
+          },
+          "USERAGENT": {
+            "TITLE": "使用者代理程式",
+            "DESCRIPTION": "單頁應用程式（SPA）及在瀏覽器中執行的各種 JavaScript 框架"
+          }
+        }
+      },
+      "BACKCHANNELLOOGOUTURI": "後端通道登出 URI"
+    },
+    "SAML": {
+      "METADATA": "中繼資料",
+      "SELECTION": {
+        "TITLE": "SAML",
+        "DESCRIPTION": "SAML 應用程式"
+      },
+      "CONFIGSECTION": "SAML 設定",
+      "CHOOSEMETADATASOURCE": "透過下列任一方式提供 SAML 設定：",
+      "METADATAOPT1": "選項 1：指定中繼資料檔案所在的 URL",
+      "METADATAOPT2": "選項 2：上傳包含 XML 中繼資料的檔案",
+      "METADATAOPT3": "選項 3：提供 ENTITYID 與 ACS URL，即時建立最小中繼資料檔案",
+      "UPLOAD": "上傳 XML 檔案",
+      "METADATAFROMFILE": "從檔案取得中繼資料",
+      "CERTIFICATE": "SAML 憑證",
+      "DOWNLOADCERT": "下載 SAML 憑證",
+      "CREATEMETADATA": "建立中繼資料",
+      "ENTITYID": "實體 ID",
+      "ACSURL": "ACS 端點 URL"
+    },
+    "AUTHMETHODS": {
+      "CODE": {
+        "TITLE": "驗證碼",
+        "DESCRIPTION": "以授權碼交換權杖"
+      },
+      "PKCE": {
+        "TITLE": "PKCE",
+        "DESCRIPTION": "使用隨機雜湊取代靜態用戶端密鑰，以提高安全性"
+      },
+      "POST": {
+        "TITLE": "POST",
+        "DESCRIPTION": "在表單中傳送 client_id 與 client_secret"
+      },
+      "PK_JWT": {
+        "TITLE": "私密金鑰 JWT",
+        "DESCRIPTION": "使用私密金鑰授權應用程式"
+      },
+      "BASIC": {
+        "TITLE": "基本",
+        "DESCRIPTION": "使用使用者名稱與密碼驗證"
+      },
+      "IMPLICIT": {
+        "TITLE": "隱含授權",
+        "DESCRIPTION": "直接從授權端點取得權杖"
+      },
+      "DEVICECODE": {
+        "TITLE": "裝置碼",
+        "DESCRIPTION": "在電腦或智慧型手機上授權裝置。"
+      },
+      "CUSTOM": {
+        "TITLE": "自訂",
+        "DESCRIPTION": "您的設定不符合任何其他選項。"
+      }
+    },
+    "LIST": "應用程式",
+    "NAMEDIALOG": {
+      "NAME": "新名稱",
+      "TITLE": "重新命名應用程式",
+      "DESCRIPTION": "輸入應用程式的新名稱"
+    },
+    "COMPLIANCE": "OIDC 規範相容性",
+    "URLS": "URL",
+    "TOKEN": "權杖設定",
+    "TYPE": "應用程式類型",
+    "AUTHMETHOD": "驗證方式",
+    "AUTHMETHODSECTION": "驗證方式",
+    "GRANT": "授權類型",
+    "ADDITIONALORIGINS": "其他來源",
+    "ADDITIONALORIGINSDESC": "若要新增未用於重新導向的應用程式來源，可在此設定。",
+    "ORIGINS": "來源",
+    "NOTANORIGIN": "輸入的值不是有效的來源",
+    "PROSWITCH": "我已熟悉操作。略過此精靈。",
+    "NAMEANDTYPESECTION": "名稱與類型",
+    "TITLEFIRST": "應用程式名稱",
+    "TYPETITLE": "應用程式類型",
+    "API": {
+      "INFO": {
+        "CLIENTID": "用戶端 ID"
+      },
+      "REGENERATESECRET": "重新產生用戶端密鑰",
+      "SELECTION": {
+        "TITLE": "API",
+        "DESCRIPTION": "一般 API"
+      },
+      "AUTHMETHOD": {
+        "0": "基本",
+        "1": "私密金鑰 JWT"
+      }
+    },
+    "TOAST": {
+      "REACTIVATED": "已重新啟用應用程式。",
+      "DEACTIVATED": "已停用應用程式。",
+      "OIDCUPDATED": "已更新應用程式。",
+      "APIUPDATED": "已更新應用程式",
+      "UPDATED": "已更新應用程式。",
+      "CREATED": "已建立應用程式。",
+      "CLIENTSECRETREGENERATED": "已產生用戶端密鑰。",
+      "DELETED": "已刪除應用程式。",
+      "CONFIGCHANGED": "偵測到變更！"
+    },
+    "LOGINV2": {
+      "USEV2": "使用新登入介面",
+      "BASEURL": "新登入介面的自訂基礎 URL"
+    }
+  },
+  "MEMBER": {
+    "CREATIONTYPES": {
+      "0": "自有專案",
+      "1": "已授權專案",
+      "2": "組織",
+      "3": "IAM",
+      "4": "專案"
+    },
+    "ADD": "新增管理員",
+    "CREATIONTYPE": "建立類型",
+    "EDITROLE": "編輯角色",
+    "EDITFOR": "編輯使用者的角色：{{value}}",
+    "DIALOG": {
+      "DELETE_TITLE": "移除管理員",
+      "DELETE_DESCRIPTION": "您即將移除管理員。確定要繼續嗎？"
+    },
+    "SHOWDETAILS": "點選以查看詳細資訊。"
+  },
+  "ROLESLABEL": "角色",
+  "GRANTS": {
+    "TITLE": "角色指派",
+    "ADD": "建立角色指派",
+    "DESC": "以下是您組織中的所有角色指派。",
+    "DELETE": "刪除角色指派",
+    "EMPTY": "找不到角色指派",
+    "ADD_BTN": "新增",
+    "PROJECT": {
+      "TITLE": "角色指派",
+      "DESCRIPTION": "設定指定專案的角色指派。請注意，您只能查看具有權限的專案及使用者項目。"
+    },
+    "USER": {
+      "TITLE": "角色指派",
+      "DESCRIPTION": "設定指定使用者的角色指派。請注意，您只能查看具有權限的專案及使用者項目。"
+    },
+    "CREATE": {
+      "TITLE": "建立角色指派",
+      "DESCRIPTION": "搜尋組織、專案及對應角色。"
+    },
+    "EDIT": {
+      "TITLE": "變更角色指派"
+    },
+    "DETAIL": {
+      "TITLE": "角色指派詳細資訊",
+      "DESCRIPTION": "您可在此查看角色指派的所有詳細資訊。"
+    },
+    "TOAST": {
+      "UPDATED": "已更新角色指派。",
+      "REMOVED": "已移除角色指派",
+      "BULKREMOVED": "已移除角色指派。",
+      "CANTSHOWINFO": "您無法查看此使用者的個人資料，因為您不是該使用者所屬組織的管理員"
+    },
+    "DIALOG": {
+      "DELETE_TITLE": "刪除角色指派",
+      "DELETE_DESCRIPTION": "您即將刪除一項角色指派。要繼續嗎？",
+      "BULK_DELETE_TITLE": "刪除多項角色指派",
+      "BULK_DELETE_DESCRIPTION": "您即將刪除多項角色指派。要繼續嗎？"
+    }
+  },
+  "APP_NAME": "Zitadel",
+  "ONBOARDING": {
+    "DESCRIPTION": "您的後續步驟",
+    "MOREDESCRIPTION": "更多捷徑",
+    "COMPLETED": "已完成",
+    "DISMISS": "不用了，謝謝，我已熟悉操作。",
+    "CARD": {
+      "TITLE": "讓您的 Zitadel 開始運作",
+      "DESCRIPTION": "此檢查清單可協助您設定執行個體，並引導您完成必要步驟。"
+    },
+    "MILESTONES": {
+      "instance.policy.label.added": {
+        "title": "設定品牌",
+        "description": "設定登入介面的色彩與形狀，並上傳標誌及圖示。",
+        "action": "設定品牌識別"
+      },
+      "instance.smtp.config.added": {
+        "title": "設定 SMTP",
+        "description": "設定您自己的郵件伺服器。",
+        "action": "設定 SMTP"
+      },
+      "PROJECT_CREATED": {
+        "title": "建立專案",
+        "description": "新增專案並定義其角色及角色指派。",
+        "action": "建立專案"
+      },
+      "APPLICATION_CREATED": {
+        "title": "註冊應用程式",
+        "description": "註冊網頁、原生、API 或 SAML 應用程式，並設定驗證流程。",
+        "action": "註冊應用程式"
+      },
+      "AUTHENTICATION_SUCCEEDED_ON_APPLICATION": {
+        "title": "登入您的應用程式",
+        "description": "將 Zitadel 整合至應用程式以進行驗證，並使用管理員帳號登入測試。",
+        "action": "登入"
+      },
+      "user.human.added": {
+        "title": "新增使用者",
+        "description": "新增應用程式的使用者",
+        "action": "新增使用者"
+      },
+      "user.grant.added": {
+        "title": "為使用者指派角色",
+        "description": "允許使用者存取應用程式並設定其角色。",
+        "action": "為使用者指派角色"
+      }
+    }
+  },
+  "QUICKSTART": {
+    "TITLE": "將 Zitadel 整合至您的應用程式",
+    "DESCRIPTION": "將 Zitadel 整合至應用程式，或使用範例在數分鐘內開始使用。",
+    "BTN_START": "建立應用程式",
+    "BTN_LEARNMORE": "瞭解更多",
+    "CREATEPROJECTFORAPP": "建立專案 {{value}}",
+    "SELECT_FRAMEWORK": "選擇框架",
+    "FRAMEWORK": "框架",
+    "FRAMEWORK_OTHER": "其他（OIDC、SAML、API）",
+    "ALMOSTDONE": "您即將完成。",
+    "REVIEWCONFIGURATION": "檢視設定",
+    "REVIEWCONFIGURATION_DESCRIPTION": "我們已為 {{value}} 應用程式建立基本設定。建立後可依需求調整。",
+    "REDIRECTS": "設定重新導向",
+    "DEVMODEWARN": "預設啟用開發模式。稍後可更新正式環境所需的設定值。",
+    "GUIDE": "指南",
+    "BROWSEEXAMPLES": "瀏覽範例與 SDK",
+    "DUPLICATEAPPRENAME": "已有相同名稱的應用程式。請選擇其他名稱。",
+    "DIALOG": {
+      "CHANGE": {
+        "TITLE": "變更框架",
+        "DESCRIPTION": "選擇可用的框架之一，以快速設定應用程式。"
+      }
+    }
+  },
+  "OVERLAYS": {
+    "ORGSWITCHER": {
+      "TEXT": "管理主控台中的所有組織設定與表格皆以所選組織為基礎。點選此按鈕可切換或建立新組織。"
+    },
+    "INSTANCE": {
+      "TEXT": "點選此處進入預設設定。僅具備額外權限者可使用此按鈕。"
+    },
+    "PROFILE": {
+      "TEXT": "您可在此切換使用者帳號，並管理工作階段與個人資料。"
+    },
+    "NAV": {
+      "TEXT": "此導覽會依上方選取的組織或執行個體而變更。"
+    },
+    "CONTEXTCHANGED": {
+      "TEXT": "組織內容已變更。"
+    },
+    "SWITCHEDTOINSTANCE": {
+      "TEXT": "已切換至執行個體檢視！"
+    }
+  },
+  "KEYBOARDSHORTCUTS": {
+    "TITLE": "鍵盤快速鍵",
+    "UNDERORGCONTEXT": "組織頁面內",
+    "SIDEWIDE": "全站快速鍵",
+    "SHORTCUTS": {
+      "HOME": "前往首頁（<strong>G</strong> + <strong>H</strong>）",
+      "INSTANCE": "前往執行個體（<strong>G</strong> + <strong>I</strong>）",
+      "ORG": "前往組織（<strong>G</strong> + <strong>O</strong>）",
+      "ORGSETTINGS": "前往組織設定（<strong>G</strong> + <strong>S</strong>）",
+      "ORGSWITCHER": "切換組織",
+      "ME": "前往個人資料",
+      "PROJECTS": "前往專案（<strong>G</strong> + <strong>P</strong>）",
+      "USERS": "前往使用者（<strong>G</strong> + <strong>U</strong>）",
+      "ROLEASSIGNMENTS": "前往角色指派（<strong>G</strong> + <strong>R</strong>）",
+      "ACTIONS": "前往動作與流程（<strong>G</strong> + <strong>F</strong>）",
+      "DOMAINS": "前往網域（<strong>G</strong> + <strong>D</strong>）"
+    }
+  },
+  "INSTANCEID": "執行個體 ID",
+  "RESOURCEID": "資源 ID",
+  "VERSION": "版本",
+  "TABLE": {
+    "NOROWS": "沒有資料"
+  },
+  "ROLES": {
+    "DIALOG": {
+      "DELETE_TITLE": "刪除角色",
+      "DELETE_DESCRIPTION": "您即將刪除角色。確定要繼續嗎？"
+    }
+  },
+  "NEXTSTEPS": {
+    "TITLE": "後續步驟"
+  },
+  "MEMBERROLES": {
+    "IAM_OWNER": "可控制整個執行個體，包括所有組織",
+    "IAM_OWNER_VIEWER": "有權檢視整個執行個體，包括所有組織",
+    "IAM_ORG_MANAGER": "有權建立及管理組織",
+    "IAM_USER_MANAGER": "有權建立及管理使用者",
+    "IAM_ADMIN_IMPERSONATOR": "有權模擬所有組織的管理員及終端使用者身分",
+    "IAM_END_USER_IMPERSONATOR": "有權模擬所有組織的終端使用者身分",
+    "IAM_LOGIN_CLIENT": "有權管理登入應用程式",
+    "ORG_OWNER": "具有整個組織的權限",
+    "ORG_USER_MANAGER": "有權建立及管理組織的使用者",
+    "ORG_OWNER_VIEWER": "有權檢視整個組織",
+    "ORG_SETTINGS_MANAGER": "有權管理組織設定",
+    "ORG_USER_PERMISSION_EDITOR": "有權管理角色指派",
+    "ORG_PROJECT_PERMISSION_EDITOR": "有權管理專案授權",
+    "ORG_PROJECT_CREATOR": "有權建立自己的專案及相關設定",
+    "ORG_DYNAMIC_CLIENT_REGISTRAR": "有權動態註冊 OAuth 2.0 用戶端",
+    "ORG_ADMIN_IMPERSONATOR": "有權模擬組織管理員及終端使用者身分",
+    "ORG_END_USER_IMPERSONATOR": "有權模擬組織終端使用者身分",
+    "ORG_USER_SELF_MANAGER": "有權管理自己的使用者帳號",
+    "PROJECT_OWNER": "具有整個專案的權限",
+    "PROJECT_OWNER_VIEWER": "有權檢視整個專案",
+    "PROJECT_OWNER_GLOBAL": "具有整個專案的權限",
+    "PROJECT_OWNER_VIEWER_GLOBAL": "有權檢視整個專案",
+    "PROJECT_GRANT_OWNER": "有權管理專案授權",
+    "PROJECT_GRANT_OWNER_VIEWER": "有權檢視專案授權"
+  }
+}

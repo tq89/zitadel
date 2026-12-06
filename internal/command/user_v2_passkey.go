@@ -97,6 +97,14 @@ func (c *Commands) pushUserPasskey(ctx context.Context, wm *HumanWebAuthNWriteMo
 	}, nil
 }
 
+// VerifyUserPasskey completes the pending registration identified by passkeyID.
+func (c *Commands) VerifyUserPasskey(ctx context.Context, userID, passkeyID, name string, credential []byte) (*domain.ObjectDetails, error) {
+	if passkeyID == "" {
+		return nil, zerrors.ThrowInvalidArgument(nil, "COMMAND-vN7Fs", "Errors.IDMissing")
+	}
+	return c.humanHumanPasswordlessSetup(ctx, userID, "", name, "", passkeyID, credential, nil)
+}
+
 // AddUserPasskeyCode generates a Passkey code and sends an email
 // with the default generated URL (pointing to zitadel).
 func (c *Commands) AddUserPasskeyCode(ctx context.Context, userID, resourceOwner string, alg crypto.EncryptionAlgorithm) (*domain.ObjectDetails, error) {
