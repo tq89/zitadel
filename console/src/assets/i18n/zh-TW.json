@@ -832,6 +832,14 @@
       },
       "LOGIN_TEXTS": {
         "TITLE": "登入介面文字"
+      },
+      "OIDC": {
+        "ID_TOKEN": {
+          "TITLE": "ID 權杖"
+        },
+        "REFRESH_TOKEN": {
+          "TITLE": "更新權杖"
+        }
       }
     }
   },
@@ -1789,10 +1797,39 @@
         }
       },
       "NEXTSTEPS": {
+        "0": {
+          "TITLE": "新增角色",
+          "DESC": "輸入專案角色"
+        },
         "1": {
-          "TITLE": "新增使用者"
+          "TITLE": "新增使用者",
+          "DESC": "新增您組織的使用者"
+        },
+        "2": {
+          "TITLE": "說明與支援",
+          "DESC": "閱讀建立應用程式的文件，或聯絡支援人員"
         },
         "TITLE": "後續步驟"
+      },
+      "TITLE": "應用程式",
+      "ID": "應用程式 ID",
+      "DESCRIPTION": "您可在此編輯應用程式資料與設定。",
+      "CREATE": "建立應用程式",
+      "CREATE_SELECT_PROJECT": "請先選擇專案",
+      "CREATE_NEW_PROJECT": "或輸入新專案的名稱",
+      "CREATE_DESC_TITLE": "逐步輸入應用程式詳細資訊",
+      "CREATE_DESC_SUB": "系統將自動產生建議設定。",
+      "URLS": "URL",
+      "DELETE": "刪除應用程式",
+      "JUMPTOPROJECT": "若要設定角色、角色指派等項目，請前往專案。",
+      "DIALOG": {
+        "CONFIG": {
+          "TITLE": "變更 OIDC 設定"
+        },
+        "DELETE": {
+          "TITLE": "刪除應用程式",
+          "DESCRIPTION": "您確定要刪除此應用程式嗎？"
+        }
       }
     },
     "NAME": "名稱",
@@ -1801,28 +1838,217 @@
       "DEVMODE_ENABLED": "已啟用",
       "DEVMODE_DISABLED": "已停用",
       "RESPONSE": {
-        "0": "驗證碼"
+        "0": "驗證碼",
+        "1": "ID 權杖",
+        "2": "權杖-ID 權杖"
       },
       "TOKENTYPE1": "JWT",
       "OVERVIEWSECTION": "總覽",
       "INFO": {
-        "ISSUER": "簽發者（Issuer）"
+        "ISSUER": "簽發者（Issuer）",
+        "CLIENTID": "用戶端 ID"
       },
       "TITLE": "OIDC 設定",
       "CLIENTID": "用戶端 ID",
-      "TEAMID": "團隊 ID"
+      "TEAMID": "團隊 ID",
+      "WELLKNOWN": "可從 <a href='{{url}}' title='Discovery endpoint' target='_blank'>探索端點</a> 取得更多連結。",
+      "CURRENT": "目前設定",
+      "TOKENSECTIONTITLE": "驗證權杖選項",
+      "REDIRECTSECTIONTITLE": "重新導向設定",
+      "REDIRECTTITLE": "指定登入後重新導向的 URI。",
+      "POSTREDIRECTTITLE": "這是登出後的重新導向 URI。",
+      "REDIRECTDESCRIPTIONWEB": "重新導向 URI 必須以 https:// 開頭。僅在啟用開發模式時才允許 http://。",
+      "REDIRECTDESCRIPTIONNATIVE": "重新導向 URI 必須以您的自訂通訊協定、http://127.0.0.1、http://[::1] 或 http://localhost 開頭。",
+      "REDIRECTNOTVALID": "此重新導向 URI 無效。",
+      "COMMAORENTERSEPERATION": "以 ↵ 分隔",
+      "TYPEREQUIRED": "必須選擇類型。",
+      "CLIENTDETAILS": "用戶端詳細資訊",
+      "CLIENTSECRET_NOSECRET": "您選擇的驗證流程不需要密鑰，因此不提供密鑰。",
+      "REGENERATESECRET": "重新產生用戶端密鑰",
+      "DEVMODE": "開發模式",
+      "DEVMODEDESC": "注意：啟用開發模式後，將不驗證重新導向 URI。",
+      "SKIPNATIVEAPPSUCCESSPAGE": "略過登入成功頁面",
+      "SKIPNATIVEAPPSUCCESSPAGE_DESCRIPTION": "登入此原生應用程式後略過成功頁面。",
+      "APPLINKSSECTION": "原生應用程式連結",
+      "APPLINKSDESC": "設定 iOS 與 Android 關聯，讓此執行個體能為原生應用程式提供通行金鑰信任檔案。",
+      "IOSTITLE": "iOS",
+      "IOSDESC": "在 apple-app-site-association 中以 webcredentials 項目 TEAMID.BUNDLEID 提供。",
+      "TEAMIDPLACEHOLDER": "ABCDE12345",
+      "TEAMIDDESC": "Apple Team ID 必須正好為 10 個英數字元，例如 ABCDE12345。",
+      "TEAMIDLENGTH": "Team ID 必須正好為 10 個英數字元。",
+      "BUNDLEID": "套件組合 ID",
+      "BUNDLEIDPLACEHOLDER": "com.example.app",
+      "BUNDLEIDDESC": "iOS 套件組合識別碼（CFBundleIdentifier），例如 com.example.app。請勿包含 Team ID 前綴。",
+      "ANDROIDTITLE": "Android",
+      "ANDROIDDESC": "在 assetlinks.json 中提供 Digital Asset Links／通行金鑰憑證。",
+      "PACKAGENAME": "套件名稱",
+      "PACKAGENAMEPLACEHOLDER": "com.example.app",
+      "PACKAGENAMEDESC": "Android applicationId／套件名稱，例如 com.example.app。",
+      "FINGERPRINTS": "SHA-256 憑證指紋",
+      "FINGERPRINTSPLACEHOLDER": "AA:BB:CC:DD:EE:FF:00:11:22:33:44:55:66:77:88:99:AA:BB:CC:DD:EE:FF:00:11:22:33:44:55:66:77:88:99",
+      "FINGERPRINTSDESC": "每行一個指紋（64 個十六進位字元，可選用冒號）。依需求包含偵錯與正式發行版本。",
+      "IOSAPPLINKINCOMPLETE": "iOS Team ID 與 Bundle ID 必須同時設定或同時留空。",
+      "ANDROIDPACKAGEREQUIRED": "設定憑證指紋時，必須輸入 Android 套件名稱。",
+      "REDIRECT": "重新導向 URI",
+      "REDIRECTSECTION": "重新導向 URI",
+      "POSTLOGOUTREDIRECT": "登出後 URI",
+      "RESPONSESECTION": "回應類型",
+      "GRANTSECTION": "授權類型",
+      "GRANTTITLE": "選擇授權類型。注意：Implicit 僅適用於瀏覽器應用程式。",
+      "APPTYPE": {
+        "0": "網頁",
+        "1": "使用者代理程式",
+        "2": "原生"
+      },
+      "RESPONSETYPE": "回應類型",
+      "REFRESHTOKEN": "更新權杖",
+      "GRANTTYPE": "授權類型",
+      "GRANT": {
+        "0": "授權碼",
+        "1": "隱含授權",
+        "2": "更新權杖",
+        "3": "裝置碼",
+        "4": "權杖交換"
+      },
+      "AUTHMETHOD": {
+        "0": "基本",
+        "1": "Post",
+        "2": "無",
+        "3": "私密金鑰 JWT"
+      },
+      "TOKENTYPE": "驗證權杖類型",
+      "TOKENTYPE0": "Bearer 權杖",
+      "UNSECUREREDIRECT": "請確認您清楚了解目前的操作。",
+      "OVERVIEWTITLE": "您已完成。請檢視設定。",
+      "ACCESSTOKENROLEASSERTION": "將使用者角色加入存取權杖",
+      "ACCESSTOKENROLEASSERTION_DESCRIPTION": "選取後，已驗證使用者的所要求角色將加入存取權杖。",
+      "IDTOKENROLEASSERTION": "ID 權杖中的使用者角色",
+      "IDTOKENROLEASSERTION_DESCRIPTION": "啟用此選項後，已驗證使用者的指派角色將直接加入 ID 權杖。請確認啟用專案設定「驗證時指派使用者角色」，或透過自訂 scope 要求。",
+      "IDTOKENUSERINFOASSERTION": "在 ID 權杖中包含使用者個人資料",
+      "IDTOKENUSERINFOASSERTION_DESCRIPTION": "允許應用程式從 ID 權杖取得個人資料、電子郵件、電話與地址宣告。",
+      "CLOCKSKEW": "允許應用程式處理 OP 與應用程式之間的時鐘偏差。此時間（0-5 秒）將加至 exp 宣告，並從 iats、auth_time 與 nbf 扣除。",
+      "RECOMMENDED": "建議",
+      "NOTRECOMMENDED": "不建議",
+      "SELECTION": {
+        "APPTYPE": {
+          "WEB": {
+            "TITLE": "網頁",
+            "DESCRIPTION": "一般網頁應用程式，例如 .NET、PHP、Node.js、Java 等。"
+          },
+          "NATIVE": {
+            "TITLE": "原生",
+            "DESCRIPTION": "行動應用程式、桌面應用程式、智慧裝置等。"
+          },
+          "USERAGENT": {
+            "TITLE": "使用者代理程式",
+            "DESCRIPTION": "單頁應用程式（SPA）及在瀏覽器中執行的各種 JavaScript 框架"
+          }
+        }
+      },
+      "BACKCHANNELLOOGOUTURI": "後端通道登出 URI"
     },
     "SAML": {
-      "METADATA": "中繼資料"
+      "METADATA": "中繼資料",
+      "SELECTION": {
+        "TITLE": "SAML",
+        "DESCRIPTION": "SAML 應用程式"
+      },
+      "CONFIGSECTION": "SAML 設定",
+      "CHOOSEMETADATASOURCE": "透過下列任一方式提供 SAML 設定：",
+      "METADATAOPT1": "選項 1：指定中繼資料檔案所在的 URL",
+      "METADATAOPT2": "選項 2：上傳包含 XML 中繼資料的檔案",
+      "METADATAOPT3": "選項 3：提供 ENTITYID 與 ACS URL，即時建立最小中繼資料檔案",
+      "UPLOAD": "上傳 XML 檔案",
+      "METADATAFROMFILE": "從檔案取得中繼資料",
+      "CERTIFICATE": "SAML 憑證",
+      "DOWNLOADCERT": "下載 SAML 憑證",
+      "CREATEMETADATA": "建立中繼資料",
+      "ENTITYID": "實體 ID",
+      "ACSURL": "ACS 端點 URL"
     },
     "AUTHMETHODS": {
       "CODE": {
-        "TITLE": "驗證碼"
+        "TITLE": "驗證碼",
+        "DESCRIPTION": "以授權碼交換權杖"
+      },
+      "PKCE": {
+        "TITLE": "PKCE",
+        "DESCRIPTION": "使用隨機雜湊取代靜態用戶端密鑰，以提高安全性"
+      },
+      "POST": {
+        "TITLE": "POST",
+        "DESCRIPTION": "在表單中傳送 client_id 與 client_secret"
+      },
+      "PK_JWT": {
+        "TITLE": "私密金鑰 JWT",
+        "DESCRIPTION": "使用私密金鑰授權應用程式"
+      },
+      "BASIC": {
+        "TITLE": "基本",
+        "DESCRIPTION": "使用使用者名稱與密碼驗證"
+      },
+      "IMPLICIT": {
+        "TITLE": "隱含授權",
+        "DESCRIPTION": "直接從授權端點取得權杖"
+      },
+      "DEVICECODE": {
+        "TITLE": "裝置碼",
+        "DESCRIPTION": "在電腦或智慧型手機上授權裝置。"
+      },
+      "CUSTOM": {
+        "TITLE": "自訂",
+        "DESCRIPTION": "您的設定不符合任何其他選項。"
       }
     },
     "LIST": "應用程式",
     "NAMEDIALOG": {
-      "NAME": "新名稱"
+      "NAME": "新名稱",
+      "TITLE": "重新命名應用程式",
+      "DESCRIPTION": "輸入應用程式的新名稱"
+    },
+    "COMPLIANCE": "OIDC 規範相容性",
+    "URLS": "URL",
+    "TOKEN": "權杖設定",
+    "TYPE": "應用程式類型",
+    "AUTHMETHOD": "驗證方式",
+    "AUTHMETHODSECTION": "驗證方式",
+    "GRANT": "授權類型",
+    "ADDITIONALORIGINS": "其他來源",
+    "ADDITIONALORIGINSDESC": "若要新增未用於重新導向的應用程式來源，可在此設定。",
+    "ORIGINS": "來源",
+    "NOTANORIGIN": "輸入的值不是有效的來源",
+    "PROSWITCH": "我已熟悉操作。略過此精靈。",
+    "NAMEANDTYPESECTION": "名稱與類型",
+    "TITLEFIRST": "應用程式名稱",
+    "TYPETITLE": "應用程式類型",
+    "API": {
+      "INFO": {
+        "CLIENTID": "用戶端 ID"
+      },
+      "REGENERATESECRET": "重新產生用戶端密鑰",
+      "SELECTION": {
+        "TITLE": "API",
+        "DESCRIPTION": "一般 API"
+      },
+      "AUTHMETHOD": {
+        "0": "基本",
+        "1": "私密金鑰 JWT"
+      }
+    },
+    "TOAST": {
+      "REACTIVATED": "已重新啟用應用程式。",
+      "DEACTIVATED": "已停用應用程式。",
+      "OIDCUPDATED": "已更新應用程式。",
+      "APIUPDATED": "已更新應用程式",
+      "UPDATED": "已更新應用程式。",
+      "CREATED": "已建立應用程式。",
+      "CLIENTSECRETREGENERATED": "已產生用戶端密鑰。",
+      "DELETED": "已刪除應用程式。",
+      "CONFIGCHANGED": "偵測到變更！"
+    },
+    "LOGINV2": {
+      "USEV2": "使用新登入介面",
+      "BASEURL": "新登入介面的自訂基礎 URL"
     }
   },
   "MEMBER": {

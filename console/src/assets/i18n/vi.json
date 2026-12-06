@@ -832,6 +832,14 @@
       },
       "LOGIN_TEXTS": {
         "TITLE": "Nội dung giao diện đăng nhập"
+      },
+      "OIDC": {
+        "ID_TOKEN": {
+          "TITLE": "ID Token"
+        },
+        "REFRESH_TOKEN": {
+          "TITLE": "Refresh Token"
+        }
       }
     }
   },
@@ -1789,10 +1797,39 @@
         }
       },
       "NEXTSTEPS": {
+        "0": {
+          "TITLE": "Thêm vai trò",
+          "DESC": "Nhập vai trò dự án"
+        },
         "1": {
-          "TITLE": "Thêm người dùng"
+          "TITLE": "Thêm người dùng",
+          "DESC": "Thêm người dùng mới thuộc tổ chức của bạn"
+        },
+        "2": {
+          "TITLE": "Trợ giúp và hỗ trợ",
+          "DESC": "Đọc tài liệu tạo ứng dụng hoặc liên hệ bộ phận hỗ trợ"
         },
         "TITLE": "Các bước tiếp theo"
+      },
+      "TITLE": "Ứng dụng",
+      "ID": "ID ứng dụng",
+      "DESCRIPTION": "Tại đây bạn có thể chỉnh sửa dữ liệu và cài đặt ứng dụng.",
+      "CREATE": "Tạo ứng dụng",
+      "CREATE_SELECT_PROJECT": "Trước tiên hãy chọn dự án",
+      "CREATE_NEW_PROJECT": "hoặc nhập tên dự án mới",
+      "CREATE_DESC_TITLE": "Nhập thông tin ứng dụng theo từng bước",
+      "CREATE_DESC_SUB": "Hệ thống sẽ tự động tạo cấu hình khuyến nghị.",
+      "URLS": "URL",
+      "DELETE": "Xóa ứng dụng",
+      "JUMPTOPROJECT": "Để cấu hình vai trò, phân công vai trò và các mục khác, hãy chuyển đến dự án.",
+      "DIALOG": {
+        "CONFIG": {
+          "TITLE": "Thay đổi cài đặt OIDC"
+        },
+        "DELETE": {
+          "TITLE": "Xóa ứng dụng",
+          "DESCRIPTION": "Bạn có thực sự muốn xóa ứng dụng này không?"
+        }
       }
     },
     "NAME": "Tên",
@@ -1801,28 +1838,217 @@
       "DEVMODE_ENABLED": "Đã bật",
       "DEVMODE_DISABLED": "Đã tắt",
       "RESPONSE": {
-        "0": "Mã"
+        "0": "Mã",
+        "1": "ID Token",
+        "2": "Token-ID Token"
       },
       "TOKENTYPE1": "JWT",
       "OVERVIEWSECTION": "Tổng quan",
       "INFO": {
-        "ISSUER": "Nhà phát hành (Issuer)"
+        "ISSUER": "Nhà phát hành (Issuer)",
+        "CLIENTID": "Client ID"
       },
       "TITLE": "Cài đặt OIDC",
       "CLIENTID": "Client ID",
-      "TEAMID": "ID nhóm"
+      "TEAMID": "ID nhóm",
+      "WELLKNOWN": "Có thể lấy các liên kết khác từ <a href='{{url}}' title='Discovery endpoint' target='_blank'>endpoint khám phá</a>.",
+      "CURRENT": "Cấu hình hiện tại",
+      "TOKENSECTIONTITLE": "Tùy chọn token xác thực",
+      "REDIRECTSECTIONTITLE": "Cài đặt chuyển hướng",
+      "REDIRECTTITLE": "Chỉ định URI chuyển hướng sau khi đăng nhập.",
+      "POSTREDIRECTTITLE": "Đây là URI chuyển hướng sau khi đăng xuất.",
+      "REDIRECTDESCRIPTIONWEB": "URI chuyển hướng phải bắt đầu bằng https://. http:// chỉ hợp lệ khi bật chế độ phát triển.",
+      "REDIRECTDESCRIPTIONNATIVE": "URI chuyển hướng phải bắt đầu bằng giao thức riêng của bạn, http://127.0.0.1, http://[::1] hoặc http://localhost.",
+      "REDIRECTNOTVALID": "URI chuyển hướng này không hợp lệ.",
+      "COMMAORENTERSEPERATION": "phân cách bằng ↵",
+      "TYPEREQUIRED": "Bắt buộc chọn loại.",
+      "CLIENTDETAILS": "Thông tin client",
+      "CLIENTSECRET_NOSECRET": "Luồng xác thực đã chọn không yêu cầu khóa bí mật nên không có khóa bí mật khả dụng.",
+      "REGENERATESECRET": "Tạo lại Client Secret",
+      "DEVMODE": "Chế độ phát triển",
+      "DEVMODEDESC": "Cảnh báo: Khi bật chế độ phát triển, URI chuyển hướng sẽ không được kiểm tra tính hợp lệ.",
+      "SKIPNATIVEAPPSUCCESSPAGE": "Bỏ qua trang đăng nhập thành công",
+      "SKIPNATIVEAPPSUCCESSPAGE_DESCRIPTION": "Bỏ qua trang thông báo thành công sau khi đăng nhập ứng dụng native này.",
+      "APPLINKSSECTION": "Liên kết ứng dụng native",
+      "APPLINKSDESC": "Cấu hình liên kết iOS và Android để phiên bản hệ thống cung cấp tệp tin cậy Passkey cho ứng dụng native.",
+      "IOSTITLE": "iOS",
+      "IOSDESC": "Được cung cấp trong apple-app-site-association dưới dạng mục webcredentials TEAMID.BUNDLEID.",
+      "TEAMIDPLACEHOLDER": "ABCDE12345",
+      "TEAMIDDESC": "Apple Team ID phải có đúng 10 ký tự chữ và số, ví dụ ABCDE12345.",
+      "TEAMIDLENGTH": "Team ID phải có đúng 10 ký tự chữ và số.",
+      "BUNDLEID": "Bundle ID",
+      "BUNDLEIDPLACEHOLDER": "com.example.app",
+      "BUNDLEIDDESC": "Mã định danh gói iOS (CFBundleIdentifier), ví dụ com.example.app. Không bao gồm tiền tố Team ID.",
+      "ANDROIDTITLE": "Android",
+      "ANDROIDDESC": "Được cung cấp trong assetlinks.json cho Digital Asset Links / thông tin xác thực Passkey.",
+      "PACKAGENAME": "Tên gói",
+      "PACKAGENAMEPLACEHOLDER": "com.example.app",
+      "PACKAGENAMEDESC": "Android applicationId / tên gói, ví dụ com.example.app.",
+      "FINGERPRINTS": "Dấu vân tay chứng chỉ SHA-256",
+      "FINGERPRINTSPLACEHOLDER": "AA:BB:CC:DD:EE:FF:00:11:22:33:44:55:66:77:88:99:AA:BB:CC:DD:EE:FF:00:11:22:33:44:55:66:77:88:99",
+      "FINGERPRINTSDESC": "Mỗi dòng một dấu vân tay (64 ký tự hex, dấu hai chấm tùy chọn). Bao gồm bản debug và release nếu cần.",
+      "IOSAPPLINKINCOMPLETE": "iOS Team ID và Bundle ID phải được đặt cả hai hoặc để trống cả hai.",
+      "ANDROIDPACKAGEREQUIRED": "Bắt buộc nhập tên gói Android khi đặt dấu vân tay chứng chỉ.",
+      "REDIRECT": "URI chuyển hướng",
+      "REDIRECTSECTION": "URI chuyển hướng",
+      "POSTLOGOUTREDIRECT": "URI sau đăng xuất",
+      "RESPONSESECTION": "Loại phản hồi",
+      "GRANTSECTION": "Loại cấp quyền",
+      "GRANTTITLE": "Chọn loại cấp quyền. Lưu ý: Implicit chỉ khả dụng đối với ứng dụng chạy trên trình duyệt.",
+      "APPTYPE": {
+        "0": "Web",
+        "1": "User Agent",
+        "2": "Native"
+      },
+      "RESPONSETYPE": "Loại phản hồi",
+      "REFRESHTOKEN": "Refresh Token",
+      "GRANTTYPE": "Loại cấp quyền",
+      "GRANT": {
+        "0": "Authorization Code",
+        "1": "Implicit",
+        "2": "Refresh Token",
+        "3": "Device Code",
+        "4": "Token Exchange"
+      },
+      "AUTHMETHOD": {
+        "0": "Basic",
+        "1": "Post",
+        "2": "Không có",
+        "3": "Private Key JWT"
+      },
+      "TOKENTYPE": "Loại token xác thực",
+      "TOKENTYPE0": "Bearer Token",
+      "UNSECUREREDIRECT": "Hãy chắc chắn bạn hiểu rõ thao tác đang thực hiện.",
+      "OVERVIEWTITLE": "Bạn đã hoàn thành. Hãy xem lại cài đặt.",
+      "ACCESSTOKENROLEASSERTION": "Thêm vai trò người dùng vào access token",
+      "ACCESSTOKENROLEASSERTION_DESCRIPTION": "Nếu chọn, các vai trò được yêu cầu của người dùng đã xác thực sẽ được thêm vào access token.",
+      "IDTOKENROLEASSERTION": "Vai trò người dùng trong ID Token",
+      "IDTOKENROLEASSERTION_DESCRIPTION": "Khi bật tùy chọn này, các vai trò được phân công cho người dùng đã xác thực sẽ được thêm trực tiếp vào ID token. Hãy đảm bảo bật cài đặt dự án 'Phân công vai trò người dùng trong quá trình xác thực' hoặc yêu cầu qua scope tùy chỉnh.",
+      "IDTOKENUSERINFOASSERTION": "Bao gồm thông tin hồ sơ người dùng trong ID Token",
+      "IDTOKENUSERINFOASSERTION_DESCRIPTION": "Cho phép ứng dụng lấy các claim hồ sơ, email, điện thoại và địa chỉ từ ID token.",
+      "CLOCKSKEW": "Cho phép ứng dụng xử lý sai lệch đồng hồ giữa OP và ứng dụng. Khoảng thời gian (0-5 giây) sẽ được cộng vào claim exp và trừ khỏi iats, auth_time và nbf.",
+      "RECOMMENDED": "khuyến nghị",
+      "NOTRECOMMENDED": "không khuyến nghị",
+      "SELECTION": {
+        "APPTYPE": {
+          "WEB": {
+            "TITLE": "Web",
+            "DESCRIPTION": "Ứng dụng web thông thường như .NET, PHP, Node.js, Java, v.v."
+          },
+          "NATIVE": {
+            "TITLE": "Native",
+            "DESCRIPTION": "Ứng dụng di động, máy tính để bàn, thiết bị thông minh, v.v."
+          },
+          "USERAGENT": {
+            "TITLE": "User Agent",
+            "DESCRIPTION": "Ứng dụng một trang (SPA) và các framework JavaScript chạy trong trình duyệt"
+          }
+        }
+      },
+      "BACKCHANNELLOOGOUTURI": "URI đăng xuất Back-Channel"
     },
     "SAML": {
-      "METADATA": "Siêu dữ liệu"
+      "METADATA": "Siêu dữ liệu",
+      "SELECTION": {
+        "TITLE": "SAML",
+        "DESCRIPTION": "Ứng dụng SAML"
+      },
+      "CONFIGSECTION": "Cài đặt SAML",
+      "CHOOSEMETADATASOURCE": "Cung cấp cài đặt SAML bằng một trong các tùy chọn sau:",
+      "METADATAOPT1": "Tùy chọn 1. Chỉ định URL chứa tệp metadata",
+      "METADATAOPT2": "Tùy chọn 2. Tải lên tệp chứa metadata XML",
+      "METADATAOPT3": "Tùy chọn 3. Tạo tệp metadata tối thiểu bằng cách cung cấp ENTITYID và ACS URL",
+      "UPLOAD": "Tải lên tệp XML",
+      "METADATAFROMFILE": "Metadata từ tệp",
+      "CERTIFICATE": "Chứng chỉ SAML",
+      "DOWNLOADCERT": "Tải chứng chỉ SAML xuống",
+      "CREATEMETADATA": "Tạo metadata",
+      "ENTITYID": "Entity ID",
+      "ACSURL": "URL endpoint ACS"
     },
     "AUTHMETHODS": {
       "CODE": {
-        "TITLE": "Mã"
+        "TITLE": "Mã",
+        "DESCRIPTION": "Đổi mã ủy quyền lấy token"
+      },
+      "PKCE": {
+        "TITLE": "PKCE",
+        "DESCRIPTION": "Sử dụng giá trị băm ngẫu nhiên thay cho Client Secret tĩnh để tăng bảo mật"
+      },
+      "POST": {
+        "TITLE": "POST",
+        "DESCRIPTION": "Gửi client_id và client_secret trong biểu mẫu"
+      },
+      "PK_JWT": {
+        "TITLE": "Private Key JWT",
+        "DESCRIPTION": "Sử dụng khóa riêng tư để ủy quyền ứng dụng"
+      },
+      "BASIC": {
+        "TITLE": "Basic",
+        "DESCRIPTION": "Xác thực bằng tên người dùng và mật khẩu"
+      },
+      "IMPLICIT": {
+        "TITLE": "Implicit",
+        "DESCRIPTION": "Nhận token trực tiếp từ endpoint ủy quyền"
+      },
+      "DEVICECODE": {
+        "TITLE": "Device Code",
+        "DESCRIPTION": "Ủy quyền thiết bị trên máy tính hoặc điện thoại thông minh."
+      },
+      "CUSTOM": {
+        "TITLE": "Tùy chỉnh",
+        "DESCRIPTION": "Cài đặt của bạn không tương ứng với bất kỳ tùy chọn nào khác."
       }
     },
     "LIST": "Ứng dụng",
     "NAMEDIALOG": {
-      "NAME": "Tên mới"
+      "NAME": "Tên mới",
+      "TITLE": "Đổi tên ứng dụng",
+      "DESCRIPTION": "Nhập tên mới cho ứng dụng"
+    },
+    "COMPLIANCE": "Tuân thủ OIDC",
+    "URLS": "URL",
+    "TOKEN": "Cài đặt token",
+    "TYPE": "Loại ứng dụng",
+    "AUTHMETHOD": "Phương thức xác thực",
+    "AUTHMETHODSECTION": "Phương thức xác thực",
+    "GRANT": "Loại cấp quyền",
+    "ADDITIONALORIGINS": "Origin bổ sung",
+    "ADDITIONALORIGINSDESC": "Nếu muốn thêm Origin không được dùng làm địa chỉ chuyển hướng cho ứng dụng, bạn có thể thêm tại đây.",
+    "ORIGINS": "Origin",
+    "NOTANORIGIN": "Giá trị đã nhập không phải Origin",
+    "PROSWITCH": "Tôi đã thành thạo. Bỏ qua trình hướng dẫn này.",
+    "NAMEANDTYPESECTION": "Tên và loại",
+    "TITLEFIRST": "Tên ứng dụng",
+    "TYPETITLE": "Loại ứng dụng",
+    "API": {
+      "INFO": {
+        "CLIENTID": "Client ID"
+      },
+      "REGENERATESECRET": "Tạo lại Client Secret",
+      "SELECTION": {
+        "TITLE": "API",
+        "DESCRIPTION": "API nói chung"
+      },
+      "AUTHMETHOD": {
+        "0": "Basic",
+        "1": "Private Key JWT"
+      }
+    },
+    "TOAST": {
+      "REACTIVATED": "Đã kích hoạt lại ứng dụng.",
+      "DEACTIVATED": "Đã vô hiệu hóa ứng dụng.",
+      "OIDCUPDATED": "Đã cập nhật ứng dụng.",
+      "APIUPDATED": "Đã cập nhật ứng dụng",
+      "UPDATED": "Đã cập nhật ứng dụng.",
+      "CREATED": "Đã tạo ứng dụng.",
+      "CLIENTSECRETREGENERATED": "Đã tạo Client Secret.",
+      "DELETED": "Đã xóa ứng dụng.",
+      "CONFIGCHANGED": "Đã phát hiện thay đổi!"
+    },
+    "LOGINV2": {
+      "USEV2": "Sử dụng giao diện đăng nhập mới",
+      "BASEURL": "URL cơ sở tùy chỉnh cho giao diện đăng nhập mới"
     }
   },
   "MEMBER": {
