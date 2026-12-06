@@ -1,3 +1,220 @@
+Errors:
+  Internal: "Đã xảy ra lỗi nội bộ"
+  NoChangesFound: "Không có thay đổi"
+  OriginNotAllowed: "Origin này không được phép"
+  IDMissing: "Thiếu ID"
+  ResourceOwnerMissing: "Thiếu tổ chức sở hữu tài nguyên"
+  RemoveFailed: "Không thể xóa"
+  ProjectionName:
+    Invalid: "Tên projection không hợp lệ"
+  Assets:
+    EmptyKey: "Khóa tài nguyên trống"
+    Store:
+      NotInitialized: "Bộ lưu trữ tài nguyên chưa được khởi tạo"
+      NotConfigured: "Bộ lưu trữ tài nguyên chưa được cấu hình"
+    Bucket:
+      Internal: "Lỗi nội bộ khi tạo bucket"
+      AlreadyExists: "Bucket đã tồn tại"
+      CreateFailed: "Không tạo được bucket"
+      ListFailed: "Không thể đọc các bucket"
+      RemoveFailed: "Không xóa được bucket"
+      SetPublicFailed: "Không thể đặt bucket ở chế độ công khai"
+    Object:
+      PutFailed: "Không tạo được đối tượng"
+      GetFailed: "Không thể đọc đối tượng"
+      NotFound: "Không tìm thấy đối tượng"
+      PresignedTokenFailed: "Không thể tạo token đã ký"
+      ListFailed: "Không thể đọc danh sách đối tượng"
+      RemoveFailed: "Không thể xóa đối tượng"
+  Limit:
+    ExceedsDefault: "Giới hạn vượt quá giới hạn mặc định"
+  Limits:
+    NotFound: "Không tìm thấy giới hạn"
+    NoneSpecified: "Chưa chỉ định giới hạn"
+    Instance:
+      Blocked: "Phiên bản hệ thống bị chặn"
+  Restrictions:
+    NoneSpecified: "Chưa chỉ định hạn chế"
+    DefaultLanguageMustBeAllowed: "Ngôn ngữ mặc định phải được phép"
+  Language:
+    NotParsed: "Không thể phân tích mã ngôn ngữ"
+    NotSupported: "Ngôn ngữ không được hỗ trợ"
+    NotAllowed: "Ngôn ngữ không được phép"
+    Undefined: "Ngôn ngữ chưa được xác định"
+    Duplicate: "Danh sách ngôn ngữ có mục trùng lặp"
+  OIDCSettings:
+    NotFound: "Không tìm thấy cấu hình OIDC"
+    AlreadyExists: "Cấu hình OIDC đã tồn tại"
+  SecretGenerator:
+    AlreadyExists: "Trình tạo khóa bí mật đã tồn tại"
+    TypeMissing: "Thiếu loại trình tạo khóa bí mật"
+    NotFound: "Không tìm thấy trình tạo khóa bí mật"
+  SMSConfig:
+    NotFound: "Không tìm thấy cấu hình SMS"
+    AlreadyActive: "Cấu hình SMS đã được kích hoạt"
+    AlreadyDeactivated: "Cấu hình SMS đã bị vô hiệu hóa"
+    NotExternalVerification: "Cấu hình SMS không hỗ trợ xác minh mã"
+  SMTP:
+    NotEmailMessage: "Thông báo không thuộc loại EmailMessage"
+    RequiredAttributes: "Phải thiết lập chủ đề, người nhận và nội dung, nhưng một phần hoặc tất cả các trường đang trống"
+    CouldNotSplit: "Không thể tách máy chủ và cổng để kết nối SMTP"
+    CouldNotDial: "Không thể kết nối máy chủ SMTP; hãy kiểm tra cổng, tường lửa và các vấn đề liên quan"
+    CouldNotDialTLS: "Không thể kết nối máy chủ SMTP bằng TLS; hãy kiểm tra cổng, tường lửa và các vấn đề liên quan"
+    CouldNotCreateClient: "Không thể tạo SMTP client"
+    CouldNotStartTLS: "Không thể khởi động TLS"
+    CouldNotAuth: "Không thể thiết lập xác thực SMTP. Hãy kiểm tra tên người dùng và mật khẩu; nếu đúng, nhà cung cấp có thể yêu cầu phương thức xác thực mà Zitadel không hỗ trợ"
+    CouldNotSetSender: "Không thể đặt người gửi"
+    CouldNotSetRecipient: "Không thể đặt người nhận"
+  SMTPConfig:
+    TestPassword: "Không tìm thấy mật khẩu dùng để kiểm tra"
+    NotFound: "Không tìm thấy cấu hình SMTP"
+    AlreadyExists: "Cấu hình SMTP đã tồn tại"
+    AlreadyDeactivated: "Cấu hình SMTP đã bị vô hiệu hóa"
+    SenderAdressNotCustomDomain: "Địa chỉ người gửi phải được cấu hình làm tên miền tùy chỉnh trong phiên bản hệ thống."
+    TestEmailNotFound: "Không tìm thấy địa chỉ email dùng để kiểm tra"
+  Notification:
+    NoDomain: "Không tìm thấy tên miền cho thông báo"
+  User:
+    NotFound: "Không tìm thấy người dùng"
+    AlreadyExists: "Người dùng đã tồn tại"
+    NotFoundOnOrg: "Không tìm thấy người dùng trong tổ chức đã chọn"
+    IDAmbiguous: "ID người dùng đã được tạo nhiều lần. Không thể cấp thông tin xác thực mới cho đến khi xử lý trùng lặp"
+    NotAllowedOrg: "Người dùng không phải thành viên của tổ chức được yêu cầu"
+    UserIDMissing: "Thiếu ID người dùng"
+    UserIDWrong: "Người dùng trong yêu cầu không khớp với người dùng đã xác thực"
+    DomainPolicyNil: "Chính sách tổ chức trống"
+    EmailAsUsernameNotAllowed: "Không được phép sử dụng email làm tên người dùng"
+    Invalid: "Dữ liệu người dùng không hợp lệ"
+    DomainNotAllowedAsUsername: "Tên miền đã được dành riêng và không thể sử dụng"
+    AlreadyInactive: "Người dùng đã bị vô hiệu hóa"
+    NotInactive: "Người dùng không ở trạng thái vô hiệu hóa"
+    CantDeactivateInitial: "Chỉ có thể xóa người dùng ở trạng thái khởi tạo, không thể vô hiệu hóa"
+    ShouldBeActiveOrInitial: "Người dùng không ở trạng thái hoạt động hoặc khởi tạo"
+    AlreadyInitialised: "Người dùng đã được khởi tạo"
+    NotInitialised: "Người dùng chưa được khởi tạo"
+    NotLocked: "Người dùng không bị khóa"
+    NoChanges: "Không tìm thấy thay đổi"
+    InitCodeNotFound: "Không tìm thấy mã khởi tạo"
+    UsernameNotChanged: "Tên người dùng chưa thay đổi"
+    InvalidURLTemplate: "Mẫu URL không hợp lệ"
+    Locked: "Người dùng đã bị khóa"
+    Profile:
+      NotFound: "Không tìm thấy hồ sơ"
+      NotChanged: "Hồ sơ chưa được thay đổi"
+      Empty: "Hồ sơ trống"
+      FirstNameEmpty: "Tên trong hồ sơ trống"
+      LastNameEmpty: "Họ trong hồ sơ trống"
+      IDMissing: "Thiếu ID hồ sơ"
+    Email:
+      NotFound: "Không tìm thấy email"
+      Invalid: "Email không hợp lệ"
+      AlreadyVerified: "Email đã được xác minh"
+      NotChanged: "Email chưa được thay đổi"
+      Empty: "Email trống"
+      IDMissing: "Thiếu ID email"
+    Phone:
+      NotFound: "Không tìm thấy số điện thoại"
+      Invalid: "Số điện thoại không hợp lệ"
+      AlreadyVerified: "Số điện thoại đã được xác minh"
+      Empty: "Số điện thoại trống"
+      NotChanged: "Số điện thoại chưa được thay đổi"
+      VerifyingRemovalIsNotSupported: "Không hỗ trợ xác minh việc xóa số điện thoại"
+    Address:
+      NotFound: "Không tìm thấy địa chỉ"
+      NotChanged: "Địa chỉ chưa được thay đổi"
+    Machine:
+      Key:
+        NotFound: "Không tìm thấy khóa tài khoản dịch vụ"
+        AlreadyExisting: "Khóa tài khoản dịch vụ đã tồn tại"
+        Invalid: "Khóa công khai không phải khóa RSA hợp lệ ở định dạng PKIX với mã hóa PEM"
+      Secret:
+        NotExisting: "Khóa bí mật không tồn tại"
+        Invalid: "Khóa bí mật không hợp lệ"
+        CouldNotGenerate: "Không thể tạo khóa bí mật"
+    PAT:
+      NotFound: "Không tìm thấy token truy cập cá nhân"
+    Metadata:
+      Conflicting: "Không được thiết lập siêu dữ liệu đồng thời trên cả trường user và human"
+    NotHuman: "Người dùng phải là tài khoản cá nhân"
+    NotMachine: "Người dùng phải là tài khoản kỹ thuật"
+    WrongType: "Không được phép đối với loại người dùng này"
+    NotAllowedToLink: "Người dùng không được phép liên kết với nhà cung cấp đăng nhập bên ngoài"
+    Username:
+      AlreadyExists: "Tên người dùng đã được sử dụng"
+      Reserved: "Tên người dùng đã được sử dụng"
+      Empty: "Tên người dùng trống"
+    Code:
+      Empty: "Mã trống"
+      NotFound: "Không tìm thấy mã"
+      Expired: "Mã đã hết hạn"
+      GeneratorAlgNotSupported: "Thuật toán tạo mã không được hỗ trợ"
+      Invalid: "Mã không hợp lệ"
+    Password:
+      NotFound: "Không tìm thấy mật khẩu"
+      Empty: "Mật khẩu trống"
+      Invalid: "Mật khẩu không hợp lệ"
+      NotSet: "Người dùng chưa đặt mật khẩu"
+      NotChanged: "Mật khẩu mới không được trùng mật khẩu hiện tại"
+      NotSupported: "Không hỗ trợ mã hóa giá trị băm mật khẩu. Xem https://zitadel.com/docs/concepts/architecture/secrets#hashed-secrets"
+    PasswordComplexityPolicy:
+      NotFound: "Không tìm thấy chính sách mật khẩu"
+      MinLength: "Mật khẩu quá ngắn"
+      MinLengthNotAllowed: "Độ dài tối thiểu đã nhập không được phép"
+      HasLower: "Mật khẩu phải có chữ thường"
+      HasUpper: "Mật khẩu phải có chữ hoa"
+      HasNumber: "Mật khẩu phải có chữ số"
+      HasSymbol: "Mật khẩu phải có ký hiệu"
+    ExternalIDP:
+      Invalid: "IdP bên ngoài không hợp lệ"
+      IDPConfigNotExisting: "Nhà cung cấp IdP không hợp lệ đối với tổ chức này"
+      NotAllowed: "Không cho phép IdP bên ngoài"
+      MinimumExternalIDPNeeded: "Phải thêm ít nhất một IdP"
+      AlreadyExists: "IdP bên ngoài đã được sử dụng"
+      NotFound: "Không tìm thấy IdP bên ngoài"
+      LoginFailed: "Đăng nhập tại IdP bên ngoài thất bại"
+    MFA:
+      OTP:
+        AlreadyReady: "OTP đa yếu tố (mật khẩu dùng một lần) đã được thiết lập"
+        NotExisting: "OTP đa yếu tố (mật khẩu dùng một lần) không tồn tại"
+        NotReady: "OTP đa yếu tố (mật khẩu dùng một lần) chưa sẵn sàng"
+        InvalidCode: "Mã không hợp lệ"
+        Reused: "Mã này đã được sử dụng. Vui lòng chờ mã mới"
+      U2F:
+        NotExisting: "U2F không tồn tại"
+      Passwordless:
+        NotExisting: "Passkey không tồn tại"
+      RecoveryCodes:
+        InvalidCode: "Mã khôi phục đã cung cấp không hợp lệ"
+        MaxCountExceeded: "Vượt quá số lượng mã khôi phục tối đa"
+        NotReady: "Mã khôi phục chưa sẵn sàng để sử dụng"
+        ConfigInvalid: "Cấu hình mã khôi phục không hợp lệ"
+    WebAuthN:
+      NotFound: "Không tìm thấy token WebAuthN"
+      BeginRegisterFailed: "Không thể bắt đầu đăng ký WebAuthN"
+      MarshalError: "Lỗi khi tuần tự hóa dữ liệu"
+      ErrorOnParseCredential: "Lỗi khi phân tích dữ liệu thông tin xác thực"
+      CreateCredentialFailed: "Lỗi khi tạo thông tin xác thực"
+      BeginLoginFailed: "Không thể bắt đầu đăng nhập WebAuthN"
+      ValidateLoginFailed: "Lỗi khi xác minh thông tin đăng nhập"
+      CloneWarning: "Thông tin xác thực có thể đã bị sao chép"
+    RefreshToken:
+      Invalid: "Refresh Token không hợp lệ"
+      NotFound: "Không tìm thấy Refresh Token"
+  Instance:
+    NotFound: "Không tìm thấy phiên bản hệ thống"
+    AlreadyExists: "Phiên bản hệ thống đã tồn tại"
+    NotChanged: "Phiên bản hệ thống chưa thay đổi"
+  Org:
+    AlreadyExists: "Tên hoặc ID tổ chức đã được sử dụng"
+    Invalid: "Tổ chức không hợp lệ"
+    AlreadyDeactivated: "Tổ chức đã bị vô hiệu hóa"
+    AlreadyActive: "Tổ chức đã được kích hoạt"
+    UserIDMissing: "Thiếu ID người dùng"
+  Project:
+    UserIDMissing: "Thiếu ID người dùng"
+    IDMissing: "Thiếu ID"
+  OIDCSession:
+    RefreshTokenInvalid: "Refresh Token không hợp lệ"
 AggregateTypes:
   action: "Hành động"
   instance: "Phiên bản hệ thống"
