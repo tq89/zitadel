@@ -657,7 +657,7 @@ describe("registerPasskeyLink", () => {
 
       const result = await registerPasskeyLink({ sessionId: "session-123" });
 
-      expect(result).toEqual({ error: "You have to verify your second factor first" });
+      expect(result).toEqual({ error: "You have to verify your second factor first", errorKey: "secondFactorRequired" });
       expect(mockCreatePasskeyRegistrationLink).not.toHaveBeenCalled();
       expect(mockRegisterPasskey).not.toHaveBeenCalled();
     });
@@ -685,7 +685,7 @@ describe("registerPasskeyLink", () => {
 
       const result = await registerPasskeyLink({ sessionId: "session-123" });
 
-      expect(result).toEqual({ error: "Passkeys are not allowed" });
+      expect(result).toEqual({ error: "Passkeys are not allowed", errorKey: "authenticatorNotAllowed" });
       expect(mockCreatePasskeyRegistrationLink).not.toHaveBeenCalled();
       expect(mockRegisterPasskey).not.toHaveBeenCalled();
     });
@@ -715,6 +715,7 @@ describe("registerPasskeyLink", () => {
 
       expect(result).toEqual({
         error: "You have to authenticate or have a valid User Verification Check",
+        errorKey: "sessionExpired",
       });
     });
 
@@ -741,6 +742,7 @@ describe("registerPasskeyLink", () => {
 
       expect(result).toEqual({
         error: "User Verification Check has to be done",
+        errorKey: "sessionExpired",
       });
       expect(mockCheckUserVerification).toHaveBeenCalledWith("user-123");
     });
@@ -818,7 +820,7 @@ describe("verifyPasskeyRegistration", () => {
       sessionId: "session-123",
     });
 
-    expect(result).toEqual({ error: "You have to verify your second factor first" });
+    expect(result).toEqual({ error: "You have to verify your second factor first", errorKey: "secondFactorRequired" });
     expect(zitadel.verifyPasskeyRegistration).not.toHaveBeenCalled();
   });
 
@@ -849,7 +851,7 @@ describe("verifyPasskeyRegistration", () => {
       sessionId: "session-123",
     });
 
-    expect(result).toEqual({ error: "Passkeys are not allowed" });
+    expect(result).toEqual({ error: "Passkeys are not allowed", errorKey: "authenticatorNotAllowed" });
     expect(zitadel.verifyPasskeyRegistration).not.toHaveBeenCalled();
   });
 

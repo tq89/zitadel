@@ -2,6 +2,7 @@ import { Injectable } from '@angular/core';
 import { AuthConfig, OAuthService } from 'angular-oauth2-oidc';
 import { BehaviorSubject, from, lastValueFrom, Observable } from 'rxjs';
 
+import { SignoutBrandingService } from './signout-branding.service';
 import { StatehandlerService } from './statehandler/statehandler.service';
 import { ToastService } from './toast.service';
 
@@ -17,6 +18,7 @@ export class AuthenticationService {
     private oauthService: OAuthService,
     private statehandler: StatehandlerService,
     private toast: ToastService,
+    private readonly signoutBranding: SignoutBrandingService,
   ) {}
 
   public initConfig(data: AuthConfig): void {
@@ -62,6 +64,7 @@ export class AuthenticationService {
   }
 
   public signout(): void {
+    this.signoutBranding.save();
     this.oauthService.logOut();
     this._authenticated = false;
     this._authenticationChanged.next(false);

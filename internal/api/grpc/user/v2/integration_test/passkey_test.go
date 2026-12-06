@@ -231,6 +231,34 @@ func TestServer_VerifyPasskeyRegistration(t *testing.T) {
 	}
 }
 
+func TestServer_VerifyPasskeyRegistrationAfterRetry(t *testing.T) {
+	userID, abandoned := userWithPasskeyRegistered(t)
+	retry := passkeyRegister(t, userID)
+	require.NotEqual(t, abandoned.GetPasskeyId(), retry.GetPasskeyId())
+
+	options := retry.GetPublicKeyCredentialCreationOptions().AsMap()["publicKey"].(map[string]any)
+	selection := options["authenticatorSelection"].(map[string]any)
+	require.Equal(t, "preferred", selection["residentKey"])
+	require.Equal(t, "required", selection["userVerification"])
+
+	credential, err := Instance.WebAuthN.CreateAttestationResponse(retry.GetPublicKeyCredentialCreationOptions())
+	require.NoError(t, err)
+	req := &user.VerifyPasskeyRegistrationRequest{
+		UserId:              userID,
+		PasskeyId:           abandoned.GetPasskeyId(),
+		PublicKeyCredential: credential,
+		PasskeyName:         "Retry passkey",
+	}
+	_, err = Client.VerifyPasskeyRegistration(OrgCTX, req)
+	require.Equal(t, codes.NotFound, status.Code(err))
+
+	req.PasskeyId = retry.GetPasskeyId()
+	_, err = Client.VerifyPasskeyRegistration(OrgCTX, req)
+	require.NoError(t, err)
+	_, err = Client.VerifyPasskeyRegistration(OrgCTX, req)
+	require.Equal(t, codes.NotFound, status.Code(err))
+}
+
 func TestServer_CreatePasskeyRegistrationLink(t *testing.T) {
 	userID := Instance.CreateHumanUser(OrgCTX).GetUserId()
 

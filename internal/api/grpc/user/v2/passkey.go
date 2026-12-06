@@ -69,7 +69,7 @@ func (s *Server) VerifyPasskeyRegistration(ctx context.Context, req *connect.Req
 	if err != nil {
 		return nil, zerrors.ThrowInternal(err, "USERv2-Pha2o", "Errors.Internal")
 	}
-	objectDetails, err := s.command.HumanHumanPasswordlessSetup(ctx, req.Msg.GetUserId(), "", req.Msg.GetPasskeyName(), "", pkc)
+	objectDetails, err := s.command.VerifyUserPasskey(ctx, req.Msg.GetUserId(), req.Msg.GetPasskeyId(), req.Msg.GetPasskeyName(), pkc)
 	if err != nil {
 		return nil, err
 	}

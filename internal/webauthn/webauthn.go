@@ -65,16 +65,22 @@ func (w *Config) BeginRegistration(ctx context.Context, user *domain.Human, acco
 			CredentialID: cred.ID,
 		}
 	}
+	selection := protocol.AuthenticatorSelection{
+		UserVerification:        UserVerificationFromDomain(userVerification),
+		AuthenticatorAttachment: AuthenticatorAttachmentFromDomain(authType),
+	}
+	if userVerification == domain.UserVerificationRequirementRequired {
+		// Prefer discoverable passkeys for platform providers while allowing security keys
+		// that can verify the user without storing discoverable credentials.
+		selection.ResidentKey = protocol.ResidentKeyRequirementPreferred
+	}
 	credentialOptions, sessionData, err := webAuthNServer.BeginRegistration(
 		&webUser{
 			Human:       user,
 			accountName: accountName,
 			credentials: creds,
 		},
-		webauthn.WithAuthenticatorSelection(protocol.AuthenticatorSelection{
-			UserVerification:        UserVerificationFromDomain(userVerification),
-			AuthenticatorAttachment: AuthenticatorAttachmentFromDomain(authType),
-		}),
+		webauthn.WithAuthenticatorSelection(selection),
 		webauthn.WithConveyancePreference(protocol.PreferNoAttestation),
 		webauthn.WithExclusions(existing),
 	)

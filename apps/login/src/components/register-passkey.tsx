@@ -2,16 +2,43 @@
 
 import { coerceToArrayBuffer, coerceToBase64Url } from "@/helpers/base64";
 import { registerPasskeyLink, verifyPasskeyRegistration } from "@/lib/actions/passkeys";
+import { useTranslations } from "next-intl";
 import { useRouter } from "next/navigation";
-import { useCallback, useEffect, useState } from "react";
-import { useForm } from "react-hook-form";
+import { FormEvent, useCallback, useRef, useState } from "react";
 import { Alert } from "./alert";
 import { BackButton } from "./back-button";
 import { Button, ButtonVariants } from "./button";
 import { Spinner } from "./spinner";
 import { Translated } from "./translated";
 
-type Inputs = Record<string, never>;
+type CreationOptionsJSON = Omit<PublicKeyCredentialCreationOptions, "challenge" | "user" | "excludeCredentials"> & {
+  challenge: string;
+  user: Omit<PublicKeyCredentialUserEntity, "id"> & { id: string };
+  excludeCredentials?: (Omit<PublicKeyCredentialDescriptor, "id"> & { id: string })[];
+};
+
+type PendingRegistration = {
+  id: string;
+  publicKey: PublicKeyCredentialCreationOptions;
+};
+
+function creationError(error: unknown) {
+  if (typeof error === "object" && error !== null && "name" in error) {
+    switch (error.name) {
+      case "NotAllowedError":
+      case "AbortError":
+        return "cancelled";
+      case "InvalidStateError":
+        return "alreadyRegistered";
+      case "SecurityError":
+        return "invalidDomain";
+      case "NotSupportedError":
+      case "ConstraintError":
+        return "authenticatorUnavailable";
+    }
+  }
+  return "createFailed";
+}
 
 type Props = {
   sessionId?: string;
@@ -34,13 +61,13 @@ export function RegisterPasskey({
   codeId,
   loginName: initialLoginName,
 }: Props) {
-  const { handleSubmit, formState } = useForm<Inputs>({
-    mode: "onChange",
-  });
-
-  const [error, setError] = useState<string>("");
-
-  const [loading, setLoading] = useState<boolean>(false);
+  const t = useTranslations("passkey.set");
+  const translateError = useTranslations("error");
+  const [error, setError] = useState("");
+  const [loading, setLoading] = useState(false);
+  const [pending, setPending] = useState<PendingRegistration>();
+  const submitting = useRef(false);
+  const codeUsed = useRef(false);
 
   const router = useRouter();
 
@@ -80,146 +107,139 @@ export function RegisterPasskey({
     [organization, requestId, sessionId, useCode, userId, initialLoginName, router],
   );
 
-  async function submitVerify(
-    passkeyId: string,
-    passkeyName: string,
-    publicKeyCredential: any,
-    currentSessionId?: string,
-    currentUserId?: string,
-  ) {
-    setLoading(true);
-    const response = await verifyPasskeyRegistration({
-      passkeyId,
-      passkeyName,
-      publicKeyCredential,
-      sessionId: currentSessionId,
-      userId: currentUserId,
-    })
-      .catch(() => {
-        setError("Could not verify Passkey");
-        return;
-      })
-      .finally(() => {
-        setLoading(false);
-      });
+  async function submitRegisterAndContinue(event: FormEvent<HTMLFormElement>) {
+    event.preventDefault();
+    if (submitting.current) {
+      return;
+    }
 
-    return response;
+    setError("");
+    if (!window.isSecureContext) {
+      setError(t("errors.insecureContext"));
+      return;
+    }
+    if (typeof window.PublicKeyCredential !== "function" || typeof navigator.credentials?.create !== "function") {
+      setError(t("errors.unsupportedBrowser"));
+      return;
+    }
+
+    submitting.current = true;
+    setLoading(true);
+    try {
+      let registration = pending;
+      if (!registration) {
+        if (codeUsed.current) {
+          setError(t("errors.newLink"));
+          return;
+        }
+        const request = useCode ? { userId, code, codeId } : sessionId ? { sessionId } : undefined;
+        if (!request) {
+          setError(t("errors.missingAuthorization"));
+          return;
+        }
+        try {
+          const response = await registerPasskeyLink(request);
+          if (!("passkeyId" in response)) {
+            setError(
+              response.errorKey ? translateError(response.errorKey) : t(useCode ? "errors.newLink" : "errors.prepareFailed"),
+            );
+            return;
+          }
+          codeUsed.current = useCode;
+          const options = response.publicKeyCredentialCreationOptions as unknown as {
+            publicKey?: CreationOptionsJSON;
+          };
+          const publicKey = options?.publicKey;
+          if (!response.passkeyId || !publicKey?.rp || !publicKey.user) {
+            setError(t("errors.prepareFailed"));
+            return;
+          }
+          // Login requests an RP ID for its own public hostname. Keep the server's options
+          // intact and stop if the forwarded host did not describe this page.
+          if (publicKey.rp.id !== window.location.hostname) {
+            setError(t("errors.invalidDomain"));
+            return;
+          }
+          registration = {
+            id: response.passkeyId,
+            publicKey: {
+              ...publicKey,
+              challenge: coerceToArrayBuffer(publicKey.challenge, "challenge"),
+              user: { ...publicKey.user, id: coerceToArrayBuffer(publicKey.user.id, "user.id") },
+              excludeCredentials: publicKey.excludeCredentials?.map((credential) => ({
+                ...credential,
+                id: coerceToArrayBuffer(credential.id, "excludeCredentials.id"),
+              })),
+            },
+          };
+          setPending(registration);
+        } catch {
+          setError(t("errors.prepareFailed"));
+          return;
+        }
+
+        // A network round trip can expire the activation needed by some browsers.
+        // Keep the challenge for the next click, especially for one-time email codes.
+        if (!navigator.userActivation?.isActive) {
+          return;
+        }
+      }
+
+      let credential;
+      try {
+        credential = (await navigator.credentials.create({
+          publicKey: registration.publicKey,
+        })) as PublicKeyCredential | null;
+      } catch (error) {
+        setError(t(`errors.${creationError(error)}`));
+        return;
+      }
+
+      const response = credential?.response as AuthenticatorAttestationResponse | undefined;
+      if (
+        credential?.type !== "public-key" ||
+        !credential.rawId ||
+        !response?.attestationObject ||
+        !response.clientDataJSON
+      ) {
+        setError(t("errors.createFailed"));
+        return;
+      }
+
+      setPending(undefined);
+      try {
+        const result = await verifyPasskeyRegistration({
+          passkeyId: registration.id,
+          sessionId: useCode ? undefined : sessionId,
+          userId,
+          publicKeyCredential: {
+            id: credential.id,
+            type: credential.type,
+            rawId: coerceToBase64Url(credential.rawId, "rawId"),
+            response: {
+              attestationObject: coerceToBase64Url(response.attestationObject, "attestationObject"),
+              clientDataJSON: coerceToBase64Url(response.clientDataJSON, "clientDataJSON"),
+            },
+          },
+        });
+        if ("error" in result) {
+          setError(result.errorKey ? translateError(result.errorKey) : t("errors.verifyFailed"));
+          return;
+        }
+        continueAndLogin(result.loginName);
+      } catch {
+        setError(t("errors.verifyFailed"));
+      }
+    } finally {
+      submitting.current = false;
+      setLoading(false);
+    }
   }
 
-  const submitRegisterAndContinue = useCallback(async (): Promise<boolean | void> => {
-    // Require either sessionId or userId
-    if (!sessionId && !userId) {
-      setError("Missing session or user information");
-      return;
-    }
-
-    setLoading(true);
-
-    let regReq;
-
-    if (useCode) {
-      regReq = { userId: userId!, code: code!, codeId: codeId! };
-    } else if (sessionId) {
-      regReq = { sessionId };
-    } else {
-      setError("Missing code for user-based registration");
-      setLoading(false);
-      return;
-    }
-
-    const resp = await registerPasskeyLink(regReq)
-      .catch(() => {
-        setError("Could not register passkey");
-        return;
-      })
-      .finally(() => {
-        setLoading(false);
-      });
-
-    if (!resp) {
-      setError("An error on registering passkey");
-      return;
-    }
-
-    if ("error" in resp && resp.error) {
-      setError(resp.error);
-      return;
-    }
-
-    if (!("passkeyId" in resp)) {
-      setError("An error on registering passkey");
-      return;
-    }
-
-    const passkeyId = resp.passkeyId;
-    const options: CredentialCreationOptions = (resp.publicKeyCredentialCreationOptions as CredentialCreationOptions) ?? {};
-
-    if (!options.publicKey) {
-      setError("An error on registering passkey");
-      return;
-    }
-
-    options.publicKey.challenge = coerceToArrayBuffer(options.publicKey.challenge, "challenge");
-    options.publicKey.user.id = coerceToArrayBuffer(options.publicKey.user.id, "userid");
-    if (options.publicKey.excludeCredentials) {
-      options.publicKey.excludeCredentials.map((cred: any) => {
-        cred.id = coerceToArrayBuffer(cred.id as string, "excludeCredentials.id");
-        return cred;
-      });
-    }
-
-    const credentials = await navigator.credentials.create(options);
-
-    if (
-      !credentials ||
-      !(credentials as any).response?.attestationObject ||
-      !(credentials as any).response?.clientDataJSON ||
-      !(credentials as any).rawId
-    ) {
-      setError("An error on registering passkey");
-      return;
-    }
-
-    const attestationObject = (credentials as any).response.attestationObject;
-    const clientDataJSON = (credentials as any).response.clientDataJSON;
-    const rawId = (credentials as any).rawId;
-
-    const data = {
-      id: credentials.id,
-      rawId: coerceToBase64Url(rawId, "rawId"),
-      type: credentials.type,
-      response: {
-        attestationObject: coerceToBase64Url(attestationObject, "attestationObject"),
-        clientDataJSON: coerceToBase64Url(clientDataJSON, "clientDataJSON"),
-      },
-    };
-
-    const verificationResponse = await submitVerify(passkeyId, "", data, useCode ? undefined : sessionId, userId);
-
-    if (!verificationResponse) {
-      setError("Could not verify Passkey!");
-      return;
-    }
-
-    if ("error" in verificationResponse && verificationResponse.error) {
-      setError(verificationResponse.error);
-      return;
-    }
-
-    continueAndLogin("loginName" in verificationResponse ? verificationResponse.loginName : undefined);
-  }, [sessionId, userId, code, codeId, useCode, continueAndLogin]);
-
-  // Auto-submit when code is provided (similar to VerifyForm)
-  useEffect(() => {
-    if (code) {
-      submitRegisterAndContinue();
-    }
-  }, [code, submitRegisterAndContinue]);
-
   return (
-    <form className="w-full">
+    <form className="w-full" onSubmit={submitRegisterAndContinue}>
       {error && (
-        <div className="py-4">
+        <div className="py-4" role="alert">
           <Alert>{error}</Alert>
         </div>
       )}
@@ -227,6 +247,7 @@ export function RegisterPasskey({
       <div className="mt-8 flex w-full flex-row items-center">
         {isPrompt ? (
           <Button
+            disabled={loading}
             type="button"
             variant={ButtonVariants.Secondary}
             onClick={() => {
@@ -244,11 +265,10 @@ export function RegisterPasskey({
           type="submit"
           className="self-end"
           variant={ButtonVariants.Primary}
-          disabled={loading || !formState.isValid}
-          onClick={handleSubmit(submitRegisterAndContinue)}
+          disabled={loading}
           data-testid="submit-button"
         >
-          {loading && <Spinner className="mr-2 h-5 w-5" />} <Translated i18nKey="set.submit" namespace="passkey" />
+          {loading && <Spinner className="mr-2 h-5 w-5" />} {t(pending ? "create" : "submit")}
         </Button>
       </div>
     </form>

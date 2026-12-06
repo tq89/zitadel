@@ -3,7 +3,7 @@
 import { completeFlowOrGetUrl } from "@/lib/actions/flow";
 import { updateOrCreateSession } from "@/lib/actions/session";
 import { getSessionCookieById } from "@/lib/server/cookies";
-import { getSetupAuthorizationError } from "@/lib/server/enrollment-guard";
+import { getSetupAuthorizationError, setupErrorTranslationKey } from "@/lib/server/enrollment-guard";
 import { getPublicHost } from "@/lib/server/host";
 import { createLogger } from "@/lib/server/logger";
 import { getServiceConfig } from "@/lib/server/service-url";
@@ -38,6 +38,8 @@ type VerifyPasskeyCommand = {
   userId?: string;
 };
 
+type RegistrationError = { error: string; errorKey?: ReturnType<typeof setupErrorTranslationKey> };
+
 type RegisterPasskeyCommand = {
   sessionId?: string;
   userId?: string;
@@ -47,7 +49,7 @@ type RegisterPasskeyCommand = {
 
 export async function registerPasskeyLink(
   command: RegisterPasskeyCommand,
-): Promise<RegisterPasskeyResponse | { error: string }> {
+): Promise<RegisterPasskeyResponse | RegistrationError> {
   if (!command.sessionId && !command.userId) {
     return { error: "Either sessionId or userId must be provided" };
   }
@@ -85,7 +87,7 @@ export async function registerPasskeyLink(
     });
 
     if (enrollmentError) {
-      return { error: enrollmentError };
+      return { error: enrollmentError, errorKey: setupErrorTranslationKey(enrollmentError) };
     }
 
     // Generate registration code if not provided
@@ -142,17 +144,16 @@ export async function registerPasskeyLink(
     throw new Error("Missing code in response");
   }
 
-  const [hostname] = host.split(":");
-
-  if (!hostname) {
-    throw new Error("Could not get hostname");
+  const publicUrl = new URL(`https://${host}`);
+  if (publicUrl.username || publicUrl.password || publicUrl.pathname !== "/" || publicUrl.search || publicUrl.hash) {
+    throw new Error("Invalid public host for passkey registration");
   }
 
   if (!currentUserId) {
     throw new Error("Could not determine user");
   }
 
-  return registerPasskey({ serviceConfig, userId: currentUserId, code: registerCode, domain: hostname });
+  return registerPasskey({ serviceConfig, userId: currentUserId, code: registerCode, domain: publicUrl.hostname });
 }
 
 export async function verifyPasskeyRegistration(command: VerifyPasskeyCommand) {
@@ -170,9 +171,8 @@ export async function verifyPasskeyRegistration(command: VerifyPasskeyCommand) {
     const userAgentStructure = { headers: headersList };
     const { browser, device, os } = userAgent(userAgentStructure);
 
-    passkeyName = `${device.vendor ?? ""} ${device.model ?? ""}${
-      device.vendor || device.model ? ", " : ""
-    }${os.name}${os.name ? ", " : ""}${browser.name}`;
+    const model = [device.vendor, device.model].filter(Boolean).join(" ");
+    passkeyName = [model, os.name, browser.name].filter(Boolean).join(", ").slice(0, 200) || "Passkey";
   }
 
   let loginName: string | undefined;
@@ -205,7 +205,7 @@ export async function verifyPasskeyRegistration(command: VerifyPasskeyCommand) {
       method: "passkey",
     });
     if (setupError) {
-      return { error: setupError };
+      return { error: setupError, errorKey: setupErrorTranslationKey(setupError) };
     }
 
     currentUserId = userId;

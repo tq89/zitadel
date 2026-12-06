@@ -2,6 +2,7 @@ package command
 
 import (
 	"context"
+	"slices"
 	"time"
 
 	"github.com/zitadel/logging"
@@ -183,7 +184,8 @@ func (c *Commands) HumanVerifyU2FSetup(ctx context.Context, userID, resourceowne
 	if err != nil {
 		return nil, err
 	}
-	userAgg, webAuthN, verifyWebAuthN, err := c.verifyHumanWebAuthN(ctx, userID, resourceowner, tokenName, credentialData, u2fTokens)
+	_, token := domain.GetTokenToVerify(u2fTokens)
+	userAgg, webAuthN, verifyWebAuthN, err := c.verifyHumanWebAuthN(ctx, userID, resourceowner, tokenName, credentialData, token)
 	if err != nil {
 		return nil, err
 	}
@@ -220,21 +222,35 @@ func (c *Commands) HumanPasswordlessSetupInitCode(ctx context.Context, userID, r
 	succeededEvent := func(userAgg *eventstore.Aggregate) *usr_repo.HumanPasswordlessInitCodeCheckSucceededEvent {
 		return usr_repo.NewHumanPasswordlessInitCodeCheckSucceededEvent(ctx, userAgg, codeID)
 	}
-	return c.humanHumanPasswordlessSetup(ctx, userID, resourceowner, tokenName, userAgentID, credentialData, succeededEvent)
+	return c.humanHumanPasswordlessSetup(ctx, userID, resourceowner, tokenName, userAgentID, "", credentialData, succeededEvent)
 }
 
 func (c *Commands) HumanHumanPasswordlessSetup(ctx context.Context, userID, resourceowner, tokenName, userAgentID string, credentialData []byte) (*domain.ObjectDetails, error) {
-	return c.humanHumanPasswordlessSetup(ctx, userID, resourceowner, tokenName, userAgentID, credentialData, nil)
+	return c.humanHumanPasswordlessSetup(ctx, userID, resourceowner, tokenName, userAgentID, "", credentialData, nil)
 }
 
-func (c *Commands) humanHumanPasswordlessSetup(ctx context.Context, userID, resourceowner, tokenName, userAgentID string, credentialData []byte,
+func (c *Commands) humanHumanPasswordlessSetup(ctx context.Context, userID, resourceowner, tokenName, userAgentID, passkeyID string, credentialData []byte,
 	codeCheckEvent func(*eventstore.Aggregate) *usr_repo.HumanPasswordlessInitCodeCheckSucceededEvent) (*domain.ObjectDetails, error) {
 
-	u2fTokens, err := c.getHumanPasswordlessTokens(ctx, userID, resourceowner)
+	tokens, err := c.getHumanPasswordlessTokens(ctx, userID, resourceowner)
 	if err != nil {
 		return nil, err
 	}
-	userAgg, webAuthN, verifyWebAuthN, err := c.verifyHumanWebAuthN(ctx, userID, resourceowner, tokenName, credentialData, u2fTokens)
+	var token *domain.WebAuthNToken
+	if passkeyID == "" {
+		_, token = domain.GetTokenToVerify(tokens)
+	} else {
+		index := slices.IndexFunc(tokens, func(token *domain.WebAuthNToken) bool {
+			return token.WebAuthNTokenID == passkeyID && token.State == domain.MFAStateNotReady
+		})
+		if index == -1 {
+			return nil, zerrors.ThrowNotFound(nil, "COMMAND-Gm9Xv", "Errors.User.WebAuthN.NotFound")
+		}
+		token = tokens[index]
+		// V2 passwordless registration requires user verification in the creation options.
+		token.UserVerification = domain.UserVerificationRequirementRequired
+	}
+	userAgg, webAuthN, verifyWebAuthN, err := c.verifyHumanWebAuthN(ctx, userID, resourceowner, tokenName, credentialData, token)
 	if err != nil {
 		return nil, err
 	}
@@ -267,7 +283,7 @@ func (c *Commands) humanHumanPasswordlessSetup(ctx context.Context, userID, reso
 	return writeModelToObjectDetails(&verifyWebAuthN.WriteModel), nil
 }
 
-func (c *Commands) verifyHumanWebAuthN(ctx context.Context, userID, resourceowner, tokenName string, credentialData []byte, tokens []*domain.WebAuthNToken) (*eventstore.Aggregate, *domain.WebAuthNToken, *HumanWebAuthNWriteModel, error) {
+func (c *Commands) verifyHumanWebAuthN(ctx context.Context, userID, resourceowner, tokenName string, credentialData []byte, token *domain.WebAuthNToken) (*eventstore.Aggregate, *domain.WebAuthNToken, *HumanWebAuthNWriteModel, error) {
 	if userID == "" {
 		return nil, nil, nil, zerrors.ThrowPreconditionFailed(nil, "COMMAND-3M0od", "Errors.IDMissing")
 	}
@@ -275,7 +291,6 @@ func (c *Commands) verifyHumanWebAuthN(ctx context.Context, userID, resourceowne
 	if err != nil {
 		return nil, nil, nil, err
 	}
-	_, token := domain.GetTokenToVerify(tokens)
 	webAuthN, err := c.webauthnConfig.FinishRegistration(ctx, user, token, tokenName, credentialData)
 	if err != nil {
 		return nil, nil, nil, err
