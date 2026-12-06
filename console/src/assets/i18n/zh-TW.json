@@ -769,7 +769,16 @@
     "HOME": {
       "MORE_SHORTCUTS": {
         "DOCS": {
-          "TITLE": "文件"
+          "TITLE": "文件",
+          "DESCRIPTION": "探索 Zitadel 知識庫，熟悉核心概念與理念。瞭解 Zitadel 的運作方式及使用方法。"
+        },
+        "GET_STARTED": {
+          "TITLE": "開始使用",
+          "DESCRIPTION": "依照快速入門的逐步指南，立即開始建置。"
+        },
+        "EXAMPLES": {
+          "TITLE": "範例與軟體開發套件",
+          "DESCRIPTION": "瀏覽範例及 SDK，搭配您偏好的程式語言與工具使用 Zitadel。"
         }
       },
       "TITLE": "開始使用 Zitadel",
@@ -778,71 +787,301 @@
         "CREATE_PROJECT": {
           "TITLE": "建立專案",
           "DESCRIPTION": "新增專案並定義其角色及角色指派。"
-        }
+        },
+        "DESCRIPTION": "完成下列步驟以保護您的應用程式。"
       }
     },
     "ORG": {
-      "TITLE": "組織"
+      "TITLE": "組織",
+      "DESCRIPTION": "組織包含使用者、含應用程式的專案、身分識別提供者及公司品牌等設定。若要跨多個組織共用設定，請設定預設值。",
+      "METADATA": "為組織新增自訂屬性，例如地點或其他系統中的識別碼。您可在動作中使用這些資訊。"
     },
     "PROJECTS": {
       "TITLE": "專案",
       "GRANTED": {
-        "TITLE": "已授權專案"
+        "TITLE": "已授權專案",
+        "DESCRIPTION": "這些是其他組織授權給您的專案。透過已授權專案，您可讓自己的使用者存取其他組織的應用程式。"
       },
       "OWNED": {
-        "TITLE": "自有專案"
-      }
+        "TITLE": "自有專案",
+        "DESCRIPTION": "這些是您擁有的專案。您可管理其設定、角色指派及應用程式。"
+      },
+      "DESCRIPTION": "專案包含一或多個用於驗證使用者的應用程式。例如，一個專案可包含三個應用程式：網頁前端、行動應用程式及後端服務。您也可透過專案授權使用者。若要讓其他組織的使用者登入您的應用程式，請授予其專案存取權限。<br/><br/>若找不到專案，請聯絡專案擁有者或具備相應權限的人員，以取得存取權限。"
     },
     "USERS": {
       "TITLE": "使用者",
       "HUMANS": {
-        "TITLE": "使用者"
+        "TITLE": "使用者",
+        "DESCRIPTION": "使用者透過登入提示，在瀏覽器工作階段進行互動式驗證。",
+        "METADATA": "為使用者新增自訂屬性，例如部門。您可在動作中使用此資訊。"
       },
       "MACHINES": {
-        "TITLE": "服務帳號"
+        "TITLE": "服務帳號",
+        "DESCRIPTION": "服務帳號使用私密金鑰簽署的 JWT Bearer 權杖進行非互動式驗證，也可使用個人存取權杖。",
+        "METADATA": "為帳號新增自訂屬性，例如驗證系統。您可在動作中使用此資訊。"
+      },
+      "DESCRIPTION": "使用者是可存取應用程式的人員或服務帳號。",
+      "SELF": {
+        "METADATA": "為您的使用者新增自訂屬性，例如部門。您可在組織的動作中使用此資訊。"
       }
     },
     "ROLE_ASSIGNMENTS": {
-      "TITLE": "角色指派"
+      "TITLE": "角色指派",
+      "DESCRIPTION": "角色指派定義使用者對專案的存取權限。您可授予使用者專案存取權限，並定義其在專案中的角色。"
     },
     "ACTIONS": {
-      "TITLE": "動作"
+      "TITLE": "動作",
+      "DESCRIPTION": "在使用者於 Zitadel 驗證時發生的事件上執行自訂程式碼。自動化程序、擴充使用者中繼資料與權杖，或通知外部系統。",
+      "SCRIPTS": {
+        "TITLE": "指令碼",
+        "DESCRIPTION": "撰寫一次 JavaScript 程式碼，即可在多個流程中觸發。"
+      },
+      "FLOWS": {
+        "TITLE": "流程",
+        "DESCRIPTION": "選擇驗證流程，並在此流程的特定事件觸發您的動作。"
+      },
+      "ACTIONSTWO_NOTE": "新版且經改良的 Actions V2 現已推出。目前版本仍可存取，但未來開發將著重新版，並最終取代目前版本。"
     },
     "SETTINGS": {
       "IDPS": {
-        "TITLE": "身分識別提供者"
+        "TITLE": "身分識別提供者",
+        "DESCRIPTION": "建立並啟用外部身分識別提供者。選擇知名提供者，或設定任何相容 OIDC、OAuth 或 SAML 的提供者。您也可透過設定 JWT 身分識別提供者，將現有 JWT 權杖用作聯合身分。",
+        "NEXT": "下一步？",
+        "SAML": {
+          "TITLE": "設定 SAML 身分識別提供者",
+          "DESCRIPTION": "Zitadel 已完成設定，接下來需設定 SAML 身分識別提供者。多數提供者允許上傳完整的 Zitadel XML 中繼資料，其他提供者則要求個別 URL，例如實體 ID（中繼資料 URL）、Assertion Consumer Service（ACS）URL 或單一登出 URL。"
+        },
+        "CALLBACK": {
+          "TITLE": "設定 {{ provider }} 身分識別提供者",
+          "DESCRIPTION": "設定 Zitadel 前，請將此 URL 提供給身分識別提供者，讓瀏覽器能在驗證後重新導向 Zitadel。"
+        },
+        "JWT": {
+          "TITLE": "將 JWT 用作聯合身分",
+          "DESCRIPTION": "JWT 身分識別提供者可讓您將現有 JWT 權杖用作聯合身分。若您已有 JWT 簽發者，此功能相當實用。透過 JWT IdP，可即時使用 JWT 在 Zitadel 建立及更新使用者。"
+        },
+        "LDAP": {
+          "TITLE": "設定 Zitadel 連線至 LDAP 身分識別提供者",
+          "DESCRIPTION": "提供 LDAP 伺服器連線資訊，並設定 LDAP 屬性與 Zitadel 屬性的對應。"
+        },
+        "AUTOFILL": {
+          "TITLE": "自動填入使用者資料",
+          "DESCRIPTION": "使用動作改善使用者體驗。您可利用身分識別提供者的值預先填入 Zitadel 註冊表單。"
+        },
+        "ACTIVATE": {
+          "TITLE": "啟用 IdP",
+          "DESCRIPTION": "您的 IdP 尚未啟用。請啟用以允許使用者登入。"
+        }
       },
       "BRANDING": {
-        "TITLE": "品牌識別"
+        "TITLE": "品牌識別",
+        "DESCRIPTION": "自訂登入表單的外觀與操作體驗。完成後請記得套用設定。"
       },
       "IAM_EVENTS": {
-        "TITLE": "事件"
+        "TITLE": "事件",
+        "DESCRIPTION": "此頁顯示執行個體稽核軌跡保留範圍內的所有狀態變更。可依時間範圍篩選以偵錯，或依彙總物件篩選以進行稽核。"
       },
       "IAM_FAILED_EVENTS": {
-        "TITLE": "失敗事件"
+        "TITLE": "失敗事件",
+        "DESCRIPTION": "此頁顯示執行個體中的所有失敗事件。若 Zitadel 運作不如預期，請先檢查此清單。"
       },
       "IAM_VIEWS": {
-        "TITLE": "檢視"
+        "TITLE": "檢視",
+        "DESCRIPTION": "此頁顯示所有資料庫檢視及其最近處理事件的時間。若資料缺漏，請確認檢視是否為最新狀態。"
       },
       "LANGUAGES": {
-        "TITLE": "語言"
+        "TITLE": "語言",
+        "DESCRIPTION": "限制登入表單與通知訊息的翻譯語言。若要停用部分語言，請將其拖曳至不允許的語言區域。您可指定一種允許的語言作為預設語言。若使用者偏好的語言不被允許，則使用預設語言。"
       },
       "MESSAGE_TEXTS": {
-        "TITLE": "訊息文字"
+        "TITLE": "訊息文字",
+        "DESCRIPTION": "自訂通知電子郵件或簡訊文字。若要停用部分語言，請在執行個體的語言設定中限制。",
+        "TYPE_DESCRIPTIONS": {
+          "DC": "為組織認領網域時，登入名稱未使用該網域的使用者將收到提示，要求變更登入名稱以符合已認領網域。",
+          "INIT": "建立使用者時，其將收到包含密碼設定連結的電子郵件。",
+          "PC": "使用者變更密碼時，若已在通知設定啟用此功能，其將收到變更通知。",
+          "PL": "使用者新增通行金鑰驗證方式時，必須點選電子郵件中的連結以啟用。",
+          "PR": "使用者重設密碼時，將收到包含新密碼設定連結的電子郵件。",
+          "VE": "使用者變更電子郵件地址時，將收到包含驗證新地址連結的電子郵件。",
+          "VP": "使用者變更電話號碼時，將收到含有驗證新號碼之驗證碼的簡訊。",
+          "VEO": "使用者新增電子郵件 OTP 方式時，須輸入傳送至電子郵件地址的驗證碼以啟用。",
+          "VSO": "使用者新增簡訊 OTP 方式時，須輸入傳送至電話號碼的驗證碼以啟用。",
+          "IU": "建立使用者邀請碼時，使用者將收到含驗證方式設定連結的電子郵件。"
+        }
       },
       "LOGIN_TEXTS": {
-        "TITLE": "登入介面文字"
+        "TITLE": "登入介面文字",
+        "DESCRIPTION": "自訂登入表單文字。若文字留空，提示文字將顯示預設值。若要停用部分語言，請在執行個體的語言設定中限制。"
       },
       "OIDC": {
         "ID_TOKEN": {
-          "TITLE": "ID 權杖"
+          "TITLE": "ID 權杖",
+          "DESCRIPTION": "ID 權杖是包含使用者宣告的 JSON Web Token（JWT）。ID 權杖的有效期限不應超過存取權杖。"
         },
         "REFRESH_TOKEN": {
-          "TITLE": "更新權杖"
+          "TITLE": "更新權杖",
+          "DESCRIPTION": "更新權杖用於取得新的存取權杖，是更新存取權杖的長期權杖。更新權杖到期後，使用者必須手動重新驗證。"
+        },
+        "TITLE": "OpenID Connect 設定",
+        "DESCRIPTION": "設定 OIDC 權杖有效期限。較短期限可提升使用者安全性，較長期限則可提升便利性。",
+        "LABEL_HOURS": "最長有效期限（小時）",
+        "LABEL_DAYS": "最長有效期限（天）",
+        "ACCESS_TOKEN": {
+          "TITLE": "存取權杖",
+          "DESCRIPTION": "存取權杖用於驗證使用者，是存取使用者資料的短期權杖。使用較短有效期限以降低未經授權存取的風險。存取權杖可透過更新權杖自動更新。"
+        },
+        "REFRESH_TOKEN_IDLE": {
+          "TITLE": "更新權杖閒置期限",
+          "DESCRIPTION": "更新權杖閒置期限是更新權杖可保持未使用狀態的最長時間。"
         }
       },
       "PW_COMPLEXITY": {
-        "TITLE": "密碼複雜度"
+        "TITLE": "密碼複雜度",
+        "DESCRIPTION": "透過定義複雜度規則，確保使用者使用高強度密碼。"
+      },
+      "INSTANCE": {
+        "TITLE": "執行個體設定",
+        "DESCRIPTION": "所有組織的預設設定。具備適當權限時，可在組織設定中覆寫其中部分設定。"
+      },
+      "ORG": {
+        "TITLE": "組織設定",
+        "DESCRIPTION": "自訂您組織的設定。"
+      },
+      "FEATURES": {
+        "TITLE": "功能設定",
+        "DESCRIPTION": "為您的執行個體解鎖功能。"
+      },
+      "PRIVACY_POLICY": {
+        "TITLE": "外部連結",
+        "DESCRIPTION": "引導使用者前往登入頁面顯示的自訂外部資源。使用者註冊前必須接受服務條款及隱私權政策。變更文件連結，或設為空字串以隱藏管理主控台的文件按鈕。可在管理主控台新增自訂外部連結及其文字，或將兩者留空以隱藏該按鈕。"
+      },
+      "SMTP_PROVIDER": {
+        "TITLE": "SMTP 設定",
+        "DESCRIPTION": "設定 SMTP 伺服器，讓寄件者地址使用使用者熟悉且信任的網域。"
+      },
+      "SMS_PROVIDER": {
+        "TITLE": "簡訊設定",
+        "DESCRIPTION": "若要解鎖 Zitadel 的所有功能，請設定 Twilio 以傳送簡訊給使用者。"
+      },
+      "SECRET_GENERATORS": {
+        "TITLE": "密鑰產生器",
+        "DESCRIPTION": "設定密鑰的複雜度及有效期限。較高的複雜度與有效期限可提升安全性，較低則可改善解密效能。"
+      },
+      "SECURITY": {
+        "TITLE": "安全性設定",
+        "DESCRIPTION": "啟用可能影響安全性的 Zitadel 功能。變更設定前，請務必瞭解相關影響。"
+      },
+      "WEB_KEYS": {
+        "DESCRIPTION": "管理 OIDC 網頁金鑰，以安全簽署及驗證 Zitadel 執行個體的權杖。",
+        "TABLE": {
+          "TITLE": "使用中及未來的網頁金鑰",
+          "DESCRIPTION": "目前使用中及即將使用的網頁金鑰。啟用新金鑰將停用目前的金鑰。",
+          "NOTE": "注意：OIDC JWKs 端點傳回可快取的回應（預設 5 分鐘）。避免過早啟用金鑰，因為快取及應用程式可能尚未取得該金鑰。",
+          "ACTIVATE": "啟用下一個網頁金鑰",
+          "ACTIVE": "目前使用中",
+          "NEXT": "佇列中的下一個",
+          "FUTURE": "未來",
+          "WARNING": "網頁金鑰建立未滿 5 分鐘"
+        },
+        "CREATE": {
+          "TITLE": "建立新的網頁金鑰",
+          "DESCRIPTION": "建立新的網頁金鑰會將其加入清單。Zitadel 預設使用 RSA2048 金鑰與 SHA256 雜湊演算法。",
+          "KEY_TYPE": "金鑰類型",
+          "BITS": "位元數",
+          "HASHER": "雜湊演算法",
+          "CURVE": "曲線"
+        },
+        "PREVIOUS_TABLE": {
+          "TITLE": "先前的網頁金鑰",
+          "DESCRIPTION": "這些是先前使用且已停用的網頁金鑰。",
+          "DEACTIVATED_ON": "停用時間"
+        }
+      },
+      "DOMAINS": {
+        "TITLE": "網域設定",
+        "DESCRIPTION": "定義網域限制並設定登入名稱格式。",
+        "REQUIRE_VERIFICATION": {
+          "TITLE": "要求驗證自訂網域",
+          "DESCRIPTION": "啟用後，組織網域必須先經驗證，才能用於網域探索或使用者名稱後綴。"
+        },
+        "LOGIN_NAME_PATTERN": {
+          "TITLE": "登入名稱格式",
+          "DESCRIPTION": "控制使用者登入名稱的格式。使用者輸入登入名稱時，Zitadel 即會選擇其組織。因此登入名稱必須在所有組織中皆為唯一。若使用者在多個網域擁有帳號，可將組織網域附加至登入名稱作為後綴，以確保唯一性。"
+        },
+        "DOMAIN_VERIFICATION": {
+          "TITLE": "網域驗證",
+          "DESCRIPTION": "僅允許組織使用其實際控制的網域。啟用後，組織網域須定期透過 DNS 或 HTTP 驗證挑戰確認，才能使用。此安全功能可防止網域劫持。"
+        },
+        "SMTP_SENDER_ADDRESS": {
+          "TITLE": "SMTP 寄件者地址",
+          "DESCRIPTION": "僅允許符合任一執行個體網域的 SMTP 寄件者地址。"
+        }
+      },
+      "LOGIN": {
+        "LIFETIMES": {
+          "TITLE": "登入有效期限",
+          "DESCRIPTION": "縮短部分登入相關的最長有效期限，以強化安全性。",
+          "LABEL": "最長有效期限（小時）",
+          "PW_CHECK": {
+            "TITLE": "密碼檢查",
+            "DESCRIPTION": "使用者必須在此期限後以密碼重新驗證。"
+          },
+          "EXT_LOGIN_CHECK": {
+            "TITLE": "外部登入檢查",
+            "DESCRIPTION": "在這些期限後，使用者將被重新導向外部身分識別提供者。"
+          },
+          "MULTI_FACTOR_INIT": {
+            "TITLE": "多因素驗證初始化檢查",
+            "DESCRIPTION": "若尚未設定第二因素或多因素驗證，使用者會在這些期限後收到設定提示。將期限設為 0 可停用此提示。"
+          },
+          "SECOND_FACTOR_CHECK": {
+            "TITLE": "第二驗證因素檢查",
+            "DESCRIPTION": "使用者必須依這些時間間隔重新驗證第二因素。"
+          },
+          "MULTI_FACTOR_CHECK": {
+            "TITLE": "多因素驗證檢查",
+            "DESCRIPTION": "使用者必須依這些時間間隔重新進行多因素驗證。"
+          }
+        },
+        "FORM": {
+          "TITLE": "登入表單",
+          "DESCRIPTION": "自訂登入表單。",
+          "LOCAL_AUTHENTICATION_ALLOWED": {
+            "TITLE": "允許本機驗證",
+            "DESCRIPTION": "允許使用者以使用者名稱與密碼，或通行金鑰驗證登入。若停用，使用者只能透過外部身分識別提供者登入。"
+          },
+          "USER_REGISTRATION_ALLOWED": {
+            "TITLE": "允許使用者註冊",
+            "DESCRIPTION": "允許匿名使用者建立帳號。"
+          },
+          "ORG_REGISTRATION_ALLOWED": {
+            "TITLE": "允許組織註冊",
+            "DESCRIPTION": "允許匿名使用者建立組織。"
+          },
+          "EXTERNAL_LOGIN_ALLOWED": {
+            "TITLE": "允許外部登入",
+            "DESCRIPTION": "允許使用者透過外部身分識別提供者登入，而非使用 Zitadel 使用者帳號。"
+          },
+          "HIDE_PASSWORD_RESET": {
+            "TITLE": "隱藏密碼重設",
+            "DESCRIPTION": "不允許使用者重設密碼。"
+          },
+          "DOMAIN_DISCOVERY_ALLOWED": {
+            "TITLE": "允許網域探索",
+            "DESCRIPTION": "依據使用者登入名稱的網域尋找其組織，例如電子郵件地址的網域。"
+          },
+          "IGNORE_UNKNOWN_USERNAMES": {
+            "TITLE": "忽略未知使用者名稱",
+            "DESCRIPTION": "啟用後，若使用者名稱未知，登入表單不會顯示錯誤訊息。這有助於防止猜測使用者名稱。"
+          },
+          "DISABLE_EMAIL_LOGIN": {
+            "TITLE": "停用電子郵件登入",
+            "DESCRIPTION": "啟用後，使用者無法使用電子郵件地址登入。請注意，若停用此選項，使用者的電子郵件地址必須在所有組織中皆為唯一，才能登入。"
+          },
+          "DISABLE_PHONE_LOGIN": {
+            "TITLE": "停用電話號碼登入",
+            "DESCRIPTION": "啟用後，使用者無法使用電話號碼登入。請注意，若停用此選項，使用者的電話號碼必須在所有組織中皆為唯一，才能登入。"
+          }
+        }
       }
     }
   },

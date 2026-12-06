@@ -769,7 +769,16 @@
     "HOME": {
       "MORE_SHORTCUTS": {
         "DOCS": {
-          "TITLE": "Tài liệu"
+          "TITLE": "Tài liệu",
+          "DESCRIPTION": "Khám phá cơ sở kiến thức Zitadel để làm quen với các khái niệm và ý tưởng cốt lõi. Tìm hiểu cách Zitadel hoạt động và cách sử dụng."
+        },
+        "GET_STARTED": {
+          "TITLE": "Bắt đầu",
+          "DESCRIPTION": "Làm theo hướng dẫn từng bước để bắt đầu xây dựng ngay."
+        },
+        "EXAMPLES": {
+          "TITLE": "Ví dụ và bộ công cụ phát triển phần mềm",
+          "DESCRIPTION": "Xem các ví dụ và SDK để sử dụng Zitadel với ngôn ngữ lập trình và công cụ yêu thích của bạn."
         }
       },
       "TITLE": "Bắt đầu với Zitadel",
@@ -778,71 +787,301 @@
         "CREATE_PROJECT": {
           "TITLE": "Tạo dự án",
           "DESCRIPTION": "Thêm dự án và xác định các vai trò cũng như phân công vai trò."
-        }
+        },
+        "DESCRIPTION": "Hoàn thành các bước sau để bảo mật ứng dụng."
       }
     },
     "ORG": {
-      "TITLE": "Tổ chức"
+      "TITLE": "Tổ chức",
+      "DESCRIPTION": "Một tổ chức chứa người dùng, dự án với các ứng dụng, nhà cung cấp danh tính và cài đặt như thương hiệu công ty. Muốn chia sẻ cài đặt giữa nhiều tổ chức? Hãy cấu hình cài đặt mặc định.",
+      "METADATA": "Thêm thuộc tính tùy chỉnh cho tổ chức như vị trí hoặc mã định danh trong hệ thống khác. Bạn có thể sử dụng thông tin này trong các hành động."
     },
     "PROJECTS": {
       "TITLE": "Dự án",
       "GRANTED": {
-        "TITLE": "Dự án được cấp quyền"
+        "TITLE": "Dự án được cấp quyền",
+        "DESCRIPTION": "Đây là các dự án do tổ chức khác cấp quyền cho bạn. Với các dự án được cấp quyền, bạn có thể cho người dùng của mình truy cập ứng dụng của các tổ chức khác."
       },
       "OWNED": {
-        "TITLE": "Dự án sở hữu"
-      }
+        "TITLE": "Dự án sở hữu",
+        "DESCRIPTION": "Đây là các dự án bạn sở hữu. Bạn có thể quản lý cài đặt, phân công vai trò và ứng dụng của các dự án này."
+      },
+      "DESCRIPTION": "Một dự án chứa một hoặc nhiều ứng dụng dùng để xác thực người dùng. Ví dụ, một dự án có thể chứa 3 ứng dụng: giao diện web, ứng dụng di động và dịch vụ backend. Bạn cũng có thể cấp quyền cho người dùng thông qua dự án. Để cho phép người dùng từ tổ chức khác đăng nhập vào ứng dụng, hãy cấp cho họ quyền truy cập dự án.<br/><br/>Nếu không tìm thấy dự án, hãy liên hệ chủ sở hữu dự án hoặc người có quyền tương ứng để được cấp quyền."
     },
     "USERS": {
       "TITLE": "Người dùng",
       "HUMANS": {
-        "TITLE": "Người dùng"
+        "TITLE": "Người dùng",
+        "DESCRIPTION": "Người dùng xác thực tương tác trong phiên trình duyệt thông qua giao diện yêu cầu đăng nhập.",
+        "METADATA": "Thêm thuộc tính tùy chỉnh cho người dùng như phòng ban. Bạn có thể sử dụng thông tin này trong các hành động."
       },
       "MACHINES": {
-        "TITLE": "Tài khoản dịch vụ"
+        "TITLE": "Tài khoản dịch vụ",
+        "DESCRIPTION": "Tài khoản dịch vụ xác thực không tương tác bằng JWT bearer token được ký bằng khóa riêng tư. Chúng cũng có thể dùng token truy cập cá nhân.",
+        "METADATA": "Thêm thuộc tính tùy chỉnh cho tài khoản như hệ thống xác thực. Bạn có thể sử dụng thông tin này trong các hành động."
+      },
+      "DESCRIPTION": "Người dùng là một cá nhân hoặc tài khoản dịch vụ có thể truy cập ứng dụng.",
+      "SELF": {
+        "METADATA": "Thêm thuộc tính tùy chỉnh cho người dùng của bạn như phòng ban. Bạn có thể sử dụng thông tin này trong các hành động của tổ chức."
       }
     },
     "ROLE_ASSIGNMENTS": {
-      "TITLE": "Phân công vai trò"
+      "TITLE": "Phân công vai trò",
+      "DESCRIPTION": "Phân công vai trò xác định quyền truy cập của người dùng đối với dự án. Bạn có thể cấp quyền truy cập dự án và xác định vai trò của người dùng trong dự án đó."
     },
     "ACTIONS": {
-      "TITLE": "Hành động"
+      "TITLE": "Hành động",
+      "DESCRIPTION": "Chạy mã tùy chỉnh trên các sự kiện xảy ra khi người dùng xác thực tại Zitadel. Tự động hóa quy trình, bổ sung metadata và token của người dùng hoặc thông báo cho hệ thống bên ngoài.",
+      "SCRIPTS": {
+        "TITLE": "Script",
+        "DESCRIPTION": "Viết mã JavaScript một lần và kích hoạt trong nhiều luồng."
+      },
+      "FLOWS": {
+        "TITLE": "Luồng",
+        "DESCRIPTION": "Chọn luồng xác thực và kích hoạt hành động tại một sự kiện cụ thể trong luồng này."
+      },
+      "ACTIONSTWO_NOTE": "Actions V2, phiên bản mới được cải tiến của Actions, hiện đã khả dụng. Phiên bản hiện tại vẫn truy cập được, nhưng việc phát triển trong tương lai sẽ tập trung vào phiên bản mới, phiên bản này cuối cùng sẽ thay thế phiên bản hiện tại."
     },
     "SETTINGS": {
       "IDPS": {
-        "TITLE": "Nhà cung cấp danh tính"
+        "TITLE": "Nhà cung cấp danh tính",
+        "DESCRIPTION": "Tạo và kích hoạt nhà cung cấp danh tính bên ngoài. Chọn một nhà cung cấp phổ biến hoặc cấu hình nhà cung cấp tương thích OIDC, OAuth hoặc SAML theo lựa chọn. Bạn còn có thể sử dụng JWT token hiện có làm danh tính liên kết bằng cách cấu hình nhà cung cấp JWT.",
+        "NEXT": "Tiếp theo làm gì?",
+        "SAML": {
+          "TITLE": "Cấu hình nhà cung cấp danh tính SAML",
+          "DESCRIPTION": "Zitadel đã được cấu hình. Bây giờ cần thiết lập nhà cung cấp danh tính SAML. Hầu hết nhà cung cấp cho phép tải lên toàn bộ metadata XML của Zitadel. Một số nhà cung cấp yêu cầu các URL riêng, ví dụ Entity ID (URL metadata), URL Assertion Consumer Service (ACS) hoặc URL Single Logout."
+        },
+        "CALLBACK": {
+          "TITLE": "Cấu hình nhà cung cấp danh tính {{ provider }}",
+          "DESCRIPTION": "Trước khi cấu hình Zitadel, hãy cung cấp URL này cho nhà cung cấp danh tính để cho phép trình duyệt chuyển hướng trở lại Zitadel sau khi xác thực."
+        },
+        "JWT": {
+          "TITLE": "Sử dụng JWT làm danh tính liên kết",
+          "DESCRIPTION": "Nhà cung cấp danh tính JWT cho phép sử dụng JWT token hiện có làm danh tính liên kết. Tính năng này hữu ích nếu bạn đã có nhà phát hành JWT. Với JWT IdP, bạn có thể dùng các JWT này để tạo và cập nhật người dùng trong Zitadel ngay khi cần."
+        },
+        "LDAP": {
+          "TITLE": "Cấu hình Zitadel kết nối nhà cung cấp danh tính LDAP",
+          "DESCRIPTION": "Cung cấp thông tin kết nối máy chủ LDAP và cấu hình ánh xạ thuộc tính LDAP sang thuộc tính Zitadel."
+        },
+        "AUTOFILL": {
+          "TITLE": "Tự động điền dữ liệu người dùng",
+          "DESCRIPTION": "Sử dụng một hành động để cải thiện trải nghiệm người dùng. Bạn có thể điền sẵn biểu mẫu đăng ký Zitadel bằng giá trị từ nhà cung cấp danh tính."
+        },
+        "ACTIVATE": {
+          "TITLE": "Kích hoạt IdP",
+          "DESCRIPTION": "IdP chưa được kích hoạt. Hãy kích hoạt để cho phép người dùng đăng nhập."
+        }
       },
       "BRANDING": {
-        "TITLE": "Thương hiệu"
+        "TITLE": "Thương hiệu",
+        "DESCRIPTION": "Tùy chỉnh giao diện biểu mẫu đăng nhập. Nhớ áp dụng cài đặt sau khi hoàn thành."
       },
       "IAM_EVENTS": {
-        "TITLE": "Sự kiện"
+        "TITLE": "Sự kiện",
+        "DESCRIPTION": "Trang này hiển thị mọi thay đổi trạng thái trong phiên bản hệ thống, trong phạm vi giới hạn nhật ký kiểm toán. Lọc danh sách theo khoảng thời gian để gỡ lỗi hoặc theo Aggregate để kiểm toán."
       },
       "IAM_FAILED_EVENTS": {
-        "TITLE": "Sự kiện thất bại"
+        "TITLE": "Sự kiện thất bại",
+        "DESCRIPTION": "Trang này hiển thị mọi sự kiện thất bại trong phiên bản hệ thống. Nếu Zitadel hoạt động không như dự kiến, hãy kiểm tra danh sách này trước."
       },
       "IAM_VIEWS": {
-        "TITLE": "Lượt xem"
+        "TITLE": "Lượt xem",
+        "DESCRIPTION": "Trang này hiển thị mọi view cơ sở dữ liệu và thời điểm xử lý sự kiện gần nhất. Nếu thiếu dữ liệu, hãy kiểm tra xem view đã cập nhật chưa."
       },
       "LANGUAGES": {
-        "TITLE": "Ngôn ngữ"
+        "TITLE": "Ngôn ngữ",
+        "DESCRIPTION": "Giới hạn các ngôn ngữ dùng để dịch biểu mẫu đăng nhập và thông báo. Nếu muốn tắt một số ngôn ngữ, hãy kéo chúng vào mục ngôn ngữ không được phép. Bạn có thể chọn một ngôn ngữ được phép làm mặc định. Nếu ngôn ngữ ưu tiên của người dùng không được phép, ngôn ngữ mặc định sẽ được sử dụng."
       },
       "MESSAGE_TEXTS": {
-        "TITLE": "Nội dung thông báo"
+        "TITLE": "Nội dung thông báo",
+        "DESCRIPTION": "Tùy chỉnh nội dung email hoặc SMS thông báo. Nếu muốn tắt một số ngôn ngữ, hãy giới hạn chúng trong cài đặt ngôn ngữ của phiên bản hệ thống.",
+        "TYPE_DESCRIPTIONS": {
+          "DC": "Khi xác nhận quyền sở hữu tên miền cho tổ chức, người dùng không dùng tên miền đó trong tên đăng nhập sẽ được nhắc đổi tên đăng nhập để khớp với tên miền đã xác nhận.",
+          "INIT": "Khi tạo người dùng, họ sẽ nhận được email chứa liên kết đặt mật khẩu.",
+          "PC": "Khi người dùng đổi mật khẩu, họ sẽ nhận thông báo về thay đổi nếu tính năng này được bật trong cài đặt thông báo.",
+          "PL": "Khi thêm phương thức xác thực Passkey, người dùng cần kích hoạt bằng cách nhấn liên kết trong email.",
+          "PR": "Khi đặt lại mật khẩu, người dùng sẽ nhận email chứa liên kết đặt mật khẩu mới.",
+          "VE": "Khi thay đổi địa chỉ email, người dùng sẽ nhận email chứa liên kết xác minh địa chỉ mới.",
+          "VP": "Khi đổi số điện thoại, người dùng sẽ nhận SMS chứa mã xác minh số mới.",
+          "VEO": "Khi thêm phương thức OTP qua email, người dùng cần kích hoạt bằng cách nhập mã gửi đến địa chỉ email.",
+          "VSO": "Khi thêm phương thức OTP qua SMS, người dùng cần kích hoạt bằng cách nhập mã gửi đến số điện thoại.",
+          "IU": "Khi tạo mã mời người dùng, họ sẽ nhận email chứa liên kết thiết lập phương thức xác thực."
+        }
       },
       "LOGIN_TEXTS": {
-        "TITLE": "Nội dung giao diện đăng nhập"
+        "TITLE": "Nội dung giao diện đăng nhập",
+        "DESCRIPTION": "Tùy chỉnh nội dung biểu mẫu đăng nhập. Nếu nội dung trống, gợi ý sẽ hiển thị giá trị mặc định. Nếu muốn tắt một số ngôn ngữ, hãy giới hạn chúng trong cài đặt ngôn ngữ của phiên bản hệ thống."
       },
       "OIDC": {
         "ID_TOKEN": {
-          "TITLE": "ID Token"
+          "TITLE": "ID Token",
+          "DESCRIPTION": "ID token là JSON Web Token (JWT) chứa các claim về người dùng. Thời hạn ID token không nên vượt quá thời hạn access token."
         },
         "REFRESH_TOKEN": {
-          "TITLE": "Refresh Token"
+          "TITLE": "Refresh Token",
+          "DESCRIPTION": "Refresh token được dùng để nhận access token mới. Đây là token có thời hạn dài dùng để làm mới access token. Người dùng phải xác thực lại thủ công khi refresh token hết hạn."
+        },
+        "TITLE": "Cài đặt OpenID Connect",
+        "DESCRIPTION": "Cấu hình thời hạn token OIDC. Sử dụng thời hạn ngắn hơn để tăng bảo mật hoặc thời hạn dài hơn để tăng sự thuận tiện cho người dùng.",
+        "LABEL_HOURS": "Thời hạn tối đa (giờ)",
+        "LABEL_DAYS": "Thời hạn tối đa (ngày)",
+        "ACCESS_TOKEN": {
+          "TITLE": "Access Token",
+          "DESCRIPTION": "Access token được sử dụng để xác thực người dùng. Đây là token có thời hạn ngắn dùng để truy cập dữ liệu người dùng. Dùng thời hạn ngắn để giảm thiểu rủi ro truy cập trái phép. Access token có thể tự động được làm mới bằng refresh token."
+        },
+        "REFRESH_TOKEN_IDLE": {
+          "TITLE": "Thời hạn không hoạt động của Refresh Token",
+          "DESCRIPTION": "Thời hạn không hoạt động của refresh token là thời gian tối đa token có thể không được sử dụng."
         }
       },
       "PW_COMPLEXITY": {
-        "TITLE": "Độ phức tạp mật khẩu"
+        "TITLE": "Độ phức tạp mật khẩu",
+        "DESCRIPTION": "Đảm bảo người dùng sử dụng mật khẩu mạnh bằng cách xác định quy tắc độ phức tạp."
+      },
+      "INSTANCE": {
+        "TITLE": "Cài đặt phiên bản hệ thống",
+        "DESCRIPTION": "Cài đặt mặc định cho mọi tổ chức. Với quyền phù hợp, một số cài đặt có thể được ghi đè trong cài đặt tổ chức."
+      },
+      "ORG": {
+        "TITLE": "Cài đặt tổ chức",
+        "DESCRIPTION": "Tùy chỉnh cài đặt của tổ chức."
+      },
+      "FEATURES": {
+        "TITLE": "Cài đặt tính năng",
+        "DESCRIPTION": "Mở khóa các tính năng cho phiên bản hệ thống."
+      },
+      "PRIVACY_POLICY": {
+        "TITLE": "Liên kết bên ngoài",
+        "DESCRIPTION": "Hướng người dùng đến các tài nguyên bên ngoài tùy chỉnh hiển thị trên trang đăng nhập. Người dùng cần chấp nhận điều khoản dịch vụ và chính sách bảo mật trước khi đăng ký. Thay đổi liên kết tài liệu hoặc đặt chuỗi trống để ẩn nút tài liệu khỏi Management Console. Thêm liên kết bên ngoài tùy chỉnh cùng văn bản liên kết trong Console hoặc để trống cả hai để ẩn nút đó."
+      },
+      "SMTP_PROVIDER": {
+        "TITLE": "Cài đặt SMTP",
+        "DESCRIPTION": "Cấu hình máy chủ SMTP để sử dụng tên miền cho địa chỉ người gửi mà người dùng biết và tin cậy."
+      },
+      "SMS_PROVIDER": {
+        "TITLE": "Cài đặt SMS",
+        "DESCRIPTION": "Để mở khóa mọi tính năng Zitadel, hãy cấu hình Twilio gửi tin nhắn SMS cho người dùng."
+      },
+      "SECRET_GENERATORS": {
+        "TITLE": "Trình tạo khóa bí mật",
+        "DESCRIPTION": "Xác định độ phức tạp và thời hạn của khóa bí mật. Độ phức tạp và thời hạn cao hơn giúp tăng bảo mật, thấp hơn giúp cải thiện hiệu năng giải mã."
+      },
+      "SECURITY": {
+        "TITLE": "Cài đặt bảo mật",
+        "DESCRIPTION": "Bật các tính năng Zitadel có thể ảnh hưởng đến bảo mật. Hãy đảm bảo bạn hiểu rõ trước khi thay đổi các cài đặt này."
+      },
+      "WEB_KEYS": {
+        "DESCRIPTION": "Quản lý khóa web OIDC để ký và xác minh token an toàn cho phiên bản Zitadel.",
+        "TABLE": {
+          "TITLE": "Khóa web đang hoạt động và sắp tới",
+          "DESCRIPTION": "Khóa web hiện tại và sắp tới. Kích hoạt khóa mới sẽ vô hiệu hóa khóa đang hoạt động.",
+          "NOTE": "Lưu ý: Endpoint JWKs OIDC trả về phản hồi có thể lưu bộ nhớ đệm (mặc định 5 phút). Tránh kích hoạt khóa quá sớm vì bộ nhớ đệm và ứng dụng có thể chưa nhận được khóa.",
+          "ACTIVATE": "Kích hoạt khóa web tiếp theo",
+          "ACTIVE": "Đang hoạt động",
+          "NEXT": "Tiếp theo trong hàng đợi",
+          "FUTURE": "Trong tương lai",
+          "WARNING": "Khóa web được tạo chưa đến 5 phút"
+        },
+        "CREATE": {
+          "TITLE": "Tạo khóa web mới",
+          "DESCRIPTION": "Tạo khóa web mới sẽ thêm khóa vào danh sách. Zitadel mặc định sử dụng khóa RSA2048 với hàm băm SHA256.",
+          "KEY_TYPE": "Loại khóa",
+          "BITS": "Số bit",
+          "HASHER": "Hàm băm",
+          "CURVE": "Đường cong"
+        },
+        "PREVIOUS_TABLE": {
+          "TITLE": "Các khóa web trước đây",
+          "DESCRIPTION": "Đây là các khóa web trước đây không còn hoạt động.",
+          "DEACTIVATED_ON": "Vô hiệu hóa vào"
+        }
+      },
+      "DOMAINS": {
+        "TITLE": "Cài đặt tên miền",
+        "DESCRIPTION": "Xác định giới hạn tên miền và cấu hình mẫu tên đăng nhập.",
+        "REQUIRE_VERIFICATION": {
+          "TITLE": "Yêu cầu xác minh tên miền tùy chỉnh",
+          "DESCRIPTION": "Nếu bật, tên miền tổ chức phải được xác minh trước khi sử dụng để nhận diện tổ chức hoặc làm hậu tố tên người dùng."
+        },
+        "LOGIN_NAME_PATTERN": {
+          "TITLE": "Mẫu tên đăng nhập",
+          "DESCRIPTION": "Kiểm soát mẫu tên đăng nhập của người dùng. Zitadel chọn tổ chức của người dùng ngay khi họ nhập tên đăng nhập. Vì vậy, tên đăng nhập phải duy nhất trên tất cả tổ chức. Nếu có người dùng sở hữu tài khoản ở nhiều tên miền, bạn có thể đảm bảo tính duy nhất bằng cách thêm tên miền tổ chức làm hậu tố tên đăng nhập."
+        },
+        "DOMAIN_VERIFICATION": {
+          "TITLE": "Xác minh tên miền",
+          "DESCRIPTION": "Chỉ cho phép tổ chức sử dụng tên miền mà họ thực sự kiểm soát. Nếu bật, tên miền tổ chức được xác minh định kỳ qua DNS hoặc HTTP challenge trước khi có thể sử dụng. Đây là tính năng bảo mật nhằm ngăn chiếm đoạt tên miền."
+        },
+        "SMTP_SENDER_ADDRESS": {
+          "TITLE": "Địa chỉ người gửi SMTP",
+          "DESCRIPTION": "Chỉ cho phép địa chỉ người gửi SMTP nếu khớp với một trong các tên miền của phiên bản hệ thống."
+        }
+      },
+      "LOGIN": {
+        "LIFETIMES": {
+          "TITLE": "Thời hạn đăng nhập",
+          "DESCRIPTION": "Tăng cường bảo mật bằng cách giảm một số thời hạn tối đa liên quan đến đăng nhập.",
+          "LABEL": "Thời hạn tối đa (giờ)",
+          "PW_CHECK": {
+            "TITLE": "Kiểm tra mật khẩu",
+            "DESCRIPTION": "Người dùng sẽ phải xác thực lại bằng mật khẩu sau khoảng thời gian này."
+          },
+          "EXT_LOGIN_CHECK": {
+            "TITLE": "Kiểm tra đăng nhập bên ngoài",
+            "DESCRIPTION": "Người dùng sẽ được chuyển hướng tới nhà cung cấp danh tính bên ngoài sau những khoảng thời gian này."
+          },
+          "MULTI_FACTOR_INIT": {
+            "TITLE": "Kiểm tra khởi tạo MFA",
+            "DESCRIPTION": "Người dùng sẽ được nhắc thiết lập yếu tố thứ hai hoặc MFA sau những khoảng thời gian này nếu chưa thiết lập. Thời hạn 0 sẽ tắt lời nhắc."
+          },
+          "SECOND_FACTOR_CHECK": {
+            "TITLE": "Kiểm tra yếu tố thứ hai",
+            "DESCRIPTION": "Người dùng phải xác minh lại yếu tố thứ hai theo các khoảng thời gian này."
+          },
+          "MULTI_FACTOR_CHECK": {
+            "TITLE": "Kiểm tra MFA",
+            "DESCRIPTION": "Người dùng phải xác minh lại MFA theo các khoảng thời gian này."
+          }
+        },
+        "FORM": {
+          "TITLE": "Biểu mẫu đăng nhập",
+          "DESCRIPTION": "Tùy chỉnh biểu mẫu đăng nhập.",
+          "LOCAL_AUTHENTICATION_ALLOWED": {
+            "TITLE": "Cho phép xác thực cục bộ",
+            "DESCRIPTION": "Cho phép người dùng đăng nhập bằng tên người dùng và mật khẩu hoặc xác thực Passkey. Nếu tắt, người dùng chỉ có thể đăng nhập qua nhà cung cấp danh tính bên ngoài."
+          },
+          "USER_REGISTRATION_ALLOWED": {
+            "TITLE": "Cho phép đăng ký người dùng",
+            "DESCRIPTION": "Cho phép người dùng chưa đăng nhập tạo tài khoản."
+          },
+          "ORG_REGISTRATION_ALLOWED": {
+            "TITLE": "Cho phép đăng ký tổ chức",
+            "DESCRIPTION": "Cho phép người dùng chưa đăng nhập tạo tổ chức."
+          },
+          "EXTERNAL_LOGIN_ALLOWED": {
+            "TITLE": "Cho phép đăng nhập bên ngoài",
+            "DESCRIPTION": "Cho phép người dùng đăng nhập bằng nhà cung cấp danh tính bên ngoài thay vì tài khoản người dùng Zitadel."
+          },
+          "HIDE_PASSWORD_RESET": {
+            "TITLE": "Ẩn chức năng đặt lại mật khẩu",
+            "DESCRIPTION": "Không cho phép người dùng đặt lại mật khẩu."
+          },
+          "DOMAIN_DISCOVERY_ALLOWED": {
+            "TITLE": "Cho phép nhận diện tổ chức theo tên miền",
+            "DESCRIPTION": "Tìm tổ chức của người dùng dựa trên tên miền của tên đăng nhập, ví dụ địa chỉ email."
+          },
+          "IGNORE_UNKNOWN_USERNAMES": {
+            "TITLE": "Bỏ qua tên người dùng không xác định",
+            "DESCRIPTION": "Nếu bật, biểu mẫu đăng nhập sẽ không hiển thị lỗi khi tên người dùng không xác định. Điều này giúp ngăn dò đoán tên người dùng."
+          },
+          "DISABLE_EMAIL_LOGIN": {
+            "TITLE": "Tắt đăng nhập bằng email",
+            "DESCRIPTION": "Nếu bật, người dùng không thể dùng địa chỉ email để đăng nhập. Lưu ý rằng nếu tắt tùy chọn này, địa chỉ email của người dùng phải duy nhất trên tất cả tổ chức để đăng nhập."
+          },
+          "DISABLE_PHONE_LOGIN": {
+            "TITLE": "Tắt đăng nhập bằng điện thoại",
+            "DESCRIPTION": "Nếu bật, người dùng không thể dùng số điện thoại để đăng nhập. Lưu ý rằng nếu tắt tùy chọn này, số điện thoại người dùng phải duy nhất trên tất cả tổ chức để đăng nhập."
+          }
+        }
       }
     }
   },
