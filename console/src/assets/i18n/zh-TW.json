@@ -763,5 +763,451 @@
       "TITLE": "活動",
       "DESCRIPTION": "您可在此查看造成使用者變更的最新事件。"
     }
+  },
+  "DESCRIPTIONS": {
+    "METADATA_TITLE": "中繼資料",
+    "HOME": {
+      "MORE_SHORTCUTS": {
+        "DOCS": {
+          "TITLE": "文件"
+        }
+      }
+    },
+    "ORG": {
+      "TITLE": "組織"
+    },
+    "PROJECTS": {
+      "TITLE": "專案",
+      "GRANTED": {
+        "TITLE": "已授權專案"
+      }
+    },
+    "USERS": {
+      "TITLE": "使用者",
+      "HUMANS": {
+        "TITLE": "使用者"
+      },
+      "MACHINES": {
+        "TITLE": "服務帳號"
+      }
+    },
+    "ROLE_ASSIGNMENTS": {
+      "TITLE": "角色指派"
+    },
+    "ACTIONS": {
+      "TITLE": "動作"
+    },
+    "SETTINGS": {
+      "IDPS": {
+        "TITLE": "身分識別提供者"
+      },
+      "BRANDING": {
+        "TITLE": "品牌識別"
+      },
+      "IAM_EVENTS": {
+        "TITLE": "事件"
+      },
+      "IAM_FAILED_EVENTS": {
+        "TITLE": "失敗事件"
+      },
+      "IAM_VIEWS": {
+        "TITLE": "檢視"
+      },
+      "LANGUAGES": {
+        "TITLE": "語言"
+      },
+      "MESSAGE_TEXTS": {
+        "TITLE": "訊息文字"
+      },
+      "LOGIN_TEXTS": {
+        "TITLE": "登入介面文字"
+      }
+    }
+  },
+  "HOME": {
+    "SHORTCUTS": {
+      "PROJECTS": "專案"
+    }
+  },
+  "ACTIONS": {
+    "ACTIONS": "動作",
+    "FILTER": "篩選",
+    "SAVE": "儲存",
+    "CREATE": "建立",
+    "REMOVE": "移除",
+    "VERIFY": "驗證",
+    "REACTIVATE": "重新啟用",
+    "ACTIVATE": "啟用",
+    "DEACTIVATE": "停用",
+    "PREVIOUS": "上一頁",
+    "NEXT": "下一頁"
+  },
+  "ACTIONSTWO": {
+    "EXECUTION": {
+      "TITLE": "動作",
+      "TYPES": {
+        "event": "事件"
+      },
+      "DIALOG": {
+        "TYPE": {
+          "EVENTS": {
+            "TITLE": "事件"
+          }
+        }
+      },
+      "TABLE": {
+        "TYPE": "類型",
+        "CREATIONDATE": "建立日期"
+      }
+    },
+    "TARGET": {
+      "TITLE": "目標",
+      "CREATE": {
+        "NAME": "名稱",
+        "TYPE": "類型",
+        "PAYLOAD_TYPES": {
+          "UNSPECIFIED": "未指定",
+          "JSON": "JSON"
+        }
+      },
+      "TABLE": {
+        "NAME": "名稱",
+        "CREATIONDATE": "建立日期"
+      }
+    }
+  },
+  "FILTER": {
+    "TITLE": "篩選",
+    "ORGID": "組織 ID",
+    "USERNAME": "使用者名稱",
+    "PROJECTNAME": "專案名稱"
+  },
+  "NAME": "名稱",
+  "FLOWS": {
+    "ID": "ID",
+    "NAME": "名稱",
+    "ACTIONS": "動作"
+  },
+  "IAM": {
+    "PAGES": {
+      "STATE": "狀態"
+    },
+    "STATE": {
+      "0": "未指定"
+    },
+    "VIEWS": {
+      "VIEWNAME": "名稱",
+      "ACTIONS": "動作"
+    },
+    "FAILEDEVENTS": {
+      "VIEWNAME": "名稱",
+      "ACTIONS": "動作",
+      "DELETE": "移除"
+    },
+    "EVENTS": {
+      "CREATIONDATE": "建立時間",
+      "TYPE": "類型",
+      "FILTERS": {
+        "BTN": "篩選",
+        "USER": {
+          "IDLABEL": "ID"
+        },
+        "AGGREGATE": {
+          "IDLABEL": "ID"
+        },
+        "TYPE": {
+          "TYPELABEL": "類型"
+        },
+        "RESOURCEOWNER": {
+          "LABEL": "ID"
+        }
+      }
+    }
+  },
+  "ORG": {
+    "PAGES": {
+      "NAME": "名稱",
+      "ID": "組織 ID",
+      "CREATIONDATE": "建立日期",
+      "DATECHANGED": "變更時間",
+      "FILTER": "篩選",
+      "ACTIVE": "使用中"
+    },
+    "DOMAINS": {
+      "TITLE": "組織網域"
+    },
+    "STATE": {
+      "1": "使用中"
+    },
+    "DIALOG": {
+      "DELETE": {
+        "ORGNAME": "名稱"
+      }
+    }
+  },
+  "POLICY": {
+    "PWD_COMPLEXITY": {
+      "NUMBERERROR": "必須包含數字。"
+    },
+    "PRIVATELABELING": {
+      "VIEWS": {
+        "PREVIEW": "預覽"
+      }
+    },
+    "PRIVATELABELING_POLICY": {
+      "TITLE": "品牌識別"
+    },
+    "LOGIN_POLICY": {
+      "SAVED": "已成功儲存！"
+    },
+    "PRIVACY_POLICY": {
+      "SAVED": "已成功儲存！"
+    },
+    "LOGIN_TEXTS": {
+      "TITLE": "登入介面文字",
+      "LANGUAGE": "語言",
+      "LANGUAGES": {
+        "de": "Deutsch",
+        "en": "English",
+        "es": "Español",
+        "fr": "Français",
+        "it": "Italiano",
+        "ja": "日本語",
+        "pl": "Polski",
+        "zh": "简体中文",
+        "bg": "Български",
+        "pt": "Portuguese",
+        "mk": "Македонски",
+        "cs": "Čeština",
+        "ru": "Русский",
+        "nl": "Nederlands",
+        "sv": "Svenska",
+        "id": "Bahasa Indonesia",
+        "hu": "Magyar",
+        "ko": "한국어",
+        "ro": "Română",
+        "tr": "Türkçe",
+        "uk": "Українська",
+        "ar": "العربية"
+      },
+      "KEYS": {
+        "emailVerificationText": "驗證電子郵件",
+        "passwordText": "密碼",
+        "passwordlessText": "通行金鑰"
+      }
+    },
+    "MESSAGE_TEXTS": {
+      "TYPES": {
+        "PR": "重設密碼",
+        "PL": "通行金鑰"
+      },
+      "CHIPS": {
+        "code": "驗證碼",
+        "nickName": "暱稱",
+        "loginnames": "登入名稱",
+        "domain": "網域",
+        "otp": "OTP"
+      }
+    },
+    "DATA": {
+      "DESCRIPTION": "說明"
+    },
+    "TOAST": {
+      "DELETESUCCESS": "已成功刪除！"
+    }
+  },
+  "ORG_DETAIL": {
+    "TITLE": "組織",
+    "DETAIL": {
+      "TITLE": "詳細資訊",
+      "NAME": "名稱",
+      "DOMAIN": "網域",
+      "STATE": {
+        "1": "使用中",
+        "2": "未啟用"
+      }
+    },
+    "MEMBER": {
+      "USERNAME": "使用者名稱",
+      "DISPLAYNAME": "顯示名稱",
+      "EMAIL": "電子郵件",
+      "ROLES": "角色"
+    },
+    "TABLE": {
+      "DELETE": "刪除使用者"
+    }
+  },
+  "PROJECT": {
+    "PAGES": {
+      "TITLE": "專案",
+      "DETAIL": "詳細資訊",
+      "PRIVATELABEL": {
+        "0": {
+          "TITLE": "未指定"
+        }
+      }
+    },
+    "SETTINGS": {
+      "TITLE": "設定",
+      "DESCRIPTION": ""
+    },
+    "STATE": {
+      "1": "使用中",
+      "2": "未啟用",
+      "TITLE": "狀態"
+    },
+    "TYPE": {
+      "TITLE": "類型"
+    },
+    "NAME": "名稱",
+    "MEMBER": {
+      "USERNAME": "使用者名稱",
+      "DISPLAYNAME": "顯示名稱",
+      "LOGINNAME": "登入名稱",
+      "EMAIL": "電子郵件",
+      "ROLES": "角色",
+      "USERID": "使用者 ID"
+    },
+    "GRANT": {
+      "TITLE": "專案授權",
+      "CREATE": {
+        "SEL_ORG_FORMFIELD": "組織"
+      },
+      "DETAIL": {
+        "PROJECTNAME": "專案名稱"
+      },
+      "STATE": "狀態",
+      "STATES": {
+        "1": "使用中",
+        "2": "未啟用"
+      },
+      "USER": "使用者",
+      "ORG": "組織",
+      "PROJECTNAME": "專案名稱",
+      "GRANTEDORGDOMAIN": "網域",
+      "CREATIONDATE": "建立日期",
+      "ROLENAMESLIST": "角色",
+      "TYPE": "類型"
+    },
+    "APP": {
+      "NAME": "名稱"
+    },
+    "ROLE": {
+      "KEY": "鍵",
+      "TITLE": "角色",
+      "NAME": "名稱",
+      "DISPLAY_NAME": "顯示名稱",
+      "ACTIONS": "動作",
+      "CREATIONDATE": "建立時間",
+      "CHANGEDATE": "最後修改時間"
+    },
+    "TABLE": {
+      "ORGID": "組織 ID",
+      "STATE": "狀態",
+      "TYPE": "類型"
+    }
+  },
+  "IDP": {
+    "DETAIL": {
+      "DATECREATED": "建立時間",
+      "DATECHANGED": "變更時間"
+    },
+    "OPTIONS": {
+      "AUTOLINKINGTYPE": {
+        "0": "已停用"
+      }
+    },
+    "OWNERTYPES": {
+      "1": "執行個體",
+      "2": "組織"
+    },
+    "EMAILVERIFIED": "電子郵件已驗證",
+    "TYPE": "類型",
+    "NAME": "名稱",
+    "CONFIG": "設定",
+    "STATE": "狀態",
+    "ORGANIZATIONID": "組織 ID",
+    "CLIENTSECRET": "用戶端密鑰",
+    "CREATIONDATE": "建立時間",
+    "CHANGEDATE": "最後修改時間",
+    "DEACTIVATE": "停用",
+    "ACTIVATE": "啟用",
+    "REMOVE_WARN_TITLE": "移除 IdP",
+    "OIDC": {
+      "GENERAL": "一般資訊"
+    },
+    "APPLE": {
+      "KEYID": "金鑰 ID"
+    }
+  },
+  "MFA": {
+    "LIST": {
+      "MULTIFACTORTITLE": "通行金鑰",
+      "SECONDFACTORTITLE": "多因素驗證"
+    },
+    "TYPE": "類型",
+    "MULTIFACTORTYPES": {
+      "0": "未知",
+      "1": "通行金鑰"
+    },
+    "SECONDFACTORTYPES": {
+      "0": "未知",
+      "2": "通行金鑰"
+    }
+  },
+  "LOGINPOLICY": {
+    "IDPS": "身分識別提供者"
+  },
+  "SMTP": {
+    "LIST": {
+      "TITLE": "SMTP 提供者",
+      "TYPE": "類型"
+    }
+  },
+  "APP": {
+    "CONFIGURATION": "設定",
+    "PAGES": {
+      "STATE": "狀態",
+      "DATECREATED": "建立時間",
+      "DATECHANGED": "變更時間",
+      "DETAIL": {
+        "TITLE": "詳細資訊",
+        "STATE": {
+          "1": "使用中",
+          "2": "未啟用"
+        }
+      }
+    },
+    "NAME": "名稱",
+    "OIDC": {
+      "CLIENTSECRET_DESCRIPTION": "請妥善保管用戶端密鑰，關閉對話方塊後將不再顯示。",
+      "DEVMODE_ENABLED": "已啟用",
+      "DEVMODE_DISABLED": "已停用",
+      "RESPONSE": {
+        "0": "驗證碼"
+      },
+      "TOKENTYPE1": "JWT",
+      "OVERVIEWSECTION": "總覽"
+    },
+    "SAML": {
+      "METADATA": "中繼資料"
+    },
+    "AUTHMETHODS": {
+      "CODE": {
+        "TITLE": "驗證碼"
+      }
+    }
+  },
+  "MEMBER": {
+    "CREATIONTYPES": {
+      "1": "已授權專案",
+      "2": "組織",
+      "4": "專案"
+    }
+  },
+  "ROLESLABEL": "角色",
+  "GRANTS": {
+    "TITLE": "角色指派",
+    "ADD": "建立角色指派"
   }
 }
