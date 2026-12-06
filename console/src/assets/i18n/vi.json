@@ -935,7 +935,12 @@
     "ID": "ID",
     "NAME": "Tên",
     "ACTIONS": "Hành động",
-    "STATE": "Trạng thái"
+    "STATE": "Trạng thái",
+    "STATES": {
+      "1": "không hoạt động",
+      "2": "đang hoạt động"
+    },
+    "TIMEOUTINSEC": "Thời gian chờ (giây)"
   },
   "IAM": {
     "PAGES": {
@@ -1490,14 +1495,28 @@
   "IDP": {
     "DETAIL": {
       "DATECREATED": "Ngày tạo",
-      "DATECHANGED": "Ngày thay đổi"
+      "DATECHANGED": "Ngày thay đổi",
+      "TITLE": "Nhà cung cấp danh tính",
+      "DESCRIPTION": "Cập nhật cài đặt nhà cung cấp"
     },
     "OPTIONS": {
       "AUTOLINKINGTYPE": {
-        "0": "Đã tắt"
-      }
+        "0": "Đã tắt",
+        "1": "Kiểm tra tên người dùng hiện có",
+        "2": "Kiểm tra email hiện có"
+      },
+      "ISAUTOCREATION": "Tự động tạo tài khoản",
+      "ISAUTOCREATION_DESC": "Nếu chọn, hệ thống sẽ tạo tài khoản nếu chưa tồn tại.",
+      "ISAUTOUPDATE": "Tự động cập nhật",
+      "ISAUTOUPDATE_DESC": "Nếu chọn, tài khoản được cập nhật khi xác thực lại.",
+      "ISCREATIONALLOWED": "Cho phép tạo tài khoản (thủ công)",
+      "ISCREATIONALLOWED_DESC": "Xác định có thể tạo tài khoản bằng tài khoản bên ngoài hay không. Tắt nếu không muốn người dùng chỉnh sửa thông tin tài khoản khi auto_creation được bật.",
+      "ISLINKINGALLOWED": "Cho phép liên kết tài khoản (thủ công)",
+      "ISLINKINGALLOWED_DESC": "Xác định có thể liên kết thủ công danh tính với tài khoản hiện có hay không. Tắt nếu khi auto_linking được bật, người dùng chỉ được phép liên kết tài khoản được đề xuất.",
+      "AUTOLINKING_DESC": "Xác định có nhắc liên kết danh tính với tài khoản hiện có hay không."
     },
     "OWNERTYPES": {
+      "0": "không xác định",
       "1": "Phiên bản hệ thống",
       "2": "Tổ chức"
     },
@@ -1514,22 +1533,183 @@
     "ACTIVATE": "Kích hoạt",
     "REMOVE_WARN_TITLE": "Xóa IdP",
     "OIDC": {
-      "GENERAL": "Thông tin chung"
+      "GENERAL": "Thông tin chung",
+      "TITLE": "Cài đặt OIDC",
+      "DESCRIPTION": "Nhập dữ liệu cho nhà cung cấp danh tính OIDC."
     },
     "APPLE": {
-      "KEYID": "ID khóa"
+      "KEYID": "ID khóa",
+      "TEAMID": "ID nhóm",
+      "PRIVATEKEY": "Khóa riêng tư",
+      "UPDATEPRIVATEKEY": "Cập nhật khóa riêng tư",
+      "UPLOADPRIVATEKEY": "Tải lên khóa riêng tư",
+      "KEYMAXSIZEEXCEEDED": "Vượt quá kích thước tối đa 5 kB."
     },
     "ADD": "Thêm nhà cung cấp danh tính",
     "ORGANIZATIONDOMAIN": "Tên miền tổ chức",
     "TOAST": {
-      "ADDED": "Đã thêm thành công."
+      "ADDED": "Đã thêm thành công.",
+      "SAVED": "Đã lưu thành công.",
+      "REACTIVATED": "Đã kích hoạt lại IdP.",
+      "DEACTIVATED": "Đã vô hiệu hóa IdP.",
+      "SELECTEDREACTIVATED": "Đã kích hoạt lại các IdP đã chọn.",
+      "SELECTEDDEACTIVATED": "Đã vô hiệu hóa các IdP đã chọn.",
+      "SELECTEDKEYSDELETED": "Đã xóa các IdP đã chọn.",
+      "DELETED": "Đã xóa IdP thành công!",
+      "REMOVED": "Đã xóa thành công."
     },
     "AZUREADTENANTTYPES": {
-      "1": "Tổ chức"
+      "0": "Chung",
+      "1": "Tổ chức",
+      "2": "Người dùng cá nhân",
+      "3": "ID tenant"
     },
     "DELETE": "Xóa",
     "OWNER": "Chủ sở hữu",
-    "DATES": "Ngày tháng"
+    "DATES": "Ngày tháng",
+    "LIST": {
+      "ACTIVETITLE": "Nhà cung cấp danh tính đang hoạt động"
+    },
+    "CREATE": {
+      "TITLE": "Thêm nhà cung cấp",
+      "DESCRIPTION": "Chọn một hoặc nhiều nhà cung cấp sau.",
+      "STEPPERTITLE": "Tạo nhà cung cấp",
+      "OIDC": {
+        "TITLE": "Nhà cung cấp OIDC",
+        "DESCRIPTION": "Nhập dữ liệu bắt buộc cho nhà cung cấp OIDC."
+      },
+      "OAUTH": {
+        "TITLE": "Nhà cung cấp OAuth",
+        "DESCRIPTION": "Nhập dữ liệu bắt buộc cho nhà cung cấp OAuth."
+      },
+      "JWT": {
+        "TITLE": "Nhà cung cấp JWT",
+        "DESCRIPTION": "Nhập dữ liệu bắt buộc cho nhà cung cấp JWT."
+      },
+      "GOOGLE": {
+        "TITLE": "Nhà cung cấp Google",
+        "DESCRIPTION": "Nhập thông tin xác thực của nhà cung cấp danh tính Google"
+      },
+      "GITLAB": {
+        "TITLE": "Nhà cung cấp GitLab",
+        "DESCRIPTION": "Nhập thông tin xác thực của nhà cung cấp danh tính GitLab"
+      },
+      "GITLABSELFHOSTED": {
+        "TITLE": "Nhà cung cấp GitLab tự lưu trữ",
+        "DESCRIPTION": "Nhập thông tin xác thực của nhà cung cấp danh tính GitLab tự lưu trữ"
+      },
+      "GITHUBES": {
+        "TITLE": "Nhà cung cấp GitHub Enterprise Server",
+        "DESCRIPTION": "Nhập thông tin xác thực của nhà cung cấp danh tính GitHub Enterprise Server"
+      },
+      "GITHUB": {
+        "TITLE": "Nhà cung cấp GitHub",
+        "DESCRIPTION": "Nhập thông tin xác thực của nhà cung cấp danh tính GitHub"
+      },
+      "AZUREAD": {
+        "TITLE": "Nhà cung cấp Microsoft",
+        "DESCRIPTION": "Nhập thông tin xác thực của nhà cung cấp danh tính Microsoft"
+      },
+      "LDAP": {
+        "TITLE": "Active Directory / LDAP",
+        "DESCRIPTION": "Nhập thông tin xác thực của nhà cung cấp LDAP"
+      },
+      "APPLE": {
+        "TITLE": "Đăng nhập bằng Apple",
+        "DESCRIPTION": "Nhập thông tin xác thực của nhà cung cấp Apple"
+      },
+      "SAML": {
+        "TITLE": "Đăng nhập bằng SAML",
+        "DESCRIPTION": "Nhập thông tin xác thực của nhà cung cấp SAML"
+      },
+      "ZITADEL": {
+        "TITLE": "ZITADEL",
+        "DESCRIPTION": "Nhập dữ liệu cần thiết để cho phép người dùng từ một phiên bản ZITADEL khác xác thực."
+      }
+    },
+    "STATES": {
+      "1": "đang hoạt động",
+      "2": "không hoạt động"
+    },
+    "AZUREADTENANTTYPE": "Loại tenant",
+    "AZUREADTENANTID": "ID tenant",
+    "NAMEHINT": "Nếu được chỉ định, giá trị này sẽ hiển thị trong giao diện đăng nhập.",
+    "OPTIONAL": "tùy chọn",
+    "LDAPATTRIBUTES": "Thuộc tính LDAP",
+    "UPDATEBINDPASSWORD": "Cập nhật mật khẩu bind",
+    "UPDATECLIENTSECRET": "Cập nhật Client Secret",
+    "ID": "ID nhà cung cấp danh tính",
+    "AUTHORIZATIONENDPOINT": "Endpoint ủy quyền",
+    "TOKENENDPOINT": "Endpoint token",
+    "USERENDPOINT": "Endpoint người dùng",
+    "IDATTRIBUTE": "Thuộc tính ID",
+    "AVAILABILITY": "Tính khả dụng",
+    "AVAILABLE": "khả dụng",
+    "AVAILABLEBUTINACTIVE": "khả dụng nhưng chưa kích hoạt",
+    "SETAVAILABLE": "đặt thành khả dụng",
+    "SETUNAVAILABLE": "đặt thành không khả dụng",
+    "ISSUER": "Nhà phát hành (Issuer)",
+    "SCOPESLIST": "Danh sách phạm vi (scope)",
+    "INSTANCEROLESINFO": "Ánh xạ vai trò phiên bản hệ thống",
+    "INSTANCEROLESINFO_DESC": "Người dùng xác thực bằng nhà cung cấp này được cấp các vai trò thành viên phiên bản hệ thống (tiền tố IAM_) mà họ có trong các tổ chức được liệt kê của phiên bản ZITADEL từ xa. ID tổ chức và tên miền chính đều phải khớp.",
+    "CLIENTID": "Client ID",
+    "LDAPCONNECTION": "Kết nối",
+    "LDAPUSERBINDING": "Bind người dùng",
+    "BASEDN": "Base DN",
+    "BINDDN": "Bind DN",
+    "BINDPASSWORD": "Mật khẩu bind",
+    "SERVERS": "Máy chủ",
+    "STARTTLS": "Start TLS",
+    "TIMEOUT": "Thời gian chờ (giây)",
+    "USERBASE": "Cơ sở tìm kiếm người dùng",
+    "USERFILTERS": "Bộ lọc người dùng",
+    "USEROBJECTCLASSES": "Lớp đối tượng người dùng",
+    "REQUIRED": "bắt buộc",
+    "LDAPIDATTRIBUTE": "Thuộc tính ID",
+    "AVATARURLATTRIBUTE": "Thuộc tính URL ảnh đại diện",
+    "DISPLAYNAMEATTRIBUTE": "Thuộc tính tên hiển thị",
+    "EMAILATTRIBUTEATTRIBUTE": "Thuộc tính email",
+    "EMAILVERIFIEDATTRIBUTE": "Thuộc tính email đã xác minh",
+    "FIRSTNAMEATTRIBUTE": "Thuộc tính tên",
+    "LASTNAMEATTRIBUTE": "Thuộc tính họ",
+    "NICKNAMEATTRIBUTE": "Thuộc tính biệt danh",
+    "PHONEATTRIBUTE": "Thuộc tính điện thoại",
+    "PHONEVERIFIEDATTRIBUTE": "Thuộc tính điện thoại đã xác minh",
+    "PREFERREDLANGUAGEATTRIBUTE": "Thuộc tính ngôn ngữ ưu tiên",
+    "PREFERREDUSERNAMEATTRIBUTE": "Thuộc tính tên người dùng ưu tiên",
+    "PROFILEATTRIBUTE": "Thuộc tính hồ sơ",
+    "IDPDISPLAYNAMMAPPING": "Ánh xạ tên hiển thị IdP",
+    "USERNAMEMAPPING": "Ánh xạ tên người dùng",
+    "DELETE_TITLE": "Xóa IdP",
+    "DELETE_DESCRIPTION": "Bạn sắp xóa một nhà cung cấp danh tính. Không thể hoàn tác các thay đổi phát sinh. Bạn có thực sự muốn thực hiện không?",
+    "REMOVE_WARN_DESCRIPTION": "Bạn sắp xóa một nhà cung cấp danh tính khỏi danh sách sử dụng. Người dùng sẽ không còn chọn được IdP này và những người dùng đã đăng ký sẽ không thể đăng nhập lại bằng phương thức đó. Bạn có chắc chắn muốn tiếp tục không?",
+    "DELETE_SELECTION_TITLE": "Xóa IdP",
+    "DELETE_SELECTION_DESCRIPTION": "Bạn sắp xóa một nhà cung cấp danh tính. Không thể hoàn tác các thay đổi phát sinh. Bạn có thực sự muốn thực hiện không?",
+    "FEDERATEDLOGOUTENABLED": "Bật đăng xuất liên kết",
+    "FEDERATEDLOGOUTENABLED_DESC": "Nếu bật, người dùng cũng sẽ được đăng xuất khỏi IdP khi kết thúc phiên trong Zitadel.",
+    "EMPTY": "Không có IdP khả dụng",
+    "JWT": {
+      "TITLE": "Cài đặt JWT",
+      "DESCRIPTION": "Nhập dữ liệu cho nhà cung cấp danh tính JWT.",
+      "HEADERNAME": "Tên header",
+      "JWTENDPOINT": "Endpoint JWT",
+      "JWTKEYSENDPOINT": "Endpoint khóa JWT",
+      "AUDIENCE": "Đối tượng nhận (Audience)"
+    },
+    "SAML": {
+      "METADATAXML": "Metadata XML",
+      "METADATAURL": "URL Metadata",
+      "BINDING": "Binding",
+      "SIGNEDREQUEST": "Yêu cầu được ký",
+      "SIGNATUREALGORITHM": "Thuật toán chữ ký",
+      "NAMEIDFORMAT": "Định dạng NameID",
+      "TRANSIENTMAPPINGATTRIBUTENAME": "Tên thuộc tính ánh xạ tùy chỉnh",
+      "TRANSIENTMAPPINGATTRIBUTENAME_DESC": "Tên thuộc tính thay thế để ánh xạ người dùng khi `nameid-format` trả về là `transient`, ví dụ `http://schemas.xmlsoap.org/ws/2005/05/identity/claims/emailaddress`"
+    },
+    "ISIDTOKENMAPPING": "Ánh xạ từ ID token",
+    "ISIDTOKENMAPPING_DESC": "Nếu chọn, thông tin nhà cung cấp được ánh xạ từ ID token thay vì endpoint UserInfo.",
+    "USEPKCE": "Sử dụng PKCE",
+    "USEPKCE_DESC": "Xác định có đưa các tham số code_challenge và code_challenge_method vào yêu cầu xác thực hay không"
   },
   "MFA": {
     "LIST": {
@@ -1590,7 +1770,8 @@
     "CREATE": {
       "STEPS": {
         "NEXT_STEPS": "Các bước tiếp theo"
-      }
+      },
+      "DESCRIPTION": "Chọn một hoặc nhiều nhà cung cấp sau."
     }
   },
   "APP": {
@@ -1623,7 +1804,13 @@
         "0": "Mã"
       },
       "TOKENTYPE1": "JWT",
-      "OVERVIEWSECTION": "Tổng quan"
+      "OVERVIEWSECTION": "Tổng quan",
+      "INFO": {
+        "ISSUER": "Nhà phát hành (Issuer)"
+      },
+      "TITLE": "Cài đặt OIDC",
+      "CLIENTID": "Client ID",
+      "TEAMID": "ID nhóm"
     },
     "SAML": {
       "METADATA": "Siêu dữ liệu"
