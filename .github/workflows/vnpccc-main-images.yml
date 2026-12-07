@@ -4,7 +4,12 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: [.github/workflows/vnpccc-main-images.yml]
+    paths:
+      - .github/workflows/vnpccc-main-images.yml
+      - .github/scripts/vnpccc-check-core-locales.py
+      - apps/login/locales/**
+      - internal/query/hosted_login_translation*.go
+      - internal/query/v2-default.json
 
 permissions:
   contents: read
@@ -51,6 +56,7 @@ jobs:
       - name: Test localized Core and Login V2
         run: |
           go test ./internal/i18n ./internal/webauthn
+          go test ./internal/query -run 'TestGet(SystemTranslation|HostedLoginTranslation|VNPCCCHostedLoginTranslation)$'
           pnpm --dir apps/login exec vitest run src/lib/i18n.test.ts src/lib/server/auth-utils.test.ts src/components/register-passkey.test.tsx src/lib/actions/passkeys.test.ts
       - name: Build and check both container images
         run: |

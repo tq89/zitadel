@@ -51,4 +51,12 @@ for directory, suffix in SETS:
             for key in sorted(keys)[:20]:
                 print(f"  {kind}: {'.'.join(key)}")
         failed |= bool(bad or extra)
+hosted_login_catalogs = load(ROOT / "internal/query/v2-default.json")
+for locale in LOCALES:
+    bundled = load(ROOT / "apps" / "login" / "locales" / (locale + ".json"))
+    if hosted_login_catalogs.get(locale) != bundled:
+        print(f"FAIL Core hosted Login V2/{locale}: catalog differs from Login V2")
+        failed = True
+    else:
+        print(f"Core hosted Login V2/{locale}: matches the Login V2 catalog")
 sys.exit(1 if failed else 0)

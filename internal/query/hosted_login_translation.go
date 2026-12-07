@@ -30,6 +30,7 @@ var (
 	defaultLoginTranslations []byte
 
 	defaultSystemTranslations map[language.Tag]map[string]any
+	traditionalChineseCatalog = language.MustParse("zh-TW")
 
 	hostedLoginTranslationTable = table{
 		name:          projection.HostedLoginTranslationTable,
@@ -103,7 +104,7 @@ func (q *Queries) GetHostedLoginTranslation(ctx context.Context, req *settings.G
 		parentLang = lang
 	}
 
-	sysTranslation, systemEtag, err := getSystemTranslation(parentLang, defaultInstLang)
+	sysTranslation, systemEtag, err := getSystemTranslation(lang, defaultInstLang)
 	if err != nil {
 		return nil, err
 	}
@@ -193,12 +194,19 @@ func (q *Queries) GetHostedLoginTranslation(ctx context.Context, req *settings.G
 }
 
 func getSystemTranslation(lang, instanceDefaultLang language.Tag) (map[string]any, string, error) {
-	translation, ok := defaultSystemTranslations[lang]
-	if !ok {
-		translation, ok = defaultSystemTranslations[instanceDefaultLang]
-		if !ok {
-			return nil, "", zerrors.ThrowNotFoundf(nil, "QUERY-6gb5QR", "Errors.Query.HostedLoginTranslationNotFound-%s", lang)
-		}
+	translation := defaultSystemTranslations[lang]
+	if parent := lang.Parent(); translation == nil && !parent.IsRoot() {
+		lang = parent
+		translation = defaultSystemTranslations[lang]
+	}
+	if translation == nil && lang == language.TraditionalChinese {
+		translation = defaultSystemTranslations[traditionalChineseCatalog]
+	}
+	if translation == nil {
+		translation = defaultSystemTranslations[instanceDefaultLang]
+	}
+	if translation == nil {
+		return nil, "", zerrors.ThrowNotFoundf(nil, "QUERY-6gb5QR", "Errors.Query.HostedLoginTranslationNotFound-%s", lang)
 	}
 
 	hash := md5.Sum(fmt.Append(nil, translation))

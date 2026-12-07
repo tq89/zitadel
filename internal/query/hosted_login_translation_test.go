@@ -335,3 +335,29 @@ func TestGetHostedLoginTranslation(t *testing.T) {
 		})
 	}
 }
+
+func TestGetVNPCCCHostedLoginTranslation(t *testing.T) {
+	for _, tc := range []struct {
+		locale string
+		title  string
+	}{
+		{"vi", "Chào mừng trở lại!"},
+		{"vi-VN", "Chào mừng trở lại!"},
+		{"zh-TW", "歡迎回來！"},
+		{"zh-Hant", "歡迎回來！"},
+		{"zh-HK", "歡迎回來！"},
+	} {
+		t.Run(tc.locale, func(t *testing.T) {
+			ctx := authz.NewMockContext("instance-id", "org-id", "user-id", authz.WithMockDefaultLanguage(language.English))
+			querier := &Queries{}
+			res, err := querier.GetHostedLoginTranslation(ctx, &settings.GetHostedLoginTranslationRequest{
+				Locale: tc.locale,
+				Level:  &settings.GetHostedLoginTranslationRequest_System{System: true},
+			})
+			require.NoError(t, err)
+			require.NotEmpty(t, res.GetEtag())
+			loginname := res.GetTranslations().GetFields()["loginname"].GetStructValue()
+			assert.Equal(t, tc.title, loginname.GetFields()["title"].GetStringValue())
+		})
+	}
+}

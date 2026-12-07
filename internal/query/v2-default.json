@@ -7288,5 +7288,1035 @@
       "tryagain": "Tentar Novamente",
       "couldNotContinueSession": "Não foi possível continuar a sessão — informações do usuário ausentes"
     }
+  },
+  "vi": {
+    "common": {
+      "back": "Quay lại",
+      "title": "Đăng nhập với Zitadel"
+    },
+    "accounts": {
+      "title": "Tài khoản",
+      "description": "Chọn tài khoản bạn muốn sử dụng.",
+      "addAnother": "Thêm tài khoản khác",
+      "noResults": "Không tìm thấy tài khoản",
+      "verified": "đã xác minh",
+      "expired": "đã hết hạn"
+    },
+    "logout": {
+      "title": "Đăng xuất",
+      "description": "Nhấn vào tài khoản để kết thúc phiên đăng nhập",
+      "noResults": "Không tìm thấy tài khoản",
+      "clear": "Kết thúc phiên",
+      "verifiedAt": "Hoạt động gần nhất: {time}",
+      "success": {
+        "title": "Đăng xuất thành công",
+        "description": "Bạn đã đăng xuất thành công."
+      }
+    },
+    "loginname": {
+      "title": "Chào mừng trở lại!",
+      "description": "Nhập thông tin đăng nhập của bạn.",
+      "register": "Đăng ký tài khoản mới",
+      "submit": "Tiếp tục",
+      "labels": {
+        "loginname": "Tên đăng nhập",
+        "username": "Tên người dùng",
+        "usernameOrPhoneNumber": "Tên người dùng hoặc số điện thoại",
+        "usernameOrEmail": "Tên người dùng hoặc email"
+      },
+      "required": {
+        "loginName": "Trường này là bắt buộc"
+      },
+      "errors": {
+        "internalError": "Đã xảy ra lỗi nội bộ",
+        "couldNotGetLoginSettings": "Không lấy được cài đặt đăng nhập",
+        "couldNotSearchUsers": "Không tìm kiếm được người dùng",
+        "couldNotGetDomain": "Không lấy được tên miền",
+        "couldNotGetHost": "Không lấy được máy chủ",
+        "couldNotStartIDPFlow": "Không khởi động được luồng đăng nhập qua nhà cung cấp danh tính",
+        "moreThanOneUserFound": "Tìm thấy nhiều hơn một người dùng. Vui lòng cung cấp định danh duy nhất.",
+        "userNotFound": "Không tìm thấy người dùng trong hệ thống",
+        "couldNotCreateSession": "Không tạo được phiên đăng nhập cho người dùng",
+        "initialUserNotSupported": "Không hỗ trợ người dùng ở trạng thái khởi tạo",
+        "localAuthenticationNotAllowed": "Không cho phép xác thực cục bộ! Liên hệ quản trị viên để biết thêm thông tin.",
+        "passkeysNotAllowed": "Không cho phép dùng khoá truy cập (passkey)! Liên hệ quản trị viên để biết thêm thông tin.",
+        "couldNotFindIdentityProvider": "Không tìm thấy nhà cung cấp danh tính.",
+        "userNotActive": "Người dùng chưa được kích hoạt. Liên hệ quản trị viên để biết thêm thông tin."
+      }
+    },
+    "zitadel": {
+      "errors": {
+        "errorOccured": "Đã xảy ra lỗi",
+        "multipleUsersFound": "Tìm thấy nhiều người dùng",
+        "userNotFound": "Không tìm thấy người dùng trong hệ thống"
+      }
+    },
+    "password": {
+      "verify": {
+        "title": "Mật khẩu",
+        "description": "Nhập mật khẩu của bạn.",
+        "resetPassword": "Đặt lại mật khẩu",
+        "submit": "Tiếp tục",
+        "labels": {
+          "password": "Mật khẩu"
+        },
+        "required": {
+          "password": "Trường này là bắt buộc"
+        },
+        "errors": {
+          "couldNotVerifyPassword": "Không xác minh được mật khẩu",
+          "couldNotResetPassword": "Không đặt lại được mật khẩu"
+        },
+        "info": {
+          "passwordResetSent": "Đã đặt lại mật khẩu. Vui lòng kiểm tra email của bạn"
+        }
+      },
+      "set": {
+        "title": "Đặt mật khẩu",
+        "description": "Đặt mật khẩu cho tài khoản của bạn",
+        "codeSent": "Mã mới đã được gửi tới địa chỉ email của bạn.",
+        "noCodeReceived": "Chưa nhận được mã?",
+        "resend": "Gửi lại mã",
+        "submit": "Tiếp tục",
+        "labels": {
+          "code": "Mã xác nhận",
+          "newPassword": "Mật khẩu mới",
+          "confirmPassword": "Xác nhận mật khẩu"
+        },
+        "required": {
+          "code": "Trường này là bắt buộc",
+          "newPassword": "Bạn phải nhập mật khẩu!",
+          "confirmPassword": "Trường này là bắt buộc"
+        },
+        "errors": {
+          "couldNotSetPassword": "Không đặt được mật khẩu",
+          "couldNotResetPassword": "Không đặt lại được mật khẩu",
+          "couldNotVerifyPassword": "Không xác minh được mật khẩu"
+        }
+      },
+      "change": {
+        "title": "Đổi mật khẩu",
+        "description": "Đặt mật khẩu cho tài khoản của bạn",
+        "submit": "Tiếp tục",
+        "labels": {
+          "currentPassword": "Mật khẩu hiện tại",
+          "newPassword": "Mật khẩu mới",
+          "confirmPassword": "Xác nhận mật khẩu"
+        },
+        "required": {
+          "currentPassword": "Bạn phải nhập mật khẩu hiện tại!",
+          "newPassword": "Bạn phải nhập mật khẩu mới!",
+          "confirmPassword": "Trường này là bắt buộc"
+        },
+        "errors": {
+          "currentPasswordInvalid": "Mật khẩu hiện tại không đúng.",
+          "couldNotChangePassword": "Không đổi được mật khẩu",
+          "couldNotVerifyPassword": "Không xác minh được mật khẩu",
+          "unknownError": "Lỗi không xác định"
+        }
+      },
+      "complexity": {
+        "length": "Phải có ít nhất {minLength} ký tự.",
+        "hasSymbol": "Phải có ký tự đặc biệt.",
+        "hasNumber": "Phải có chữ số.",
+        "hasUppercase": "Phải có chữ in hoa.",
+        "hasLowercase": "Phải có chữ thường.",
+        "equals": "Mật khẩu xác nhận khớp.",
+        "matches": "Khớp",
+        "doesNotMatch": "Không khớp"
+      },
+      "errors": {
+        "noHostFound": "Không tìm thấy máy chủ",
+        "couldNotSendResetLink": "Không gửi được liên kết đặt lại mật khẩu",
+        "couldNotCreateSessionForUser": "Không tạo được phiên đăng nhập cho người dùng",
+        "couldNotVerifyPassword": "Không xác minh được mật khẩu",
+        "failedToAuthenticate": "Xác thực thất bại. Bạn đã thử {failedAttempts} trên {maxPasswordAttempts} lần nhập mật khẩu.{lockoutMessage}",
+        "failedToAuthenticateNoLimit": "Xác thực thất bại.",
+        "accountLockedContactAdmin": " Liên hệ quản trị viên để mở khoá tài khoản",
+        "userNotFound": "Không tìm thấy người dùng trong hệ thống",
+        "initialUserNotSupported": "Không hỗ trợ người dùng ở trạng thái khởi tạo",
+        "userInitialStateNotSupported": "Không hỗ trợ trạng thái khởi tạo của người dùng",
+        "codeOrVerificationRequired": "Bạn phải cung cấp mã hoặc có kết quả kiểm tra xác minh người dùng hợp lệ",
+        "verificationRequired": "Cần hoàn tất kiểm tra xác minh người dùng",
+        "couldNotLoadSession": "Không tải được phiên đăng nhập",
+        "couldNotLoadAuthMethods": "Không tải được phương thức xác thực",
+        "failedPrecondition": "Điều kiện tiên quyết không thoả",
+        "sessionNotValid": "Phiên đăng nhập không hợp lệ",
+        "passwordVerificationMissing": "Chưa xác minh mật khẩu.",
+        "passwordVerificationTooOld": "Lần xác minh mật khẩu đã quá cũ. Vui lòng xác minh lại mật khẩu.",
+        "passwordResetNotAllowed": "Không được phép đặt lại mật khẩu. Vui lòng liên hệ quản trị viên để biết thêm thông tin.",
+        "localAuthenticationNotAllowed": "Không được phép xác thực cục bộ! Vui lòng liên hệ quản trị viên để biết thêm thông tin."
+      }
+    },
+    "idp": {
+      "title": "Đăng nhập bằng SSO",
+      "description": "Chọn một trong các nhà cung cấp sau để đăng nhập",
+      "orSignInWith": "hoặc đăng nhập bằng",
+      "signInWithApple": "Đăng nhập bằng Apple",
+      "signInWithGoogle": "Đăng nhập bằng Google",
+      "signInWithAzureAD": "Đăng nhập bằng AzureAD",
+      "signInWithGithub": "Đăng nhập bằng GitHub",
+      "signInWithGitlab": "Đăng nhập bằng GitLab",
+      "signInWithZitadel": "Đăng nhập bằng Zitadel",
+      "loginError": {
+        "title": "Đăng nhập thất bại",
+        "description": "Đã xảy ra lỗi khi đăng nhập."
+      },
+      "linkingError": {
+        "title": "Liên kết tài khoản thất bại",
+        "description": "Đã xảy ra lỗi khi liên kết tài khoản của bạn."
+      },
+      "completeRegister": {
+        "title": "Hoàn tất thông tin",
+        "description": "Bạn cần hoàn tất đăng ký bằng cách cung cấp địa chỉ email và họ tên."
+      },
+      "accountNotFound": {
+        "title": "Không tìm thấy tài khoản",
+        "description": "Chúng tôi không tìm thấy tài khoản nào gắn với thông tin đăng nhập từ nhà cung cấp danh tính của bạn.",
+        "info": "Không có tài khoản nào tồn tại. Vui lòng đăng nhập bằng tài khoản hiện có hoặc liên hệ quản trị viên để được hỗ trợ.",
+        "backToLogin": "Về trang đăng nhập"
+      },
+      "registrationFailed": {
+        "title": "Không thể đăng ký",
+        "description": "Chúng tôi không hoàn tất được quá trình đăng ký.",
+        "info": "Không xác định được tổ chức để đăng ký. Vui lòng liên hệ quản trị viên để được hỗ trợ.",
+        "backToLogin": "Về trang đăng nhập"
+      },
+      "processing": {
+        "message": "Đang xử lý xác thực...",
+        "noRedirect": "Máy chủ không trả về chuyển hướng hay lỗi",
+        "unexpectedError": "Đã xảy ra lỗi không mong muốn"
+      },
+      "errors": {
+        "missingParameters": "Thiếu tham số bắt buộc",
+        "missingIdpInfo": "Thiếu thông tin nhà cung cấp danh tính",
+        "idpNotFound": "Không tìm thấy nhà cung cấp danh tính",
+        "linkingNotAllowed": "Nhà cung cấp danh tính này không cho phép liên kết",
+        "linkingFailed": "Không liên kết được nhà cung cấp danh tính với tài khoản",
+        "autoLinkingFailed": "Không tự động liên kết được tài khoản",
+        "userCreationFailed": "Không tạo được tài khoản người dùng",
+        "orgResolutionFailed": "Không xác định được tổ chức để đăng ký",
+        "sessionCreationFailed": "Không tạo được phiên đăng nhập hoặc không xác định được chuyển hướng",
+        "unknownError": "Đã xảy ra lỗi không xác định"
+      }
+    },
+    "ldap": {
+      "title": "Đăng nhập LDAP",
+      "description": "Nhập thông tin đăng nhập LDAP của bạn.",
+      "submit": "Tiếp tục",
+      "labels": {
+        "username": "Tên người dùng",
+        "password": "Mật khẩu"
+      },
+      "required": {
+        "username": "Trường này là bắt buộc",
+        "password": "Trường này là bắt buộc"
+      }
+    },
+    "mfa": {
+      "verify": {
+        "title": "Xác minh danh tính của bạn",
+        "description": "Chọn một trong các phương thức sau.",
+        "noResults": "Không có phương thức xác thực thứ hai nào để thiết lập."
+      },
+      "set": {
+        "title": "Thiết lập xác thực hai bước",
+        "description": "Chọn một trong các phương thức xác thực thứ hai sau.",
+        "skip": "Bỏ qua"
+      }
+    },
+    "otp": {
+      "verify": {
+        "title": "Xác minh bước hai",
+        "totpDescription": "Nhập mã từ ứng dụng xác thực của bạn.",
+        "smsDescription": "Nhập mã bạn nhận được qua SMS.",
+        "emailDescription": "Nhập mã bạn nhận được qua email.",
+        "noCodeReceived": "Chưa nhận được mã?",
+        "resendCode": "Gửi lại mã",
+        "resendCodeIn": "Gửi lại mã ({seconds} giây)",
+        "submit": "Tiếp tục",
+        "labels": {
+          "code": "Mã xác nhận"
+        },
+        "required": {
+          "code": "Trường này là bắt buộc"
+        }
+      },
+      "set": {
+        "title": "Thiết lập xác thực hai bước",
+        "totpDescription": "Quét mã QR bằng ứng dụng xác thực của bạn.",
+        "smsDescription": "Nhập số điện thoại để nhận mã qua SMS.",
+        "emailDescription": "Nhập địa chỉ email để nhận mã qua email.",
+        "totpRegisterDescription": "Quét mã QR hoặc tự mở đường dẫn.",
+        "emailAddDescription": "Sử dụng mã dùng một lần được gửi đến địa chỉ email đã xác minh làm yếu tố xác thực thứ hai.",
+        "smsAddDescription": "Sử dụng mã dùng một lần được gửi đến số điện thoại đã xác minh làm yếu tố xác thực thứ hai.",
+        "add": "Thêm",
+        "emailAdded": "Đã thêm phương thức nhận mã qua email.",
+        "smsAdded": "Đã thêm phương thức nhận mã qua SMS.",
+        "submit": "Tiếp tục",
+        "labels": {
+          "code": "Mã xác nhận"
+        },
+        "required": {
+          "code": "Trường này là bắt buộc"
+        }
+      },
+      "errors": {
+        "couldNotRequestChallenge": "Không thể yêu cầu mã OTP",
+        "couldNotVerifyCode": "Không thể xác minh mã OTP",
+        "couldNotGetSession": "Không thể tải phiên đăng nhập. Vui lòng đăng nhập lại.",
+        "invalidMethod": "Yếu tố xác thực thứ hai này không được hỗ trợ.",
+        "couldNotAddEmail": "Không thể thêm phương thức nhận mã qua email.",
+        "couldNotAddSms": "Không thể thêm phương thức nhận mã qua SMS.",
+        "emailNotVerified": "Hãy xác minh địa chỉ email trước khi thêm phương thức nhận mã qua email.",
+        "phoneNotVerified": "Hãy xác minh số điện thoại trước khi thêm phương thức nhận mã qua SMS."
+      }
+    },
+    "passkey": {
+      "verify": {
+        "title": "Xác thực bằng khoá truy cập (passkey)",
+        "description": "Thiết bị của bạn sẽ yêu cầu vân tay, khuôn mặt hoặc khoá màn hình",
+        "usePassword": "Dùng mật khẩu",
+        "submit": "Tiếp tục",
+        "errors": {
+          "couldNotRequestChallenge": "Không yêu cầu được thử thách passkey",
+          "couldNotVerifyPasskey": "Không xác minh được passkey",
+          "noResponseReceived": "Xác minh passkey thất bại - không nhận được phản hồi",
+          "noRedirectProvided": "Đã xác minh passkey nhưng không có địa chỉ chuyển hướng",
+          "couldNotRetrievePasskey": "Đã xảy ra lỗi khi lấy passkey",
+          "verificationCancelled": "Xác minh passkey đã bị huỷ",
+          "verificationFailed": "Đã xảy ra lỗi trong quá trình xác minh passkey",
+          "couldNotFindSession": "Không tìm thấy phiên đăng nhập",
+          "couldNotUpdateSession": "Không cập nhật được phiên đăng nhập",
+          "userNotFound": "Không tìm thấy người dùng trong hệ thống",
+          "couldNotDetermineRedirect": "Không xác định được địa chỉ chuyển hướng sau khi xác minh passkey"
+        }
+      },
+      "set": {
+        "title": "Thiết lập khoá truy cập (passkey)",
+        "description": "Thiết bị của bạn sẽ yêu cầu vân tay, khuôn mặt hoặc khoá màn hình",
+        "info": {
+          "description": "Passkey là phương thức xác thực trên thiết bị như vân tay, Apple FaceID hoặc tương tự. ",
+          "link": "Xác thực bằng passkey"
+        },
+        "skip": "Bỏ qua",
+        "submit": "Tiếp tục",
+        "create": "Tạo Passkey",
+        "errors": {
+          "insecureContext": "Hãy mở trang này qua HTTPS để tạo Passkey.",
+          "unsupportedBrowser": "Trình duyệt này không hỗ trợ tạo Passkey. Hãy mở trang bằng Chrome hoặc Samsung Internet phiên bản mới.",
+          "newLink": "Liên kết thiết lập Passkey đã được sử dụng hoặc đã hết hạn. Hãy yêu cầu liên kết mới.",
+          "missingAuthorization": "Hãy đăng nhập lại hoặc mở liên kết thiết lập Passkey còn hiệu lực.",
+          "prepareFailed": "Không thể bắt đầu thiết lập Passkey. Vui lòng thử lại.",
+          "invalidDomain": "Tên miền Passkey không khớp với trang này. Hãy mở địa chỉ đăng nhập chính thức.",
+          "cancelled": "Thao tác tạo Passkey đã bị hủy, hết thời gian hoặc bị thiết bị chặn. Hãy kiểm tra khóa màn hình và thử lại.",
+          "alreadyRegistered": "Thiết bị này có thể đã lưu Passkey cho tài khoản. Hãy thử đăng nhập bằng Passkey đó hoặc dùng thiết bị khác.",
+          "authenticatorUnavailable": "Không có trình quản lý Passkey tương thích. Hãy kiểm tra cài đặt khóa màn hình và trình quản lý Passkey.",
+          "createFailed": "Không thể tạo Passkey trên thiết bị này. Vui lòng thử lại.",
+          "verifyFailed": "Không thể xác minh và lưu Passkey. Hãy đăng nhập rồi thử lại hoặc yêu cầu liên kết thiết lập mới."
+        }
+      }
+    },
+    "u2f": {
+      "verify": {
+        "title": "Xác minh bước hai",
+        "description": "Xác minh tài khoản bằng thiết bị của bạn."
+      },
+      "set": {
+        "title": "Thiết lập xác thực hai bước",
+        "description": "Thiết lập một thiết bị làm phương thức xác thực thứ hai.",
+        "submit": "Tiếp tục"
+      }
+    },
+    "register": {
+      "methods": {
+        "passkey": "Khoá truy cập (passkey)",
+        "password": "Mật khẩu"
+      },
+      "disabled": {
+        "title": "Đăng ký đã tắt",
+        "description": "Chức năng đăng ký đã bị tắt. Vui lòng liên hệ quản trị viên."
+      },
+      "missingdata": {
+        "title": "Thiếu dữ liệu",
+        "description": "Cung cấp email, tên và họ để đăng ký."
+      },
+      "title": "Đăng ký",
+      "description": "Tạo tài khoản Zitadel của bạn.",
+      "noMethodAvailableWarning": "Không có phương thức xác thực nào khả dụng. Vui lòng liên hệ quản trị viên.",
+      "selectMethod": "Chọn phương thức bạn muốn dùng để xác thực",
+      "agreeTo": "Để đăng ký, bạn phải đồng ý với các điều khoản và điều kiện",
+      "termsOfService": "Điều khoản dịch vụ",
+      "privacyPolicy": "Chính sách bảo mật",
+      "submit": "Tiếp tục",
+      "password": {
+        "title": "Đặt mật khẩu",
+        "description": "Đặt mật khẩu cho tài khoản của bạn",
+        "submit": "Tiếp tục",
+        "labels": {
+          "password": "Mật khẩu",
+          "confirmPassword": "Xác nhận mật khẩu"
+        },
+        "required": {
+          "password": "Bạn phải nhập mật khẩu!",
+          "confirmPassword": "Trường này là bắt buộc"
+        }
+      },
+      "labels": {
+        "firstname": "Tên",
+        "lastname": "Họ",
+        "email": "Email"
+      },
+      "required": {
+        "firstname": "Trường này là bắt buộc",
+        "lastname": "Trường này là bắt buộc",
+        "email": "Trường này là bắt buộc"
+      },
+      "errors": {
+        "couldNotCreateUser": "Không tạo được người dùng",
+        "couldNotCreateSession": "Không tạo được phiên đăng nhập",
+        "userNotFound": "Không tìm thấy người dùng trong hệ thống",
+        "couldNotLinkIDP": "Không liên kết được nhà cung cấp danh tính với người dùng",
+        "couldNotRegisterUser": "Không đăng ký được người dùng",
+        "sessionMismatch": "Quá trình đăng ký đã được bắt đầu trên một trình duyệt khác. Vui lòng đăng nhập lại bằng nhà cung cấp danh tính của bạn."
+      }
+    },
+    "invite": {
+      "title": "Mời người dùng",
+      "description": "Cung cấp địa chỉ email và tên của người bạn muốn mời.",
+      "info": "Người dùng sẽ nhận được email hướng dẫn tiếp theo.",
+      "notAllowed": "Cài đặt của bạn không cho phép mời người dùng.",
+      "submit": "Tiếp tục",
+      "success": {
+        "title": "Đã mời người dùng",
+        "description": "Email đã được gửi thành công.",
+        "verified": "Người dùng đã được mời và đã xác minh email.",
+        "notVerifiedYet": "Người dùng đã được mời. Họ sẽ nhận được email hướng dẫn tiếp theo.",
+        "submit": "Mời người dùng khác"
+      }
+    },
+    "signedin": {
+      "title": "Chào mừng {user}!",
+      "description": "Bạn đã đăng nhập.",
+      "continue": "Tiếp tục",
+      "error": {
+        "title": "Lỗi",
+        "description": "Đã xảy ra lỗi khi đăng nhập."
+      }
+    },
+    "verify": {
+      "userIdMissing": "Không có userId!",
+      "successTitle": "Đã xác minh người dùng",
+      "successDescription": "Người dùng đã được xác minh thành công.",
+      "successContinue": "Tiếp tục",
+      "setupAuthenticator": "Thiết lập phương thức xác thực",
+      "verify": {
+        "title": "Xác minh người dùng",
+        "description": "Nhập mã trong email xác minh.",
+        "noCodeReceived": "Chưa nhận được mã?",
+        "resendCode": "Gửi lại mã",
+        "codeSent": "Mã mới vừa được gửi tới địa chỉ email của bạn.",
+        "submit": "Tiếp tục",
+        "labels": {
+          "code": "Mã xác nhận"
+        },
+        "required": {
+          "code": "Trường này là bắt buộc"
+        }
+      },
+      "errors": {
+        "couldNotResendEmail": "Không gửi lại được email",
+        "couldNotVerifyUser": "Không xác minh được người dùng",
+        "couldNotVerifyInvite": "Không xác minh được lời mời",
+        "couldNotVerifyEmail": "Không xác minh được email",
+        "couldNotVerify": "Không xác minh được",
+        "couldNotLoadUser": "Không tải được người dùng",
+        "couldNotLoadAuthenticators": "Không tải được các phương thức xác thực khả dụng",
+        "couldNotCreateSession": "Không tạo được phiên đăng nhập",
+        "noHostFound": "Không tìm thấy máy chủ",
+        "userAlreadyVerified": "Người dùng đã được xác minh!",
+        "couldNotResendInvite": "Không gửi lại được lời mời",
+        "inviteSendFailed": "Gửi email mời thất bại",
+        "emailSendFailed": "Gửi email xác minh thất bại",
+        "contextMissing": "Đã xảy ra lỗi. Vui lòng thử lại."
+      }
+    },
+    "authenticator": {
+      "title": "Chọn phương thức xác thực",
+      "description": "Chọn phương thức bạn muốn dùng để xác thực",
+      "noMethodsAvailable": "Không có phương thức xác thực nào khả dụng",
+      "allSetup": "Bạn đã thiết lập phương thức xác thực rồi!",
+      "linkWithIDP": "hoặc liên kết với nhà cung cấp danh tính",
+      "methods": {
+        "totp": "Ứng dụng xác thực",
+        "u2f": "Yếu tố xác thực thứ hai phổ quát (U2F)",
+        "otpEmail": "Mã qua email",
+        "otpSms": "Mã qua SMS",
+        "passkey": "Khóa truy cập (Passkey)",
+        "password": "Mật khẩu"
+      }
+    },
+    "device": {
+      "usercode": {
+        "title": "Mã thiết bị",
+        "description": "Nhập mã hiển thị trên ứng dụng hoặc thiết bị của bạn.",
+        "submit": "Tiếp tục",
+        "labels": {
+          "code": "Mã"
+        },
+        "required": {
+          "code": "Trường này là bắt buộc"
+        }
+      },
+      "request": {
+        "title": "{appName} muốn kết nối",
+        "description": "{appName} sẽ được truy cập:",
+        "disclaimer": "Khi nhấn Cho phép, bạn cho phép {appName} và Zitadel sử dụng thông tin của bạn theo điều khoản dịch vụ và chính sách bảo mật của mỗi bên. Bạn có thể thu hồi quyền này bất cứ lúc nào.",
+        "usercode": "Mã hiển thị trên thiết bị của bạn:",
+        "submit": "Cho phép",
+        "deny": "Từ chối"
+      },
+      "scope": {
+        "openid": "Xác minh danh tính của bạn.",
+        "email": "Xem địa chỉ email của bạn.",
+        "profile": "Xem toàn bộ thông tin hồ sơ của bạn.",
+        "offline_access": "Cho phép truy cập tài khoản của bạn khi ngoại tuyến."
+      }
+    },
+    "error": {
+      "noUserCode": "Không có mã người dùng!",
+      "noDeviceRequest": "Không tìm thấy yêu cầu từ thiết bị.",
+      "unknownContext": "Không lấy được ngữ cảnh của người dùng. Hãy nhập tên người dùng trước hoặc cung cấp loginName trong tham số truy vấn.",
+      "sessionExpired": "Phiên đăng nhập đã hết hạn hoặc yêu cầu xác thực lại. Vui lòng đăng nhập lại.",
+      "sessionResolution": {
+        "cookieMissing": "Không tìm thấy phiên trình duyệt cần thiết để tiếp tục. Vui lòng bắt đầu lại quá trình đăng nhập.",
+        "cookieInvalid": "Phiên trình duyệt không còn hợp lệ. Vui lòng bắt đầu lại quá trình đăng nhập.",
+        "entryNotFound": "Phiên đăng nhập của tài khoản này không còn khả dụng. Vui lòng đăng nhập lại.",
+        "sessionNotFound": "Phiên đăng nhập này đã kết thúc hoặc hết hạn. Vui lòng đăng nhập lại.",
+        "lookupFailed": "Không thể xác minh phiên đăng nhập của bạn. Vui lòng thử lại.",
+        "restart": "Bắt đầu lại đăng nhập"
+      },
+      "failedLoading": "Tải dữ liệu thất bại. Vui lòng thử lại.",
+      "tryagain": "Thử lại",
+      "couldNotContinueSession": "Không tiếp tục được phiên đăng nhập - thiếu thông tin người dùng",
+      "couldNotClearSession": "Không thể kết thúc phiên. Vui lòng thử lại.",
+      "secondFactorRequired": "Hãy xác minh yếu tố xác thực thứ hai trước khi thiết lập phương thức xác thực mới.",
+      "authenticatorNotAllowed": "Tổ chức của bạn không cho phép phương thức xác thực này."
+    }
+  },
+  "zh-TW": {
+    "common": {
+      "back": "返回",
+      "title": "使用 Zitadel 登入"
+    },
+    "accounts": {
+      "title": "帳號",
+      "description": "請選擇您要使用的帳號。",
+      "addAnother": "新增另一個帳號",
+      "noResults": "找不到帳號",
+      "verified": "已驗證",
+      "expired": "已過期"
+    },
+    "logout": {
+      "title": "登出",
+      "description": "點選帳號以結束該工作階段",
+      "noResults": "找不到帳號",
+      "clear": "結束工作階段",
+      "verifiedAt": "最後活動時間：{time}",
+      "success": {
+        "title": "登出成功",
+        "description": "您已成功登出。"
+      }
+    },
+    "loginname": {
+      "title": "歡迎回來！",
+      "description": "請輸入您的登入資訊。",
+      "register": "註冊新使用者",
+      "submit": "繼續",
+      "labels": {
+        "loginname": "登入名稱",
+        "username": "使用者名稱",
+        "usernameOrPhoneNumber": "使用者名稱或電話號碼",
+        "usernameOrEmail": "使用者名稱或電子郵件"
+      },
+      "required": {
+        "loginName": "此欄位為必填"
+      },
+      "errors": {
+        "internalError": "發生內部錯誤",
+        "couldNotGetLoginSettings": "無法取得登入設定",
+        "couldNotSearchUsers": "無法搜尋使用者",
+        "couldNotGetDomain": "無法取得網域",
+        "couldNotGetHost": "無法取得主機",
+        "couldNotStartIDPFlow": "無法啟動身分提供者登入流程",
+        "moreThanOneUserFound": "找到多位使用者，請提供唯一的識別資訊。",
+        "userNotFound": "系統中找不到此使用者",
+        "couldNotCreateSession": "無法為使用者建立工作階段",
+        "initialUserNotSupported": "不支援初始狀態的使用者",
+        "localAuthenticationNotAllowed": "不允許本機驗證！請聯絡管理員以取得更多資訊。",
+        "passkeysNotAllowed": "不允許使用密碼金鑰（Passkey）！請聯絡管理員以取得更多資訊。",
+        "couldNotFindIdentityProvider": "找不到身分提供者。",
+        "userNotActive": "使用者尚未啟用。請聯絡管理員以取得更多資訊。"
+      }
+    },
+    "zitadel": {
+      "errors": {
+        "errorOccured": "發生錯誤",
+        "multipleUsersFound": "找到多位使用者",
+        "userNotFound": "系統中找不到此使用者"
+      }
+    },
+    "password": {
+      "verify": {
+        "title": "密碼",
+        "description": "請輸入您的密碼。",
+        "resetPassword": "重設密碼",
+        "submit": "繼續",
+        "labels": {
+          "password": "密碼"
+        },
+        "required": {
+          "password": "此欄位為必填"
+        },
+        "errors": {
+          "couldNotVerifyPassword": "無法驗證密碼",
+          "couldNotResetPassword": "無法重設密碼"
+        },
+        "info": {
+          "passwordResetSent": "密碼已重設，請查看您的電子郵件"
+        }
+      },
+      "set": {
+        "title": "設定密碼",
+        "description": "為您的帳號設定密碼",
+        "codeSent": "新的驗證碼已寄送至您的電子郵件地址。",
+        "noCodeReceived": "沒有收到驗證碼？",
+        "resend": "重新寄送驗證碼",
+        "submit": "繼續",
+        "labels": {
+          "code": "驗證碼",
+          "newPassword": "新密碼",
+          "confirmPassword": "確認密碼"
+        },
+        "required": {
+          "code": "此欄位為必填",
+          "newPassword": "您必須輸入密碼！",
+          "confirmPassword": "此欄位為必填"
+        },
+        "errors": {
+          "couldNotSetPassword": "無法設定密碼",
+          "couldNotResetPassword": "無法重設密碼",
+          "couldNotVerifyPassword": "無法驗證密碼"
+        }
+      },
+      "change": {
+        "title": "變更密碼",
+        "description": "為您的帳號設定密碼",
+        "submit": "繼續",
+        "labels": {
+          "currentPassword": "目前密碼",
+          "newPassword": "新密碼",
+          "confirmPassword": "確認密碼"
+        },
+        "required": {
+          "currentPassword": "您必須輸入目前的密碼！",
+          "newPassword": "您必須輸入新密碼！",
+          "confirmPassword": "此欄位為必填"
+        },
+        "errors": {
+          "currentPasswordInvalid": "目前密碼不正確。",
+          "couldNotChangePassword": "無法變更密碼",
+          "couldNotVerifyPassword": "無法驗證密碼",
+          "unknownError": "未知錯誤"
+        }
+      },
+      "complexity": {
+        "length": "長度至少需 {minLength} 個字元。",
+        "hasSymbol": "必須包含符號。",
+        "hasNumber": "必須包含數字。",
+        "hasUppercase": "必須包含大寫字母。",
+        "hasLowercase": "必須包含小寫字母。",
+        "equals": "密碼確認相符。",
+        "matches": "相符",
+        "doesNotMatch": "不相符"
+      },
+      "errors": {
+        "noHostFound": "找不到主機",
+        "couldNotSendResetLink": "無法寄送重設密碼連結",
+        "couldNotCreateSessionForUser": "無法為使用者建立工作階段",
+        "couldNotVerifyPassword": "無法驗證密碼",
+        "failedToAuthenticate": "驗證失敗。您已嘗試 {failedAttempts} 次，共 {maxPasswordAttempts} 次密碼嘗試機會。{lockoutMessage}",
+        "failedToAuthenticateNoLimit": "驗證失敗。",
+        "accountLockedContactAdmin": " 請聯絡管理員解鎖您的帳號",
+        "userNotFound": "系統中找不到此使用者",
+        "initialUserNotSupported": "不支援初始狀態的使用者",
+        "userInitialStateNotSupported": "不支援使用者的初始狀態",
+        "codeOrVerificationRequired": "您必須提供驗證碼，或通過有效的使用者驗證檢查",
+        "verificationRequired": "必須完成使用者驗證檢查",
+        "couldNotLoadSession": "無法載入工作階段",
+        "couldNotLoadAuthMethods": "無法載入驗證方式",
+        "failedPrecondition": "前置條件不成立",
+        "sessionNotValid": "工作階段無效",
+        "passwordVerificationMissing": "尚未完成密碼驗證。",
+        "passwordVerificationTooOld": "密碼驗證已過期，請重新驗證密碼。",
+        "passwordResetNotAllowed": "不允許重設密碼。請聯絡管理員以取得更多資訊。",
+        "localAuthenticationNotAllowed": "不允許本機身分驗證！請聯絡管理員以取得更多資訊。"
+      }
+    },
+    "idp": {
+      "title": "使用 SSO 登入",
+      "description": "請選擇以下其中一個提供者登入",
+      "orSignInWith": "或使用以下方式登入",
+      "signInWithApple": "使用 Apple 登入",
+      "signInWithGoogle": "使用 Google 登入",
+      "signInWithAzureAD": "使用 AzureAD 登入",
+      "signInWithGithub": "使用 GitHub 登入",
+      "signInWithGitlab": "使用 GitLab 登入",
+      "signInWithZitadel": "使用 Zitadel 登入",
+      "loginError": {
+        "title": "登入失敗",
+        "description": "登入時發生錯誤。"
+      },
+      "linkingError": {
+        "title": "帳號連結失敗",
+        "description": "連結您的帳號時發生錯誤。"
+      },
+      "completeRegister": {
+        "title": "完成您的資料",
+        "description": "您需要提供電子郵件地址與姓名以完成註冊。"
+      },
+      "accountNotFound": {
+        "title": "找不到帳號",
+        "description": "我們找不到與您身分提供者憑證關聯的帳號。",
+        "info": "找不到現有帳號。請使用現有帳號登入，或聯絡管理員尋求協助。",
+        "backToLogin": "返回登入"
+      },
+      "registrationFailed": {
+        "title": "無法註冊",
+        "description": "我們無法完成註冊流程。",
+        "info": "無法判斷用於註冊的組織。請聯絡管理員尋求協助。",
+        "backToLogin": "返回登入"
+      },
+      "processing": {
+        "message": "正在處理驗證…",
+        "noRedirect": "伺服器未回傳重新導向或錯誤",
+        "unexpectedError": "發生未預期的錯誤"
+      },
+      "errors": {
+        "missingParameters": "缺少必要參數",
+        "missingIdpInfo": "缺少身分提供者資訊",
+        "idpNotFound": "找不到身分提供者",
+        "linkingNotAllowed": "此身分提供者不允許連結",
+        "linkingFailed": "無法將身分提供者連結至帳號",
+        "autoLinkingFailed": "無法自動連結帳號",
+        "userCreationFailed": "無法建立使用者帳號",
+        "orgResolutionFailed": "無法判斷用於註冊的組織",
+        "sessionCreationFailed": "無法建立工作階段或判斷重新導向",
+        "unknownError": "發生未知錯誤"
+      }
+    },
+    "ldap": {
+      "title": "LDAP 登入",
+      "description": "請輸入您的 LDAP 憑證。",
+      "submit": "繼續",
+      "labels": {
+        "username": "使用者名稱",
+        "password": "密碼"
+      },
+      "required": {
+        "username": "此欄位為必填",
+        "password": "此欄位為必填"
+      }
+    },
+    "mfa": {
+      "verify": {
+        "title": "驗證您的身分",
+        "description": "請選擇以下其中一種驗證方式。",
+        "noResults": "沒有可設定的第二驗證方式。"
+      },
+      "set": {
+        "title": "設定兩步驟驗證",
+        "description": "請選擇以下其中一種第二驗證方式。",
+        "skip": "略過"
+      }
+    },
+    "otp": {
+      "verify": {
+        "title": "兩步驟驗證",
+        "totpDescription": "請輸入驗證器應用程式中的驗證碼。",
+        "smsDescription": "請輸入您透過簡訊收到的驗證碼。",
+        "emailDescription": "請輸入您透過電子郵件收到的驗證碼。",
+        "noCodeReceived": "沒有收到驗證碼？",
+        "resendCode": "重新寄送驗證碼",
+        "resendCodeIn": "重新傳送驗證碼（{seconds} 秒）",
+        "submit": "繼續",
+        "labels": {
+          "code": "驗證碼"
+        },
+        "required": {
+          "code": "此欄位為必填"
+        }
+      },
+      "set": {
+        "title": "設定兩步驟驗證",
+        "totpDescription": "請使用驗證器應用程式掃描 QR Code。",
+        "smsDescription": "請輸入您的電話號碼以透過簡訊接收驗證碼。",
+        "emailDescription": "請輸入您的電子郵件地址以透過電子郵件接收驗證碼。",
+        "totpRegisterDescription": "掃描 QR Code 或手動開啟該網址。",
+        "emailAddDescription": "使用傳送至已驗證電子郵件地址的一次性驗證碼作為第二驗證因素。",
+        "smsAddDescription": "使用傳送至已驗證手機號碼的一次性驗證碼作為第二驗證因素。",
+        "add": "新增",
+        "emailAdded": "已新增電子郵件驗證碼。",
+        "smsAdded": "已新增簡訊驗證碼。",
+        "submit": "繼續",
+        "labels": {
+          "code": "驗證碼"
+        },
+        "required": {
+          "code": "此欄位為必填"
+        }
+      },
+      "errors": {
+        "couldNotRequestChallenge": "無法要求 OTP 驗證碼",
+        "couldNotVerifyCode": "無法驗證 OTP 驗證碼",
+        "couldNotGetSession": "無法載入您的工作階段。請重新登入。",
+        "invalidMethod": "不支援此第二驗證因素。",
+        "couldNotAddEmail": "無法新增電子郵件驗證碼。",
+        "couldNotAddSms": "無法新增簡訊驗證碼。",
+        "emailNotVerified": "請先驗證您的電子郵件地址，再新增電子郵件驗證碼。",
+        "phoneNotVerified": "請先驗證您的手機號碼，再新增簡訊驗證碼。"
+      }
+    },
+    "passkey": {
+      "verify": {
+        "title": "使用密碼金鑰（Passkey）驗證",
+        "description": "您的裝置將要求指紋、臉部辨識或螢幕鎖定",
+        "usePassword": "使用密碼",
+        "submit": "繼續",
+        "errors": {
+          "couldNotRequestChallenge": "無法要求密碼金鑰驗證挑戰",
+          "couldNotVerifyPasskey": "無法驗證密碼金鑰",
+          "noResponseReceived": "密碼金鑰驗證失敗 - 未收到回應",
+          "noRedirectProvided": "密碼金鑰驗證已完成，但未提供重新導向",
+          "couldNotRetrievePasskey": "取得密碼金鑰時發生錯誤",
+          "verificationCancelled": "密碼金鑰驗證已取消",
+          "verificationFailed": "密碼金鑰驗證過程中發生錯誤",
+          "couldNotFindSession": "找不到工作階段",
+          "couldNotUpdateSession": "無法更新工作階段",
+          "userNotFound": "系統中找不到此使用者",
+          "couldNotDetermineRedirect": "密碼金鑰驗證後無法判斷重新導向網址"
+        }
+      },
+      "set": {
+        "title": "設定密碼金鑰（Passkey）",
+        "description": "您的裝置將要求指紋、臉部辨識或螢幕鎖定",
+        "info": {
+          "description": "密碼金鑰是裝置上的驗證方式，例如指紋、Apple Face ID 或類似功能。",
+          "link": "密碼金鑰驗證"
+        },
+        "skip": "略過",
+        "submit": "繼續",
+        "create": "建立密碼金鑰",
+        "errors": {
+          "insecureContext": "請透過 HTTPS 開啟此頁面以建立密碼金鑰。",
+          "unsupportedBrowser": "此瀏覽器不支援建立密碼金鑰。請使用最新版 Chrome 或 Samsung Internet 開啟此頁面。",
+          "newLink": "密碼金鑰設定連結已使用或已過期。請索取新連結。",
+          "missingAuthorization": "請重新登入或開啟有效的密碼金鑰設定連結。",
+          "prepareFailed": "無法開始設定密碼金鑰，請再試一次。",
+          "invalidDomain": "密碼金鑰的網域與此頁面不符。請開啟官方登入網址。",
+          "cancelled": "建立密碼金鑰的操作已取消、逾時或遭裝置封鎖。請確認已啟用螢幕鎖定，再試一次。",
+          "alreadyRegistered": "這部裝置可能已儲存此帳號的密碼金鑰。請嘗試使用該密鑰登入，或改用其他裝置。",
+          "authenticatorUnavailable": "找不到相容的密碼金鑰提供者。請檢查螢幕鎖定及密碼金鑰提供者設定。",
+          "createFailed": "無法在此裝置建立密碼金鑰，請再試一次。",
+          "verifyFailed": "無法驗證並儲存密碼金鑰。請登入後再試一次，或索取新的設定連結。"
+        }
+      }
+    },
+    "u2f": {
+      "verify": {
+        "title": "兩步驟驗證",
+        "description": "使用您的裝置驗證帳號。"
+      },
+      "set": {
+        "title": "設定兩步驟驗證",
+        "description": "將裝置設定為第二驗證方式。",
+        "submit": "繼續"
+      }
+    },
+    "register": {
+      "methods": {
+        "passkey": "密碼金鑰（Passkey）",
+        "password": "密碼"
+      },
+      "disabled": {
+        "title": "已停用註冊",
+        "description": "註冊功能已停用，請聯絡管理員。"
+      },
+      "missingdata": {
+        "title": "缺少資料",
+        "description": "請提供電子郵件、名字與姓氏以完成註冊。"
+      },
+      "title": "註冊",
+      "description": "建立您的 Zitadel 帳號。",
+      "noMethodAvailableWarning": "沒有可用的驗證方式，請聯絡管理員。",
+      "selectMethod": "請選擇您要使用的驗證方式",
+      "agreeTo": "註冊前，您必須同意服務條款與條件",
+      "termsOfService": "服務條款",
+      "privacyPolicy": "隱私權政策",
+      "submit": "繼續",
+      "password": {
+        "title": "設定密碼",
+        "description": "為您的帳號設定密碼",
+        "submit": "繼續",
+        "labels": {
+          "password": "密碼",
+          "confirmPassword": "確認密碼"
+        },
+        "required": {
+          "password": "您必須輸入密碼！",
+          "confirmPassword": "此欄位為必填"
+        }
+      },
+      "labels": {
+        "firstname": "名字",
+        "lastname": "姓氏",
+        "email": "電子郵件"
+      },
+      "required": {
+        "firstname": "此欄位為必填",
+        "lastname": "此欄位為必填",
+        "email": "此欄位為必填"
+      },
+      "errors": {
+        "couldNotCreateUser": "無法建立使用者",
+        "couldNotCreateSession": "無法建立工作階段",
+        "userNotFound": "系統中找不到此使用者",
+        "couldNotLinkIDP": "無法將身分提供者連結至使用者",
+        "couldNotRegisterUser": "無法註冊使用者",
+        "sessionMismatch": "註冊程序已在其他瀏覽器啟動。請使用您的身分識別提供者重新登入。"
+      }
+    },
+    "invite": {
+      "title": "邀請使用者",
+      "description": "請提供您要邀請之使用者的電子郵件地址與姓名。",
+      "info": "該使用者將收到一封含後續說明的電子郵件。",
+      "notAllowed": "您的設定不允許邀請使用者。",
+      "submit": "繼續",
+      "success": {
+        "title": "已邀請使用者",
+        "description": "電子郵件已成功寄出。",
+        "verified": "該使用者已受邀，且已驗證其電子郵件。",
+        "notVerifiedYet": "該使用者已受邀，將收到一封含後續說明的電子郵件。",
+        "submit": "邀請其他使用者"
+      }
+    },
+    "signedin": {
+      "title": "歡迎，{user}！",
+      "description": "您已登入。",
+      "continue": "繼續",
+      "error": {
+        "title": "錯誤",
+        "description": "登入時發生錯誤。"
+      }
+    },
+    "verify": {
+      "userIdMissing": "未提供 userId！",
+      "successTitle": "使用者已驗證",
+      "successDescription": "使用者已成功完成驗證。",
+      "successContinue": "繼續",
+      "setupAuthenticator": "設定驗證方式",
+      "verify": {
+        "title": "驗證使用者",
+        "description": "請輸入驗證郵件中提供的驗證碼。",
+        "noCodeReceived": "沒有收到驗證碼？",
+        "resendCode": "重新寄送驗證碼",
+        "codeSent": "新的驗證碼剛已寄送至您的電子郵件地址。",
+        "submit": "繼續",
+        "labels": {
+          "code": "驗證碼"
+        },
+        "required": {
+          "code": "此欄位為必填"
+        }
+      },
+      "errors": {
+        "couldNotResendEmail": "無法重新寄送電子郵件",
+        "couldNotVerifyUser": "無法驗證使用者",
+        "couldNotVerifyInvite": "無法驗證邀請",
+        "couldNotVerifyEmail": "無法驗證電子郵件",
+        "couldNotVerify": "無法驗證",
+        "couldNotLoadUser": "無法載入使用者",
+        "couldNotLoadAuthenticators": "無法載入可用的驗證方式",
+        "couldNotCreateSession": "無法建立工作階段",
+        "noHostFound": "找不到主機",
+        "userAlreadyVerified": "使用者已完成驗證！",
+        "couldNotResendInvite": "無法重新寄送邀請",
+        "inviteSendFailed": "寄送邀請郵件失敗",
+        "emailSendFailed": "寄送驗證郵件失敗",
+        "contextMissing": "發生錯誤，請再試一次。"
+      }
+    },
+    "authenticator": {
+      "title": "選擇驗證方式",
+      "description": "請選擇您要使用的驗證方式",
+      "noMethodsAvailable": "沒有可用的驗證方式",
+      "allSetup": "您已設定過驗證方式！",
+      "linkWithIDP": "或連結身分提供者",
+      "methods": {
+        "totp": "驗證器應用程式",
+        "u2f": "通用第二驗證因素（U2F）",
+        "otpEmail": "電子郵件驗證碼",
+        "otpSms": "簡訊驗證碼",
+        "passkey": "通行金鑰",
+        "password": "密碼"
+      }
+    },
+    "device": {
+      "usercode": {
+        "title": "裝置代碼",
+        "description": "請輸入您的應用程式或裝置上顯示的代碼。",
+        "submit": "繼續",
+        "labels": {
+          "code": "代碼"
+        },
+        "required": {
+          "code": "此欄位為必填"
+        }
+      },
+      "request": {
+        "title": "{appName} 想要連線",
+        "description": "{appName} 將可存取：",
+        "disclaimer": "點選「允許」即表示您允許 {appName} 與 Zitadel 依各自的服務條款與隱私權政策使用您的資訊。您可以隨時撤銷此存取權限。",
+        "usercode": "您裝置上顯示的代碼：",
+        "submit": "允許",
+        "deny": "拒絕"
+      },
+      "scope": {
+        "openid": "驗證您的身分。",
+        "email": "檢視您的電子郵件地址。",
+        "profile": "檢視您的完整個人資料。",
+        "offline_access": "允許離線存取您的帳號。"
+      }
+    },
+    "error": {
+      "noUserCode": "未提供使用者代碼！",
+      "noDeviceRequest": "找不到裝置要求。",
+      "unknownContext": "無法取得使用者的內容。請先輸入使用者名稱，或在查詢參數中提供 loginName。",
+      "sessionExpired": "您的工作階段已過期或需要重新驗證身分。請重新登入。",
+      "sessionResolution": {
+        "cookieMissing": "找不到繼續操作所需的瀏覽器工作階段。請重新開始登入程序。",
+        "cookieInvalid": "您的瀏覽器工作階段已失效。請重新開始登入程序。",
+        "entryNotFound": "此帳號的登入工作階段已無法使用。請重新登入。",
+        "sessionNotFound": "此登入工作階段已結束或過期。請重新登入。",
+        "lookupFailed": "無法驗證您的登入工作階段。請再試一次。",
+        "restart": "重新開始登入"
+      },
+      "failedLoading": "載入資料失敗，請再試一次。",
+      "tryagain": "再試一次",
+      "couldNotContinueSession": "無法繼續工作階段 - 缺少使用者資訊",
+      "couldNotClearSession": "無法結束工作階段。請再試一次。",
+      "secondFactorRequired": "請先驗證第二驗證因素，再設定新的身分驗證方式。",
+      "authenticatorNotAllowed": "您的組織不允許使用此身分驗證方式。"
+    }
   }
 }
