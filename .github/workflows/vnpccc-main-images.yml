@@ -2,14 +2,6 @@ name: vnpccc — build and publish main images
 
 on:
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths:
-      - .github/workflows/vnpccc-main-images.yml
-      - .github/scripts/vnpccc-check-core-locales.py
-      - apps/login/locales/**
-      - internal/query/hosted_login_translation*.go
-      - internal/query/v2-default.json
 
 permissions:
   contents: read

@@ -84,36 +84,16 @@ upstream để lấy tag, không có bước push/PR nào về repo gốc.
 Đổi logic workflow thì sửa trên `main` rồi áp sang `vnpccc-i18n` (hoặc ngược
 lại) để hai bản không lệch nhau.
 
-### Tắt bớt CI của upstream trên fork (làm 1 lần)
+### Theo dõi upstream
 
-Đẩy lên `main` sẽ kích hoạt luôn workflow gốc của Zitadel. `CI` tự bỏ qua
-trên fork, nhưng **`Code Scanning` (CodeQL) thì chạy thật** — quét cả kho Go
-lẫn TypeScript, tốn hàng chục phút Actions mà chẳng để làm gì.
+Workflow `vnpccc-sync-upstream.yml` theo dõi tag ổn định lúc 09:00 giờ Việt Nam.
+Lượt theo lịch thử rebase và kiểm bản dịch trong runner. Đụng độ hoặc thiếu bản
+dịch được ghi vào issue có nhãn `vnpccc-sync`. Ghi nhánh `vnpccc-i18n` cần
+lượt chạy tay từ `main` với `confirm_rebase` đã được chủ dự án chấp thuận.
+Việc dựng và xuất bản cặp image được yêu cầu riêng.
 
-Tắt: repo → **Actions** → chọn **Code Scanning** ở cột trái → nút `⋯` →
-**Disable workflow**. (Tắt luôn `CI` cho gọn cũng được — nó vốn đã tự bỏ qua.)
-KHÔNG tắt 2 workflow `vnpccc — …`.
-
-### Tự bám bản mới
-`.github/workflows/vnpccc-sync-upstream.yml` chạy 09:00 giờ VN mỗi ngày:
-
-1. Tìm tag `vX.Y.Z` ổn định mới nhất của `zitadel/zitadel`.
-2. Rebase `vnpccc-i18n` lên tag đó.
-3. Chạy cổng kiểm bản dịch + test i18n.
-4. Push → kích hoạt build image.
-
-Đụng độ rebase, hoặc bản mới có chuỗi chưa dịch → **mở issue** (nhãn
-`vnpccc-sync`), không tự đoán. Ép chạy tay: Actions → *vnpccc — bám bản
-Zitadel mới* → Run workflow (điền `target_tag` nếu muốn tag cụ thể).
-
-Hai cái bẫy của GitHub Actions đã tính tới:
-
-- **Push bằng `GITHUB_TOKEN` không kích hoạt workflow khác** (chặn đệ quy) →
-  workflow sync gọi thẳng build qua `createWorkflowDispatch`, vì
-  `workflow_dispatch` là ngoại lệ duy nhất vẫn chạy được với token đó.
-- **Workflow theo lịch bị tắt sau 60 ngày không có commit** (repo công khai).
-  Zitadel ra bản mới đều đặn nên hiếm khi chạm ngưỡng, nhưng nếu tab Actions
-  báo *"This scheduled workflow is disabled"* thì bấm **Enable workflow**.
+Xem [quy trình phát triển](docs/he-thong/quy-trinh-phat-trien.md) để biết trạng
+thái runner upstream và chính sách áp dụng trên nhánh đang bám tag.
 
 ### Image
 

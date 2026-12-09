@@ -10,19 +10,12 @@
 name: vnpccc — build image Login
 
 on:
-  push:
-    branches: ["vnpccc-i18n"]
-    paths:
-      - "apps/login/**"
-      - "packages/**"
-      - "pnpm-lock.yaml"
-      - ".github/workflows/vnpccc-login-image.yml"
   workflow_dispatch:
     inputs:
       push_latest:
         description: "Gắn thêm tag :latest"
         type: boolean
-        default: true
+        default: false
 
 concurrency:
   group: vnpccc-login-image-${{ github.ref }}
@@ -34,6 +27,7 @@ permissions:
 
 jobs:
   build:
+    if: github.repository == 'tq89/zitadel' && github.ref == 'refs/heads/vnpccc-i18n'
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
@@ -97,7 +91,7 @@ jobs:
           tags: |
             type=raw,value=${{ steps.ver.outputs.tag }}
             type=sha,prefix=,format=long
-            type=raw,value=latest,enable=${{ github.event_name != 'workflow_dispatch' || inputs.push_latest }}
+            type=raw,value=latest,enable=${{ inputs.push_latest }}
 
       - name: Build + push image
         uses: docker/build-push-action@v6
@@ -120,5 +114,5 @@ jobs:
             echo '```'
             echo ""
             echo "Trên VPS: sửa \`vps-zitadel/docker-compose.yml\` → \`zitadel-login.image: ghcr.io/${{ github.repository_owner }}/zitadel-login:${{ steps.ver.outputs.tag }}\`"
-            echo "và ĐỔI CẢ core \`ghcr.io/zitadel/zitadel:${{ steps.ver.outputs.tag }}\` cho khớp version."
+            echo "và ĐỔI CẢ core \`ghcr.io/${{ github.repository_owner }}/zitadel:${{ steps.ver.outputs.tag }}\` cho khớp version."
           } >> "$GITHUB_STEP_SUMMARY"
