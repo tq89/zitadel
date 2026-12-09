@@ -24,7 +24,7 @@ Static parity verified for all five namespaces (no missing/extra keys, empty val
 
 ## Release gate
 Run `python .github/scripts/vnpccc-check-core-locales.py` with Python 3 and PyYAML.
-The `vnpccc-main-images.yml` workflow verifies all five catalogs, tests the embedded locales, and builds both images from the same `main` commit. It publishes GitHub Container Registry tags of the form `main-<12-character commit SHA>` for `linux/amd64`.
+After the project owner authorizes an image release, run `vnpccc-main-images.yml` manually. It verifies all five catalogs, tests the embedded locales, and builds both images from the same `main` commit. It publishes GitHub Container Registry tags of the form `main-<12-character commit SHA>` for `linux/amd64`.
 
 - `ghcr.io/tq89/zitadel:main-<12-character commit SHA>`
 - `ghcr.io/tq89/zitadel-login:main-<12-character commit SHA>`

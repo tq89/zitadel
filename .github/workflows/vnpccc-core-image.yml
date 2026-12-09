@@ -1,18 +1,6 @@
 name: vnpccc — build Core localized
 on:
   workflow_dispatch:
-  push:
-    branches: ["vnpccc-i18n", "feature/core-i18n-vi-zh-tw"]
-    paths:
-      - "console/src/**"
-      - "apps/login/**"
-      - "internal/i18n/**"
-      - "internal/api/ui/login/static/templates/**"
-      - "internal/api/ui/login/static/i18n/**"
-      - "internal/static/i18n/**"
-      - "internal/notification/static/i18n/**"
-      - ".github/scripts/vnpccc-check-core-locales.py"
-      - ".github/workflows/vnpccc-core-image.yml"
 permissions:
   contents: read
   packages: write
@@ -21,7 +9,7 @@ concurrency:
   cancel-in-progress: true
 jobs:
   build:
-    if: github.repository == 'tq89/zitadel' && (github.ref == 'refs/heads/vnpccc-i18n' || github.ref == 'refs/heads/feature/core-i18n-vi-zh-tw')
+    if: github.repository == 'tq89/zitadel' && github.ref == 'refs/heads/vnpccc-i18n'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -65,17 +53,13 @@ jobs:
       - name: Test embedded Core locale catalogs
         run: go test ./internal/i18n -run TestVNPCCCLocales -count=1
       - uses: docker/setup-qemu-action@v3
-        if: github.ref == 'refs/heads/vnpccc-i18n'
       - uses: docker/setup-buildx-action@v3
-        if: github.ref == 'refs/heads/vnpccc-i18n'
       - uses: docker/login-action@v3
-        if: github.ref == 'refs/heads/vnpccc-i18n'
         with:
           registry: ghcr.io
           username: ${{ github.actor }}
           password: ${{ secrets.GITHUB_TOKEN }}
       - uses: docker/build-push-action@v6
-        if: github.ref == 'refs/heads/vnpccc-i18n'
         with:
           context: .
           file: apps/api/Dockerfile

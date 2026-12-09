@@ -5,8 +5,9 @@ ZITADEL is an open-source Identity Management System (IAM) written in Go and Ang
 
 ## Read Order
 1. Read this file first.
-2. Read the nearest scoped `AGENTS.md` for the area you edit.
-3. If multiple scopes apply, use the most specific path.
+2. For VNPCCC fork work, read [CLAUDE.md](CLAUDE.md) for owner rules, scoped references, and approval gates.
+3. Read the nearest scoped `AGENTS.md` for the area you edit.
+4. If multiple upstream scopes apply, use the most specific path.
 
 ## Repository Structure Map
 - **`apps/`**: Consumer-facing web applications.

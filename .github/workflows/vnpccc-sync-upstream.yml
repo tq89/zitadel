@@ -1,13 +1,6 @@
-# vnpccc fork — tự bám bản Zitadel mới.
-#
-# Mỗi ngày: xem zitadel/zitadel có tag ổn định mới hơn tag mà nhánh
-# `vnpccc-i18n` đang bám không. Có thì rebase các commit i18n của ta lên tag
-# đó rồi push — push đó kích hoạt workflow build image.
-#
-# Rebase ĐỤNG ĐỘ thì DỪNG và mở issue, KHÔNG tự giải quyết: 4 file ta sửa đều
-# là logic chọn ngôn ngữ, đoán bừa là hỏng đăng nhập.
-# Upstream thêm chuỗi mới mà vi/zh-TW chưa dịch cũng mở issue (image vẫn dựng
-# được, next-intl rơi về tiếng Anh cho chuỗi thiếu).
+# Kiểm khả năng cập nhật bản dịch lên tag upstream mới theo lịch.
+# Chỉ ghi lại nhánh phát hành khi chủ dự án xác nhận trong lượt chạy tay.
+# Việc dựng và xuất bản image thuộc các workflow phát hành riêng.
 name: vnpccc — bám bản Zitadel mới
 
 on:
@@ -19,6 +12,10 @@ on:
         description: "Ép rebase lên tag cụ thể (bỏ trống = tag ổn định mới nhất)"
         type: string
         required: false
+      confirm_rebase:
+        description: "Xác nhận cập nhật lịch sử nhánh vnpccc-i18n sau khi kiểm"
+        type: boolean
+        default: false
 
 concurrency:
   group: vnpccc-sync-upstream
@@ -27,10 +24,10 @@ concurrency:
 permissions:
   contents: write
   issues: write
-  actions: write
 
 jobs:
   sync:
+    if: github.repository == 'tq89/zitadel' && github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     steps:
       - name: Checkout nhánh vnpccc-i18n
@@ -42,19 +39,25 @@ jobs:
 
       - name: Tìm tag upstream mới nhất
         id: find
+        env:
+          REQUESTED_TAG: ${{ inputs.target_tag }}
         run: |
           set -euo pipefail
           git remote add upstream https://github.com/zitadel/zitadel.git 2>/dev/null || true
           git fetch --tags --quiet upstream
 
           CURRENT=$(git describe --tags --abbrev=0 HEAD)
-          if [ -n "${{ inputs.target_tag }}" ]; then
-            TARGET="${{ inputs.target_tag }}"
+          if [ -n "$REQUESTED_TAG" ]; then
+            TARGET="$REQUESTED_TAG"
           else
             # Chỉ tag ổn định vX.Y.Z — bỏ -rc/-alpha/-beta
             TARGET=$(git tag -l 'v[0-9]*.[0-9]*.[0-9]*' | grep -Ev '\-' | sort -V | tail -1)
           fi
 
+          if ! [[ "$TARGET" =~ ^v[0-9]+\.[0-9]+\.[0-9]+$ ]] || ! git show-ref --verify --quiet "refs/tags/$TARGET"; then
+            echo "Tag phát hành không hợp lệ hoặc chưa tồn tại."
+            exit 1
+          fi
           echo "current=$CURRENT" >> "$GITHUB_OUTPUT"
           echo "target=$TARGET" >> "$GITHUB_OUTPUT"
           if [ "$CURRENT" = "$TARGET" ]; then
@@ -103,7 +106,7 @@ jobs:
               `git checkout vnpccc-i18n`,
               `git rebase ${target}   # giải quyết đụng độ`,
               `cd apps/login && npx vitest --run src/lib/i18n.test.ts src/lib/server/auth-utils.test.ts`,
-              `git push --force-with-lease`,
+              `Chủ dự án duyệt bản cập nhật trước khi ghi nhánh phát hành.`,
               '```',
             ].join("\n");
             const { data: existing } = await github.rest.issues.listForRepo({
@@ -134,29 +137,12 @@ jobs:
           node .github/scripts/vnpccc-check-locales.mjs | tee locale-report.txt
           (cd apps/login && npx vitest --run src/lib/i18n.test.ts src/lib/server/auth-utils.test.ts)
 
-      - name: Push nhánh
-        if: steps.rebase.outputs.ok == 'true'
+      - name: Cập nhật nhánh sau xác nhận
+        if: github.event_name == 'workflow_dispatch' && inputs.confirm_rebase && steps.verify.outcome == 'success'
         run: git push --force-with-lease origin vnpccc-i18n
 
-      - name: Gọi workflow build image
-        if: steps.rebase.outputs.ok == 'true'
-        uses: actions/github-script@v7
-        with:
-          # ⚠️ Push bằng GITHUB_TOKEN KHÔNG kích hoạt workflow khác (GitHub chặn
-          # đệ quy) → phải dispatch tay. workflow_dispatch và repository_dispatch
-          # là NGOẠI LỆ duy nhất, vẫn tạo run được với GITHUB_TOKEN.
-          script: |
-            await github.rest.actions.createWorkflowDispatch({
-              owner: context.repo.owner,
-              repo: context.repo.repo,
-              workflow_id: "vnpccc-login-image.yml",
-              ref: "vnpccc-i18n",
-              inputs: { push_latest: "true" },
-            });
-            core.info("Đã gọi build image cho ${{ steps.find.outputs.target }}");
-
       - name: Báo khi bản dịch chưa đủ chuỗi mới
-        if: failure() && steps.rebase.outputs.ok == 'true'
+        if: failure() && steps.verify.outcome == 'failure'
         uses: actions/github-script@v7
         with:
           script: |
